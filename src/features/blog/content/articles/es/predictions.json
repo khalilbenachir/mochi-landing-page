@@ -1,50 +1,105 @@
 {
-  "title": "¿Cómo predice una aplicación tu próxima regla?",
-  "description": "Descubre cómo una aplicación estima tu próxima regla a partir de las fechas registradas, por qué cambia la previsión y cuáles son sus límites.",
-  "imageAlt": "Mochi amarillo junto a un calendario rosa con símbolos menstruales",
-  "intro": "Una aplicación puede estimar la próxima regla a partir de tus fechas. Cada app usa sus métodos. La previsión depende de la información disponible y puede cambiar con nuevas entradas.",
+  "title": "¿Cómo predicen las apps la fecha de tu próxima regla?",
+  "description": "Cómo estiman las apps de la regla tu próximo periodo y tu ventana fértil a partir de tus registros, por qué cambian las predicciones y cómo hacerlas más útiles.",
+  "imageAlt": "Mochi amarillo junto a un calendario rosa con símbolos de la regla",
+  "intro": "La mayoría de las apps de la regla predicen tu próximo periodo a partir de las fechas de inicio que has registrado: miran cuánto duraron tus últimos ciclos y suman esa duración al inicio de tu última regla. La ventana fértil suele calcularse hacia atrás desde esa fecha. El resultado es una estimación que se vuelve más útil a medida que registras ciclos, y que puede moverse cuando tu ciclo cambia.",
   "sections": {
     "logged-dates": {
-      "title": "Empieza por fechas reales",
+      "title": "Todo empieza con las fechas de tu regla",
       "paragraphs": {
-        "first": "La duración del ciclo va del primer día de una regla al anterior a la siguiente. Las fechas de inicio informan sobre ciclos ya completados.",
-        "second": "Si no recuerdas una fecha con seguridad, no conviertas una estimación en un hecho. Sigue anotando las fechas conocidas."
+        "first": "La duración del ciclo se cuenta desde el primer día de una regla hasta el día anterior a la siguiente. Cada fecha de inicio que registras da a la app un ciclo completo más del que aprender.",
+        "second": "Si no estás segura de una fecha antigua, déjala fuera en lugar de convertir una suposición en un registro. Unas pocas fechas exactas son más útiles que muchas aproximadas."
+      }
+    },
+    "calendar-method": {
+      "title": "Cómo suele funcionar el cálculo",
+      "paragraphs": {
+        "first": "No todas las apps usan el mismo método, y pocas publican los detalles. La idea general es aritmética de calendario: calcular una duración de ciclo habitual a partir de tu historial y sumarla al inicio de tu última regla.",
+        "second": "Apple es una de las pocas que describe su método públicamente. Su página de ayuda sobre el seguimiento del ciclo indica que las predicciones se basan en los datos que has registrado sobre reglas anteriores y la duración del ciclo, y que registrar cada día de la regla ayuda a mejorar los cálculos.",
+        "third": "Algunas apps usan además otras señales. En los modelos recientes de Apple Watch, Apple explica que la temperatura de la muñeca puede servir para estimar cuándo ovulaste probablemente, lo que puede afinar las predicciones."
       }
     },
     "calendar-example": {
-      "title": "Un cálculo de ejemplo",
+      "title": "Un ejemplo sencillo de calendario",
       "paragraphs": {
-        "first": "Supongamos que la regla empezó el 1 de noviembre y se estima un ciclo de 29 días. Sumarlos daría el 30 de noviembre como siguiente inicio previsto.",
-        "second": "Es un ejemplo inventado de cálculo, no una explicación del algoritmo de Mochi ni una garantía del inicio del sangrado."
+        "first": "Imagina que tus tres últimos ciclos duraron 28, 30 y 29 días. La media es de 29 días. Si tu última regla empezó el 1 de noviembre, sumar 29 días daría el 30 de noviembre como fecha prevista.",
+        "second": "Es un ejemplo inventado de aritmética de calendario, no una descripción del algoritmo de Mochi ni una garantía de cuándo empezará el sangrado. Si tus ciclos iban de 26 a 33 días, una sola fecha ocultaría lo amplio que es el rango real."
+      }
+    },
+    "fertile-window": {
+      "title": "Cómo se estiman la ventana fértil y la ovulación",
+      "paragraphs": {
+        "first": "La ventana fértil suele calcularse hacia atrás desde la próxima regla prevista. Apple, por ejemplo, indica que la calcula restando 13 días, la fase lútea, a la fecha estimada de inicio del siguiente ciclo.",
+        "second": "Ese atajo supone que el tiempo entre la ovulación y la siguiente regla es igual en cada ciclo, algo que no se cumple en todas las personas. Apple señala que un test de ovulación positivo puede desplazar la ventana, y su función de temperatura de la muñeca marca la ovulación de forma retrospectiva, a posteriori.",
+        "third": "Una estimación de calendario no puede confirmar que haya habido ovulación. Las predicciones de ventana fértil y ovulación de Mochi son solo estimaciones informativas."
       }
     },
     "changing-estimates": {
-      "title": "Por qué puede moverse la fecha",
+      "title": "Por qué puede cambiar la fecha prevista",
       "paragraphs": {
-        "first": "La regla puede adelantarse o retrasarse. Una fecha nueva, una corrección o una duración distinta cambian la información de la app.",
-        "second": "La predicción no explica por qué cambió el ciclo. Si te preocupa, usa tus notas para hablarlo con un profesional sanitario."
+        "first": "La regla puede llegar antes o después de lo esperado. Añadir una nueva fecha de inicio, corregir un error o registrar un ciclo más largo o más corto de lo habitual da a la app otra información, así que la predicción se actualiza.",
+        "second": "Que cambie la predicción no explica por qué ha cambiado tu ciclo. Si te preocupa, usa tus notas para describir el cambio a un profesional sanitario."
       }
+    },
+    "irregular-cycles": {
+      "title": "Por qué es más difícil predecir con ciclos irregulares",
+      "paragraphs": {
+        "first": "El NHS indica que el intervalo medio entre el inicio de dos reglas es de unos 28 días, y habla de reglas irregulares cuando el intervalo es inferior a 21 días o superior a 35. Cuando la duración del ciclo varía mucho, cualquier media se aleja más de la realidad y una única fecha es menos fiable.",
+        "second": "El NHS enumera causas frecuentes de reglas irregulares, como la pubertad, la cercanía de la menopausia, el embarazo, algunos anticonceptivos hormonales, cambios importantes de peso, el estrés, el ejercicio intenso o afecciones como el síndrome de ovario poliquístico o los problemas de tiroides.",
+        "third": ["Consulta a un médico si tus reglas son irregulares o tu patrón habitual cambia. Si simplemente se te retrasa la regla, nuestra guía sobre el ", { "postId": "latePeriod", "label": "retraso de la regla sin embarazo" }, " explica los motivos más frecuentes."]
+      }
+    },
+    "improve-predictions": {
+      "title": "Cómo conseguir predicciones más útiles",
+      "paragraphs": {
+        "first": "Registrar tu ciclo no lo hace más regular, pero sí puedes dar mejor información a tu app.",
+        "second": ["Nuestra guía paso a paso para ", { "postId": "tracking", "label": "llevar el registro de la regla" }, " explica qué anotar y cómo calcular la duración del ciclo. Estos hábitos son los que más ayudan:"]
+      },
+      "items": {
+        "start": "Registra el primer día de sangrado real cuando llegue, en lugar de aceptar la fecha prevista.",
+        "days": "Registra cada día de la regla, no solo el inicio. Apple indica que esto ayuda a sus cálculos.",
+        "fix": "Corrige los registros erróneos o duplicados en cuanto los veas.",
+        "spotting": "Registra el manchado por separado para que no cuente como inicio de la regla.",
+        "factors": "Anota lo que afecta a tu ciclo, como empezar o dejar un anticonceptivo hormonal, el embarazo o la lactancia."
+      },
+      "after": "Ninguno de estos pasos hace que una predicción sea segura, pero juntos dan a la app un historial fiable."
     },
     "prediction-limits": {
       "title": "Lo que una predicción no puede decirte",
       "paragraphs": {
-        "first": "Las predicciones de regla, ventana fértil y ovulación de Mochi son orientativas. No deben usarse como anticoncepción, diagnóstico ni confirmación de ovulación.",
-        "second": "Una fecha estimada puede ayudar a preparar lo que llevas o revisar tu calendario. Anota la fecha real cuando empiece el sangrado."
+        "first": "Las predicciones de regla, ventana fértil y ovulación de Mochi son estimaciones informativas. No deben usarse como anticonceptivo, diagnóstico ni confirmación de que haya habido ovulación. Apple hace la misma advertencia sobre su propio seguimiento del ciclo.",
+        "second": "Aun así, una fecha estimada puede ayudarte a planificar qué llevar o cuándo mirar el calendario. Cuando empiece el sangrado, registra la fecha real. Si existe la posibilidad de embarazo y la regla se retrasa, hazte una prueba siguiendo sus instrucciones."
       }
     }
   },
   "faq": {
+    "how-calculated": {
+      "question": "¿Cómo calculan las apps la fecha de la próxima regla?",
+      "answer": "La mayoría usa tus fechas de inicio para calcular una duración de ciclo habitual y la suma al inicio de tu última regla. Los métodos varían entre apps y pocas publican los detalles."
+    },
+    "how-many": {
+      "question": "¿Cuántos ciclos necesita una app para predecir bien?",
+      "answer": "Muchas apps dan una primera estimación tras registrar una regla, pero un solo ciclo dice poco de tu rango habitual. Las predicciones son más útiles tras varios ciclos."
+    },
     "guarantee": {
-      "question": "¿Está garantizada la fecha prevista?",
-      "answer": "No. Es una estimación basada en la información disponible; el ciclo real puede variar."
+      "question": "¿La fecha prevista está garantizada?",
+      "answer": "No. Es una estimación basada en la información disponible, y el momento real del ciclo puede variar."
+    },
+    "irregular": {
+      "question": "¿Funcionan las predicciones con ciclos irregulares?",
+      "answer": "Funcionan peor. Si la duración de tu ciclo varía mucho, una fecha basada en una media tiene más probabilidades de adelantarse o retrasarse. Sigue registrando las fechas reales y consulta si tu patrón cambia."
+    },
+    "ovulation": {
+      "question": "¿Puede una app decirme exactamente cuándo ovulo?",
+      "answer": "No. Las estimaciones de calendario suponen un tiempo fijo entre la ovulación y la siguiente regla. No confirman la ovulación y no deben usarse para evitar un embarazo."
     },
     "late": {
-      "question": "¿Una predicción tardía explica un cambio del ciclo?",
-      "answer": "No. Un registro no diagnostica causas. Si puede haber embarazo, usa una prueba según sus instrucciones y consulta tus preocupaciones."
+      "question": "¿Una predicción que no se cumple explica por qué cambió mi regla?",
+      "answer": "No. Una app no puede diagnosticar el motivo. Si existe la posibilidad de embarazo, hazte una prueba siguiendo sus instrucciones y pide consejo médico si te preocupa."
     },
     "birthControl": {
       "question": "¿Puedo usar Mochi como anticonceptivo?",
-      "answer": "No. Sus predicciones son orientativas y no sustituyen anticoncepción, diagnóstico ni consejo médico."
+      "answer": "No. Sus predicciones son estimaciones informativas y no sirven como anticoncepción, diagnóstico ni consejo médico."
     }
   }
 }

@@ -1,50 +1,105 @@
 {
-  "title": "Comment une application prédit-elle les prochaines règles ?",
-  "description": "Découvrez comment une application estime vos prochaines règles à partir des dates saisies, pourquoi la prévision change et quelles sont ses limites.",
-  "imageAlt": "Mochi jaune près d’un calendrier rose avec des symboles de règles",
-  "intro": "Une application peut utiliser les dates notées pour estimer le début des prochaines règles. Les méthodes diffèrent selon les applications. La prévision repose sur les informations disponibles et peut changer après de nouvelles notes.",
+  "title": "Comment les applications de règles prévoient-elles vos prochaines règles ?",
+  "description": "Comment une application de règles estime vos prochaines règles et votre fenêtre de fertilité, pourquoi la date change, ce qui la rend moins fiable et comment l’améliorer.",
+  "imageAlt": "Mochi jaune à côté d’un calendrier rose avec des symboles de règles",
+  "intro": "La plupart des applications de règles prévoient vos prochaines règles à partir des dates de début que vous avez notées : elles regardent la durée de vos derniers cycles et l’ajoutent au début de vos dernières règles. La fenêtre de fertilité est en général calculée à rebours à partir de cette date. Le résultat reste une estimation, plus utile à mesure que vous notez des cycles, et qui peut bouger quand votre cycle change.",
   "sections": {
     "logged-dates": {
-      "title": "Partir des dates réelles",
+      "title": "Tout part de vos dates de règles",
       "paragraphs": {
-        "first": "Le cycle se compte du premier jour des règles à la veille des suivantes. Les dates de début renseignent l’application sur les cycles achevés.",
-        "second": "Si une ancienne date est incertaine, ne transformez pas une estimation en observation. Continuez à noter les dates que vous connaissez."
+        "first": "La durée du cycle se compte du premier jour des règles jusqu’à la veille des règles suivantes. Chaque date de début notée donne à l’application un cycle complet de plus à analyser.",
+        "second": "Si vous n’êtes pas sûre d’une ancienne date, laissez-la de côté plutôt que de transformer une supposition en donnée enregistrée. Quelques dates exactes valent mieux que beaucoup de dates approximatives."
+      }
+    },
+    "calendar-method": {
+      "title": "Comment le calcul fonctionne en général",
+      "paragraphs": {
+        "first": "Les applications n’utilisent pas toutes la même méthode, et peu publient les détails. Le principe général est un calcul de calendrier : estimer une durée de cycle habituelle à partir de votre historique, puis l’ajouter au début de vos dernières règles.",
+        "second": "Apple fait partie des rares à décrire sa méthode publiquement. Sa page d’aide sur le suivi du cycle indique que les prévisions de règles reposent sur les données notées sur vos règles précédentes et la durée de vos cycles, et que noter chaque jour de règles aide à améliorer les calculs.",
+        "third": "Certaines applications utilisent aussi d’autres signaux. Sur les Apple Watch récentes, Apple explique que la température au poignet peut servir à estimer le moment probable de l’ovulation, ce qui peut affiner les prévisions."
       }
     },
     "calendar-example": {
-      "title": "Un exemple de calcul simple",
+      "title": "Un exemple simple",
       "paragraphs": {
-        "first": "Imaginons des règles le 1er novembre et une estimation fondée sur 29 jours. Ajouter 29 jours suggère le 30 novembre comme prochaine date.",
-        "second": "Ce calcul fictif n’explique pas l’algorithme de Mochi et ne garantit pas le début des saignements."
+        "first": "Imaginons que vos trois derniers cycles ont duré 28, 30 et 29 jours. Leur moyenne est de 29 jours. Si vos dernières règles ont commencé le 1er novembre, ajouter 29 jours donne le 30 novembre comme date prévue.",
+        "second": "Cet exemple de calcul de calendrier est inventé : ce n’est pas une description de l’algorithme de Mochi ni une garantie de la date des saignements. Si vos cycles variaient de 26 à 33 jours, une date unique cacherait l’ampleur réelle de cet écart."
+      }
+    },
+    "fertile-window": {
+      "title": "Comment sont estimées la fenêtre de fertilité et l’ovulation",
+      "paragraphs": {
+        "first": "La fenêtre de fertilité est en général calculée à rebours depuis la date prévue des prochaines règles. Apple, par exemple, indique qu’elle soustrait 13 jours, la phase lutéale, de la date estimée du début du cycle suivant.",
+        "second": "Ce raccourci suppose que le délai entre l’ovulation et les règles suivantes est identique à chaque cycle, ce qui n’est pas vrai pour tout le monde. Apple précise qu’un test d’ovulation positif peut décaler la fenêtre, et sa fonction de température au poignet indique l’ovulation de façon rétrospective, après coup.",
+        "third": "Une estimation de calendrier ne peut pas confirmer qu’une ovulation a eu lieu. Les prévisions de fenêtre de fertilité et d’ovulation de Mochi sont de simples estimations."
       }
     },
     "changing-estimates": {
-      "title": "Pourquoi la date estimée peut bouger",
+      "title": "Pourquoi la date prévue peut changer",
       "paragraphs": {
-        "first": "Les règles peuvent arriver plus tôt ou plus tard. Une nouvelle date, une correction ou un cycle différent modifient les informations de l’application.",
-        "second": "La prévision ne dit pas pourquoi le cycle a changé. Si cela vous inquiète, utilisez vos notes pour en parler à un professionnel de santé."
+        "first": "Les règles peuvent arriver plus tôt ou plus tard que prévu. Ajouter une nouvelle date de début, corriger une erreur ou noter un cycle plus long ou plus court que d’habitude donne à l’application d’autres informations : la prévision se met donc à jour.",
+        "second": "Une prévision qui change n’explique pas pourquoi votre cycle a changé. Si cela vous inquiète, appuyez-vous sur vos notes pour décrire ce changement à un professionnel de santé."
       }
     },
-    "prediction-limits": {
-      "title": "Les limites d’une prédiction",
+    "irregular-cycles": {
+      "title": "Pourquoi les prévisions sont plus difficiles avec des cycles irréguliers",
       "paragraphs": {
-        "first": "Les prévisions de règles, de fenêtre fertile et d’ovulation de Mochi sont des estimations informatives. Elles ne servent ni de contraception, ni de diagnostic, ni de confirmation d’ovulation.",
-        "second": "Une date estimée peut aider à préparer vos affaires ou à consulter votre calendrier. Notez la date réelle dès le début des saignements."
+        "first": "Le NHS indique que l’écart moyen entre deux débuts de règles est d’environ 28 jours, et parle de règles irrégulières quand cet écart est inférieur à 21 jours ou supérieur à 35 jours. Quand la durée des cycles varie beaucoup, une moyenne s’éloigne davantage de la réalité, et une date unique devient moins fiable.",
+        "second": "Le NHS cite plusieurs causes fréquentes de règles irrégulières : la puberté, l’approche de la ménopause, la grossesse, certaines contraceptions hormonales, une variation de poids importante, le stress, une activité physique intense, ou des affections comme le syndrome des ovaires polykystiques ou les troubles de la thyroïde.",
+        "third": ["Parlez-en à un médecin si vos règles sont irrégulières ou si votre rythme habituel change. Si vos règles sont simplement en retard, notre guide sur le ", { "postId": "latePeriod", "label": "retard de règles sans grossesse" }, " présente les raisons les plus fréquentes."]
+      }
+    },
+    "improve-predictions": {
+      "title": "Comment obtenir des prévisions plus utiles",
+      "paragraphs": {
+        "first": "Noter son cycle ne le rend pas plus régulier, mais vous pouvez donner de meilleures informations à votre application.",
+        "second": ["Notre guide pas à pas pour ", { "postId": "tracking", "label": "suivre ses règles" }, " explique quoi noter et comment calculer la durée de son cycle. Voici les habitudes qui comptent le plus :"]
+      },
+      "items": {
+        "start": "Notez le premier jour de vrais saignements quand il arrive, plutôt que d’accepter la date prévue.",
+        "days": "Notez chaque jour de règles, pas seulement le début. Apple précise que cela aide ses calculs.",
+        "fix": "Corrigez les erreurs ou doublons dès que vous les remarquez.",
+        "spotting": "Notez le spotting à part pour qu’il ne soit pas compté comme un début de règles.",
+        "factors": "Indiquez ce qui influence votre cycle, comme le début ou l’arrêt d’une contraception hormonale, une grossesse ou l’allaitement."
+      },
+      "after": "Aucune de ces étapes ne rend une prévision certaine, mais ensemble elles donnent à l’application un historique fiable."
+    },
+    "prediction-limits": {
+      "title": "Ce qu’une prévision ne peut pas vous dire",
+      "paragraphs": {
+        "first": "Les prévisions de règles, de fenêtre de fertilité et d’ovulation de Mochi sont des estimations pour mieux connaître son cycle. Elles ne doivent pas servir de contraception, de diagnostic ni de confirmation d’ovulation. Apple donne le même avertissement pour son propre suivi du cycle.",
+        "second": "Une date estimée peut quand même vous aider à prévoir quoi emporter ou quand consulter votre calendrier. Quand les saignements commencent, notez la date réelle. Si une grossesse est possible et que vos règles sont en retard, faites un test de grossesse en suivant sa notice."
       }
     }
   },
   "faq": {
+    "how-calculated": {
+      "question": "Comment une application calcule-t-elle la date des prochaines règles ?",
+      "answer": "La plupart utilisent vos dates de début pour estimer une durée de cycle habituelle, puis l’ajoutent au début de vos dernières règles. Les méthodes varient selon les applications, et peu publient les détails."
+    },
+    "how-many": {
+      "question": "Combien de cycles faut-il pour des prévisions fiables ?",
+      "answer": "Beaucoup d’applications donnent une première estimation après une seule période notée, mais un cycle en dit peu sur votre fourchette habituelle. Les prévisions deviennent plus utiles après plusieurs cycles."
+    },
     "guarantee": {
-      "question": "La date prédite est-elle garantie ?",
-      "answer": "Non. Elle dépend des informations disponibles et le rythme du cycle peut varier."
+      "question": "La date prévue est-elle garantie ?",
+      "answer": "Non. C’est une estimation fondée sur les informations disponibles, et la date réelle peut varier."
+    },
+    "irregular": {
+      "question": "Les prévisions fonctionnent-elles avec des cycles irréguliers ?",
+      "answer": "Moins bien. Quand la durée du cycle varie beaucoup, une date fondée sur une moyenne a plus de chances d’être trop tôt ou trop tard. Continuez à noter les vraies dates et consultez si votre rythme change."
+    },
+    "ovulation": {
+      "question": "Une application peut-elle dire exactement quand j’ovule ?",
+      "answer": "Non. Les estimations de calendrier supposent un délai fixe entre l’ovulation et les règles suivantes. Elles ne confirment pas l’ovulation et ne doivent pas servir à éviter une grossesse."
     },
     "late": {
-      "question": "Un retard prédit explique-t-il un changement du cycle ?",
-      "answer": "Non. Le suivi ne pose pas de diagnostic. Si une grossesse est possible, faites un test selon sa notice et consultez en cas d’inquiétude."
+      "question": "Une prévision en retard explique-t-elle pourquoi mon cycle a changé ?",
+      "answer": "Non. Une application ne peut pas en diagnostiquer la raison. Si une grossesse est possible, faites un test en suivant sa notice, et demandez un avis médical en cas d’inquiétude."
     },
     "birthControl": {
       "question": "Puis-je utiliser Mochi comme contraception ?",
-      "answer": "Non. Ses prédictions sont des estimations informatives, sans valeur de contraception, de diagnostic ou de conseil médical."
+      "answer": "Non. Les prévisions de Mochi sont des estimations pour mieux connaître son cycle, pas une contraception, un diagnostic ou un avis médical."
     }
   }
 }

@@ -4,6 +4,13 @@
   "imageAlt": "Mochi rosa sostiene un escudo lavanda con un candado blanco",
   "intro": "Antes de introducir tus fechas, revisa adónde van los datos y qué opciones tienes. Lee la política de privacidad, la información del App Store y los ajustes de las funciones que usarás.",
   "sections": {
+    "why-it-matters": {
+      "title": "Por qué los datos de la regla merecen especial cuidado",
+      "paragraphs": {
+        "first": "Las fechas de la regla, los síntomas y el estado de ánimo son información de salud. Pueden revelar un embarazo, un retraso o una enfermedad, así que conviene saber adónde van antes de empezar a registrarlos.",
+        "second": "Las promesas no siempre se cumplen. En 2021, la Comisión Federal de Comercio de EE. UU. (FTC) acusó a la app Flo de haber pasado información de salud de sus usuarias a empresas de análisis externas pese a haber prometido mantenerla en privado, y ese mismo año dictó una orden definitiva contra la empresa."
+      }
+    },
     "where-data-lives": {
       "title": "Averigua dónde se guardan tus entradas",
       "paragraphs": {
@@ -30,6 +37,13 @@
         "deletion": "¿Cómo solicito borrar la cuenta y las copias?"
       },
       "after": "Mochi describe su copia como opcional y cifrada. Sus funciones esenciales no requieren cuenta. Lee la política vigente y contacta con Mochi para consultas de privacidad."
+    },
+    "apple-health": {
+      "title": "Si usas Apple Salud o su seguimiento del ciclo",
+      "paragraphs": {
+        "first": "El seguimiento del ciclo de Apple guarda los registros en la app Salud. Apple indica que, cuando el iPhone está bloqueado con código, Touch ID o Face ID, todos tus datos de salud de la app Salud, salvo tu ficha médica, están cifrados.",
+        "second": "Si sincronizas Salud con iCloud y tienes activada la autenticación de doble factor, Apple señala que los datos del ciclo tienen cifrado de extremo a extremo y que Apple no tiene la clave para descifrarlos. Si otra app pide leer o escribir datos de Salud, revisa qué categorías solicita antes de permitir el acceso."
+      }
     },
     "screens-and-permissions": {
       "title": "Piensa en lo que otras personas pueden ver",
@@ -70,6 +84,18 @@
     "backup": {
       "question": "¿Necesito una copia de seguridad para usar Mochi?",
       "answer": "No. Es opcional. Las funciones esenciales funcionan sin conexión ni cuenta. Lee la política vigente antes de activar la copia."
+    },
+    "safe": {
+      "question": "¿Son seguras las apps para registrar la regla?",
+      "answer": "Depende de la app. Comprueba si exige una cuenta, dónde guarda tus registros, qué declara su sección de privacidad en la App Store y si puedes borrar tus datos. Una política de privacidad clara y actualizada es buena señal."
+    },
+    "health": {
+      "question": "¿Están cifrados los datos del ciclo en Apple Salud?",
+      "answer": "Apple indica que los datos de Salud se cifran cuando el iPhone está bloqueado, y que los datos del ciclo sincronizados con iCloud tienen cifrado de extremo a extremo si la autenticación de doble factor está activada."
+    },
+    "flo": {
+      "question": "¿Qué pasó con Flo y la privacidad de los datos de la regla?",
+      "answer": "En 2021, la FTC de EE. UU. acusó a Flo de compartir información de salud de sus usuarias con empresas de análisis pese a prometer privacidad, y dictó una orden definitiva contra la empresa."
     }
   }
 }

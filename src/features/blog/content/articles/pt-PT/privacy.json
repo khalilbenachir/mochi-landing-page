@@ -4,6 +4,13 @@
   "imageAlt": "Mochi rosa segura um escudo lilás com um cadeado branco",
   "intro": "Antes de introduzires datas, verifica para onde vão os dados e que opções tens. Lê a política de privacidade, a informação da App Store e as definições das funcionalidades que vais usar.",
   "sections": {
+    "why-it-matters": {
+      "title": "Porque é que os dados da menstruação merecem cuidado extra",
+      "paragraphs": {
+        "first": "As datas da menstruação, os sintomas e o estado de espírito são informação de saúde. Podem revelar uma gravidez, um atraso ou uma doença, por isso vale a pena saber para onde vão antes de começares a registá-los.",
+        "second": "Nem todas as promessas são cumpridas. Em 2021, a Comissão Federal do Comércio dos EUA (FTC) acusou a aplicação Flo de ter passado informações de saúde das utilizadoras a empresas externas de análise, apesar de ter prometido mantê-las privadas, e emitiu no mesmo ano uma ordem definitiva contra a empresa."
+      }
+    },
     "where-data-lives": {
       "title": "Descobre onde ficam os registos",
       "paragraphs": {
@@ -30,6 +37,13 @@
         "deletion": "Como peço a eliminação da conta e das cópias de segurança?"
       },
       "after": "O Mochi descreve a cópia como opcional e cifrada. As funcionalidades essenciais não exigem conta. Lê a política atual e contacta o Mochi para pedidos de privacidade."
+    },
+    "apple-health": {
+      "title": "Se usas a app Saúde da Apple ou o registo do ciclo",
+      "paragraphs": {
+        "first": "O registo do ciclo da Apple guarda os dados na app Saúde. A Apple indica que, quando o iPhone está bloqueado com código, Touch ID ou Face ID, todos os teus dados de saúde na app Saúde, exceto a Ficha Médica, estão encriptados.",
+        "second": "Se sincronizas a app Saúde com o iCloud e tens a autenticação de dois fatores ativada, a Apple refere que os dados do ciclo são encriptados ponto a ponto e que a Apple não tem a chave para os desencriptar. Se outra aplicação pedir para ler ou escrever dados da app Saúde, verifica que categorias pede antes de permitires o acesso."
+      }
     },
     "screens-and-permissions": {
       "title": "Pensa no que outras pessoas podem ver",
@@ -70,6 +84,18 @@
     "backup": {
       "question": "Preciso de cópia de segurança para usar o Mochi?",
       "answer": "Não. É opcional. As funcionalidades essenciais funcionam sem internet nem conta. Lê a política atual antes de ativares a cópia."
+    },
+    "safe": {
+      "question": "As aplicações menstruais são seguras?",
+      "answer": "Depende da aplicação. Verifica se exige conta, onde guarda os registos, o que indica a secção de privacidade da App Store e se podes apagar os teus dados. Uma política de privacidade clara e atualizada é um bom sinal."
+    },
+    "health": {
+      "question": "Os dados do ciclo na app Saúde da Apple estão encriptados?",
+      "answer": "A Apple indica que os dados da app Saúde estão encriptados quando o iPhone está bloqueado, e que os dados do ciclo sincronizados com o iCloud são encriptados ponto a ponto quando a autenticação de dois fatores está ativada."
+    },
+    "flo": {
+      "question": "O que aconteceu com a Flo e a privacidade dos dados da menstruação?",
+      "answer": "Em 2021, a FTC dos EUA acusou a Flo de partilhar informações de saúde das utilizadoras com empresas de análise apesar de prometer privacidade, e emitiu uma ordem definitiva contra a empresa."
     }
   }
 }

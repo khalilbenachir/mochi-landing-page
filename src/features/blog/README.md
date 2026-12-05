@@ -180,3 +180,14 @@ the NHS three-missed-periods line. App vs calendar adds cycle-length and predict
 table, a privacy checklist sourced to Apple's App Store privacy labels (`appPrivacy`) and the 2021
 FTC Flo order (`floFtc`), and a section on switching methods. Both link to related guides (late
 period, Flo alternatives, private iPhone app). No new sources; no clinician review is claimed.
+
+## Predictions and privacy expansion (5 December 2026)
+
+`how-period-trackers-predict` (~400 → ~1,550 words in English) explains calendar arithmetic using
+Apple's published Cycle Tracking method as the only documented example (predictions from logged
+periods and cycle length; fertile window = estimated next start minus a 13-day luteal phase;
+retrospective wrist-temperature ovulation estimates), adds NHS irregular-period ranges (under
+21 or over 35 days) and causes, and a "how to get more useful predictions" list. It describes no
+Mochi algorithm. `private-period-app-iphone` adds why period data needs care (2021 FTC Flo order)
+and Apple Health encryption (on-device when locked; end-to-end iCloud sync with two-factor
+authentication), plus three questions. Both `updatedAt` 2026-12-05; no new sources.

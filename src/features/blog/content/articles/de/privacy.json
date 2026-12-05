@@ -4,6 +4,13 @@
   "imageAlt": "Rosa Mochi hält einen lavendelfarbenen Schild mit weißem Schloss",
   "intro": "Prüfe vor deinem ersten Eintrag, wohin deine Daten gelangen und welche Optionen du hast. Lies die Datenschutzerklärung, die App-Store-Angaben und die Einstellungen der Funktionen, die du nutzen willst.",
   "sections": {
+    "why-it-matters": {
+      "title": "Warum Periodendaten besondere Sorgfalt verdienen",
+      "paragraphs": {
+        "first": "Periodendaten, Symptome und Stimmungen sind Gesundheitsdaten. Sie können eine Schwangerschaft, eine ausgebliebene Periode oder eine Erkrankung verraten. Deshalb lohnt es sich zu wissen, wohin sie gehen, bevor du mit dem Eintragen beginnst.",
+        "second": "Versprechen werden nicht immer gehalten. 2021 warf die US-Handelsbehörde FTC der Perioden-App Flo vor, Gesundheitsdaten ihrer Nutzerinnen an externe Analysefirmen weitergegeben zu haben, obwohl sie Vertraulichkeit versprochen hatte, und erließ im selben Jahr eine abschließende Anordnung gegen das Unternehmen."
+      }
+    },
     "where-data-lives": {
       "title": "Wo werden deine Einträge gespeichert?",
       "paragraphs": {
@@ -30,6 +37,13 @@
         "deletion": "Wie beantrage ich die Löschung von Konto und Backup-Daten?"
       },
       "after": "Mochi beschreibt das Backup als freiwillig und verschlüsselt. Kernfunktionen benötigen kein Konto. Lies die aktuelle Erklärung und kontaktiere Mochi bei Datenschutzfragen."
+    },
+    "apple-health": {
+      "title": "Wenn du Apple Health oder das Zyklusprotokoll nutzt",
+      "paragraphs": {
+        "first": "Apples Zyklusprotokoll speichert Einträge in der Health-App. Laut Apple sind alle Gesundheitsdaten in der Health-App außer deinem Notfallpass verschlüsselt, wenn dein iPhone mit Code, Touch ID oder Face ID gesperrt ist.",
+        "second": "Wenn du Health-Daten mit iCloud synchronisierst und die Zwei-Faktor-Authentifizierung aktiviert ist, sind Zyklusdaten laut Apple Ende-zu-Ende-verschlüsselt, und Apple hat keinen Schlüssel zum Entschlüsseln. Wenn eine andere App Health-Daten lesen oder schreiben möchte, prüf vor dem Erlauben, welche Kategorien sie anfragt."
+      }
     },
     "screens-and-permissions": {
       "title": "Was können andere auf dem Bildschirm sehen?",
@@ -70,6 +84,18 @@
     "backup": {
       "question": "Brauche ich ein Backup, um Mochi zu nutzen?",
       "answer": "Nein. Das Backup ist freiwillig. Kernfunktionen funktionieren offline ohne Konto. Lies die aktuelle Datenschutzerklärung, bevor du es aktivierst."
+    },
+    "safe": {
+      "question": "Sind Perioden-Apps sicher?",
+      "answer": "Das hängt von der App ab. Prüfe, ob sie ein Konto verlangt, wo sie Einträge speichert, was der Datenschutzbereich im App Store angibt und ob du deine Daten löschen kannst. Eine klare, aktuelle Datenschutzerklärung ist ein gutes Zeichen."
+    },
+    "health": {
+      "question": "Sind Zyklusdaten in Apple Health verschlüsselt?",
+      "answer": "Laut Apple sind Health-Daten verschlüsselt, wenn dein iPhone gesperrt ist, und mit iCloud synchronisierte Zyklusdaten sind bei aktivierter Zwei-Faktor-Authentifizierung Ende-zu-Ende-verschlüsselt."
+    },
+    "flo": {
+      "question": "Was ist bei Flo mit den Periodendaten passiert?",
+      "answer": "2021 warf die US-Behörde FTC Flo vor, Gesundheitsdaten an externe Analyseanbieter weitergegeben zu haben, obwohl Vertraulichkeit versprochen war, und erließ eine abschließende Anordnung."
     }
   }
 }

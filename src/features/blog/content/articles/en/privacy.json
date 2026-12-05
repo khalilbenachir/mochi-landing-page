@@ -4,6 +4,13 @@
   "imageAlt": "Pink Mochi holding a lavender shield with a white padlock",
   "intro": "Before adding period dates to an app, check where those entries go and what choices you have. Start with the privacy policy, look at the App Store privacy information, and check the settings you will use.",
   "sections": {
+    "why-it-matters": {
+      "title": "Why period data deserves extra care",
+      "paragraphs": {
+        "first": "Period dates, symptoms and moods are health information. They can reveal a pregnancy, a missed period or a medical condition, so it is worth knowing where they go before you start logging.",
+        "second": "Promises are not always kept. In 2021 the US Federal Trade Commission alleged that the period app Flo had passed users' health information to outside analytics companies even though it had promised to keep it private, and the FTC finalised an order against the company the same year."
+      }
+    },
     "where-data-lives": {
       "title": "Find out where your entries are stored",
       "paragraphs": {
@@ -30,6 +37,13 @@
         "deletion": "How do I ask for deletion, including any backup or account data?"
       },
       "after": "Mochi's policy describes backup as optional and encrypted. You can use core features without an account. Read the current policy for details, and contact Mochi if you need help with a privacy request."
+    },
+    "apple-health": {
+      "title": "If you use Apple Health or its Cycle Tracking",
+      "paragraphs": {
+        "first": "Apple's own Cycle Tracking stores entries in the Health app. Apple says that when your iPhone is locked with a passcode, Touch ID or Face ID, all of your health data in the Health app, other than your Medical ID, is encrypted.",
+        "second": "If you sync Health data with iCloud and have two-factor authentication turned on, Apple says cycle data is encrypted end to end and Apple does not have the key to decrypt it. If a third-party app asks to read or write Health data, check which categories it requests before you allow access."
+      }
     },
     "screens-and-permissions": {
       "title": "Think about what other people can see",
@@ -70,6 +84,18 @@
     "backup": {
       "question": "Is backup required to use Mochi?",
       "answer": "No. Mochi's privacy policy describes backup as optional. Core features work offline without an account. Read the current privacy policy for details about what changes when you enable backup."
+    },
+    "safe": {
+      "question": "Are period tracking apps safe?",
+      "answer": "It depends on the app. Check whether it needs an account, where it stores entries, what its App Store privacy section declares and whether you can delete your data. A clear, current privacy policy is a good sign."
+    },
+    "health": {
+      "question": "Is cycle data in Apple Health encrypted?",
+      "answer": "Apple says Health data is encrypted when your iPhone is locked, and that cycle data synced with iCloud is end-to-end encrypted when two-factor authentication is on."
+    },
+    "flo": {
+      "question": "What happened with Flo and period data privacy?",
+      "answer": "In 2021 the US FTC alleged that Flo shared users' health information with outside analytics providers despite promising privacy, and finalised an order against the company."
     }
   }
 }

@@ -1,50 +1,105 @@
 {
-  "title": "Wie sagt eine Perioden-App die nächste Periode voraus?",
-  "description": "Erfahre, wie Perioden-Apps aus eingetragenen Daten die nächste Periode schätzen, warum sich Prognosen ändern und was sie nicht aussagen können.",
-  "imageAlt": "Gelber Mochi neben einem rosa Kalender mit Periodensymbolen",
-  "intro": "Eine App kann aus eingetragenen Daten schätzen, wann die nächste Periode beginnt. Verschiedene Apps nutzen verschiedene Methoden. Die Vorhersage beruht auf bisherigen Informationen und kann sich mit neuen Einträgen ändern.",
+  "title": "Wie sagen Perioden-Apps deine nächste Periode voraus?",
+  "description": "Wie Perioden-Apps deine nächste Periode und dein fruchtbares Fenster aus deinen Einträgen schätzen, warum sich Vorhersagen ändern und wie du sie verbessern kannst.",
+  "imageAlt": "Gelbes Mochi neben einem rosa Kalender mit Periodensymbolen",
+  "intro": "Die meisten Perioden-Apps sagen deine nächste Periode anhand der eingetragenen Startdaten voraus: Sie schauen, wie lang deine letzten Zyklen waren, und addieren diese Länge zum Beginn deiner letzten Periode. Das fruchtbare Fenster wird meist von diesem Datum aus zurückgerechnet. Das Ergebnis ist eine Schätzung, die mit jedem eingetragenen Zyklus nützlicher wird und sich verschieben kann, wenn sich dein Zyklus ändert.",
   "sections": {
     "logged-dates": {
-      "title": "Mit tatsächlichen Periodendaten beginnen",
+      "title": "Alles beginnt mit deinen Periodendaten",
       "paragraphs": {
-        "first": "Die Zykluslänge zählt vom ersten Tag einer Periode bis zum Tag vor der nächsten. Deine Startdaten informieren die App über abgeschlossene Zyklen.",
-        "second": "Lasse ein unsicheres älteres Datum offen, statt eine Schätzung als Ereignis einzutragen. Notiere weiter die bekannten Daten."
+        "first": "Die Zykluslänge zählt vom ersten Tag einer Periode bis zum Tag vor der nächsten. Jedes eingetragene Startdatum gibt der App einen weiteren vollständigen Zyklus, aus dem sie lernen kann.",
+        "second": "Wenn du dir bei einem alten Datum unsicher bist, lass es weg, statt eine Vermutung als Eintrag zu speichern. Wenige genaue Daten sind nützlicher als viele ungefähre."
+      }
+    },
+    "calendar-method": {
+      "title": "So funktioniert die Berechnung meistens",
+      "paragraphs": {
+        "first": "Nicht alle Apps nutzen dieselbe Methode, und nur wenige veröffentlichen Details. Das Grundprinzip ist Kalenderrechnung: aus deinem Verlauf eine typische Zykluslänge ermitteln und sie zum Beginn deiner letzten Periode addieren.",
+        "second": "Apple gehört zu den wenigen, die ihren Ansatz öffentlich beschreiben. Laut Apples Support-Seite zum Zyklusprotokoll beruhen die Periodenvorhersagen auf deinen Einträgen zu früheren Perioden und zur Zykluslänge, und es verbessert die Berechnungen, jeden Tag der Periode einzutragen.",
+        "third": "Manche Apps nutzen zusätzliche Signale. Bei neueren Apple-Watch-Modellen kann laut Apple die Handgelenktemperatur genutzt werden, um den wahrscheinlichen Eisprung zu schätzen, was die Vorhersagen verfeinern kann."
       }
     },
     "calendar-example": {
-      "title": "Ein einfaches Rechenbeispiel",
+      "title": "Ein einfaches Kalenderbeispiel",
       "paragraphs": {
-        "first": "Angenommen, die Periode beginnt am 1. November und eine Kalenderschätzung nutzt 29 Tage. Addiert man 29 Tage, ergibt sich der 30. November als geschätzter nächster Beginn.",
-        "second": "Das ist ein erfundenes Rechenbeispiel, keine Beschreibung von Mochis Algorithmus und keine Garantie für den Blutungsbeginn."
+        "first": "Angenommen, deine letzten drei Zyklen waren 28, 30 und 29 Tage lang. Der Durchschnitt liegt bei 29 Tagen. Hat deine letzte Periode am 1. November begonnen, ergibt sich durch Addieren von 29 Tagen der 30. November als nächster Starttermin.",
+        "second": "Dieses Beispiel für Kalenderrechnung ist erfunden und beschreibt weder Mochis Vorhersage-Algorithmus noch garantiert es den Blutungsbeginn. Lagen deine Zyklen zwischen 26 und 33 Tagen, würde ein einzelnes Datum verbergen, wie groß die Spanne wirklich ist."
+      }
+    },
+    "fertile-window": {
+      "title": "Wie fruchtbares Fenster und Eisprung geschätzt werden",
+      "paragraphs": {
+        "first": "Das fruchtbare Fenster wird meist von der vorhergesagten nächsten Periode aus zurückgerechnet. Apple zum Beispiel zieht nach eigenen Angaben 13 Tage, die Lutealphase, vom geschätzten Beginn des nächsten Zyklus ab.",
+        "second": "Diese Abkürzung setzt voraus, dass die Zeit zwischen Eisprung und nächster Periode in jedem Zyklus gleich ist, was nicht für alle zutrifft. Laut Apple kann ein positiver Ovulationstest das Fenster verschieben, und die Handgelenktemperatur markiert den Eisprung erst rückblickend.",
+        "third": "Eine Kalenderschätzung kann nicht bestätigen, dass ein Eisprung stattgefunden hat. Mochis Vorhersagen zum fruchtbaren Fenster und zum Eisprung sind nur Schätzungen zur Orientierung."
       }
     },
     "changing-estimates": {
-      "title": "Warum eine Schätzung sich verschiebt",
+      "title": "Warum sich das vorhergesagte Datum verschieben kann",
       "paragraphs": {
-        "first": "Die Periode kann früher oder später kommen. Ein neues Startdatum, eine Korrektur oder eine andere Zykluslänge verändern die Datengrundlage.",
-        "second": "Eine neue Vorhersage erklärt nicht die Ursache einer Veränderung. Besprich bei Sorgen deine Aufzeichnungen mit medizinischem Fachpersonal."
+        "first": "Perioden können früher oder später kommen als erwartet. Ein neues Startdatum, eine korrigierte Fehleingabe oder ein Zyklus, der länger oder kürzer war als sonst, geben der App andere Informationen, deshalb wird die Vorhersage aktualisiert.",
+        "second": "Eine geänderte Vorhersage erklärt nicht, warum sich dein Zyklus verändert hat. Wenn dich das beunruhigt, beschreib die Veränderung mithilfe deiner Notizen medizinischem Fachpersonal."
       }
     },
-    "prediction-limits": {
-      "title": "Was Vorhersagen nicht leisten",
+    "irregular-cycles": {
+      "title": "Warum Vorhersagen bei unregelmäßigen Zyklen schwieriger sind",
       "paragraphs": {
-        "first": "Mochis Vorhersagen für Periode, fruchtbares Fenster und Eisprung dienen der Orientierung. Sie dürfen weder zur Verhütung, zur Diagnose noch zur Bestätigung eines Eisprungs verwendet werden.",
-        "second": "Ein geschätzter Termin kann beim Packen oder Planen helfen. Sobald die Blutung beginnt, notiere das tatsächliche Datum."
+        "first": "Laut NHS liegt der durchschnittliche Abstand zwischen zwei Periodenbeginnen bei etwa 28 Tagen; als unregelmäßig gelten Perioden, wenn der Abstand unter 21 oder über 35 Tagen liegt. Schwankt die Zykluslänge stark, liegt jeder Durchschnitt weiter von der Wirklichkeit entfernt, und ein einzelnes Datum wird unzuverlässiger.",
+        "second": "Der NHS nennt häufige Gründe für unregelmäßige Perioden, darunter die Pubertät, die nahenden Wechseljahre, eine Schwangerschaft, manche hormonelle Verhütungsmittel, starke Gewichtsveränderungen, Stress, intensiver Sport sowie Erkrankungen wie das polyzystische Ovarsyndrom oder Schilddrüsenprobleme.",
+        "third": ["Sprich mit deiner Ärztin oder deinem Arzt, wenn deine Periode unregelmäßig ist oder sich dein übliches Muster ändert. Wenn deine Periode einfach später kommt als erwartet, erklärt unser Ratgeber zur ", { "postId": "latePeriod", "label": "ausbleibenden Periode ohne Schwangerschaft" }, " die häufigsten Gründe."]
+      }
+    },
+    "improve-predictions": {
+      "title": "So bekommst du nützlichere Vorhersagen",
+      "paragraphs": {
+        "first": "Durch Tracken wird dein Zyklus nicht regelmäßiger, aber du kannst deiner App bessere Informationen geben.",
+        "second": ["Unser Schritt-für-Schritt-Ratgeber zum ", { "postId": "tracking", "label": "Periodentracking" }, " erklärt, was du notieren solltest und wie du die Zykluslänge berechnest. Diese Gewohnheiten bringen am meisten:"]
+      },
+      "items": {
+        "start": "Trag den ersten Tag mit richtiger Blutung ein, wenn er da ist, statt das vorhergesagte Datum zu übernehmen.",
+        "days": "Trag jeden Tag deiner Periode ein, nicht nur den Beginn. Laut Apple hilft das bei den Berechnungen.",
+        "fix": "Korrigiere falsche oder doppelte Einträge, sobald du sie bemerkst.",
+        "spotting": "Trag Schmierblutungen separat ein, damit sie nicht als Periodenbeginn zählen.",
+        "factors": "Notiere, was deinen Zyklus beeinflusst, etwa Beginn oder Ende hormoneller Verhütung, Schwangerschaft oder Stillen."
+      },
+      "after": "Keiner dieser Schritte macht eine Vorhersage sicher, aber zusammen geben sie der App einen genauen Verlauf."
+    },
+    "prediction-limits": {
+      "title": "Was eine Vorhersage dir nicht sagen kann",
+      "paragraphs": {
+        "first": "Mochis Vorhersagen zu Periode, fruchtbarem Fenster und Eisprung sind Schätzungen zur Orientierung. Sie dürfen nicht zur Verhütung, zur Diagnose oder als Bestätigung eines Eisprungs genutzt werden. Apple gibt für das eigene Zyklusprotokoll denselben Hinweis.",
+        "second": "Ein geschätztes Datum kann trotzdem helfen zu planen, was du mitnimmst oder wann du in den Kalender schaust. Wenn die Blutung beginnt, trag das tatsächliche Datum ein. Wenn eine Schwangerschaft möglich ist und deine Periode ausbleibt, mach einen Schwangerschaftstest nach Anleitung."
       }
     }
   },
   "faq": {
+    "how-calculated": {
+      "question": "Wie berechnen Perioden-Apps die nächste Periode?",
+      "answer": "Die meisten ermitteln aus deinen Startdaten eine typische Zykluslänge und addieren sie zum Beginn deiner letzten Periode. Die Methoden unterscheiden sich, und nur wenige Apps veröffentlichen Details."
+    },
+    "how-many": {
+      "question": "Wie viele Zyklen braucht eine App für genaue Vorhersagen?",
+      "answer": "Viele Apps geben nach einer eingetragenen Periode eine erste Schätzung, aber ein Zyklus sagt wenig über deine übliche Spanne. Nach mehreren Zyklen werden die Vorhersagen nützlicher."
+    },
     "guarantee": {
-      "question": "Ist das vorhergesagte Datum sicher?",
-      "answer": "Nein. Es ist eine Schätzung auf Grundlage verfügbarer Informationen. Der tatsächliche Zyklus kann abweichen."
+      "question": "Ist mein vorhergesagtes Datum garantiert?",
+      "answer": "Nein. Es ist eine Schätzung auf Basis der verfügbaren Informationen, und der tatsächliche Zeitpunkt kann abweichen."
+    },
+    "irregular": {
+      "question": "Funktionieren Vorhersagen bei unregelmäßigen Zyklen?",
+      "answer": "Weniger gut. Wenn deine Zykluslänge stark schwankt, liegt ein auf dem Durchschnitt beruhendes Datum öfter zu früh oder zu spät. Trag weiter die echten Daten ein und sprich ärztlich an, wenn sich dein Muster ändert."
+    },
+    "ovulation": {
+      "question": "Kann eine Perioden-App genau sagen, wann ich einen Eisprung habe?",
+      "answer": "Nein. Kalenderschätzungen gehen von einer festen Zeit zwischen Eisprung und nächster Periode aus. Sie bestätigen keinen Eisprung und dürfen nicht zur Verhütung genutzt werden."
     },
     "late": {
-      "question": "Erklärt eine verspätete Vorhersage meine Zyklusveränderung?",
-      "answer": "Nein. Ein Tracker stellt keine Diagnose. Ist eine Schwangerschaft möglich, nutze einen Test nach Anleitung und hole bei Sorgen ärztlichen Rat."
+      "question": "Erklärt eine verspätete Vorhersage, warum sich meine Periode verändert hat?",
+      "answer": "Nein. Eine App kann den Grund nicht diagnostizieren. Wenn eine Schwangerschaft möglich ist, mach einen Test nach Anleitung und hol dir bei Sorgen ärztlichen Rat."
     },
     "birthControl": {
       "question": "Kann ich Mochi zur Verhütung nutzen?",
-      "answer": "Nein. Die Vorhersagen sind Schätzungen zur Orientierung, keine Verhütung, Diagnose oder medizinische Beratung."
+      "answer": "Nein. Mochis Vorhersagen sind Schätzungen zur Orientierung, keine Verhütung, Diagnose oder medizinische Beratung."
     }
   }
 }

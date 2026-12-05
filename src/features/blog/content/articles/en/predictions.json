@@ -1,42 +1,111 @@
 {
-  "title": "How period trackers predict your next period",
-  "description": "Learn how period trackers use logged dates to estimate your next period, why predictions change, and what a calendar estimate cannot tell you.",
+  "title": "How do period trackers predict your next period?",
+  "description": "How period apps estimate your next period and fertile window from the dates you log, why predictions change, what makes them less reliable and how to improve them.",
   "imageAlt": "Yellow Mochi beside a pink calendar with period symbols",
-  "intro": "A period tracker can use the dates you log to estimate when your next period may begin. Different apps use different methods. The result is a forecast based on information available so far, and it can change when you add new entries.",
+  "intro": "Most period trackers predict your next period from the start dates you have logged: they look at how long your recent cycles were and add that length to your last period start. Fertile-window estimates usually count back from that predicted date. The result is an estimate that gets more useful as you log more cycles, and it can move when your cycle changes.",
   "sections": {
     "logged-dates": {
-      "title": "Start with actual period dates",
+      "title": "It all starts with your period dates",
       "paragraphs": {
-        "first": "Cycle length is counted from the first day of one period to the day before the next starts. The start dates you record give an app information about those completed cycles.",
-        "second": "If you are unsure of an old date, leave it uncertain rather than turning an estimate into a recorded event. Keep noting the dates you do know."
+        "first": "Cycle length is counted from the first day of one period to the day before the next starts. Every start date you record gives an app one more completed cycle to learn from.",
+        "second": "If you are unsure of an old date, leave it out rather than turning a guess into a recorded event. A few accurate dates are more useful than many approximate ones."
+      }
+    },
+    "calendar-method": {
+      "title": "How the calculation usually works",
+      "paragraphs": {
+        "first": "Apps do not all use the same method, and few publish the details. The general idea is calendar arithmetic: work out a typical cycle length from your history, then add it to the start of your most recent period.",
+        "second": "Apple is one of the few to describe its approach publicly. Its Cycle Tracking support page says period predictions are based on the data you have logged about previous periods and cycle length, and that logging each day of your period helps improve the calculations.",
+        "third": "Some apps also use other signals. On recent Apple Watch models, Apple says wrist temperature can be used to estimate when you likely ovulated, which can refine period predictions."
       }
     },
     "calendar-example": {
       "title": "A simple calendar example",
       "paragraphs": {
-        "first": "Suppose a period began on 1 November and a calendar estimate used a 29-day cycle. Adding 29 days would suggest 30 November as the next start date.",
-        "second": "That is an invented example of calendar arithmetic, not a description of Mochi's prediction algorithm or a guarantee of when bleeding will start."
+        "first": "Suppose your last three cycles were 28, 30 and 29 days long. Their average is 29 days. If your latest period began on 1 November, adding 29 days would suggest 30 November as the next start date.",
+        "second": "That is an invented example of calendar arithmetic, not a description of Mochi's prediction algorithm or a guarantee of when bleeding will start. If your cycles ranged from 26 to 33 days, a single date would hide how wide the real range is."
+      }
+    },
+    "fertile-window": {
+      "title": "How fertile-window and ovulation estimates are made",
+      "paragraphs": {
+        "first": "Fertile-window estimates usually work backwards from the predicted next period. Apple, for example, says it calculates the window by subtracting 13 days, the luteal phase, from the estimated next cycle start date.",
+        "second": "That shortcut assumes the time between ovulation and your next period is the same every cycle, which is not true for everyone. Apple says a positive ovulation test can shift the window, and its wrist-temperature feature marks ovulation retrospectively, after the fact.",
+        "third": "A calendar estimate cannot confirm that ovulation happened. Mochi's fertile-window and ovulation predictions are estimates for awareness only."
       }
     },
     "changing-estimates": {
-      "title": "Why an estimate can move",
+      "title": "Why your predicted date can move",
       "paragraphs": {
-        "first": "Periods can arrive earlier or later than expected. Adding a new start date, correcting a mistaken entry, or logging a different cycle length gives an app different information to work with.",
+        "first": "Periods can arrive earlier or later than expected. Adding a new start date, correcting a mistaken entry or logging a cycle that was longer or shorter than usual gives an app different information to work with, so the forecast updates.",
         "second": "A changed forecast does not explain why your cycle changed. If you are concerned, use your record to describe the change to a healthcare professional."
       }
+    },
+    "irregular-cycles": {
+      "title": "Why predictions are harder with irregular cycles",
+      "paragraphs": {
+        "first": "The NHS says the average gap between periods starting is around 28 days, and describes periods as irregular when the gap is less than 21 days or more than 35 days. When cycle lengths vary a lot, any average sits further from what actually happens, so a single predicted date is less reliable.",
+        "second": "The NHS lists common reasons for irregular periods, including puberty, approaching menopause, pregnancy, some hormonal contraception, significant weight change, stress, intense exercise and conditions such as polycystic ovary syndrome or thyroid problems.",
+        "third": [
+          "Speak to a GP if your periods are irregular or your usual pattern changes. If your period is simply later than expected, our guide to a ",
+          {
+            "postId": "latePeriod",
+            "label": "late period when you're not pregnant"
+          },
+          " covers the most common reasons."
+        ]
+      }
+    },
+    "improve-predictions": {
+      "title": "How to get more useful predictions",
+      "paragraphs": {
+        "first": "You cannot make your cycle more regular by logging it, but you can give your app better information.",
+        "second": [
+          "Our step-by-step guide on ",
+          {
+            "postId": "tracking",
+            "label": "how to track your period"
+          },
+          " explains what to record and how to count your cycle length. These habits make the biggest difference:"
+        ]
+      },
+      "items": {
+        "start": "Log the first day of real bleeding when it happens, rather than accepting the predicted date.",
+        "days": "Record each day of your period, not only the start. Apple notes this helps its calculations.",
+        "fix": "Correct mistaken or duplicated entries as soon as you notice them.",
+        "spotting": "Log spotting separately so it is not counted as the start of a period.",
+        "factors": "Note things that affect your cycle, such as starting or stopping hormonal contraception, pregnancy or breastfeeding."
+      },
+      "after": "None of these steps makes a prediction certain, but together they give the app an accurate history to work from."
     },
     "prediction-limits": {
       "title": "What a prediction cannot tell you",
       "paragraphs": {
-        "first": "Mochi's period, fertile-window and ovulation predictions are estimates for awareness. They must not be used as contraception, diagnosis or confirmation that ovulation has occurred.",
-        "second": "You can still find a date estimate useful when planning what to carry or when to check your calendar. When bleeding begins, record the actual date."
+        "first": "Mochi's period, fertile-window and ovulation predictions are estimates for awareness. They must not be used as contraception, diagnosis or confirmation that ovulation has occurred. Apple gives the same warning about its own Cycle Tracking.",
+        "second": "You can still find a date estimate useful for planning what to carry or when to check your calendar. When bleeding begins, record the actual date. If pregnancy is possible and your period is late, take a pregnancy test according to its instructions."
       }
     }
   },
   "faq": {
+    "how-calculated": {
+      "question": "How do period apps calculate your next period?",
+      "answer": "Most use the start dates you log to work out a typical cycle length, then add it to your last period start. Methods differ between apps, and few publish the details."
+    },
+    "how-many": {
+      "question": "How many cycles does a period app need to predict accurately?",
+      "answer": "Many apps give a first estimate after one logged period, but a single cycle says little about your usual range. Predictions become more useful as you log several cycles."
+    },
     "guarantee": {
       "question": "Is my predicted date guaranteed?",
       "answer": "No. It is an estimate based on the information available, and actual cycle timing can vary."
+    },
+    "irregular": {
+      "question": "Do period predictions work with irregular cycles?",
+      "answer": "They work less well. When your cycle length varies a lot, an average-based date is more likely to be early or late. Keep logging real dates and speak to a GP if your pattern changes."
+    },
+    "ovulation": {
+      "question": "Can a period app tell me exactly when I ovulate?",
+      "answer": "No. Calendar estimates assume a fixed time between ovulation and your next period. They cannot confirm ovulation, and they should not be used to avoid pregnancy."
     },
     "late": {
       "question": "Does a late prediction tell me why my period changed?",
