@@ -1,51 +1,132 @@
 {
-  "title": "Regelschmerzen: Was hilft und wann ärztlicher Rat nötig ist",
-  "description": "Lies, was bei Regelschmerzen helfen kann, welche Notizen nützlich sind und wann ärztlicher Rat nötig ist, mit Links zu den Empfehlungen des NHS.",
-  "imageAlt": "Lavendelfarbener Mochi umarmt eine rosa Wärmflasche",
-  "intro": "Wärme und sanfte Bewegung können helfen. Hole ärztlichen Rat, wenn Schmerzen deinen Alltag beeinträchtigen. Suche dringend medizinische Hilfe, wenn die Schmerzen stark oder stärker als üblich sind und Schmerzmittel nicht geholfen haben.",
+  "title": "Regelschmerzen: Was hilft, wie lange sie dauern und wann du zum Arzt solltest",
+  "description": "Warum Regelschmerzen entstehen, wie lange Krämpfe meist dauern, was zu Hause hilft und bei welchen Anzeichen du ärztlichen Rat einholen solltest.",
+  "imageAlt": "Lavendelfarbenes Mochi umarmt eine rosa Wärmflasche",
+  "intro": "Wärme auf dem Bauch, sanfte Bewegung und rezeptfreie Schmerzmittel helfen vielen Menschen bei Regelschmerzen. Die Krämpfe beginnen meist um den ersten Blutungstag herum und lassen nach etwa drei Tagen nach. Geh zum Arzt, wenn die Schmerzen dich an deinem normalen Alltag hindern oder mit der Zeit stärker werden, und hol dir dringend Hilfe, wenn sie stark sind und Schmerzmittel nicht geholfen haben.",
   "sections": {
-    "comfort": {
-      "title": "Mit wohltuenden Maßnahmen anfangen",
-      "items": {
-        "warmth": "Probiere ein warmes Bad, eine warme Dusche oder ein Wärmekissen beziehungsweise eine eingewickelte Wärmflasche auf dem Bauch.",
-        "movement": "Versuche sanfte Bewegung, etwa einen kurzen Spaziergang, wenn es angenehm ist.",
-        "massage": "Eine sanfte Bauch- oder Rückenmassage kann helfen."
-      },
-      "after": "Frage vor der Einnahme eines Schmerzmittels in der Apotheke oder ärztlich nach, was für dich geeignet ist, und beachte die Anleitung. Dieser Ratgeber ist kein persönlicher Behandlungsplan."
-    },
-    "record-pain": {
-      "title": "Für ein späteres Gespräch notieren",
+    "why-it-hurts": {
+      "title": "Warum hat man Regelschmerzen?",
       "paragraphs": {
-        "first": "Notiere Beginn, Ort und Alltagsauswirkungen der Schmerzen sowie versuchte Maßnahmen und ihre Wirkung. Eine kurze Notiz kann das Gespräch beim Termin erleichtern.",
-        "second": "Du brauchst kein perfektes Tagebuch, um Hilfe zu suchen. Wenn das Aufschreiben während der Schmerzen zu viel ist, halte dich kurz."
+        "first": "Während der Periode ziehen sich die Muskeln der Gebärmutter zusammen, um die Schleimhaut abzustoßen. Laut NHS ist dieses Zusammenziehen die übliche Ursache von Regelschmerzen und oft ein normaler Teil des Zyklus.",
+        "second": "Ausgelöst werden die Kontraktionen durch Botenstoffe namens Prostaglandine, die beim Abbau der Schleimhaut freigesetzt werden. Laut MSD Manual verringern sie kurzzeitig die Durchblutung der Gebärmutter und machen ihre Nervenenden schmerzempfindlicher. Deshalb sind die Krämpfe an den stärksten Blutungstagen meist am heftigsten.",
+        "third": "Ärzte sprechen von Dysmenorrhö. Gibt es keine andere Ursache, heißt sie primäre Dysmenorrhö: Sie beginnt meist im Teenageralter und wird mit den Jahren oft schwächer. Werden die Schmerzen durch eine andere Erkrankung wie Endometriose oder Myome verursacht, spricht man von sekundärer Dysmenorrhö, die eher im Erwachsenenalter beginnt."
+      }
+    },
+    "how-long": {
+      "title": "Wie fühlen sich Regelschmerzen an und wie lange dauern sie?",
+      "paragraphs": {
+        "first": "Regelschmerzen können stechend sein oder sich wie ein dumpfer, anhaltender Druck im Unterbauch anfühlen. Oft strahlen die Krämpfe in den unteren Rücken und die Oberschenkel aus. Manche haben zur gleichen Zeit auch Kopfschmerzen, Übelkeit, Durchfall oder Verstopfung.",
+        "second": "Die Krämpfe beginnen meist kurz vor oder zu Beginn der Periode. Laut NHS dauern Regelschmerzen in der Regel bis zu drei Tage. Das MSD Manual beschreibt, dass sie oft etwa 24 Stunden nach Blutungsbeginn am stärksten sind und nach zwei bis drei Tagen nachlassen.",
+        "third": ["Schmerzen, die früher beginnen, die ganze Periode anhalten oder nach der Blutung weitergehen, solltest du notieren und ärztlich ansprechen, besonders wenn sie neu für dich sind. Unser Ratgeber zum ", { "postId": "tracking", "label": "Periodentracking" }, " erklärt, wie du Daten und Symptome einfach festhältst."]
+      }
+    },
+    "comfort": {
+      "title": "Was hilft zu Hause gegen Regelschmerzen?",
+      "paragraphs": {
+        "first": "Diese Selbsthilfe-Maßnahmen empfiehlt der NHS. Du kannst mehrere kombinieren, und was am besten hilft, kann von Zyklus zu Zyklus unterschiedlich sein."
+      },
+      "items": {
+        "warmth": "Wärme: Nimm ein warmes Bad oder eine warme Dusche, oder leg ein Wärmekissen oder eine in ein Handtuch gewickelte Wärmflasche auf den Bauch.",
+        "massage": "Massage: Massiere Unterbauch und unteren Rücken sanft mit kleinen kreisenden Bewegungen.",
+        "movement": "Sanfte Bewegung: Spazierengehen, Schwimmen, Radfahren oder Yoga lindern bei manchen die Krämpfe. Bleib in einem angenehmen Tempo.",
+        "rest": "Ruhe: Ausreichend Schlaf vor und während der Periode kann helfen, die Schmerzen besser auszuhalten.",
+        "habits": "Gewohnheiten: Weniger Alkohol und nicht zu rauchen kann auf Dauer ebenfalls helfen."
+      },
+      "after": "Leg eine Wärmflasche oder ein Wärmekissen nie direkt auf die Haut und schlaf nicht damit ein."
+    },
+    "pain-relief": {
+      "title": "Welche Schmerzmittel helfen bei Regelschmerzen?",
+      "paragraphs": {
+        "first": "Der NHS nennt Paracetamol und Ibuprofen als Möglichkeiten bei Regelschmerzen. Ibuprofen ist ein entzündungshemmendes Schmerzmittel und wirkt deshalb auf die Prostaglandine, die hinter den Krämpfen stecken. Es ist aber nicht für alle geeignet.",
+        "second": "Frag in der Apotheke, welches Schmerzmittel für dich passt, vor allem wenn du andere Medikamente nimmst, schwanger bist oder eine chronische Erkrankung hast, und halte dich immer an die Packungsbeilage. Dieser Ratgeber ersetzt keinen persönlichen Behandlungsplan."
+      }
+    },
+    "doctor-treatments": {
+      "title": "Was kann eine Ärztin oder ein Arzt bei starken Regelschmerzen tun?",
+      "paragraphs": {
+        "first": "Reichen rezeptfreie Schmerzmittel nicht aus, kann eine Ärztin oder ein Arzt ein stärkeres entzündungshemmendes Mittel verschreiben. Der NHS nennt Naproxen, Flurbiprofen und Mefenaminsäure.",
+        "second": "Hormonelle Verhütung wie die Pille, das Implantat oder die Spritze kann die Periode schwächer und weniger schmerzhaft machen, weil sie die Gebärmutterschleimhaut dünner hält. Auch ein TENS-Gerät kann infrage kommen: ein kleines Gerät, das leichte elektrische Impulse über die Haut abgibt, um Schmerzen zu lindern.",
+        "third": "Bessern sich die Schmerzen nicht oder könnten Myome dahinterstecken, ist eine Überweisung in die Gynäkologie möglich. Untersuchungen wie ein Ultraschall helfen, die Ursache zu finden."
+      }
+    },
+    "possible-causes": {
+      "title": "Können Regelschmerzen auf etwas anderes hinweisen?",
+      "paragraphs": {
+        "first": "Die meisten Regelschmerzen haben keine zugrunde liegende Erkrankung. Der NHS nennt aber einige Erkrankungen, die die Periode schmerzhaft machen können. Schmerzen, die über die Jahre stärker werden oder mit den unten genannten Beschwerden einhergehen, sind ein Grund für einen Arzttermin, aber kein Beweis für eine dieser Erkrankungen."
+      },
+      "table": {
+        "caption": "Erkrankungen, die der NHS mit schmerzhaften Perioden in Verbindung bringt, und das übliche weitere Vorgehen.",
+        "columns": ["Mögliche Ursache", "Was ist das?", "Wie es meist weitergeht"],
+        "rows": [
+          ["Endometriose", "Gewebe ähnlich der Gebärmutterschleimhaut wächst an anderen Stellen, etwa an Eierstöcken oder Eileitern", "Untersuchung und gegebenenfalls Überweisung in die Gynäkologie"],
+          ["Adenomyose", "Gewebe ähnlich der Gebärmutterschleimhaut wächst in die Muskelwand der Gebärmutter", "Ultraschall oder Überweisung an eine Fachärztin oder einen Facharzt"],
+          ["Myome", "Gutartige Wucherungen in oder an der Gebärmutter", "Medikamente können sie verkleinern, eine Operation kann sie entfernen"],
+          ["Entzündung im Becken (PID)", "Eine Infektion von Gebärmutter, Eileitern und Eierstöcken", "Wird meist mit Antibiotika behandelt"],
+          ["Spirale (IUP)", "Ein Verhütungsmittel, das in die Gebärmutter eingesetzt wird", "Schmerzen treten vor allem in den ersten 3 bis 6 Monaten nach dem Einsetzen auf"]
+        ]
       }
     },
     "get-help": {
-      "title": "Wann du Hilfe suchen solltest",
+      "title": "Wann solltest du wegen Regelschmerzen zum Arzt gehen?",
       "paragraphs": {
-        "first": "Der NHS empfiehlt ärztlichen Rat bei schmerzhafteren, stärkeren oder unregelmäßigen Perioden sowie Schmerzen, die Alltagsaktivitäten verhindern. Zwischenblutungen und Schmerzen beim Sex, Wasserlassen oder Stuhlgang sollten ebenfalls abgeklärt werden.",
-        "second": "Suche dringend medizinische Hilfe bei starken oder ungewöhnlich starken Becken- oder Regelschmerzen, wenn Schmerzmittel nicht geholfen haben. Warte weder auf eine Erinnerung noch auf einen weiteren Zyklus."
+        "first": "Der NHS rät zu einem Arzttermin, wenn einer der folgenden Punkte zutrifft. Du musst nicht mehrere Zyklen abwarten, bevor du dir Hilfe holst."
+      },
+      "items": {
+        "worse": "Deine Periode ist schmerzhafter, stärker oder unregelmäßiger geworden.",
+        "daily": "Die Schmerzen hindern dich an deinem normalen Alltag, etwa an Schule oder Arbeit.",
+        "sex-toilet": "Du hast Schmerzen beim Sex, beim Wasserlassen oder beim Stuhlgang.",
+        "bleeding": "Du hast Blutungen zwischen den Perioden.",
+        "other": "Du bemerkst Veränderungen beim Wasserlassen oder Stuhlgang, einen geschwollenen Bauch, Appetitlosigkeit oder ungewollten Gewichtsverlust."
+      },
+      "note": "Hol dir dringend ärztliche Hilfe, wenn Becken- oder Regelschmerzen stark oder schlimmer als sonst sind und Schmerzmittel nicht geholfen haben. Im Notfall wähle die 112. Lass dich noch am selben Tag untersuchen, wenn die Schmerzen plötzlich und neu auftreten oder mit Fieber oder ungewöhnlichem Ausfluss einhergehen."
+    },
+    "record-pain": {
+      "title": "Notizen, die du beim Arzttermin zeigen kannst",
+      "paragraphs": {
+        "first": "Schreib auf, wann der Schmerz begonnen hat, wo du ihn gespürt hast und wie er deinen Tag beeinflusst hat. Notiere auch, was du ausprobiert hast und ob es geholfen hat. Ein paar Zeilen reichen, um beim Termin leichter zu erklären, was passiert ist.",
+        "second": ["Muster fallen über mehrere Zyklen leichter auf: ob der Schmerz früher beginnt als sonst, länger dauert oder mit stärkeren Blutungen einhergeht. Wenn du unsicher bist, ob deine Blutung als stark gilt, lies unseren Ratgeber dazu, ", { "postId": "bloodLoss", "label": "wie viel Blut man bei der Periode verliert" }, "."],
+        "third": "Du brauchst kein perfektes Tagebuch, um dir Hilfe zu holen. Wenn das Tracken bei Schmerzen zur Last wird, halte den Eintrag kurz."
       }
     },
     "tracking-limits": {
       "title": "Ein Tagebuch unterstützt das Gespräch",
       "paragraphs": {
-        "first": "Mochi hilft beim Festhalten von Symptomen und Stimmung, erkennt aber keine Schmerzursache und ersetzt keine Untersuchung. Besprich deine Notizen mit qualifiziertem Fachpersonal, wenn sie dir beim Erklären helfen."
+        "first": "Mochi kann dir helfen, Symptome und Stimmungen festzuhalten, kann aber weder die Ursache von Schmerzen erkennen noch eine Untersuchung ersetzen. Teile deine Notizen mit medizinischem Fachpersonal, wenn du Hilfe beim Beschreiben eines Musters möchtest."
       }
     }
   },
   "faq": {
+    "how-long": {
+      "question": "Wie lange dauern Regelschmerzen?",
+      "answer": "Regelschmerzen dauern meist bis zu drei Tage. Sie beginnen oft kurz vor oder zu Beginn der Blutung und sind am ersten oder zweiten Tag am stärksten."
+    },
+    "before": {
+      "question": "Ist es normal, schon vor der Periode Krämpfe zu haben?",
+      "answer": "Ja. Krämpfe können ein bis zwei Tage vor der Blutung beginnen. Schmerzen, die viel früher als sonst einsetzen oder neu für dich sind, solltest du ärztlich ansprechen."
+    },
+    "back-legs": {
+      "question": "Warum tun bei der Periode Rücken und Oberschenkel weh?",
+      "answer": "Der Schmerz der sich zusammenziehenden Gebärmutter wird oft auch im unteren Rücken und in den Oberschenkeln gespürt. Das ist bei Regelschmerzen häufig."
+    },
     "heat": {
-      "question": "Kann Wärme bei Regelschmerzen helfen?",
-      "answer": "Der NHS nennt warme Bäder oder Duschen sowie Wärmekissen oder eingewickelte Wärmflaschen als mögliche Maßnahmen."
+      "question": "Hilft Wärme gegen Regelschmerzen?",
+      "answer": "Der NHS empfiehlt ein warmes Bad oder eine Dusche, ein Wärmekissen oder eine eingewickelte Wärmflasche auf dem Bauch. Leg Wärme nie direkt auf die Haut."
+    },
+    "exercise": {
+      "question": "Hilft Sport bei Regelschmerzen?",
+      "answer": "Sanfte Bewegung wie Spazierengehen, Schwimmen, Radfahren oder Yoga hilft manchen. Mach, was sich gut anfühlt, und ruh dich aus, wenn du es brauchst."
+    },
+    "iud": {
+      "question": "Kann eine Spirale Regelschmerzen verstärken?",
+      "answer": "Ja. Laut NHS kann eine Spirale Regelschmerzen verursachen, besonders in den ersten 3 bis 6 Monaten nach dem Einsetzen. Sprich mit deiner Ärztin oder deinem Arzt, wenn die Schmerzen nicht nachlassen."
     },
     "daily": {
-      "question": "Sollte ich Hilfe suchen, wenn Krämpfe Schule oder Arbeit beeinträchtigen?",
-      "answer": "Ja. Schmerzen, die übliche Tätigkeiten verhindern, sollten ärztlich abgeklärt werden. Warte nicht erst mehrere Zyklen mit Aufzeichnungen ab."
+      "question": "Sollte ich mir Hilfe holen, wenn Krämpfe Schule oder Arbeit beeinträchtigen?",
+      "answer": "Ja. Schmerzen, die dich am normalen Alltag hindern, sollten ärztlich abgeklärt werden. Du musst nicht erst mehrere Zyklen dokumentieren."
     },
     "diagnosis": {
-      "question": "Kann eine App die Ursache der Krämpfe erkennen?",
-      "answer": "Nein. Notizen helfen beim Beschreiben, aber medizinisches Fachpersonal muss die Beschwerden beurteilen."
+      "question": "Kann eine Perioden-App die Ursache von Krämpfen erkennen?",
+      "answer": "Nein. Ein Symptomtagebuch hilft, Schmerzen zu beschreiben, aber nur medizinisches Fachpersonal kann Beschwerden beurteilen."
     }
   }
 }

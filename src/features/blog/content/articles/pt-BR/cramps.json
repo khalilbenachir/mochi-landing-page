@@ -1,51 +1,132 @@
 {
-  "title": "Cólicas menstruais: o que ajuda e quando buscar atendimento",
-  "description": "Veja medidas para aliviar cólicas menstruais, o que anotar sobre a dor e quando buscar atendimento, com links para orientações do NHS.",
-  "imageAlt": "Mochi lilás abraça uma bolsa de água quente rosa",
-  "intro": "Calor e movimentos leves podem ajudar nas cólicas. Procure orientação se a dor atrapalhar suas atividades. Busque atendimento urgente se for forte ou pior que o habitual e os analgésicos não ajudarem.",
+  "title": "Cólica menstrual: o que ajuda, quanto tempo dura e quando procurar um médico",
+  "description": "Por que a cólica menstrual acontece, quanto tempo costuma durar, o que fazer em casa para aliviar e quais sinais indicam que é hora de procurar um médico.",
+  "imageAlt": "Mochi lavanda abraçando uma bolsa de água quente rosa",
+  "intro": "Calor na barriga, movimento leve e analgésicos sem receita aliviam muitas pessoas com cólica menstrual. A cólica costuma começar perto do primeiro dia de sangramento e melhora em cerca de três dias. Procure um médico se a dor atrapalhar suas atividades habituais ou piorar com o tempo, e busque atendimento urgente se ela for forte e os analgésicos não tiverem ajudado.",
   "sections": {
-    "comfort": {
-      "title": "Comece com medidas de conforto",
-      "items": {
-        "warmth": "Experimente um banho quente, uma almofada térmica ou uma bolsa de água quente envolta em tecido sobre a barriga.",
-        "movement": "Tente movimentos leves, como uma caminhada curta, se for confortável.",
-        "massage": "Uma massagem suave na barriga ou nas costas pode ajudar."
-      },
-      "after": "Se quiser usar um analgésico, pergunte a um farmacêutico ou profissional de saúde o que é adequado para você e siga as instruções. Este guia não é um tratamento individual."
-    },
-    "record-pain": {
-      "title": "Anote para conseguir explicar depois",
+    "why-it-hurts": {
+      "title": "Por que a menstruação dá cólica?",
       "paragraphs": {
-        "first": "Registre quando e onde a dor começou, o impacto no dia, o que tentou e se ajudou. Uma nota breve pode facilitar a consulta.",
-        "second": "Não é preciso um diário perfeito para pedir ajuda. Se registrar for difícil quando está com dor, escreva só o essencial."
+        "first": "Durante a menstruação, os músculos do útero se contraem para eliminar o revestimento interno. Segundo o NHS, essas contrações são a causa habitual da dor menstrual e muitas vezes fazem parte do funcionamento normal do ciclo.",
+        "second": "As contrações são provocadas por substâncias chamadas prostaglandinas, liberadas quando o revestimento se desprende. O Manual MSD explica que elas reduzem por um tempo o fluxo de sangue para o útero e deixam as terminações nervosas mais sensíveis à dor. Por isso a cólica costuma ser mais forte nos dias de fluxo mais intenso.",
+        "third": "Os médicos chamam a cólica de dismenorreia. Quando não há outra causa, ela é chamada de dismenorreia primária: costuma começar na adolescência e muitas vezes fica mais leve com a idade. Quando a dor é causada por outra condição, como endometriose ou miomas, fala-se em dismenorreia secundária, que costuma começar na vida adulta."
+      }
+    },
+    "how-long": {
+      "title": "Como é a cólica menstrual e quanto tempo ela dura?",
+      "paragraphs": {
+        "first": "A dor pode ser aguda ou um incômodo surdo e constante no pé da barriga. A cólica muitas vezes se espalha para a lombar e as coxas. Algumas pessoas também sentem dor de cabeça, enjoo, diarreia ou prisão de ventre no mesmo período.",
+        "second": "A cólica costuma começar pouco antes ou no início da menstruação. O NHS diz que a dor menstrual costuma durar até três dias. Segundo o Manual MSD, ela muitas vezes atinge o pico cerca de 24 horas depois do início do sangramento e melhora depois de dois a três dias.",
+        "third": ["Dor que começa mais cedo, dura a menstruação inteira ou continua depois que o sangramento para merece ser anotada e comentada com um médico, principalmente se for nova para você. Nosso guia sobre ", { "postId": "tracking", "label": "como acompanhar a menstruação" }, " mostra como registrar datas e sintomas de um jeito simples."]
+      }
+    },
+    "comfort": {
+      "title": "O que ajuda a aliviar a cólica menstrual em casa?",
+      "paragraphs": {
+        "first": "Estas são as medidas de autocuidado que o NHS sugere. Você pode combinar várias, e o que funciona melhor pode mudar de um ciclo para outro."
+      },
+      "items": {
+        "warmth": "Calor: tome um banho morno, ou coloque uma almofada térmica ou uma bolsa de água quente enrolada numa toalha sobre a barriga.",
+        "massage": "Massagem: massageie com delicadeza o pé da barriga e a lombar com pequenos movimentos circulares.",
+        "movement": "Exercício leve: caminhar, nadar, pedalar ou fazer ioga alivia a cólica para algumas pessoas. Vá no ritmo que for confortável.",
+        "rest": "Descanso: dormir bem antes e durante a menstruação pode ajudar a lidar melhor com a dor.",
+        "habits": "Hábitos: diminuir o álcool e não fumar também pode ajudar com o tempo."
+      },
+      "after": "Nunca coloque bolsa de água quente ou almofada térmica direto sobre a pele, e evite dormir com ela."
+    },
+    "pain-relief": {
+      "title": "Qual remédio ajuda na cólica menstrual?",
+      "paragraphs": {
+        "first": "O NHS cita o paracetamol e o ibuprofeno como opções para a dor menstrual. O ibuprofeno é um anti-inflamatório, então age sobre as prostaglandinas que causam a cólica, mas não é indicado para todo mundo.",
+        "second": "Pergunte ao farmacêutico qual analgésico é adequado para você, principalmente se você toma outros remédios, está grávida ou tem uma doença crônica, e siga sempre a bula. Este guia não oferece um plano de tratamento individual."
+      }
+    },
+    "doctor-treatments": {
+      "title": "O que um médico pode fazer em caso de cólica forte?",
+      "paragraphs": {
+        "first": "Se os analgésicos sem receita não forem suficientes, o médico pode receitar um anti-inflamatório mais forte. O NHS cita o naproxeno, o flurbiprofeno e o ácido mefenâmico.",
+        "second": "A contracepção hormonal, como a pílula, o implante ou a injeção, pode deixar a menstruação mais leve e menos dolorosa porque afina o revestimento do útero. O médico também pode sugerir um aparelho de TENS, um pequeno dispositivo que envia impulsos elétricos leves pela pele para reduzir a dor.",
+        "third": "Se a dor não melhorar, ou se uma condição como miomas puder ser a causa, o médico pode encaminhar você para um ginecologista. Exames como o ultrassom ajudam a descobrir a origem da dor."
+      }
+    },
+    "possible-causes": {
+      "title": "A cólica menstrual pode ser sinal de outra coisa?",
+      "paragraphs": {
+        "first": "A maioria das cólicas menstruais não é causada por uma doença. Mesmo assim, o NHS cita algumas condições que podem deixar a menstruação dolorosa. Dor que piora ao longo dos anos, ou que vem com os sintomas listados abaixo, é motivo para procurar um médico, e não prova de que você tem alguma dessas condições."
+      },
+      "table": {
+        "caption": "Condições que o NHS associa à menstruação dolorosa e o que costuma acontecer em seguida.",
+        "columns": ["Possível causa", "O que é", "O que costuma acontecer em seguida"],
+        "rows": [
+          ["Endometriose", "Um tecido parecido com o revestimento do útero cresce em outros lugares, como ovários e trompas", "O médico pode examinar você e encaminhar para um ginecologista fazer exames"],
+          ["Adenomiose", "Um tecido parecido com o revestimento do útero cresce dentro da parede muscular do útero", "O médico pode pedir um ultrassom ou encaminhar para um especialista"],
+          ["Miomas", "Crescimentos não cancerosos dentro ou ao redor do útero", "Remédios podem reduzi-los, ou uma cirurgia pode retirá-los"],
+          ["Doença inflamatória pélvica", "Uma infecção do útero, das trompas e dos ovários", "Costuma ser tratada com antibióticos"],
+          ["DIU", "Um contraceptivo colocado dentro do útero", "A dor é mais comum nos 3 a 6 meses depois da colocação"]
+        ]
       }
     },
     "get-help": {
-      "title": "Quando pedir ajuda",
+      "title": "Quando procurar um médico por causa da cólica?",
       "paragraphs": {
-        "first": "O NHS recomenda consultar se a menstruação fica mais dolorosa, intensa ou irregular, ou impede atividades habituais. Sangramento entre menstruações e dor no sexo, ao urinar ou evacuar também merecem avaliação.",
-        "second": "Busque atendimento urgente se a dor pélvica ou menstrual for forte ou pior que o habitual e não melhorar com analgésicos. Não espere um lembrete nem outro ciclo."
+        "first": "O NHS recomenda procurar um médico se alguma destas situações acontecer com você. Não é preciso esperar vários ciclos para pedir ajuda."
+      },
+      "items": {
+        "worse": "Sua menstruação ficou mais dolorosa, mais intensa ou irregular.",
+        "daily": "A dor impede você de fazer suas atividades habituais, como ir à escola ou ao trabalho.",
+        "sex-toilet": "Você sente dor durante a relação sexual, ao urinar ou ao evacuar.",
+        "bleeding": "Você tem sangramento entre as menstruações.",
+        "other": "Você percebe mudança na frequência com que urina ou evacua, barriga inchada, perda de apetite ou perda de peso sem querer."
+      },
+      "note": "Busque atendimento urgente se a dor pélvica ou menstrual for forte ou pior que o habitual e os analgésicos não tiverem ajudado. Em caso de emergência, ligue para o SAMU (192). Procure atendimento no mesmo dia se a dor for repentina e nova, ou vier com febre ou corrimento diferente do habitual."
+    },
+    "record-pain": {
+      "title": "Faça anotações para mostrar na consulta",
+      "paragraphs": {
+        "first": "Anote quando a dor começou, onde você sentiu e como ela afetou o seu dia. Inclua o que você tentou e se ajudou. Algumas linhas já facilitam explicar o que aconteceu numa consulta.",
+        "second": ["Padrões aparecem com mais facilidade ao longo de vários ciclos: se a dor começa mais cedo do que antes, dura mais ou vem com sangramento mais intenso. Se você não sabe se o seu fluxo é considerado intenso, veja nosso guia sobre ", { "postId": "bloodLoss", "label": "quanto sangue se perde na menstruação" }, "."],
+        "third": "Você não precisa de um registro perfeito para pedir ajuda. Se anotar virar mais uma tarefa quando você está com dor, faça uma nota curta."
       }
     },
     "tracking-limits": {
-      "title": "O registro ajuda na conversa",
+      "title": "Um registro ajuda na conversa",
       "paragraphs": {
-        "first": "O Mochi ajuda a anotar sintomas e humor, mas não identifica a causa da dor nem substitui uma avaliação. Compartilhe as notas com um profissional qualificado se ajudarem a descrever o que acontece."
+        "first": "O Mochi pode ajudar você a registrar sintomas e humor, mas não consegue identificar a causa da dor nem substituir uma avaliação. Compartilhe suas anotações com um profissional de saúde se quiser ajuda para descrever um padrão."
       }
     }
   },
   "faq": {
+    "how-long": {
+      "question": "Quanto tempo dura a cólica menstrual?",
+      "answer": "A dor menstrual costuma durar até três dias. Ela muitas vezes começa pouco antes ou no início do sangramento e é mais forte no primeiro ou no segundo dia."
+    },
+    "before": {
+      "question": "É normal ter cólica antes de a menstruação descer?",
+      "answer": "Sim. A cólica pode começar um ou dois dias antes do sangramento. Se a dor começar muito antes do habitual ou for nova para você, comente com um médico."
+    },
+    "back-legs": {
+      "question": "Por que a cólica dá dor nas costas e nas coxas?",
+      "answer": "A dor das contrações do útero muitas vezes é sentida também na lombar e nas coxas, além da barriga. Isso é comum na dor menstrual."
+    },
     "heat": {
-      "question": "Calor pode ajudar nas cólicas?",
-      "answer": "O NHS sugere banho quente, almofada térmica ou bolsa de água quente envolta em tecido como medidas de conforto."
+      "question": "Calor ajuda na cólica menstrual?",
+      "answer": "O NHS sugere um banho morno, uma almofada térmica ou uma bolsa de água quente enrolada sobre a barriga. Não coloque o calor direto sobre a pele."
+    },
+    "exercise": {
+      "question": "Exercício ajuda na cólica?",
+      "answer": "Exercícios leves como caminhar, nadar, pedalar ou fazer ioga ajudam algumas pessoas. Faça o que for confortável e descanse se precisar."
+    },
+    "iud": {
+      "question": "O DIU pode piorar a cólica menstrual?",
+      "answer": "Sim. O NHS diz que o DIU pode causar dor menstrual, principalmente nos 3 a 6 meses depois da colocação. Converse com um médico ou enfermeiro se a dor não melhorar."
     },
     "daily": {
-      "question": "Devo pedir ajuda se a cólica afeta estudo ou trabalho?",
-      "answer": "Sim. Dor que impede atividades habituais merece avaliação médica. Não precisa esperar vários ciclos de registros."
+      "question": "Devo procurar ajuda se a cólica atrapalha a escola ou o trabalho?",
+      "answer": "Sim. Dor que impede suas atividades habituais merece avaliação médica. Você não precisa esperar ter vários ciclos registrados."
     },
     "diagnosis": {
-      "question": "Um aplicativo pode diagnosticar a causa da cólica?",
-      "answer": "Não. As notas ajudam a descrever a dor, mas um profissional de saúde precisa avaliar as queixas."
+      "question": "Um app de menstruação consegue diagnosticar a causa da cólica?",
+      "answer": "Não. Um registro de sintomas ajuda a descrever a dor, mas só um profissional de saúde pode avaliar o que está acontecendo."
     }
   }
 }

@@ -156,3 +156,16 @@ ChatGPT from a fixed fact sheet, then checked against the cited sources before i
 No clinician review is claimed. `updatedAt` drives the visible "Updated" date, `dateModified`,
 Open Graph `modifiedTime` and the sitemap `lastmod`.
 The free next-period calculator lives outside the blog in `src/features/calculator`.
+
+## Period cramps expansion (5 December 2026)
+
+The cramps guide (`updatedAt` 2026-12-05) grew from four short sections (~460 words) to nine
+sections, a causes table and eight questions in every language. Facts come only from NHS
+Period pain and the MSD Manual's consumer page on menstrual cramps (new source
+`menstrualCramps`, reviewed June 2026): prostaglandins and womb contractions, primary vs
+secondary dysmenorrhoea, timing (up to three days, peaking about 24 hours after bleeding
+starts), NHS self-help, the painkillers the NHS names (without doses or timing), GP
+treatments, the NHS list of underlying conditions and when to see a doctor. Same-day warning
+signs (sudden new pain, fever, unusual discharge) follow the MSD Manual. Emergency numbers are
+localised (NHS 111 in English, 15/112 in French, 112, SAMU 192 in Brazil, SNS 24 in Portugal).
+Internal links point to the tracking and blood-loss guides. No clinician review is claimed.

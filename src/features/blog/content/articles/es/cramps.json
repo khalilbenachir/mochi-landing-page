@@ -1,51 +1,132 @@
 {
-  "title": "Dolor menstrual: qué puede ayudar y cuándo consultar",
-  "description": "Conoce medidas para aliviar el dolor menstrual, qué anotar sobre el dolor y cuándo consultar, con enlaces a las recomendaciones del NHS.",
+  "title": "Dolor menstrual: qué alivia los cólicos, cuánto duran y cuándo ir al médico",
+  "description": "Por qué aparecen los cólicos menstruales, cuánto suelen durar, qué puedes probar en casa y qué señales indican que debes consultar a un médico.",
   "imageAlt": "Mochi lavanda abraza una bolsa de agua caliente rosa",
-  "intro": "El calor y el movimiento suave pueden aliviar los cólicos. Consulta si el dolor limita tus actividades. Busca atención urgente si es intenso o peor de lo habitual y los analgésicos no han ayudado.",
+  "intro": "El calor en el vientre, el movimiento suave y los analgésicos sin receta alivian a muchas personas con cólicos menstruales. Los cólicos suelen empezar alrededor del primer día de sangrado y mejoran en unos tres días. Consulta a un médico si el dolor te impide hacer tus actividades habituales o empeora con el tiempo, y busca ayuda urgente si es intenso y los analgésicos no han funcionado.",
   "sections": {
-    "comfort": {
-      "title": "Empieza por medidas de bienestar",
-      "items": {
-        "warmth": "Prueba un baño o ducha caliente, una almohadilla térmica o una bolsa de agua caliente envuelta sobre el abdomen.",
-        "movement": "Prueba movimientos suaves, como un paseo corto, si te resultan cómodos.",
-        "massage": "Un masaje suave en el abdomen o la espalda puede ayudar."
-      },
-      "after": "Si quieres tomar un analgésico, pregunta en la farmacia o a un profesional sanitario qué es adecuado para ti y sigue sus instrucciones. Esta guía no es un tratamiento personal."
-    },
-    "record-pain": {
-      "title": "Anota lo que te ayude a explicarlo",
+    "why-it-hurts": {
+      "title": "¿Por qué duele la regla?",
       "paragraphs": {
-        "first": "Escribe cuándo y dónde empezó el dolor, cómo afectó al día, qué probaste y si ayudó. Una nota breve puede facilitar la consulta.",
-        "second": "No necesitas un diario perfecto para pedir ayuda. Si escribir te supone un esfuerzo cuando duele, basta con unas palabras."
+        "first": "Durante la regla, los músculos del útero se contraen para expulsar su revestimiento. Según el NHS, estas contracciones son la causa habitual del dolor menstrual y suelen formar parte normal del ciclo.",
+        "second": "Las contracciones las provocan unas sustancias llamadas prostaglandinas, que se liberan cuando el revestimiento se desprende. El Manual MSD explica que reducen brevemente el flujo de sangre al útero y hacen que sus terminaciones nerviosas sean más sensibles al dolor. Por eso los cólicos suelen ser más fuertes en los días de más sangrado.",
+        "third": "Los médicos lo llaman dismenorrea. Cuando no hay otra causa, se habla de dismenorrea primaria: suele empezar en la adolescencia y a menudo se suaviza con la edad. Cuando el dolor se debe a otra afección, como la endometriosis o los miomas, se habla de dismenorrea secundaria, que suele comenzar en la edad adulta."
+      }
+    },
+    "how-long": {
+      "title": "¿Cómo se sienten los cólicos menstruales y cuánto duran?",
+      "paragraphs": {
+        "first": "El dolor menstrual puede ser agudo o un dolor sordo y constante en la parte baja del vientre. Los cólicos a menudo se extienden a la zona lumbar y a los muslos. Algunas personas también tienen dolor de cabeza, náuseas, diarrea o estreñimiento al mismo tiempo.",
+        "second": "Los cólicos suelen empezar justo antes o al comienzo de la regla. El NHS indica que el dolor menstrual suele durar hasta tres días. Según el Manual MSD, a menudo alcanza su punto máximo unas 24 horas después de que empiece el sangrado y mejora a los dos o tres días.",
+        "third": ["Si el dolor empieza antes, dura toda la regla o continúa cuando termina el sangrado, conviene anotarlo y comentarlo con un médico, sobre todo si es nuevo para ti. Nuestra guía para ", { "postId": "tracking", "label": "llevar el control de la regla" }, " explica cómo registrar tus fechas y síntomas de forma sencilla."]
+      }
+    },
+    "comfort": {
+      "title": "¿Qué alivia los cólicos menstruales en casa?",
+      "paragraphs": {
+        "first": "Estas son las medidas de autocuidado que recomienda el NHS. Puedes combinar varias, y lo que mejor funciona puede cambiar de un ciclo a otro."
+      },
+      "items": {
+        "warmth": "Calor: date un baño o una ducha caliente, o ponte una almohadilla térmica o una bolsa de agua caliente envuelta en una toalla sobre el vientre.",
+        "massage": "Masaje: frota con suavidad la parte baja del vientre y la espalda con pequeños movimientos circulares.",
+        "movement": "Ejercicio suave: caminar, nadar, montar en bicicleta o hacer yoga alivia los cólicos a algunas personas. Ve al ritmo que te resulte cómodo.",
+        "rest": "Descanso: dormir lo suficiente antes y durante la regla puede ayudarte a sobrellevar mejor el dolor.",
+        "habits": "Hábitos: reducir el alcohol y no fumar también puede ayudar con el tiempo."
+      },
+      "after": "No pongas nunca una bolsa de agua caliente ni una almohadilla térmica directamente sobre la piel, y evita quedarte dormida con ella."
+    },
+    "pain-relief": {
+      "title": "¿Qué analgésicos ayudan con el dolor de regla?",
+      "paragraphs": {
+        "first": "El NHS menciona el paracetamol y el ibuprofeno como opciones para el dolor menstrual. El ibuprofeno es un antiinflamatorio, así que actúa sobre las prostaglandinas que causan los cólicos, pero no es adecuado para todo el mundo.",
+        "second": "Pregunta en la farmacia qué analgésico es adecuado para ti, sobre todo si tomas otros medicamentos, estás embarazada o tienes una enfermedad crónica, y sigue siempre el prospecto. Esta guía no ofrece un plan de tratamiento personal."
+      }
+    },
+    "doctor-treatments": {
+      "title": "¿Qué puede hacer un médico si el dolor es intenso?",
+      "paragraphs": {
+        "first": "Si los analgésicos sin receta no bastan, un médico puede recetar un antiinflamatorio más fuerte. El NHS menciona el naproxeno, el flurbiprofeno y el ácido mefenámico.",
+        "second": "La anticoncepción hormonal, como la píldora, el implante o la inyección, puede hacer que las reglas sean más ligeras y menos dolorosas porque adelgaza el revestimiento del útero. También puede sugerir un aparato TENS, un pequeño dispositivo que envía impulsos eléctricos suaves a través de la piel para reducir el dolor.",
+        "third": "Si el dolor no mejora, o si la causa podría ser una afección como los miomas, el médico puede derivarte a ginecología. Pruebas como una ecografía ayudan a encontrar el origen del dolor."
+      }
+    },
+    "possible-causes": {
+      "title": "¿Pueden los cólicos menstruales indicar otra cosa?",
+      "paragraphs": {
+        "first": "La mayoría de los dolores de regla no se deben a una enfermedad. Aun así, el NHS menciona varias afecciones que pueden hacer que la regla sea dolorosa. Un dolor que empeora con los años, o que aparece con los síntomas de más abajo, es motivo para consultar, no una prueba de que tengas alguna de estas afecciones."
+      },
+      "table": {
+        "caption": "Afecciones que el NHS relaciona con reglas dolorosas y lo que suele pasar después.",
+        "columns": ["Posible causa", "Qué es", "Qué suele pasar después"],
+        "rows": [
+          ["Endometriosis", "Un tejido parecido al revestimiento del útero crece en otros lugares, como los ovarios o las trompas", "Un médico puede explorarte y derivarte a ginecología para hacer pruebas"],
+          ["Adenomiosis", "Un tejido parecido al revestimiento del útero crece dentro de la pared muscular del útero", "Un médico puede pedir una ecografía o derivarte a un especialista"],
+          ["Miomas", "Crecimientos no cancerosos dentro o alrededor del útero", "Los medicamentos pueden reducirlos o la cirugía puede extirparlos"],
+          ["Enfermedad inflamatoria pélvica", "Una infección del útero, las trompas y los ovarios", "Suele tratarse con antibióticos"],
+          ["DIU", "Un anticonceptivo que se coloca dentro del útero", "El dolor es más frecuente en los 3 a 6 meses después de colocarlo"]
+        ]
       }
     },
     "get-help": {
-      "title": "Cuándo pedir ayuda",
+      "title": "¿Cuándo ir al médico por dolor menstrual?",
       "paragraphs": {
-        "first": "El NHS aconseja consultar si la regla es más dolorosa, abundante o irregular, o impide las actividades habituales. También si hay sangrado entre reglas o dolor al mantener relaciones, orinar o defecar.",
-        "second": "Busca atención urgente si el dolor pélvico o menstrual es intenso o peor de lo habitual y no mejora con analgésicos. No esperes un recordatorio ni otro ciclo."
+        "first": "El NHS aconseja consultar a un médico si te ocurre alguna de estas situaciones. No necesitas esperar varios ciclos para pedir ayuda."
+      },
+      "items": {
+        "worse": "Tus reglas se han vuelto más dolorosas, más abundantes o irregulares.",
+        "daily": "El dolor te impide hacer tus actividades habituales, como ir a clase o al trabajo.",
+        "sex-toilet": "Tienes dolor durante las relaciones sexuales, al orinar o al hacer de vientre.",
+        "bleeding": "Sangras entre reglas.",
+        "other": "Notas cambios en la frecuencia con la que orinas o vas al baño, el vientre hinchado, falta de apetito o pérdida de peso sin buscarla."
+      },
+      "note": "Busca atención médica urgente si el dolor pélvico o menstrual es intenso o peor de lo habitual y los analgésicos no han ayudado. En caso de emergencia, llama al 112. Consulta el mismo día si el dolor es repentino y nuevo, o si viene con fiebre o flujo poco habitual."
+    },
+    "record-pain": {
+      "title": "Toma notas que puedas enseñar en la consulta",
+      "paragraphs": {
+        "first": "Apunta cuándo empezó el dolor, dónde lo notaste y cómo afectó a tu día. Incluye lo que probaste y si te ayudó. Unas pocas líneas bastan para explicar mejor lo que pasó en una consulta.",
+        "second": ["Los patrones se ven mejor a lo largo de varios ciclos: si el dolor empieza antes que antes, dura más o viene con sangrados más abundantes. Si no sabes si tu sangrado se considera abundante, consulta nuestra guía sobre ", { "postId": "bloodLoss", "label": "cuánta sangre se pierde en la regla" }, "."],
+        "third": "No necesitas un registro perfecto para pedir ayuda. Si anotar se convierte en una tarea más cuando te duele, haz una nota breve."
       }
     },
     "tracking-limits": {
-      "title": "El registro ayuda a conversar",
+      "title": "Un registro ayuda a explicarte",
       "paragraphs": {
-        "first": "Mochi puede registrar síntomas y ánimo, pero no identifica la causa del dolor ni sustituye una valoración. Comparte tus notas con un profesional cualificado si te ayudan a explicar lo que observas."
+        "first": "Mochi puede ayudarte a registrar síntomas y estados de ánimo, pero no puede identificar la causa del dolor ni sustituir una valoración médica. Comparte tus notas con un profesional sanitario si quieres ayuda para describir un patrón."
       }
     }
   },
   "faq": {
+    "how-long": {
+      "question": "¿Cuánto duran los cólicos menstruales?",
+      "answer": "El dolor menstrual suele durar hasta tres días. A menudo empieza justo antes o al comienzo del sangrado y es más fuerte el primer o segundo día."
+    },
+    "before": {
+      "question": "¿Es normal tener cólicos antes de que baje la regla?",
+      "answer": "Sí. Los cólicos pueden empezar uno o dos días antes del sangrado. Si el dolor empieza mucho antes de lo habitual o es nuevo para ti, coméntalo con un médico."
+    },
+    "back-legs": {
+      "question": "¿Por qué la regla me duele en la espalda y los muslos?",
+      "answer": "El dolor de las contracciones del útero suele notarse también en la zona lumbar y los muslos, además del vientre. Es algo frecuente con el dolor menstrual."
+    },
     "heat": {
-      "question": "¿Puede el calor ayudar con el dolor menstrual?",
-      "answer": "El NHS propone un baño o ducha caliente, una almohadilla térmica o una bolsa de agua caliente envuelta como medidas de alivio."
+      "question": "¿El calor alivia los cólicos menstruales?",
+      "answer": "El NHS sugiere un baño o una ducha caliente, una almohadilla térmica o una bolsa de agua caliente envuelta sobre el vientre. No pongas el calor directamente sobre la piel."
+    },
+    "exercise": {
+      "question": "¿El ejercicio ayuda con el dolor de regla?",
+      "answer": "El ejercicio suave como caminar, nadar, montar en bicicleta o hacer yoga ayuda a algunas personas. Haz lo que te resulte cómodo y descansa si lo necesitas."
+    },
+    "iud": {
+      "question": "¿Un DIU puede empeorar los cólicos menstruales?",
+      "answer": "Sí. El NHS señala que un DIU puede causar dolor menstrual, sobre todo en los 3 a 6 meses después de colocarlo. Habla con un médico o enfermera si el dolor no mejora."
     },
     "daily": {
-      "question": "¿Debo consultar si el dolor afecta a los estudios o el trabajo?",
-      "answer": "Sí. El dolor que impide actividades habituales merece una valoración. No necesitas esperar a registrar varios ciclos."
+      "question": "¿Debo pedir ayuda si los cólicos afectan a las clases o al trabajo?",
+      "answer": "Sí. Un dolor que te impide hacer tus actividades habituales merece atención médica. No necesitas esperar a tener varios ciclos registrados."
     },
     "diagnosis": {
-      "question": "¿Una app puede diagnosticar la causa de los cólicos?",
-      "answer": "No. Las notas ayudan a describir el dolor, pero un profesional sanitario debe valorar las molestias."
+      "question": "¿Una app de la regla puede diagnosticar la causa de los cólicos?",
+      "answer": "No. Un registro de síntomas ayuda a describir el dolor, pero solo un profesional sanitario puede valorar lo que ocurre."
     }
   }
 }
