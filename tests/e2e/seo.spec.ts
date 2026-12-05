@@ -257,7 +257,7 @@ test.describe("crawler endpoints", () => {
     expect(body).not.toContain("localhost:3000");
 
     const blocks = [...body.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1] ?? "");
-    expect(blocks).toHaveLength(routing.locales.length * (1 + LOCALIZED_SLUGS.length) + blogUrls.length);
+    expect(blocks).toHaveLength(INDEXED_LOCALES.length * (1 + LOCALIZED_SLUGS.length) + blogUrls.length);
 
     const locs = blocks.map((block) => {
       const found = [...block.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1] ?? "");
