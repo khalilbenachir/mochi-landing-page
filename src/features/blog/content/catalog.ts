@@ -36,6 +36,8 @@ export type BlogPost = {
   publishedAt: string;
   /** Last substantive revision (YYYY-MM-DD); drives the visible date, dateModified and sitemap lastmod. */
   updatedAt?: string;
+  /** Product help rather than a search topic: rendered and linked, but `noindex` and left out of the sitemap. */
+  noindex?: boolean;
   /** Leads the index while no category filter is active. Defaults to the newest post. */
   featured?: boolean;
   sections: readonly BlogSection[];
@@ -282,6 +284,7 @@ const CATALOG: readonly BlogPost[] = [
     image: "/blog-art/getting-started-mochi.webp",
     tone: "bg-terms-callout",
     publishedAt: "2026-11-10",
+    noindex: true,
     sections: [
       { id: "first-entry" },
       { id: "mood-symptoms" },

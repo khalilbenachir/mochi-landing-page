@@ -6,37 +6,48 @@ import { CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG } from "@/features/calculato
 const CALCULATOR_SLUGS = [CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG];
 import { BLOG_PAGE_SEGMENTS, BLOG_POSTS, postModifiedAt } from "@/features/blog/content/catalog";
 import { BLOG_LOCALES, blogPath, FALLBACK_BLOG_LOCALE, parseBlogRoute } from "@/features/blog/locales";
-import { localePath, localeRoutePath, routing } from "@/i18n/routing";
+import { INDEXED_LOCALES, isIndexedLocale, localePath, localeRoutePath, routing } from "@/i18n/routing";
 import sitemap from "./sitemap";
 
 const entries = sitemap();
 const slugs = ["", ...CALCULATOR_SLUGS, ...LEGAL_PAGE_SLUGS];
 
 describe("sitemap", () => {
-  it("lists each published canonical once, including every published blog translation", () => {
+  const indexedSegments = BLOG_PAGE_SEGMENTS.filter((segments) => !BLOG_POSTS.some((post) => post.noindex && segments.length === 1 && segments[0] === post.slug));
+  const indexedBlogLocales = BLOG_LOCALES.filter(isIndexedLocale);
+
+  it("lists each indexable canonical once: indexed languages only, without noindex posts", () => {
     const expected = [
-      ...slugs.flatMap((slug) => routing.locales.map((locale) => `${SITE_URL}${slug ? localeRoutePath(locale, slug) : localePath(locale)}`)),
-      ...BLOG_LOCALES.flatMap((locale) => BLOG_PAGE_SEGMENTS.map((segments) => `${SITE_URL}${blogPath(locale, ...segments)}`)),
+      ...slugs.flatMap((slug) => INDEXED_LOCALES.map((locale) => `${SITE_URL}${slug ? localeRoutePath(locale, slug) : localePath(locale)}`)),
+      ...indexedBlogLocales.flatMap((locale) => indexedSegments.map((segments) => `${SITE_URL}${blogPath(locale, ...segments)}`)),
     ];
     expect(entries.map(({ url }) => url).sort()).toEqual(expected.sort());
     expect(new Set(entries.map(({ url }) => url)).size).toBe(entries.length);
   });
 
-  it("advertises only published language equivalents", () => {
+  it("never lists a noindex post or a language kept out of the index", () => {
+    const urls = entries.map(({ url }) => new URL(url).pathname);
+    for (const post of BLOG_POSTS.filter(({ noindex }) => noindex)) expect(urls.some((path) => path.endsWith(`/${post.slug}`))).toBe(false);
+    for (const locale of routing.locales.filter((locale) => !isIndexedLocale(locale))) {
+      expect(urls.some((path) => path === `/${locale}` || path.startsWith(`/${locale}/`))).toBe(false);
+    }
+  });
+
+  it("advertises only published, indexed language equivalents", () => {
     for (const entry of entries) {
       const path = new URL(entry.url).pathname;
       const blogRoute = parseBlogRoute(path);
       if (blogRoute) {
         const url = (locale: (typeof BLOG_LOCALES)[number]) => `${SITE_URL}${blogPath(locale, ...blogRoute.rest)}`;
         expect(entry.alternates?.languages).toEqual({
-          ...Object.fromEntries(BLOG_LOCALES.map((locale) => [locale, url(locale)])),
+          ...Object.fromEntries(indexedBlogLocales.map((locale) => [locale, url(locale)])),
           "x-default": url(FALLBACK_BLOG_LOCALE),
         });
       } else {
         const slug = [...CALCULATOR_SLUGS, ...LEGAL_PAGE_SLUGS].find((candidate) => path.endsWith(`/${candidate}`));
         const urlFor = (locale: (typeof routing.locales)[number]) => `${SITE_URL}${slug ? localeRoutePath(locale, slug) : localePath(locale)}`;
         expect(entry.alternates?.languages).toEqual({
-          ...Object.fromEntries(routing.locales.map((locale) => [locale, urlFor(locale)])),
+          ...Object.fromEntries(INDEXED_LOCALES.map((locale) => [locale, urlFor(locale)])),
           "x-default": urlFor(routing.defaultLocale),
         });
       }

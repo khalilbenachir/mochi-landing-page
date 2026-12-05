@@ -1,7 +1,7 @@
 "use client";
 
 import { Check, ChevronDown, Globe } from "lucide-react";
-import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useId, useRef, useState, type ComponentProps, type KeyboardEvent } from "react";
 import { useDismiss } from "@/lib/use-dismiss";
 import { cn } from "@/lib/utils";
 
@@ -21,6 +21,28 @@ type LocaleMenuProps = {
   triggerLabel: string;
   className?: string;
 };
+
+/** next-intl's locale cookie: the home page negotiates language from it. */
+const LOCALE_COOKIE = "NEXT_LOCALE";
+const ONE_YEAR_SECONDS = 60 * 60 * 24 * 365;
+
+/**
+ * A language link that points straight at the canonical URL (no `/en/...` redirect hop for crawlers)
+ * and remembers the visitor's choice itself, the job the redirecting middleware used to do.
+ */
+export function LocaleLink({ locale, onClick, ...props }: Omit<ComponentProps<"a">, "hrefLang" | "lang"> & { locale: string }) {
+  return (
+    <a
+      {...props}
+      hrefLang={locale}
+      lang={locale}
+      onClick={(event) => {
+        document.cookie = `${LOCALE_COOKIE}=${encodeURIComponent(locale)}; path=/; max-age=${ONE_YEAR_SECONDS}; samesite=lax`;
+        onClick?.(event);
+      }}
+    />
+  );
+}
 
 /**
  * Language dropdown (disclosure pattern): a pill trigger that opens a list of language links.
@@ -108,10 +130,9 @@ export function LocaleMenu({ current, options, label, triggerLabel, className }:
           const active = option.locale === current.locale;
           return (
             <li key={option.locale}>
-              <a
+              <LocaleLink
                 href={option.href}
-                hrefLang={option.locale}
-                lang={option.locale}
+                locale={option.locale}
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "flex items-center justify-between gap-[16px] rounded-[12px] px-[12px] py-[9px] text-[14px] font-heavy text-ink-navy outline-none transition-colors hover:bg-hero-locale-mobile-bg focus-visible:bg-hero-locale-mobile-bg",
@@ -126,7 +147,7 @@ export function LocaleMenu({ current, options, label, triggerLabel, className }:
                     {option.locale.toUpperCase()}
                   </span>
                 )}
-              </a>
+              </LocaleLink>
             </li>
           );
         })}

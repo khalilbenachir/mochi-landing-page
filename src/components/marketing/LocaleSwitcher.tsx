@@ -1,7 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { LOCALE_META, localeSwitchPath, routing } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
-import { LocaleMenu, type LocaleOption } from "./LocaleMenu";
+import { LocaleLink, LocaleMenu, type LocaleOption } from "./LocaleMenu";
 
 type LocaleSwitcherProps = {
   /** `dropdown` for the header; `list` for inline use inside another menu (no nested popover). */
@@ -11,17 +11,18 @@ type LocaleSwitcherProps = {
   route?: string;
 };
 
-const OPTIONS: readonly LocaleOption[] = routing.locales.map((locale) => ({
-  locale,
-  name: LOCALE_META[locale].name,
-  short: LOCALE_META[locale].short,
-  href: localeSwitchPath(locale),
-}));
+const optionsFor = (route: string): readonly LocaleOption[] =>
+  routing.locales.map((locale) => ({
+    locale,
+    name: LOCALE_META[locale].name,
+    short: LOCALE_META[locale].short,
+    href: localeSwitchPath(locale, route),
+  }));
 
 export function LocaleSwitcher({ variant = "dropdown", className, route = "" }: LocaleSwitcherProps) {
   const locale = useLocale();
   const t = useTranslations("LocaleSwitcher");
-  const options = route ? OPTIONS.map((option) => ({ ...option, href: `${option.href}${route}` })) : OPTIONS;
+  const options = optionsFor(route);
   const current = options.find((option) => option.locale === locale) ?? options[0]!;
 
   if (variant === "dropdown") {
@@ -46,10 +47,9 @@ export function LocaleSwitcher({ variant = "dropdown", className, route = "" }: 
           const active = option.locale === current.locale;
           return (
             <li key={option.locale} className="grid">
-              <a
+              <LocaleLink
                 href={option.href}
-                hrefLang={option.locale}
-                lang={option.locale}
+                locale={option.locale}
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "grid min-h-[40px] place-items-center rounded-[12px] px-[8px] py-[6px] text-center text-[13px] font-heavy leading-[1.15] text-ink-navy bg-hero-locale-mobile-bg",
@@ -57,7 +57,7 @@ export function LocaleSwitcher({ variant = "dropdown", className, route = "" }: 
                 )}
               >
                 {option.name}
-              </a>
+              </LocaleLink>
             </li>
           );
         })}

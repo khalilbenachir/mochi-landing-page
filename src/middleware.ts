@@ -3,11 +3,13 @@ import { NextResponse, type NextRequest } from "next/server";
 import { blogPath, isBlogLocale, parseBlogRoute } from "@/features/blog/locales";
 import { routing } from "@/i18n/routing";
 
+// No middleware emits an hreflang `Link` header: next-intl's would advertise every locale, while pages
+// declare only the indexed ones (see INDEXED_LOCALES) in their own <link rel="alternate"> tags.
 // Only the arrival homepage negotiates language. Content URLs remain explicit.
-const homepageMiddleware = createMiddleware({ ...routing, localeDetection: true });
-const localizedMiddleware = createMiddleware({ ...routing, localeDetection: false });
+const homepageMiddleware = createMiddleware({ ...routing, localeDetection: true, alternateLinks: false });
+const localizedMiddleware = createMiddleware({ ...routing, localeDetection: false, alternateLinks: false });
 // Reading an English content link must not reset the visitor's saved choice.
-const englishMiddleware = createMiddleware({ ...routing, localeDetection: false, localeCookie: false });
+const englishMiddleware = createMiddleware({ ...routing, localeDetection: false, localeCookie: false, alternateLinks: false });
 // Blog URLs carry their language explicitly: no cookie or Accept-Language redirect, and no
 // hreflang header advertising translations that may not exist (pages emit their own alternates).
 const blogMiddleware = createMiddleware({ ...routing, localeDetection: false, alternateLinks: false });

@@ -6,7 +6,7 @@ import { StructuredData } from "@/components/seo/StructuredData";
 import { LandingPage } from "@/features/landing/components/LandingPage";
 import { LANDING_ASSETS } from "@/features/landing/content/assets";
 import { PUBLIC_SITE_URL, SITE_NAME, SITE_URL } from "@/features/landing/content/landing";
-import { LOCALE_META, localePath, routing, type AppLocale } from "@/i18n/routing";
+import { indexedLanguages, LOCALE_META, localePath, localeRobots, routing, type AppLocale } from "@/i18n/routing";
 
 type HomePageProps = {
   params: Promise<{ locale: AppLocale }>;
@@ -19,12 +19,8 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
   if (!hasLocale(routing.locales, locale)) notFound();
   const t = await getTranslations({ locale, namespace: "Metadata" });
   const canonical = localePath(locale);
-  const languageAlternates = {
-    ...Object.fromEntries(
-      routing.locales.map((supportedLocale) => [supportedLocale, localePath(supportedLocale)]),
-    ),
-    "x-default": localePath(routing.defaultLocale),
-  };
+  const languageAlternates = indexedLanguages(localePath);
+  const robots = localeRobots(locale);
 
   return {
     ...(PUBLIC_SITE_URL ? { metadataBase: new URL(PUBLIC_SITE_URL) } : {}),
@@ -39,11 +35,9 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
       ? { alternates: { canonical, languages: languageAlternates } }
       : {}),
     robots: {
-      index: true,
-      follow: true,
+      ...robots,
       googleBot: {
-        index: true,
-        follow: true,
+        ...robots,
         "max-image-preview": "large",
         "max-snippet": -1,
         "max-video-preview": -1,

@@ -5,7 +5,7 @@ import es from "../../messages/es.json";
 import fr from "../../messages/fr.json";
 import ptBR from "../../messages/pt-BR.json";
 import ptPT from "../../messages/pt-PT.json";
-import { LOCALE_META, localePath, localeSwitchPath, routing, type AppLocale } from "./routing";
+import { INDEXED_LOCALES, isIndexedLocale, LOCALE_META, localePath, localeSwitchPath, routing, type AppLocale } from "./routing";
 import { isBlogLocale } from "@/features/blog/locales";
 
 const MESSAGES = {
@@ -66,12 +66,22 @@ describe("localized messages", () => {
     }
   });
 
-  it("keeps the default locale canonical while exposing explicit switch URLs", () => {
+  it("keeps the default locale canonical and switches language straight to canonical URLs", () => {
     expect(routing.defaultLocale).toBe("en");
     expect(localePath("en")).toBe("/");
+    // No `/en/...` switch links: that prefix only redirects, which crawlers then find on every page.
+    expect(localeSwitchPath("en")).toBe("/");
+    expect(localeSwitchPath("en", "/blog/x")).toBe("/blog/x");
     for (const locale of routing.locales) {
+      if (locale === "en") continue;
+      expect(localePath(locale)).toBe(`/${locale}`);
       expect(localeSwitchPath(locale)).toBe(`/${locale}`);
-      if (locale !== "en") expect(localePath(locale)).toBe(`/${locale}`);
+      expect(localeSwitchPath(locale, "/blog/x")).toBe(`/${locale}/blog/x`);
     }
+  });
+
+  it("indexes the default locale and keeps x-default inside the indexed set", () => {
+    expect(isIndexedLocale(routing.defaultLocale)).toBe(true);
+    expect(INDEXED_LOCALES.every((locale) => (routing.locales as readonly string[]).includes(locale))).toBe(true);
   });
 });
