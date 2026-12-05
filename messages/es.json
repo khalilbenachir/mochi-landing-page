@@ -540,6 +540,7 @@
     "readGuide": "Leer la guía",
     "readArticle": "Leer artículo",
     "byline": "Por Mochi",
+    "medicalReview": "Revisado médicamente por <strong>{name}</strong>, {credentials}, el {date}",
     "publisher": "Mochi",
     "published": "Publicado el",
     "updated": "Actualizado el",
@@ -617,7 +618,8 @@
       "sections": {
         "publisher": {
           "title": "Quién firma los artículos",
-          "body": "Mochi figura como entidad editora. Esta firma no implica una titulación sanitaria ni una evaluación independiente de nuestra aplicación. Actualmente no contamos con profesionales sanitarios que revisen estos artículos."
+          "body": "Mochi figura como entidad editora. Esta firma no implica una titulación sanitaria ni una evaluación independiente de nuestra aplicación. Actualmente no contamos con profesionales sanitarios que revisen estos artículos.",
+          "bodyReviewed": "Los artículos se atribuyen a Mochi como editor. Las guías que muestran la mención «Revisado médicamente por» han sido revisadas por el profesional sanitario indicado en la fecha que aparece. Las demás guías no han tenido una revisión clínica, y la firma de Mochi no es una cualificación médica."
         },
         "sources": {
           "title": "Cómo utilizamos las fuentes",

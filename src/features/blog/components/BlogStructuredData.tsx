@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import { SITE_NAME, SITE_URL } from "@/features/landing/content/landing";
 import { BLOG_POSTS, postModifiedAt, topicModifiedAt, topicPosts, type BlogCategory, type BlogPost } from "../content/catalog";
 import { getArticleCopy } from "../content/copy";
+import { reviewerFor } from "../content/reviewers";
 import { useBlogLocale, useBlogRoutes } from "../i18n";
 
 const PUBLISHER = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL } as const;
@@ -29,6 +30,14 @@ export function BlogStructuredData({ post }: { post: BlogPost }) {
   const urls = useBlogUrls();
   const copy = getArticleCopy(post, locale);
   const url = urls.post(post);
+  const reviewer = reviewerFor(post.review);
+  const review =
+    reviewer && post.review
+      ? {
+          lastReviewed: post.review.reviewedAt,
+          reviewedBy: { "@type": "Person", name: reviewer.name, jobTitle: reviewer.credentials, ...(reviewer.url ? { url: reviewer.url } : {}) },
+        }
+      : {};
   return (
     <JsonLd
       graph={[
@@ -36,7 +45,7 @@ export function BlogStructuredData({ post }: { post: BlogPost }) {
           "@type": "BlogPosting",
           "@id": `${url}#article`,
           url,
-          mainEntityOfPage: { "@type": "WebPage", "@id": url },
+          mainEntityOfPage: { "@type": "WebPage", "@id": url, ...review },
           headline: copy.title,
           description: copy.description,
           image: `${SITE_URL}${post.image}`,

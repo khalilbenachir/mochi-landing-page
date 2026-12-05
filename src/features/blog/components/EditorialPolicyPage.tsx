@@ -2,6 +2,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { PRIVACY_CONTACT_EMAIL } from "@/features/privacy/content/contact-email";
 import { localeRoutePath } from "@/i18n/routing";
+import { HAS_MEDICAL_REVIEW } from "../content/catalog";
 import { useBlogLocale, useBlogRoutes } from "../i18n";
 import { BLOG_SEGMENT, EDITORIAL_SLUG } from "../locales";
 import { BlogArticle } from "./BlogArticle";
@@ -34,7 +35,7 @@ export function EditorialPolicyPage() {
             {SECTIONS.map((id) => (
               <section key={id} id={id}>
                 <BlogArticle.Heading>{t(`editorial.sections.${id}.title`)}</BlogArticle.Heading>
-                <p>{t(`editorial.sections.${id}.body`)}</p>
+                <p>{id === "publisher" && HAS_MEDICAL_REVIEW ? t("editorial.sections.publisher.bodyReviewed") : t(`editorial.sections.${id}.body`)}</p>
               </section>
             ))}
             <div className="mt-[26px] grid gap-[14px] text-[16px] font-heavy">

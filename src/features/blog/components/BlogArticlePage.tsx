@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useFormatter, useTranslations } from "next-intl";
+import { reviewerFor } from "../content/reviewers";
 import { HeartOutline } from "@/features/landing/components/shared/decor";
 import { LANDING_ASSETS } from "@/features/landing/content/assets";
 import { SITE_URL } from "@/features/landing/content/landing";
@@ -80,6 +81,7 @@ function ArticleHero({ post }: { post: BlogPost }) {
   const imageAlt = useTranslations("Common.imageAlt");
   const t = useTranslations("Blog");
   const format = useFormatter();
+  const reviewer = reviewerFor(post.review);
   const locale = useBlogLocale();
   const routes = useBlogRoutes();
   const copy = getArticleCopy(post, locale);
@@ -122,6 +124,23 @@ function ArticleHero({ post }: { post: BlogPost }) {
             <span aria-hidden="true">·</span>
             <span>{t("readTime", { minutes: articleReadingMinutes(post, locale) })}</span>
           </BlogArticle.Meta>
+          {reviewer && post.review ? (
+            <p className="mt-[6px] text-[13px] font-semibold leading-[1.4] text-ink-slate">
+              {t.rich("medicalReview", {
+                name: reviewer.name,
+                credentials: reviewer.credentials,
+                date: format.dateTime(new Date(post.review.reviewedAt), { dateStyle: "long", timeZone: "UTC" }),
+                strong: (chunks) =>
+                  reviewer.url ? (
+                    <a href={reviewer.url} rel="noopener" className="font-heavy underline-offset-4 hover:underline">
+                      {chunks}
+                    </a>
+                  ) : (
+                    <span className="font-heavy">{chunks}</span>
+                  ),
+              })}
+            </p>
+          ) : null}
         </BlogArticle.Header>
         <Image
           src={post.image}

@@ -540,6 +540,7 @@
     "readGuide": "Ler o guia",
     "readArticle": "Ler artigo",
     "byline": "Por Mochi",
+    "medicalReview": "Revisado clinicamente por <strong>{name}</strong>, {credentials}, em {date}",
     "publisher": "Mochi",
     "published": "Publicado em",
     "updated": "Atualizado em",
@@ -617,7 +618,8 @@
       "sections": {
         "publisher": {
           "title": "Quem assina os artigos",
-          "body": "Os artigos apresentam o Mochi como responsável pela publicação. Essa assinatura não indica formação médica nem uma avaliação independente do nosso aplicativo. Atualmente, os artigos não passam por revisão de um profissional de saúde."
+          "body": "Os artigos apresentam o Mochi como responsável pela publicação. Essa assinatura não indica formação médica nem uma avaliação independente do nosso aplicativo. Atualmente, os artigos não passam por revisão de um profissional de saúde.",
+          "bodyReviewed": "Os artigos são atribuídos ao Mochi como editor. Os guias que mostram a linha “Revisado clinicamente por” foram verificados pelo profissional de saúde indicado na data mostrada. Os outros guias não passaram por revisão clínica, e a assinatura do Mochi não é uma qualificação médica."
         },
         "sources": {
           "title": "Como usamos as fontes",

@@ -191,3 +191,20 @@ retrospective wrist-temperature ovulation estimates), adds NHS irregular-period 
 Mochi algorithm. `private-period-app-iphone` adds why period data needs care (2021 FTC Flo order)
 and Apple Health encryption (on-device when locked; end-to-end iCloud sync with two-factor
 authentication), plus three questions. Both `updatedAt` 2026-12-05; no new sources.
+
+## Medical review (support added 5 December 2026)
+
+Articles stay attributed to Mochi as publisher; no individual author is named. A guide can carry a
+completed medical review:
+
+1. Add the reviewer to `MEDICAL_REVIEWERS` in `content/reviewers.ts` (name as they want it shown,
+   credentials, optional https link to a professional register or clinic profile). Only add someone
+   who has agreed to be named.
+2. Set `review: { reviewerId, reviewedAt }` on the catalog entry, using the date they approved this
+   version. `reviewers.test.ts` rejects unknown reviewers, future dates and reviews older than the
+   post's `updatedAt`: a substantive update needs a new review or the `review` field removed.
+
+The article then shows "Medically reviewed by {name}, {credentials}, on {date}" under the byline
+(`Blog.medicalReview`), the BlogPosting's WebPage gains `reviewedBy` (Person) and `lastReviewed`, and
+the editorial policy switches to `editorial.sections.publisher.bodyReviewed`. Until then nothing
+changes on the site, and the policy keeps saying no clinician reviews the articles.

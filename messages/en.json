@@ -540,6 +540,7 @@
     "readGuide": "Read the guide",
     "readArticle": "Read article",
     "byline": "By Mochi",
+    "medicalReview": "Medically reviewed by <strong>{name}</strong>, {credentials}, on {date}",
     "publisher": "Mochi",
     "published": "Published",
     "updated": "Updated",
@@ -617,7 +618,8 @@
       "sections": {
         "publisher": {
           "title": "Who writes the articles",
-          "body": "Articles are attributed to Mochi as the publisher. We do not present this byline as a medical qualification or claim independent testing of our own app. We do not currently have a clinician reviewing these articles."
+          "body": "Articles are attributed to Mochi as the publisher. We do not present this byline as a medical qualification or claim independent testing of our own app. We do not currently have a clinician reviewing these articles.",
+          "bodyReviewed": "Articles are attributed to Mochi as the publisher. Guides that show a “Medically reviewed by” line have been checked by the named healthcare professional on the date shown. Other guides have not had a clinical review, and the Mochi byline is not a medical qualification."
         },
         "sources": {
           "title": "How we use sources",

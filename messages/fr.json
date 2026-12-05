@@ -540,6 +540,7 @@
     "readGuide": "Lire le guide",
     "readArticle": "Lire l’article",
     "byline": "Par Mochi",
+    "medicalReview": "Relu par <strong>{name}</strong>, {credentials}, le {date}",
     "publisher": "Mochi",
     "published": "Publié le",
     "updated": "Mis à jour le",
@@ -617,7 +618,8 @@
       "sections": {
         "publisher": {
           "title": "Qui signe les articles ?",
-          "body": "Les articles sont signés Mochi, en tant qu’éditeur. Cette signature ne constitue pas une qualification médicale ni une évaluation indépendante de notre application. Aucun professionnel de santé ne relit actuellement ces articles."
+          "body": "Les articles sont signés Mochi, en tant qu’éditeur. Cette signature ne constitue pas une qualification médicale ni une évaluation indépendante de notre application. Aucun professionnel de santé ne relit actuellement ces articles.",
+          "bodyReviewed": "Les articles sont attribués à Mochi en tant qu’éditeur. Les guides qui affichent une mention « Relu par » ont été vérifiés par le professionnel de santé nommé, à la date indiquée. Les autres guides n’ont pas fait l’objet d’une relecture médicale, et la signature Mochi n’est pas une qualification médicale."
         },
         "sources": {
           "title": "Comment nous utilisons les sources",
