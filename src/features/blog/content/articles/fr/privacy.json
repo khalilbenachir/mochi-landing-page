@@ -4,6 +4,13 @@
   "imageAlt": "Mochi rose tient un bouclier lavande avec un cadenas blanc",
   "intro": "Avant de saisir vos dates de règles, vérifiez où vont vos données et quels choix s’offrent à vous. Lisez la politique de confidentialité, les informations de l’App Store et les réglages que vous comptez utiliser.",
   "sections": {
+    "why-it-matters": {
+      "title": "Pourquoi les données de règles méritent une attention particulière",
+      "paragraphs": {
+        "first": "Les dates de règles, les symptômes et l’humeur sont des données de santé. Elles peuvent révéler une grossesse, un retard ou une maladie : mieux vaut donc savoir où elles vont avant de commencer à les noter.",
+        "second": "Les promesses ne sont pas toujours tenues. En 2021, la Federal Trade Commission américaine a reproché à l’application Flo d’avoir transmis des informations de santé de ses utilisatrices à des sociétés d’analyse malgré sa promesse de les garder privées, et a rendu la même année une décision définitive contre l’entreprise."
+      }
+    },
     "where-data-lives": {
       "title": "Où vos données sont-elles stockées ?",
       "paragraphs": {
@@ -19,7 +26,7 @@
       }
     },
     "accounts-and-backup": {
-      "title": "Comptez et sauvegarde : deux décisions différentes",
+      "title": "Compte et sauvegarde : deux décisions différentes",
       "paragraphs": {
         "first": "Comptez, abonnement et sauvegarde ont des rôles distincts. Vérifiez à quoi chacun sert, sans supposer que toutes les applications fonctionnent pareil."
       },
@@ -30,6 +37,13 @@
         "deletion": "Comment demander la suppression du compte et des sauvegardes ?"
       },
       "after": "Mochi décrit sa sauvegarde comme facultative et chiffrée. Les fonctions essentielles ne nécessitent pas de compte. Consultez la politique en vigueur et contacte Mochi pour toute demande liée à vos données."
+    },
+    "apple-health": {
+      "title": "Si vous utilisez Apple Santé ou son suivi du cycle",
+      "paragraphs": {
+        "first": "Le suivi du cycle d’Apple enregistre les données dans l’app Santé. Apple indique que lorsque votre iPhone est verrouillé par un code, Touch ID ou Face ID, toutes vos données de santé dans l’app Santé, à l’exception de votre fiche médicale, sont chiffrées.",
+        "second": "Si vous synchronisez Santé avec iCloud et que l’identification à deux facteurs est activée, Apple précise que les données du cycle sont chiffrées de bout en bout et qu’Apple ne possède pas la clé pour les déchiffrer. Si une autre application demande à lire ou écrire des données Santé, vérifiez les catégories demandées avant d’autoriser l’accès."
+      }
     },
     "screens-and-permissions": {
       "title": "Pensez à ce que les autres peuvent voir",
@@ -70,6 +84,18 @@
     "backup": {
       "question": "La sauvegarde est-elle obligatoire ?",
       "answer": "Non. Elle est facultative selon la politique de Mochi. Les fonctions essentielles marchent hors ligne et sans compte. Consultez la politique en vigueur avant de l’activer."
+    },
+    "safe": {
+      "question": "Les applications de suivi des règles sont-elles sûres ?",
+      "answer": "Cela dépend de l’application. Vérifiez si elle exige un compte, où elle stocke vos notes, ce qu’indique sa section confidentialité sur l’App Store et si vous pouvez supprimer vos données. Une politique de confidentialité claire et à jour est bon signe."
+    },
+    "health": {
+      "question": "Les données du cycle dans Apple Santé sont-elles chiffrées ?",
+      "answer": "Apple indique que les données Santé sont chiffrées quand l’iPhone est verrouillé, et que les données du cycle synchronisées avec iCloud sont chiffrées de bout en bout si l’identification à deux facteurs est activée."
+    },
+    "flo": {
+      "question": "Que s’est-il passé avec Flo et la confidentialité des données de règles ?",
+      "answer": "En 2021, la FTC américaine a reproché à Flo d’avoir partagé des informations de santé de ses utilisatrices avec des sociétés d’analyse malgré ses promesses, et a rendu une décision définitive contre l’entreprise."
     }
   }
 }

@@ -4,6 +4,13 @@
   "imageAlt": "Mochi rosa segura um escudo lilás com um cadeado branco",
   "intro": "Antes de inserir suas datas, confira para onde vão os dados e quais opções existem. Leia a política de privacidade, as informações da App Store e os ajustes dos recursos que vai usar.",
   "sections": {
+    "why-it-matters": {
+      "title": "Por que os dados de menstruação merecem cuidado extra",
+      "paragraphs": {
+        "first": "Datas da menstruação, sintomas e humor são informações de saúde. Eles podem revelar uma gravidez, um atraso ou uma doença, então vale saber para onde vão antes de começar a registrar.",
+        "second": "Nem toda promessa é cumprida. Em 2021, a Comissão Federal de Comércio dos EUA (FTC) acusou o aplicativo Flo de repassar informações de saúde das usuárias a empresas externas de análise, apesar de prometer mantê-las privadas, e emitiu no mesmo ano uma ordem definitiva contra a empresa."
+      }
+    },
     "where-data-lives": {
       "title": "Descubra onde os registros ficam",
       "paragraphs": {
@@ -30,6 +37,13 @@
         "deletion": "Como peço a exclusão da conta e dos backups?"
       },
       "after": "O Mochi descreve seu backup como opcional e criptografado. Os recursos essenciais não exigem conta. Leia a política atual e fale com o Mochi sobre pedidos de privacidade."
+    },
+    "apple-health": {
+      "title": "Se você usa o app Saúde da Apple ou o Monitoramento do Ciclo",
+      "paragraphs": {
+        "first": "O Monitoramento do Ciclo da Apple guarda os registros no app Saúde. A Apple diz que, quando o iPhone está bloqueado com código, Touch ID ou Face ID, todos os seus dados de saúde no app Saúde, exceto a Ficha Médica, ficam criptografados.",
+        "second": "Se você sincroniza o app Saúde com o iCloud e tem a autenticação de dois fatores ativada, a Apple diz que os dados do ciclo têm criptografia de ponta a ponta e que ela não tem a chave para descriptografá-los. Se outro aplicativo pedir para ler ou gravar dados do app Saúde, confira quais categorias ele solicita antes de permitir."
+      }
     },
     "screens-and-permissions": {
       "title": "Pense no que outras pessoas podem ver",
@@ -70,6 +84,18 @@
     "backup": {
       "question": "Preciso de backup para usar o Mochi?",
       "answer": "Não. Ele é opcional. Os recursos essenciais funcionam offline e sem conta. Leia a política atual antes de ativar o backup."
+    },
+    "safe": {
+      "question": "Aplicativos de menstruação são seguros?",
+      "answer": "Depende do aplicativo. Confira se ele exige conta, onde guarda os registros, o que a seção de privacidade da App Store informa e se você consegue apagar seus dados. Uma política de privacidade clara e atualizada é um bom sinal."
+    },
+    "health": {
+      "question": "Os dados do ciclo no app Saúde da Apple são criptografados?",
+      "answer": "A Apple diz que os dados do app Saúde ficam criptografados quando o iPhone está bloqueado, e que os dados do ciclo sincronizados com o iCloud têm criptografia de ponta a ponta quando a autenticação de dois fatores está ativada."
+    },
+    "flo": {
+      "question": "O que aconteceu com o Flo e a privacidade dos dados de menstruação?",
+      "answer": "Em 2021, a FTC dos EUA acusou o Flo de compartilhar informações de saúde das usuárias com empresas de análise apesar de prometer privacidade, e emitiu uma ordem definitiva contra a empresa."
     }
   }
 }

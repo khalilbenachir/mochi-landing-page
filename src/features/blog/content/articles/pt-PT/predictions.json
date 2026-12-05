@@ -1,46 +1,101 @@
 {
-  "title": "Como prevê uma aplicação a próxima menstruação?",
-  "description": "Descobre como uma aplicação estima a próxima menstruação a partir das datas registadas, porque muda a previsão e o que a estimativa não pode indicar.",
-  "imageAlt": "Mochi amarelo junto de um calendário rosa com símbolos menstruais",
-  "intro": "Uma aplicação pode estimar a próxima menstruação a partir das datas anotadas. Cada aplicação usa métodos próprios. A previsão depende da informação disponível e pode mudar com novos registos.",
+  "title": "Como é que as aplicações preveem a tua próxima menstruação?",
+  "description": "Como as aplicações menstruais estimam a próxima menstruação e o período fértil a partir dos teus registos, porque é que a previsão muda e como torná-la mais útil.",
+  "imageAlt": "Mochi amarelo junto a um calendário cor-de-rosa com símbolos da menstruação",
+  "intro": "A maioria das aplicações menstruais prevê a próxima menstruação a partir das datas de início que registaste: veem quanto duraram os teus últimos ciclos e somam essa duração ao início da última menstruação. O período fértil costuma ser calculado para trás a partir dessa data. O resultado é uma estimativa que se torna mais útil à medida que registas ciclos, e que pode mudar quando o teu ciclo muda.",
   "sections": {
     "logged-dates": {
-      "title": "Começa pelas datas reais",
+      "title": "Tudo começa nas datas da tua menstruação",
       "paragraphs": {
-        "first": "A duração do ciclo vai do primeiro dia de uma menstruação até ao anterior à seguinte. As datas de início informam sobre ciclos completos.",
-        "second": "Se não tens a certeza de uma data antiga, não transformes uma estimativa num facto. Continua a anotar as datas conhecidas."
+        "first": "A duração do ciclo conta-se desde o primeiro dia de uma menstruação até à véspera da seguinte. Cada data de início que registas dá à aplicação mais um ciclo completo para analisar.",
+        "second": "Se não tens a certeza de uma data antiga, deixa-a de fora em vez de transformares um palpite num registo. Poucas datas exatas valem mais do que muitas aproximadas."
+      }
+    },
+    "calendar-method": {
+      "title": "Como costuma funcionar o cálculo",
+      "paragraphs": {
+        "first": "Nem todas as aplicações usam o mesmo método, e poucas publicam os detalhes. A ideia geral é uma conta de calendário: calcular uma duração de ciclo habitual a partir do teu histórico e somá-la ao início da última menstruação.",
+        "second": "A Apple é uma das poucas que descreve o seu método publicamente. A página de suporte sobre o registo do ciclo diz que as previsões se baseiam nos dados registados sobre menstruações anteriores e a duração do ciclo, e que registar cada dia da menstruação ajuda a melhorar os cálculos.",
+        "third": "Algumas aplicações usam também outros sinais. Nos modelos recentes do Apple Watch, a Apple explica que a temperatura do pulso pode ser usada para estimar quando provavelmente ovulaste, o que pode afinar as previsões."
       }
     },
     "calendar-example": {
-      "title": "Um exemplo de cálculo",
+      "title": "Um exemplo simples de calendário",
       "paragraphs": {
-        "first": "Imagina uma menstruação iniciada a 1 de novembro e uma estimativa de 29 dias. Somar esses dias sugere 30 de novembro como próximo início.",
-        "second": "É um exemplo inventado de cálculo, não uma descrição do algoritmo do Mochi nem uma garantia da data do sangramento."
+        "first": "Imagina que os teus três últimos ciclos duraram 28, 30 e 29 dias. A média é de 29 dias. Se a última menstruação começou a 1 de novembro, somar 29 dias daria 30 de novembro como data prevista.",
+        "second": "É um exemplo inventado de conta de calendário, não uma descrição do algoritmo do Mochi nem uma garantia de quando a hemorragia vai começar. Se os teus ciclos variassem entre 26 e 33 dias, uma única data esconderia a verdadeira amplitude dessa variação."
+      }
+    },
+    "fertile-window": {
+      "title": "Como são estimados o período fértil e a ovulação",
+      "paragraphs": {
+        "first": "O período fértil costuma ser calculado para trás a partir da próxima menstruação prevista. A Apple, por exemplo, indica que subtrai 13 dias, a fase lútea, à data estimada de início do ciclo seguinte.",
+        "second": "Este atalho pressupõe que o tempo entre a ovulação e a menstruação seguinte é igual em todos os ciclos, o que não acontece com toda a gente. A Apple refere que um teste de ovulação positivo pode deslocar a janela, e a função de temperatura do pulso assinala a ovulação de forma retrospetiva, depois de acontecer.",
+        "third": "Uma estimativa de calendário não consegue confirmar que houve ovulação. As previsões de período fértil e ovulação do Mochi são apenas estimativas informativas."
       }
     },
     "changing-estimates": {
-      "title": "Porque pode mudar a estimativa",
+      "title": "Porque é que a data prevista pode mudar",
       "paragraphs": {
-        "first": "A menstruação pode adiantar-se ou atrasar-se. Uma data nova, uma correção ou uma duração diferente alteram a informação disponível.",
-        "second": "A previsão não explica porque mudou o ciclo. Se estiveres preocupada, usa os registos para conversar com um profissional de saúde."
+        "first": "A menstruação pode chegar mais cedo ou mais tarde do que o esperado. Acrescentar uma nova data de início, corrigir um erro ou registar um ciclo mais longo ou mais curto do que o habitual dá à aplicação outra informação, e a previsão é atualizada.",
+        "second": "Uma previsão que muda não explica porque é que o teu ciclo mudou. Se isso te preocupar, usa as tuas notas para descrever a mudança a um profissional de saúde."
       }
     },
-    "prediction-limits": {
-      "title": "O que uma previsão não pode dizer",
+    "irregular-cycles": {
+      "title": "Porque é que prever é mais difícil com ciclos irregulares",
       "paragraphs": {
-        "first": "As previsões de menstruação, janela fértil e ovulação do Mochi são informativas. Não devem ser usadas como contraceção, diagnóstico ou confirmação de ovulação.",
-        "second": "Uma data estimada pode ajudar-te a preparar o que levar ou a consultar o calendário. Regista a data real quando começar o sangramento."
+        "first": "O NHS indica que o intervalo médio entre o início de duas menstruações é de cerca de 28 dias, e considera a menstruação irregular quando o intervalo é inferior a 21 dias ou superior a 35. Quando a duração do ciclo varia muito, qualquer média afasta-se mais da realidade e uma data única torna-se menos fiável.",
+        "second": "O NHS enumera causas frequentes de menstruação irregular, como a puberdade, a aproximação da menopausa, a gravidez, alguns contracetivos hormonais, grandes alterações de peso, stress, exercício intenso e condições como a síndrome do ovário poliquístico ou problemas da tiroide.",
+        "third": ["Fala com um médico se a tua menstruação for irregular ou se o teu padrão habitual mudar. Se a menstruação está apenas atrasada, o nosso guia sobre a ", { "postId": "latePeriod", "label": "menstruação atrasada sem gravidez" }, " explica as razões mais comuns."]
+      }
+    },
+    "improve-predictions": {
+      "title": "Como obter previsões mais úteis",
+      "paragraphs": {
+        "first": "Registar o ciclo não o torna mais regular, mas podes dar melhor informação à aplicação.",
+        "second": ["O nosso guia passo a passo sobre ", { "postId": "tracking", "label": "como acompanhar a menstruação" }, " explica o que registar e como calcular a duração do ciclo. Estes hábitos são os que mais ajudam:"]
+      },
+      "items": {
+        "start": "Regista o primeiro dia de hemorragia a sério quando chegar, em vez de aceitares a data prevista.",
+        "days": "Regista cada dia da menstruação, não só o início. A Apple refere que isso ajuda os cálculos.",
+        "fix": "Corrige registos errados ou duplicados assim que os notares.",
+        "spotting": "Regista o spotting à parte para que não conte como início da menstruação.",
+        "factors": "Anota o que afeta o teu ciclo, como começar ou parar um contracetivo hormonal, gravidez ou amamentação."
+      },
+      "after": "Nenhum destes passos torna uma previsão certa, mas juntos dão à aplicação um histórico fiável."
+    },
+    "prediction-limits": {
+      "title": "O que uma previsão não te consegue dizer",
+      "paragraphs": {
+        "first": "As previsões de menstruação, período fértil e ovulação do Mochi são estimativas informativas. Não devem ser usadas como método contracetivo, diagnóstico nem confirmação de ovulação. A Apple faz o mesmo aviso sobre o seu próprio registo do ciclo.",
+        "second": "Ainda assim, uma data estimada pode ajudar-te a planear o que levar ou quando olhar para o calendário. Quando a hemorragia começar, regista a data real. Se houver possibilidade de gravidez e a menstruação se atrasar, faz um teste seguindo as instruções."
       }
     }
   },
   "faq": {
+    "how-calculated": {
+      "question": "Como é que as aplicações calculam a próxima menstruação?",
+      "answer": "A maioria usa as datas de início registadas para estimar uma duração de ciclo habitual e soma-a ao início da última menstruação. Os métodos variam, e poucas aplicações publicam os detalhes."
+    },
+    "how-many": {
+      "question": "Quantos ciclos precisa uma aplicação para prever bem?",
+      "answer": "Muitas aplicações dão uma primeira estimativa depois de uma menstruação registada, mas um ciclo diz pouco sobre o teu intervalo habitual. As previsões tornam-se mais úteis depois de vários ciclos."
+    },
     "guarantee": {
       "question": "A data prevista é garantida?",
-      "answer": "Não. É uma estimativa com a informação disponível e o ciclo real pode variar."
+      "answer": "Não. É uma estimativa baseada na informação disponível, e o momento real pode variar."
+    },
+    "irregular": {
+      "question": "As previsões funcionam com ciclos irregulares?",
+      "answer": "Funcionam pior. Quando a duração do ciclo varia muito, uma data baseada na média tem mais probabilidade de falhar para mais cedo ou mais tarde. Continua a registar as datas reais e fala com um médico se o teu padrão mudar."
+    },
+    "ovulation": {
+      "question": "Uma aplicação consegue dizer exatamente quando ovulo?",
+      "answer": "Não. As estimativas de calendário pressupõem um tempo fixo entre a ovulação e a menstruação seguinte. Não confirmam a ovulação e não devem ser usadas para evitar uma gravidez."
     },
     "late": {
-      "question": "Uma previsão tardia explica uma mudança no ciclo?",
-      "answer": "Não. O acompanhamento não diagnostica causas. Se houver possibilidade de gravidez, faz um teste conforme as instruções e procura ajuda se estiveres preocupada."
+      "question": "Uma previsão falhada explica porque é que a minha menstruação mudou?",
+      "answer": "Não. Uma aplicação não consegue diagnosticar a razão. Se houver possibilidade de gravidez, faz um teste seguindo as instruções e procura aconselhamento médico se estiveres preocupada."
     },
     "birthControl": {
       "question": "Posso usar o Mochi como contracetivo?",
