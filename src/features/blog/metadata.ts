@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { LANDING_ASSETS } from "@/features/landing/content/assets";
 import { PUBLIC_SITE_URL, SITE_NAME, SITE_URL } from "@/features/landing/content/landing";
-import { LOCALE_META } from "@/i18n/routing";
+import { isIndexedLocale, LOCALE_META, localeRobots } from "@/i18n/routing";
 import { postModifiedAt, type BlogCategory, type BlogPost } from "./content/catalog";
 import { getArticleCopy } from "./content/copy";
 import { BLOG_LOCALES, blogPath, blogRoutes, EDITORIAL_SLUG, FALLBACK_BLOG_LOCALE, isBlogLocale, TOPICS_SEGMENT, type BlogLocale } from "./locales";
@@ -14,12 +14,12 @@ export function requireBlogLocale(locale: string): BlogLocale {
   return locale;
 }
 
-/** Canonical URL plus every published translation of the same page (hreflang), with the fallback as x-default. */
+/** Canonical URL plus every published, indexed translation of the same page (hreflang), with the fallback as x-default. */
 export function blogAlternates(locale: BlogLocale, segments: readonly string[]) {
   const url = (target: BlogLocale) => `${SITE_URL}${blogPath(target, ...segments)}`;
   return {
     canonical: url(locale),
-    languages: { ...Object.fromEntries(BLOG_LOCALES.map((target) => [target, url(target)])), "x-default": url(FALLBACK_BLOG_LOCALE) },
+    languages: { ...Object.fromEntries(BLOG_LOCALES.filter(isIndexedLocale).map((target) => [target, url(target)])), "x-default": url(FALLBACK_BLOG_LOCALE) },
   };
 }
 
@@ -38,7 +38,7 @@ function blogMetadata({ locale, segments, title, description, post }: BlogMetada
     authors: [{ name: SITE_NAME, url: author }],
     publisher: SITE_NAME,
     alternates,
-    robots: { index: true, follow: true },
+    robots: localeRobots(locale, !post?.noindex),
     icons: { icon: "/icon.png", apple: "/apple-icon.png" },
     openGraph: {
       title,

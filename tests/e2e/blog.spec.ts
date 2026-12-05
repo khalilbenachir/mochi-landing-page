@@ -3,7 +3,7 @@ import en from "../../messages/en.json";
 import { BLOG_PATHS, BLOG_POSTS, postModifiedAt, type BlogPost, type BlogPostId } from "../../src/features/blog/content/catalog";
 import { articleReadingMinutes, getArticleCopy as getLocalizedArticleCopy } from "../../src/features/blog/content/copy";
 import { BLOG_LOCALES, blogLocaleFor, blogPath, EDITORIAL_SLUG, isBlogLocale } from "../../src/features/blog/locales";
-import { localePath, localeRoutePath, routing } from "../../src/i18n/routing";
+import { isIndexedLocale, localePath, localeRoutePath, routing } from "../../src/i18n/routing";
 import { CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG } from "../../src/features/calculator/content/calculate";
 import { EDUCATION_FAQ } from "../../src/features/landing/content/education-faq";
 import { FAQ_IDS } from "../../src/features/landing/content/landing";
@@ -26,7 +26,7 @@ for (const path of BLOG_PATHS) {
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator("body > footer")).toHaveCount(1);
     await expect(page.locator('head link[rel="canonical"]')).toHaveAttribute("href", `${baseOrigin}${path}`);
-    expect(await page.locator('head link[rel="alternate"][hreflang]').evaluateAll((links) => links.map((link) => link.getAttribute("hreflang")).sort())).toEqual([...BLOG_LOCALES, "x-default"].sort());
+    expect(await page.locator('head link[rel="alternate"][hreflang]').evaluateAll((links) => links.map((link) => link.getAttribute("hreflang")).sort())).toEqual([...BLOG_LOCALES.filter(isIndexedLocale), "x-default"].sort());
     await expect(page.locator('header a[href="/blog"][aria-current="page"]:visible')).toHaveCount(1);
     expect(errors).toEqual([]);
   });
@@ -171,6 +171,15 @@ test("article language switching keeps the article in every language", async ({ 
     await page.locator(`header a[hreflang="${locale}"]:visible`).click();
     await expect(page, locale).toHaveURL((url) => url.pathname === blogPath(locale, slug));
     await expect(page.locator("html")).toHaveAttribute("lang", blogLocaleFor(locale));
+  }
+});
+
+test("language links point at canonical URLs, never at a redirecting /en/ prefix", async ({ page }) => {
+  for (const path of ["/", blogPath(routing.defaultLocale, "how-to-track-your-period"), localeRoutePath("fr", CALCULATOR_SLUG)]) {
+    await page.goto(path);
+    const hrefs = await page.locator("header a[hreflang]").evaluateAll((links) => links.map((link) => link.getAttribute("href") ?? ""));
+    expect(hrefs.length, path).toBeGreaterThan(0);
+    for (const href of hrefs) expect(href === "/en" || href.startsWith("/en/"), `${path} links to ${href}`).toBe(false);
   }
 });
 

@@ -37,7 +37,36 @@ export function localeRoutePath(locale: AppLocale, slug: string) {
   return `${localePath(locale).replace(/\/$/, "")}/${slug}`;
 }
 
-/** Explicit prefixes let middleware update the locale cookie before canonicalizing the URL. */
-export function localeSwitchPath(locale: AppLocale) {
-  return `/${locale}`;
+/**
+ * Canonical URL of the current page in `locale`, e.g. `("en", "/blog/x")` → `/blog/x`, `("fr", "/blog/x")` → `/fr/blog/x`.
+ * Links must never point at `/en/...`: that URL only redirects, and every page linking to it sends crawlers
+ * through a redirect hop. The language choice is remembered client-side instead (see `LocaleLink`).
+ */
+export function localeSwitchPath(locale: AppLocale, route = "") {
+  return route ? localeRoutePath(locale, route.replace(/^\//, "")) : localePath(locale);
+}
+
+/**
+ * Languages submitted to search engines. The other locales still render for visitors, but they are
+ * `noindex, follow`, absent from the sitemap and absent from every hreflang cluster. A young domain gets a
+ * small crawl budget: concentrating it on fewer, stronger pages gets them indexed. Re-enable one language at a
+ * time once these are indexed. Must include the default locale (it is every cluster's x-default).
+ */
+export const INDEXED_LOCALES = ["en", "fr"] as const satisfies readonly AppLocale[];
+
+export function isIndexedLocale(locale: string): boolean {
+  return (INDEXED_LOCALES as readonly string[]).includes(locale);
+}
+
+/** hreflang map over the indexed languages only, with the default locale as x-default. */
+export function indexedLanguages(urlFor: (locale: AppLocale) => string) {
+  return {
+    ...Object.fromEntries(INDEXED_LOCALES.map((locale) => [locale, urlFor(locale)])),
+    "x-default": urlFor(routing.defaultLocale),
+  };
+}
+
+/** Robots directive for a page: indexable only in an indexed language; links are always followed. */
+export function localeRobots(locale: string, indexable = true) {
+  return { index: indexable && isIndexedLocale(locale), follow: true };
 }

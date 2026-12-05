@@ -15,7 +15,7 @@ import { LEGAL_PAGE_SLUGS } from "../../src/features/legal/pages";
 
 /** Every non-blog page routed under each locale home, besides the home itself. */
 const LOCALIZED_SLUGS = [CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG, ...LEGAL_PAGE_SLUGS];
-import { LOCALE_META, localePath, localeRoutePath, routing, type AppLocale } from "../../src/i18n/routing";
+import { INDEXED_LOCALES, isIndexedLocale, LOCALE_META, localePath, localeRoutePath, routing, type AppLocale } from "../../src/i18n/routing";
 import { baseOrigin } from "./origin";
 
 const MESSAGES = { en, fr, de, es, "pt-BR": ptBR, "pt-PT": ptPT } satisfies Record<
@@ -26,7 +26,8 @@ const MESSAGES = { en, fr, de, es, "pt-BR": ptBR, "pt-PT": ptPT } satisfies Reco
   }
 >;
 
-const blogUrls = BLOG_LOCALES.flatMap((locale) => BLOG_PAGE_SEGMENTS.map((segments) => new URL(blogPath(locale, ...segments), baseOrigin).href));
+const indexedSegments = BLOG_PAGE_SEGMENTS.filter((segments) => !BLOG_POSTS.some((post) => post.noindex && segments.length === 1 && segments[0] === post.slug));
+const blogUrls = BLOG_LOCALES.filter(isIndexedLocale).flatMap((locale) => indexedSegments.map((segments) => new URL(blogPath(locale, ...segments), baseOrigin).href));
 const SOCIAL_CARD_URL = `${baseOrigin}${LANDING_ASSETS.socialCard}`;
 
 function pageUrl(locale: AppLocale): string {
@@ -122,10 +123,10 @@ test.describe("localized metadata", () => {
           ]),
         );
       expect(sorted(alternates.map(([lang]) => lang))).toEqual(
-        sorted([...routing.locales, "x-default"]),
+        sorted([...INDEXED_LOCALES, "x-default"]),
       );
       const alternateMap = Object.fromEntries(alternates.map(([lang, href]) => [lang, norm(href)]));
-      for (const l of routing.locales) {
+      for (const l of INDEXED_LOCALES) {
         expect(alternateMap[l]).toBe(pageUrl(l));
       }
       expect(alternateMap["x-default"]).toBe(pageUrl(routing.defaultLocale));
@@ -139,10 +140,10 @@ test.describe("localized metadata", () => {
       );
 
       const robots = await metaContent(page, "name", "robots");
-      expect(robots).toContain("index");
       expect(robots).toContain("follow");
-      expect(robots).not.toContain("noindex");
       expect(robots).not.toContain("nofollow");
+      if (isIndexedLocale(locale)) expect(robots).not.toContain("noindex");
+      else expect(robots).toContain("noindex");
 
       expect(await metaContent(page, "property", "og:image")).toBe(SOCIAL_CARD_URL);
       expect(await metaContent(page, "property", "og:image:width")).toBe("1200");
@@ -263,7 +264,7 @@ test.describe("crawler endpoints", () => {
       expect(found).toHaveLength(1);
       return norm(must(found[0]));
     });
-    expect(sorted(locs)).toEqual(sorted([...routing.locales.flatMap((locale) => [pageUrl(locale), ...LOCALIZED_SLUGS.map((slug) => new URL(localeRoutePath(locale, slug), baseOrigin).href)]), ...blogUrls]));
+    expect(sorted(locs)).toEqual(sorted([...INDEXED_LOCALES.flatMap((locale) => [pageUrl(locale), ...LOCALIZED_SLUGS.map((slug) => new URL(localeRoutePath(locale, slug), baseOrigin).href)]), ...blogUrls]));
 
     for (const block of blocks) {
       const canonical = /<loc>([^<]+)<\/loc>/.exec(block)?.[1] ?? "";
@@ -274,10 +275,10 @@ test.describe("crawler endpoints", () => {
       const slug = LOCALIZED_SLUGS.find((candidate) => new RegExp(`<loc>[^<]*/${candidate}</loc>`).test(block));
       const expectedUrl = (locale: AppLocale) => slug ? new URL(localeRoutePath(locale, slug), baseOrigin).href : pageUrl(locale);
       const expectedAlternates: Record<string, string> = blogRoute ? {
-        ...Object.fromEntries(BLOG_LOCALES.map((locale) => [locale, new URL(blogPath(locale, ...blogRoute.rest), baseOrigin).href])),
+        ...Object.fromEntries(BLOG_LOCALES.filter(isIndexedLocale).map((locale) => [locale, new URL(blogPath(locale, ...blogRoute.rest), baseOrigin).href])),
         "x-default": new URL(blogPath(FALLBACK_BLOG_LOCALE, ...blogRoute.rest), baseOrigin).href,
       } : {
-        ...Object.fromEntries(routing.locales.map((locale) => [locale, expectedUrl(locale)])),
+        ...Object.fromEntries(INDEXED_LOCALES.map((locale) => [locale, expectedUrl(locale)])),
         "x-default": expectedUrl(routing.defaultLocale),
       };
       const links = [...block.matchAll(/<xhtml:link\b([^>]*)\/?>/g)].map((m) => m[1] ?? "");

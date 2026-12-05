@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { LANDING_ASSETS } from "@/features/landing/content/assets";
 import { PUBLIC_SITE_URL, SITE_NAME, SITE_URL } from "@/features/landing/content/landing";
-import { LOCALE_META, localeRoutePath, routing, type AppLocale } from "@/i18n/routing";
+import { indexedLanguages, LOCALE_META, localeRobots, localeRoutePath, type AppLocale } from "@/i18n/routing";
 import { CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG } from "./content/calculate";
 
 export type CalculatorKind = "period" | "ovulation";
@@ -31,14 +31,11 @@ export async function calculatorMetadata(locale: AppLocale, kind: CalculatorKind
       ? {
           alternates: {
             canonical: path(locale),
-            languages: {
-              ...Object.fromEntries(routing.locales.map((candidate) => [candidate, path(candidate)])),
-              "x-default": path(routing.defaultLocale),
-            },
+            languages: indexedLanguages(path),
           },
         }
       : {}),
-    robots: { index: true, follow: true },
+    robots: localeRobots(locale),
     icons: { icon: "/icon.png", apple: "/apple-icon.png" },
     openGraph: { title, description, siteName: SITE_NAME, type: "website", locale: LOCALE_META[locale].ogLocale, url: path(locale), images: [{ url: image, width: 1200, height: 630, alt: SITE_NAME }] },
     twitter: { card: "summary_large_image", title, description, images: [image] },
