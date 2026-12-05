@@ -1,30 +1,129 @@
 {
-  "title": "Cramps: what helps, and when to see a doctor",
-  "description": "Find practical ways to ease period cramps, what to record about your pain, and when symptoms need medical attention, with links to NHS guidance.",
+  "title": "Period cramps: what helps, how long they last and when to see a doctor",
+  "description": "Why period cramps happen, how long they usually last, what you can try at home and which signs mean you should see a doctor, based on NHS guidance.",
   "imageAlt": "Lavender Mochi hugging a pink hot-water bottle",
-  "intro": "Warmth and gentle movement may help period cramps. Ask for medical advice if pain disrupts your usual activities. Seek urgent care if pain is severe or worse than usual and pain relief has not helped.",
+  "intro": "Warmth on your tummy, gentle movement and over-the-counter pain relief help many people with period cramps. Cramps usually start around the first day of bleeding and ease within about three days. See a doctor if the pain stops you doing your usual activities or gets worse over time, and get urgent help if it is severe and pain relief has not helped.",
   "sections": {
-    "comfort": {
-      "title": "Start with comfort measures",
-      "items": {
-        "warmth": "Try a warm bath or shower, or a heat pad or wrapped hot-water bottle on your tummy.",
-        "movement": "Try gentle movement, such as a short walk, if it feels comfortable.",
-        "massage": "Gentle massage of your tummy or back may help."
-      },
-      "after": "If you want to use a pain medicine, ask a pharmacist or clinician what is suitable for you and follow the instructions. This guide does not provide a personal treatment plan."
-    },
-    "record-pain": {
-      "title": "Make a note you can use later",
+    "why-it-hurts": {
+      "title": "Why do period cramps happen?",
       "paragraphs": {
-        "first": "Write down when pain began, where you felt it, and how it affected your day. Include anything you tried and whether it helped. A short note can make it easier to explain what happened at an appointment.",
-        "second": "You do not need a perfect log to ask for help. If tracking feels like another chore when you are in pain, keep the entry brief."
+        "first": "During your period, the muscles of your womb tighten to help shed its lining. The NHS describes this tightening as the usual cause of period pain and often a normal part of the menstrual cycle.",
+        "second": "Chemicals called prostaglandins, released as the lining breaks down, drive these contractions. According to the MSD Manual, the contractions briefly reduce blood flow to the womb, and prostaglandins also make its nerve endings more sensitive to pain. This is why cramps are usually strongest on the heaviest days.",
+        "third": "Doctors call painful periods dysmenorrhoea. When there is no other cause, it is called primary dysmenorrhoea. It usually begins in the teenage years and often becomes milder with age. When cramps are caused by another condition, such as endometriosis or fibroids, it is called secondary dysmenorrhoea and tends to start later in adult life."
+      }
+    },
+    "how-long": {
+      "title": "What do period cramps feel like, and how long do they last?",
+      "paragraphs": {
+        "first": "Period pain can be a sharp pain or a dull, constant ache in your lower tummy. Cramps often spread to your lower back and thighs. Some people also notice headaches, nausea, diarrhoea or constipation around the same time.",
+        "second": "Cramps usually start just before or at the start of your period. The NHS says period pain usually lasts up to three days. The MSD Manual notes that it often peaks around 24 hours after bleeding begins and eases after two to three days.",
+        "third": [
+          "Pain that starts earlier, lasts the whole period or continues after bleeding stops is worth recording and mentioning to a doctor, especially if it is new for you. Our guide to ",
+          {
+            "postId": "tracking",
+            "label": "tracking your period"
+          },
+          " explains how to keep a simple record of your dates and symptoms."
+        ]
+      }
+    },
+    "comfort": {
+      "title": "What helps period cramps at home?",
+      "paragraphs": {
+        "first": "These are the self-help measures the NHS suggests. You can combine several at once, and what works best often varies from cycle to cycle."
+      },
+      "items": {
+        "warmth": "Heat: have a warm bath or shower, or put a heat pad or a hot-water bottle wrapped in a towel on your tummy.",
+        "massage": "Massage: gently rub your lower tummy and back in small circles.",
+        "movement": "Gentle exercise: walking, swimming, cycling or yoga can ease cramps for some people. Go at whatever pace feels comfortable.",
+        "rest": "Rest: getting enough sleep before and during your period can make pain easier to cope with.",
+        "habits": "Habits: cutting down on alcohol and not smoking may also help over time."
+      },
+      "after": "Never put a hot-water bottle or heat pad directly against your skin, and avoid falling asleep with one on."
+    },
+    "pain-relief": {
+      "title": "Which painkillers help period pain?",
+      "paragraphs": {
+        "first": "The NHS lists paracetamol and ibuprofen as options for period pain. Ibuprofen is an anti-inflammatory painkiller, so it acts on the prostaglandins behind cramps, but it is not suitable for everyone.",
+        "second": "Ask a pharmacist which painkiller is right for you, especially if you take other medicines, are pregnant or have a long-term condition, and always follow the instructions on the pack. This guide does not provide a personal treatment plan."
+      }
+    },
+    "doctor-treatments": {
+      "title": "What can a doctor do for severe period pain?",
+      "paragraphs": {
+        "first": "If over-the-counter painkillers are not enough, a GP may prescribe a stronger anti-inflammatory. The NHS names naproxen, flurbiprofen and mefenamic acid.",
+        "second": "Hormonal contraception, such as the pill, the implant or the injection, can make periods lighter and less painful by thinning the womb lining. A GP may also suggest a TENS machine, a small device that sends mild electrical impulses through the skin to reduce pain.",
+        "third": "If the pain does not improve, or a condition such as fibroids could be the cause, a GP may refer you to a gynaecologist. Tests such as an ultrasound scan can help find what is causing the pain."
+      }
+    },
+    "possible-causes": {
+      "title": "Can period cramps be a sign of something else?",
+      "paragraphs": {
+        "first": "Most period pain is not caused by an underlying condition. However, the NHS lists several conditions that can make periods painful. Pain that gets worse over the years, or comes with the other symptoms below, is a reason to see a doctor rather than a sign that you have any of these conditions."
+      },
+      "table": {
+        "caption": "Conditions the NHS links to painful periods and what usually happens next.",
+        "columns": [
+          "Possible cause",
+          "What it is",
+          "What usually happens next"
+        ],
+        "rows": [
+          [
+            "Endometriosis",
+            "Tissue similar to the womb lining grows in other places, such as the ovaries and fallopian tubes",
+            "A GP can examine you and may refer you to a gynaecologist for tests"
+          ],
+          [
+            "Adenomyosis",
+            "Tissue similar to the womb lining grows into the muscle wall of the womb",
+            "A GP may arrange an ultrasound scan or a referral"
+          ],
+          [
+            "Fibroids",
+            "Non-cancerous growths in or around the womb",
+            "Medicine may shrink them, or surgery may remove them"
+          ],
+          [
+            "Pelvic inflammatory disease",
+            "An infection of the womb, fallopian tubes and ovaries",
+            "Usually treated with antibiotics"
+          ],
+          [
+            "Intrauterine device (IUD)",
+            "A contraceptive device fitted inside the womb",
+            "Pain is most common in the first 3 to 6 months after fitting"
+          ]
+        ]
       }
     },
     "get-help": {
-      "title": "When to ask for help",
+      "title": "When should you see a doctor about period cramps?",
       "paragraphs": {
-        "first": "The NHS advises seeing a GP if periods become more painful, heavier or irregular, or if pain stops you doing your usual activities. Bleeding between periods or pain during sex, peeing or pooing also deserves medical advice.",
-        "second": "Seek urgent medical care if pelvic or period pain is severe or worse than usual and pain relief has not helped. Do not wait for an app reminder or another cycle to get help."
+        "first": "The NHS advises seeing a GP if any of the following apply. You do not need to wait for several cycles before asking for help."
+      },
+      "items": {
+        "worse": "Your periods have become more painful, heavier or irregular.",
+        "daily": "Period pain stops you doing your usual activities, such as school or work.",
+        "sex-toilet": "You have pain during sex, or when peeing or pooing.",
+        "bleeding": "You bleed between periods.",
+        "other": "You notice a change in how often you pee or poo, a swollen tummy, loss of appetite or weight loss without trying."
+      },
+      "note": "Ask for an urgent GP appointment or call NHS 111 (or your local urgent care service) if pelvic or period pain is severe or worse than usual and painkillers have not helped. Seek help the same day if pain is sudden and new, or comes with a fever or unusual discharge."
+    },
+    "record-pain": {
+      "title": "Keep a note you can show a doctor",
+      "paragraphs": {
+        "first": "Write down when the pain began, where you felt it and how it affected your day. Include anything you tried and whether it helped. A few lines are enough to make it easier to explain what happened at an appointment.",
+        "second": [
+          "Patterns are easier to spot over several cycles: whether pain starts earlier than it used to, lasts longer, or comes with heavier bleeding. If you are unsure whether your flow counts as heavy, see ",
+          {
+            "postId": "bloodLoss",
+            "label": "how much blood you lose during a period"
+          },
+          "."
+        ],
+        "third": "You do not need a perfect log to ask for help. If tracking feels like another chore when you are in pain, keep the entry brief."
       }
     },
     "tracking-limits": {
@@ -35,9 +134,29 @@
     }
   },
   "faq": {
+    "how-long": {
+      "question": "How long do period cramps last?",
+      "answer": "Period pain usually lasts up to three days. It often starts just before or at the start of bleeding and is strongest in the first day or two."
+    },
+    "before": {
+      "question": "Is it normal to have cramps before my period starts?",
+      "answer": "Yes. Cramps can start a day or two before bleeding begins. Pain that starts much earlier than usual, or is new for you, is worth mentioning to a doctor."
+    },
+    "back-legs": {
+      "question": "Why do period cramps hurt my back and thighs?",
+      "answer": "Pain from the contracting womb is often felt in the lower back and thighs as well as the tummy. This is common with period pain."
+    },
     "heat": {
-      "question": "Can warmth help period cramps?",
-      "answer": "The NHS suggests a warm bath or shower, or a heat pad or wrapped hot-water bottle, as comfort measures."
+      "question": "Does heat help period cramps?",
+      "answer": "The NHS suggests a warm bath or shower, a heat pad or a wrapped hot-water bottle on your tummy. Do not put heat directly against your skin."
+    },
+    "exercise": {
+      "question": "Does exercise help with period pain?",
+      "answer": "Gentle exercise such as walking, swimming, cycling or yoga helps some people. Do what feels comfortable and rest if you need to."
+    },
+    "iud": {
+      "question": "Can a coil make period cramps worse?",
+      "answer": "Yes. The NHS notes that an IUD can cause period pain, particularly in the first 3 to 6 months after it is fitted. Speak to a doctor or nurse if the pain does not settle."
     },
     "daily": {
       "question": "Should I ask for help if cramps affect school or work?",

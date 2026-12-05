@@ -1,51 +1,132 @@
 {
-  "title": "Douleurs de règles : que faire et quand consulter ?",
-  "description": "Découvrez des gestes pour soulager les douleurs de règles, quoi noter sur la douleur et quand consulter, avec des liens vers les conseils du NHS.",
+  "title": "Douleurs de règles : comment les soulager, combien de temps elles durent et quand consulter",
+  "description": "Pourquoi les règles sont douloureuses, combien de temps durent les crampes, ce qui soulage à la maison et quels signes doivent amener à consulter un médecin.",
   "imageAlt": "Mochi lavande serre une bouillotte rose",
-  "intro": "La chaleur et des mouvements doux peuvent aider. Consultez si la douleur gêne vos activités. Demandez une prise en charge urgente si elle est intense ou plus forte que d’habitude et que les antidouleurs n’ont pas aidé.",
+  "intro": "La chaleur sur le ventre, une activité douce et un antidouleur en vente libre soulagent beaucoup de personnes. Les douleurs de règles commencent en général autour du premier jour des saignements et s'atténuent en trois jours environ. Consultez si la douleur vous empêche de mener vos activités habituelles ou s'aggrave avec le temps, et demandez une aide urgente si elle est intense et que les antidouleurs n'ont pas aidé.",
   "sections": {
+    "why-it-hurts": {
+      "title": "Pourquoi les règles sont-elles douloureuses ?",
+      "paragraphs": {
+        "first": "Pendant les règles, les muscles de l'utérus se contractent pour évacuer sa muqueuse. Selon le NHS, ces contractions sont la cause habituelle des douleurs de règles et font souvent partie du fonctionnement normal du cycle.",
+        "second": "Ces contractions sont déclenchées par des substances appelées prostaglandines, libérées quand la muqueuse se détache. Le Manuel MSD explique qu'elles réduisent brièvement l'afflux de sang vers l'utérus et rendent ses terminaisons nerveuses plus sensibles à la douleur. C'est pourquoi les crampes sont souvent plus fortes les jours où les règles sont les plus abondantes.",
+        "third": "Les médecins parlent de dysménorrhée. Quand aucune autre cause n'est en jeu, on parle de dysménorrhée primaire : elle apparaît en général à l'adolescence et s'atténue souvent avec l'âge. Quand les douleurs sont dues à une autre affection, comme l'endométriose ou des fibromes, on parle de dysménorrhée secondaire, qui débute plutôt à l'âge adulte."
+      }
+    },
+    "how-long": {
+      "title": "Comment se manifestent les douleurs de règles et combien de temps durent-elles ?",
+      "paragraphs": {
+        "first": "La douleur peut être aiguë ou ressembler à une gêne sourde et continue dans le bas-ventre. Les crampes irradient souvent dans le bas du dos et les cuisses. Certaines personnes ont aussi des maux de tête, des nausées, une diarrhée ou une constipation au même moment.",
+        "second": "Les crampes commencent généralement juste avant ou au début des règles. Le NHS indique que les douleurs de règles durent en général jusqu'à trois jours. Selon le Manuel MSD, elles atteignent souvent leur maximum environ 24 heures après le début des saignements et diminuent au bout de deux à trois jours.",
+        "third": ["Une douleur qui commence plus tôt, dure pendant toutes les règles ou continue après la fin des saignements mérite d'être notée et signalée à un médecin, surtout si elle est nouvelle pour vous. Notre guide pour ", { "postId": "tracking", "label": "suivre ses règles" }, " explique comment garder une trace simple de vos dates et de vos symptômes."]
+      }
+    },
     "comfort": {
-      "title": "Commencer par des gestes de confort",
-      "items": {
-        "warmth": "Essayez un bain ou une douche chaude, un coussin chauffant ou une bouillotte enveloppée sur le ventre.",
-        "movement": "Essayez un mouvement doux, comme une courte marche, si vous vous sentez à l’aise.",
-        "massage": "Un massage doux du ventre ou du dos peut aider."
+      "title": "Que faire pour soulager les douleurs de règles à la maison ?",
+      "paragraphs": {
+        "first": "Voici les mesures que le NHS recommande. Vous pouvez en combiner plusieurs, et ce qui fonctionne le mieux peut varier d'un cycle à l'autre."
       },
-      "after": "Pour un antidouleur, demandez au pharmacien ou à un professionnel de santé ce qui vous convient et respectez la notice. Ce guide ne propose pas de traitement personnalisé."
+      "items": {
+        "warmth": "La chaleur : prenez un bain ou une douche chaude, ou posez un coussin chauffant ou une bouillotte enveloppée dans une serviette sur votre ventre.",
+        "massage": "Le massage : massez doucement le bas du ventre et le bas du dos par petits mouvements circulaires.",
+        "movement": "Une activité douce : la marche, la natation, le vélo ou le yoga soulagent certaines personnes. Allez à votre rythme.",
+        "rest": "Le repos : bien dormir avant et pendant les règles aide à mieux supporter la douleur.",
+        "habits": "Les habitudes : réduire l'alcool et ne pas fumer peut aussi aider avec le temps."
+      },
+      "after": "Ne posez jamais une bouillotte ou un coussin chauffant directement sur la peau, et évitez de vous endormir avec."
+    },
+    "pain-relief": {
+      "title": "Quel antidouleur prendre pour les règles douloureuses ?",
+      "paragraphs": {
+        "first": "Le NHS cite le paracétamol et l'ibuprofène pour les douleurs de règles. L'ibuprofène est un anti-inflammatoire : il agit sur les prostaglandines à l'origine des crampes, mais il ne convient pas à tout le monde.",
+        "second": "Demandez à votre pharmacien quel antidouleur vous convient, en particulier si vous prenez d'autres médicaments, si vous êtes enceinte ou si vous avez une maladie chronique, et respectez toujours la notice. Ce guide ne propose pas de traitement personnalisé."
+      }
+    },
+    "doctor-treatments": {
+      "title": "Que peut proposer un médecin en cas de douleurs intenses ?",
+      "paragraphs": {
+        "first": "Si les antidouleurs en vente libre ne suffisent pas, un médecin peut prescrire un anti-inflammatoire plus fort. Le NHS cite le naproxène, le flurbiprofène et l'acide méfénamique.",
+        "second": "Une contraception hormonale, comme la pilule, l'implant ou l'injection, peut rendre les règles moins abondantes et moins douloureuses en amincissant la muqueuse de l'utérus. Un médecin peut aussi proposer un appareil de TENS, un petit dispositif qui envoie de légères impulsions électriques à travers la peau pour réduire la douleur.",
+        "third": "Si la douleur ne s'améliore pas, ou si une affection comme des fibromes peut en être la cause, votre médecin peut vous orienter vers un gynécologue. Des examens comme une échographie aident à trouver l'origine de la douleur."
+      }
+    },
+    "possible-causes": {
+      "title": "Des règles douloureuses peuvent-elles cacher autre chose ?",
+      "paragraphs": {
+        "first": "La plupart des douleurs de règles ne sont pas liées à une maladie. Le NHS cite toutefois plusieurs affections qui peuvent rendre les règles douloureuses. Une douleur qui s'aggrave au fil des années, ou qui s'accompagne des symptômes listés plus bas, est une raison de consulter, pas la preuve que vous avez l'une de ces affections."
+      },
+      "table": {
+        "caption": "Affections que le NHS associe aux règles douloureuses et suite habituelle.",
+        "columns": ["Cause possible", "De quoi s'agit-il ?", "Ce qui se passe ensuite en général"],
+        "rows": [
+          ["Endométriose", "Un tissu semblable à la muqueuse de l'utérus se développe ailleurs, par exemple sur les ovaires ou les trompes", "Un médecin peut vous examiner et vous orienter vers un gynécologue pour des examens"],
+          ["Adénomyose", "Un tissu semblable à la muqueuse de l'utérus se développe dans la paroi musculaire de l'utérus", "Un médecin peut prescrire une échographie ou vous orienter vers un spécialiste"],
+          ["Fibromes", "Des tumeurs non cancéreuses dans l'utérus ou autour", "Des médicaments peuvent les réduire, ou une chirurgie peut les retirer"],
+          ["Infection génitale haute (salpingite)", "Une infection de l'utérus, des trompes et des ovaires", "Elle se traite en général par antibiotiques"],
+          ["Stérilet (DIU)", "Un contraceptif placé à l'intérieur de l'utérus", "La douleur est plus fréquente dans les 3 à 6 mois qui suivent la pose"]
+        ]
+      }
+    },
+    "get-help": {
+      "title": "Quand consulter pour des douleurs de règles ?",
+      "paragraphs": {
+        "first": "Le NHS recommande de consulter un médecin dans les situations suivantes. Vous n'avez pas besoin d'attendre plusieurs cycles pour demander de l'aide."
+      },
+      "items": {
+        "worse": "Vos règles sont devenues plus douloureuses, plus abondantes ou irrégulières.",
+        "daily": "La douleur vous empêche de mener vos activités habituelles, comme aller en cours ou au travail.",
+        "sex-toilet": "Vous avez mal pendant les rapports sexuels, en urinant ou en allant à la selle.",
+        "bleeding": "Vous saignez entre les règles.",
+        "other": "Vous remarquez un changement dans la fréquence à laquelle vous urinez ou allez à la selle, un ventre gonflé, une perte d'appétit ou une perte de poids involontaire."
+      },
+      "note": "Consultez en urgence si la douleur pelvienne ou menstruelle est intense ou plus forte que d'habitude et que les antidouleurs n'ont pas aidé. En cas d'urgence, appelez le 15 ou le 112. Consultez le jour même si la douleur est soudaine et nouvelle, ou s'accompagne de fièvre ou de pertes inhabituelles."
     },
     "record-pain": {
       "title": "Noter pour mieux expliquer",
       "paragraphs": {
-        "first": "Notez quand et où la douleur a commencé, son effet sur votre journée, ce que vous avez essayé et ce qui vous a aidée. Quelques lignes peuvent faciliter une consultation.",
-        "second": "Un journal parfait n’est pas nécessaire pour demander de l’aide. Si écrire devient une corvée quand vous avez mal, restez brève."
-      }
-    },
-    "get-help": {
-      "title": "Quand demander de l’aide ?",
-      "paragraphs": {
-        "first": "Le NHS recommande de consulter si les règles deviennent plus douloureuses, abondantes ou irrégulières, ou gênent les activités habituelles. Des saignements entre les règles ou des douleurs pendant les rapports, en urinant ou à la selle nécessitent aussi un avis.",
-        "second": "Consultez en urgence si la douleur pelvienne ou menstruelle est intense ou plus forte que d’habitude et résiste aux antidouleurs. N’attendez ni un rappel ni un cycle supplémentaire."
+        "first": "Notez quand et où la douleur a commencé et son effet sur votre journée, ainsi que ce que vous avez essayé et ce qui vous a aidée. Quelques lignes suffisent pour décrire plus facilement ce qui s'est passé lors d'une consultation.",
+        "second": ["Les tendances se repèrent plus facilement sur plusieurs cycles : une douleur qui commence plus tôt qu'avant, dure plus longtemps ou s'accompagne de saignements plus abondants. Si vous ne savez pas si vos règles sont abondantes, consultez notre guide sur ", { "postId": "bloodLoss", "label": "la quantité de sang perdue pendant les règles" }, "."],
+        "third": "Un journal parfait n'est pas nécessaire pour demander de l'aide. Si écrire devient une corvée quand vous avez mal, restez brève."
       }
     },
     "tracking-limits": {
-      "title": "Un suivi pour préparer le dialogue",
+      "title": "Un journal aide à en parler",
       "paragraphs": {
-        "first": "Mochi peut vous aider à noter les symptômes et l’humeur. Il ne détermine pas la cause de la douleur et Ne remplacez pas une évaluation. Partagez vos notes avec un professionnel qualifié si elles vous aident à expliquer vos observations."
+        "first": "Mochi peut vous aider à noter vos symptômes et votre humeur, mais ne peut pas identifier la cause d'une douleur ni remplacer un examen. Partagez vos notes avec un professionnel de santé si vous voulez de l'aide pour décrire ce qui se passe."
       }
     }
   },
   "faq": {
+    "how-long": {
+      "question": "Combien de temps durent les douleurs de règles ?",
+      "answer": "Les douleurs de règles durent en général jusqu'à trois jours. Elles commencent souvent juste avant ou au début des saignements et sont plus fortes le premier ou le deuxième jour."
+    },
+    "before": {
+      "question": "Est-ce normal d'avoir des crampes avant les règles ?",
+      "answer": "Oui. Les crampes peuvent commencer un ou deux jours avant les saignements. Une douleur qui commence beaucoup plus tôt que d'habitude, ou qui est nouvelle pour vous, mérite d'être signalée à un médecin."
+    },
+    "back-legs": {
+      "question": "Pourquoi les règles font-elles mal au dos et aux cuisses ?",
+      "answer": "La douleur liée aux contractions de l'utérus se ressent souvent dans le bas du dos et les cuisses, en plus du ventre. C'est fréquent pendant les règles."
+    },
     "heat": {
-      "question": "La chaleur peut-elle soulager les douleurs de règles ?",
-      "answer": "Le NHS propose notamment un bain ou une douche chaude, un coussin chauffant ou une bouillotte enveloppée pour le confort."
+      "question": "La chaleur soulage-t-elle les douleurs de règles ?",
+      "answer": "Le NHS conseille un bain ou une douche chaude, un coussin chauffant ou une bouillotte enveloppée sur le ventre. Ne posez pas de source de chaleur directement sur la peau."
+    },
+    "exercise": {
+      "question": "Le sport aide-t-il pendant les règles douloureuses ?",
+      "answer": "Une activité douce comme la marche, la natation, le vélo ou le yoga soulage certaines personnes. Faites ce qui vous semble confortable et reposez-vous si besoin."
+    },
+    "iud": {
+      "question": "Un stérilet peut-il rendre les règles plus douloureuses ?",
+      "answer": "Oui. Le NHS indique qu'un stérilet peut provoquer des douleurs de règles, surtout dans les 3 à 6 mois qui suivent la pose. Parlez-en à un médecin ou une sage-femme si la douleur ne s'atténue pas."
     },
     "daily": {
-      "question": "Faut-il consulter si la douleur gêne l’école ou le travail ?",
-      "answer": "Oui. Une douleur qui empêche les activités habituelles mérite un avis médical. N’attendez pas plusieurs cycles de notes."
+      "question": "Faut-il consulter si les douleurs gênent l'école ou le travail ?",
+      "answer": "Oui. Une douleur qui vous empêche de mener vos activités habituelles mérite un avis médical. Vous n'avez pas besoin d'attendre plusieurs cycles de suivi."
     },
     "diagnosis": {
-      "question": "Une application peut-elle trouver la cause des crampes ?",
-      "answer": "Non. Vos notes peuvent aider à décrire la douleur, mais un professionnel de santé doit évaluer la situation."
+      "question": "Une application de suivi des règles peut-elle trouver la cause des douleurs ?",
+      "answer": "Non. Un journal de symptômes aide à décrire la douleur, mais seul un professionnel de santé peut évaluer ce qui se passe."
     }
   }
 }

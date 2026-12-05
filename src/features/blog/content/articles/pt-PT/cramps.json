@@ -1,51 +1,132 @@
 {
-  "title": "Dores menstruais: o que ajuda e quando procurar cuidados",
-  "description": "Conheça medidas para aliviar dores menstruais, o que registar sobre a dor e quando procurar cuidados, com ligações para as orientações do NHS.",
-  "imageAlt": "Mochi lilás abraça uma botija de água quente rosa",
-  "intro": "O calor e movimentos suaves podem ajudar nas cólicas. Procura aconselhamento se a dor perturbar as tuas atividades. Procura cuidados urgentes se for forte ou pior do que o habitual e os analgésicos não ajudarem.",
+  "title": "Dores menstruais: o que ajuda, quanto tempo duram e quando ir ao médico",
+  "description": "Porque surgem as dores menstruais, quanto tempo costumam durar, o que podes experimentar em casa e que sinais indicam que deves consultar um médico.",
+  "imageAlt": "Mochi lilás abraçado a um saco de água quente cor-de-rosa",
+  "intro": "Calor na barriga, movimento suave e analgésicos sem receita aliviam muitas pessoas com dores menstruais. As cólicas costumam começar perto do primeiro dia de hemorragia e melhoram em cerca de três dias. Consulta um médico se a dor te impedir de fazer as tuas atividades habituais ou piorar com o tempo, e procura ajuda urgente se for forte e os analgésicos não tiverem ajudado.",
   "sections": {
-    "comfort": {
-      "title": "Começa com medidas de conforto",
-      "items": {
-        "warmth": "Experimenta um banho ou duche quente, uma almofada térmica ou uma botija de água quente envolvida em tecido sobre a barriga.",
-        "movement": "Experimenta movimentos suaves, como uma caminhada curta, se forem confortáveis.",
-        "massage": "Uma massagem suave na barriga ou nas costas pode ajudar."
-      },
-      "after": "Se quiseres usar um analgésico, pergunta a um farmacêutico ou profissional de saúde o que é adequado para ti e segue as instruções. Este guia não é um plano de tratamento individual."
-    },
-    "record-pain": {
-      "title": "Anota para conseguires explicar depois",
+    "why-it-hurts": {
+      "title": "Porque é que a menstruação dói?",
       "paragraphs": {
-        "first": "Regista quando e onde começou a dor, o impacto no dia, o que experimentaste e se ajudou. Uma nota breve pode facilitar a consulta.",
-        "second": "Não precisas de um diário perfeito para pedir ajuda. Se registar for difícil quando tens dores, escreve só o essencial."
+        "first": "Durante a menstruação, os músculos do útero contraem-se para expulsar o revestimento interno. Segundo o NHS, estas contrações são a causa habitual da dor menstrual e fazem muitas vezes parte do funcionamento normal do ciclo.",
+        "second": "As contrações são desencadeadas por substâncias chamadas prostaglandinas, libertadas quando o revestimento se desprende. O Manual MSD explica que reduzem por momentos o fluxo de sangue para o útero e tornam as terminações nervosas mais sensíveis à dor. É por isso que as cólicas costumam ser mais fortes nos dias de fluxo mais abundante.",
+        "third": "Os médicos chamam-lhe dismenorreia. Quando não há outra causa, fala-se de dismenorreia primária: costuma começar na adolescência e muitas vezes atenua-se com a idade. Quando a dor é causada por outra condição, como a endometriose ou os miomas, fala-se de dismenorreia secundária, que costuma surgir na idade adulta."
+      }
+    },
+    "how-long": {
+      "title": "Como são as dores menstruais e quanto tempo duram?",
+      "paragraphs": {
+        "first": "A dor pode ser aguda ou um desconforto surdo e constante no fundo da barriga. As cólicas espalham-se muitas vezes para a zona lombar e as coxas. Algumas pessoas também têm dores de cabeça, náuseas, diarreia ou prisão de ventre na mesma altura.",
+        "second": "As cólicas costumam começar pouco antes ou no início da menstruação. O NHS indica que a dor menstrual dura geralmente até três dias. Segundo o Manual MSD, atinge muitas vezes o pico cerca de 24 horas depois do início da hemorragia e melhora ao fim de dois a três dias.",
+        "third": ["Uma dor que começa mais cedo, dura toda a menstruação ou continua depois de a hemorragia parar merece ser registada e falada com um médico, sobretudo se for nova para ti. O nosso guia sobre ", { "postId": "tracking", "label": "como registar a menstruação" }, " explica como guardar as tuas datas e sintomas de forma simples."]
+      }
+    },
+    "comfort": {
+      "title": "O que alivia as dores menstruais em casa?",
+      "paragraphs": {
+        "first": "Estas são as medidas de autocuidado que o NHS sugere. Podes combinar várias, e o que resulta melhor pode mudar de um ciclo para outro."
+      },
+      "items": {
+        "warmth": "Calor: toma um banho ou um duche quente, ou coloca uma almofada térmica ou um saco de água quente embrulhado numa toalha sobre a barriga.",
+        "massage": "Massagem: massaja com suavidade o fundo da barriga e a zona lombar com pequenos movimentos circulares.",
+        "movement": "Exercício suave: caminhar, nadar, andar de bicicleta ou fazer ioga alivia as cólicas a algumas pessoas. Vai ao ritmo que te for confortável.",
+        "rest": "Descanso: dormir o suficiente antes e durante a menstruação pode ajudar a lidar melhor com a dor.",
+        "habits": "Hábitos: reduzir o álcool e não fumar também pode ajudar com o tempo."
+      },
+      "after": "Nunca coloques um saco de água quente ou uma almofada térmica diretamente sobre a pele, e evita adormecer com eles."
+    },
+    "pain-relief": {
+      "title": "Que analgésicos ajudam nas dores menstruais?",
+      "paragraphs": {
+        "first": "O NHS refere o paracetamol e o ibuprofeno como opções para a dor menstrual. O ibuprofeno é um anti-inflamatório, por isso atua sobre as prostaglandinas que causam as cólicas, mas não é indicado para toda a gente.",
+        "second": "Pergunta ao farmacêutico que analgésico é adequado para ti, sobretudo se tomas outros medicamentos, estás grávida ou tens uma doença crónica, e segue sempre o folheto informativo. Este guia não oferece um plano de tratamento personalizado."
+      }
+    },
+    "doctor-treatments": {
+      "title": "O que pode um médico fazer se a dor for intensa?",
+      "paragraphs": {
+        "first": "Se os analgésicos sem receita não chegarem, o médico pode receitar um anti-inflamatório mais forte. O NHS refere o naproxeno, o flurbiprofeno e o ácido mefenâmico.",
+        "second": "A contraceção hormonal, como a pílula, o implante ou a injeção, pode tornar a menstruação mais leve e menos dolorosa porque afina o revestimento do útero. O médico pode também sugerir um aparelho de TENS, um pequeno dispositivo que envia impulsos elétricos suaves através da pele para reduzir a dor.",
+        "third": "Se a dor não melhorar, ou se uma condição como os miomas puder ser a causa, o médico pode encaminhar-te para ginecologia. Exames como uma ecografia ajudam a descobrir a origem da dor."
+      }
+    },
+    "possible-causes": {
+      "title": "As dores menstruais podem ser sinal de outra coisa?",
+      "paragraphs": {
+        "first": "A maioria das dores menstruais não é causada por uma doença. Ainda assim, o NHS refere várias condições que podem tornar a menstruação dolorosa. Uma dor que piora ao longo dos anos, ou que surge com os sintomas indicados abaixo, é motivo para consultar um médico, e não prova de que tens alguma destas condições."
+      },
+      "table": {
+        "caption": "Condições que o NHS associa à menstruação dolorosa e o que costuma acontecer a seguir.",
+        "columns": ["Possível causa", "O que é", "O que costuma acontecer a seguir"],
+        "rows": [
+          ["Endometriose", "Um tecido semelhante ao revestimento do útero cresce noutros locais, como os ovários ou as trompas", "O médico pode examinar-te e encaminhar-te para ginecologia para fazer exames"],
+          ["Adenomiose", "Um tecido semelhante ao revestimento do útero cresce dentro da parede muscular do útero", "O médico pode pedir uma ecografia ou encaminhar-te para um especialista"],
+          ["Miomas", "Crescimentos não cancerosos dentro ou à volta do útero", "Os medicamentos podem reduzi-los, ou uma cirurgia pode removê-los"],
+          ["Doença inflamatória pélvica", "Uma infeção do útero, das trompas e dos ovários", "Costuma ser tratada com antibióticos"],
+          ["DIU", "Um contracetivo colocado dentro do útero", "A dor é mais frequente nos 3 a 6 meses a seguir à colocação"]
+        ]
       }
     },
     "get-help": {
-      "title": "Quando pedir ajuda",
+      "title": "Quando ir ao médico por causa das dores menstruais?",
       "paragraphs": {
-        "first": "O NHS recomenda consultar se a menstruação se tornar mais dolorosa, intensa ou irregular, ou impedir as atividades habituais. Sangramento entre menstruações e dor nas relações sexuais, ao urinar ou defecar também merecem avaliação.",
-        "second": "Procura cuidados urgentes se a dor pélvica ou menstrual for forte ou pior do que o habitual e não melhorar com analgésicos. Não esperes por um lembrete nem por outro ciclo."
+        "first": "O NHS aconselha consultar um médico se alguma destas situações se aplicar a ti. Não precisas de esperar vários ciclos para pedir ajuda."
+      },
+      "items": {
+        "worse": "A tua menstruação tornou-se mais dolorosa, mais abundante ou irregular.",
+        "daily": "A dor impede-te de fazer as tuas atividades habituais, como ir às aulas ou ao trabalho.",
+        "sex-toilet": "Tens dor durante as relações sexuais, ao urinar ou ao defecar.",
+        "bleeding": "Tens hemorragias entre menstruações.",
+        "other": "Notas uma mudança na frequência com que urinas ou vais à casa de banho, a barriga inchada, perda de apetite ou perda de peso sem a procurares."
+      },
+      "note": "Procura cuidados urgentes se a dor pélvica ou menstrual for forte ou pior do que o habitual e os analgésicos não tiverem ajudado. Numa emergência, liga 112; para aconselhamento, podes ligar para o SNS 24 (808 24 24 24). Procura ajuda no próprio dia se a dor for súbita e nova, ou vier acompanhada de febre ou corrimento invulgar."
+    },
+    "record-pain": {
+      "title": "Faz notas que possas mostrar na consulta",
+      "paragraphs": {
+        "first": "Escreve quando a dor começou, onde a sentiste e como afetou o teu dia. Inclui o que experimentaste e se ajudou. Algumas linhas chegam para explicar melhor o que aconteceu numa consulta.",
+        "second": ["Os padrões notam-se melhor ao longo de vários ciclos: se a dor começa mais cedo do que antes, dura mais ou vem com hemorragias mais abundantes. Se não tens a certeza se o teu fluxo é considerado abundante, lê o nosso guia sobre ", { "postId": "bloodLoss", "label": "quanto sangue se perde na menstruação" }, "."],
+        "third": "Não precisas de um registo perfeito para pedir ajuda. Se registar se tornar mais uma tarefa quando estás com dores, faz uma nota curta."
       }
     },
     "tracking-limits": {
-      "title": "O registo ajuda na conversa",
+      "title": "Um registo ajuda a conversa",
       "paragraphs": {
-        "first": "O Mochi ajuda a anotar sintomas e humor, mas não identifica a causa da dor nem substitui uma avaliação. Partilha as notas com um profissional qualificado se ajudarem a descrever o que acontece."
+        "first": "O Mochi pode ajudar-te a registar sintomas e estados de espírito, mas não consegue identificar a causa da dor nem substituir uma avaliação. Partilha as tuas notas com um profissional de saúde se quiseres ajuda para descrever um padrão."
       }
     }
   },
   "faq": {
+    "how-long": {
+      "question": "Quanto tempo duram as dores menstruais?",
+      "answer": "A dor menstrual dura geralmente até três dias. Começa muitas vezes pouco antes ou no início da hemorragia e é mais forte no primeiro ou no segundo dia."
+    },
+    "before": {
+      "question": "É normal ter cólicas antes de a menstruação chegar?",
+      "answer": "Sim. As cólicas podem começar um ou dois dias antes da hemorragia. Se a dor começar muito mais cedo do que o habitual ou for nova para ti, fala com um médico."
+    },
+    "back-legs": {
+      "question": "Porque é que a menstruação me dói nas costas e nas coxas?",
+      "answer": "A dor das contrações do útero sente-se muitas vezes também na zona lombar e nas coxas, além da barriga. É frequente na dor menstrual."
+    },
     "heat": {
-      "question": "O calor pode ajudar nas cólicas?",
-      "answer": "O NHS sugere um banho ou duche quente, uma almofada térmica ou uma botija de água quente envolvida em tecido como medidas de conforto."
+      "question": "O calor alivia as dores menstruais?",
+      "answer": "O NHS sugere um banho ou duche quente, uma almofada térmica ou um saco de água quente embrulhado sobre a barriga. Não coloques o calor diretamente sobre a pele."
+    },
+    "exercise": {
+      "question": "O exercício ajuda nas dores menstruais?",
+      "answer": "Exercício suave como caminhar, nadar, andar de bicicleta ou fazer ioga ajuda algumas pessoas. Faz o que te for confortável e descansa se precisares."
+    },
+    "iud": {
+      "question": "O DIU pode piorar as dores menstruais?",
+      "answer": "Sim. O NHS indica que o DIU pode causar dor menstrual, sobretudo nos 3 a 6 meses a seguir à colocação. Fala com um médico ou enfermeiro se a dor não melhorar."
     },
     "daily": {
-      "question": "Devo pedir ajuda se as cólicas afetam os estudos ou o trabalho?",
-      "answer": "Sim. Dor que impede atividades habituais merece avaliação médica. Não precisas de esperar por vários ciclos de registos."
+      "question": "Devo pedir ajuda se as cólicas afetam as aulas ou o trabalho?",
+      "answer": "Sim. Uma dor que te impede de fazer as atividades habituais merece avaliação médica. Não precisas de esperar até teres vários ciclos registados."
     },
     "diagnosis": {
-      "question": "Uma aplicação pode diagnosticar a causa das cólicas?",
-      "answer": "Não. As notas ajudam a descrever a dor, mas um profissional de saúde precisa de avaliar as queixas."
+      "question": "Uma app de menstruação consegue diagnosticar a causa das cólicas?",
+      "answer": "Não. Um registo de sintomas ajuda a descrever a dor, mas só um profissional de saúde pode avaliar o que se passa."
     }
   }
 }

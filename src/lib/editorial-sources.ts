@@ -25,6 +25,7 @@ export const EDITORIAL_SOURCE_URLS = {
   cycleOverview: "https://womenshealth.gov/pregnancy/menstrual-cycle",
   cyclePhases: "https://my.clevelandclinic.org/health/articles/10132-menstrual-cycle",
   periodPain: "https://www.nhs.uk/symptoms/period-pain/",
+  menstrualCramps: "https://www.msdmanuals.com/home/women-s-health-issues/menstrual-disorders-and-abnormal-vaginal-bleeding/menstrual-cramps",
   pms: "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
   mochiFeatures: "/",
   floFree: "https://help.flo.health/hc/en-us/articles/4411293934740-What-s-included-in-the-free-version",
