@@ -1,4 +1,5 @@
 import type { EditorialSourceId } from "@/lib/editorial-sources";
+import type { PostReview } from "./reviewers";
 import { blogPath, EDITORIAL_SLUG, FALLBACK_BLOG_LOCALE, TOPICS_SEGMENT } from "../locales";
 
 export type BlogPostId =
@@ -36,6 +37,8 @@ export type BlogPost = {
   publishedAt: string;
   /** Last substantive revision (YYYY-MM-DD); drives the visible date, dateModified and sitemap lastmod. */
   updatedAt?: string;
+  /** Completed medical review (see `reviewers.ts`). Leave unset unless a named reviewer approved this version. */
+  review?: PostReview;
   /** Product help rather than a search topic: rendered and linked, but `noindex` and left out of the sitemap. */
   noindex?: boolean;
   /** Leads the index while no category filter is active. Defaults to the newest post. */
@@ -385,6 +388,9 @@ export const BLOG_ART_SIZE = { width: 1200, height: 800 } as const;
 export const JOURNAL_ART_SIZE = { width: 1200, height: 860 } as const;
 
 /** The date search engines should treat as the latest revision. */
+/** True once any guide carries a completed medical review; switches the editorial policy wording. */
+export const HAS_MEDICAL_REVIEW = BLOG_POSTS.some((post) => post.review);
+
 export function postModifiedAt(post: BlogPost) {
   return post.updatedAt ?? post.publishedAt;
 }

@@ -540,6 +540,7 @@
     "readGuide": "Ratgeber lesen",
     "readArticle": "Artikel lesen",
     "byline": "Von Mochi",
+    "medicalReview": "Medizinisch geprüft von <strong>{name}</strong>, {credentials}, am {date}",
     "publisher": "Mochi",
     "published": "Veröffentlicht am",
     "updated": "Aktualisiert am",
@@ -617,7 +618,8 @@
       "sections": {
         "publisher": {
           "title": "Wer hinter den Artikeln steht",
-          "body": "Die Artikel nennen Mochi als Herausgeber. Das ist keine medizinische Qualifikation und keine unabhängige Prüfung unserer eigenen App. Derzeit werden die Artikel nicht von medizinischem Fachpersonal geprüft."
+          "body": "Die Artikel nennen Mochi als Herausgeber. Das ist keine medizinische Qualifikation und keine unabhängige Prüfung unserer eigenen App. Derzeit werden die Artikel nicht von medizinischem Fachpersonal geprüft.",
+          "bodyReviewed": "Die Artikel werden Mochi als Herausgeber zugeschrieben. Ratgeber mit dem Hinweis „Medizinisch geprüft von“ wurden von der genannten medizinischen Fachperson am angegebenen Datum geprüft. Andere Ratgeber wurden nicht klinisch geprüft, und die Autorenzeile Mochi ist keine medizinische Qualifikation."
         },
         "sources": {
           "title": "Wie wir Quellen nutzen",
