@@ -1,71 +1,126 @@
 {
-  "title": "Como acompanhar a menstruação: guia para começar",
-  "description": "Aprenda a acompanhar a menstruação, quais datas e sintomas registrar e como entender estimativas, com exemplo de calendário e orientações para buscar ajuda.",
-  "imageAlt": "Mochi com um lápis ao lado de um calendário rosa sobre fundo verde-menta",
-  "intro": "Comece anotando quando a menstruação começa e termina. Vale usar caderno, calendário ou aplicativo. Escolha um lugar onde encontre os registros depois e acrescente os detalhes úteis para você.",
+  "title": "Como acompanhar a menstruação: guia simples para começar",
+  "description": "Como acompanhar a menstruação passo a passo: o que anotar, como calcular a duração do ciclo, o que é comum e quais mudanças vale mostrar a um médico.",
+  "imageAlt": "Mochi segurando um lápis ao lado de um calendário rosa em fundo verde-menta",
+  "intro": "Para acompanhar a menstruação, anote o dia em que o sangramento começa e o dia em que termina, em todo ciclo e sempre no mesmo lugar. Caderno, calendário ou aplicativo de menstruação funcionam. Depois de alguns ciclos, você consegue calcular quanto duram seus ciclos, perceber mudanças cedo e passar informações claras a um médico se algo parecer diferente.",
   "sections": {
     "what-tracking-means": {
-      "title": "O que é acompanhar a menstruação?",
+      "title": "O que significa acompanhar a menstruação?",
       "paragraphs": {
-        "first": "É guardar as datas de sangramento e, se quiser, sintomas ou humor. O ciclo começa no primeiro dia da menstruação. Conte desse dia até o dia anterior à próxima para saber sua duração.",
-        "second": "Um registro descreve o que aconteceu. Uma previsão estima o que pode acontecer depois. Separar os dois facilita entender suas anotações."
+        "first": "Acompanhar a menstruação é registrar os dias de sangramento e, se você quiser, sintomas ou humor. O ciclo menstrual começa no primeiro dia da menstruação. Conte desse dia até a véspera da menstruação seguinte para saber quanto durou aquele ciclo.",
+        "second": "Um registro mostra o que aconteceu. Uma previsão estima o que pode acontecer depois. Manter as duas coisas separadas deixa suas anotações mais fáceis de entender."
+      }
+    },
+    "why-track": {
+      "title": "Por que acompanhar a menstruação?",
+      "paragraphs": {
+        "first": "O Office on Women's Health dos EUA recomenda acompanhar a menstruação para saber o que é normal para você. Quando você conhece seu padrão, fica mais fácil perceber se a menstruação vem muito antes ou depois do esperado, dura mais ou parece diferente.",
+        "second": "Um registro também facilita as consultas. Em vez de tentar lembrar quando começou a última menstruação ou quanto tempo durou a dor, você mostra suas anotações. Também ajuda a se planejar, por exemplo levando absorventes nos dias em que a menstruação deve chegar."
       }
     },
     "what-to-record": {
-      "title": "Comece com registros simples",
+      "title": "O que você deve anotar?",
       "paragraphs": {
-        "first": "Você não precisa preencher todos os campos do aplicativo. Comece pelas datas e escolha outros detalhes que queira consultar depois."
+        "first": "Você não precisa preencher todos os campos de um aplicativo. Comece pelas datas e acrescente os detalhes que o Office on Women's Health recomenda acompanhar quando fizerem sentido para você."
       },
       "items": {
-        "dates": "Início e fim: registre os dias de sangramento usando um método consistente.",
-        "flow": "Fluxo: por exemplo, leve, moderado ou intenso. Anote os escapes separadamente.",
-        "symptoms": "Sintomas: o que percebeu, quando aconteceu e se afetou seu dia.",
-        "mood": "Humor ou energia: inclua se isso ajudar. Também pode deixar em branco."
+        "dates": "Datas de início e fim: anote cada dia de sangramento, sempre do mesmo jeito.",
+        "flow": "Fluxo: uma descrição curta como leve, médio ou intenso já basta. Anotar quantos absorventes ou tampões você usa nos dias de fluxo intenso ajuda. Registre o escape separadamente.",
+        "symptoms": "Sintomas: cólica, dor de cabeça, inchaço, seios doloridos ou qualquer outra coisa que você perceber, e quando aconteceu.",
+        "impact": "Impacto: se a dor ou o sangramento fizeram você faltar à escola, ao trabalho ou desmarcar compromissos.",
+        "mood": "Humor ou energia: inclua se ajudar a descrever como você se sentiu. Deixar em branco também tudo bem."
       },
-      "after": "Uma nota breve que faça sentido depois é suficiente. Você pode levá-la a uma consulta para explicar uma mudança."
+      "after": "Uma anotação curta que você entenda depois já basta. Você também pode levar suas anotações a uma consulta se quiser ajuda para explicar uma mudança."
+    },
+    "how-to-count": {
+      "title": "Como calcular a duração do ciclo",
+      "paragraphs": {
+        "first": "O dia 1 do ciclo é o primeiro dia de sangramento de verdade, não de escape. O ciclo termina na véspera da menstruação seguinte. O número de dias entre os dois, contando o dia 1, é a duração do ciclo. A duração da menstruação é simplesmente o número de dias de sangramento.",
+        "second": "Segundo o Office on Women's Health, um ciclo típico dura 28 dias, mas a duração varia entre pessoas e de um mês para outro. A menstruação é considerada regular quando costuma vir a cada 24 a 38 dias.",
+        "third": "Depois de alguns ciclos, observe o menor e o maior intervalo que você anotou. Essa faixa diz mais do que uma média, porque mostra quanto o seu ciclo costuma variar."
+      },
+      "table": {
+        "caption": "O que o Office on Women's Health dos EUA descreve como comum em cada faixa de idade.",
+        "columns": ["Idade", "O que é comum"],
+        "rows": [
+          ["Adolescência", "Ciclos com mais de 38 dias são comuns nos primeiros anos depois da primeira menstruação. Costumam ficar mais regulares em até três anos."],
+          ["Dos 20 aos 39 anos", "Os ciclos costumam ser regulares e durar de 24 a 38 dias."],
+          ["A partir dos 40", "Os ciclos podem ficar irregulares com a chegada da menopausa."]
+        ]
+      }
     },
     "a-simple-example": {
-      "title": "Um exemplo de registro",
+      "title": "Um exemplo simples",
       "paragraphs": {
-        "first": "Imagine que a menstruação começa em 4 de novembro e termina em 8 de novembro. A próxima começa em 3 de dezembro. Esse ciclo completo durou 29 dias."
+        "first": "Imagine que sua menstruação começa em 4 de novembro e o sangramento termina em 8 de novembro. A menstruação seguinte começa em 3 de dezembro. Esse ciclo durou 29 dias, e a menstruação, cinco dias."
       },
       "items": {
-        "start": "4 de novembro: início da menstruação, fluxo moderado, cólicas à noite.",
-        "end": "8 de novembro: último dia de sangramento, fluxo leve.",
-        "next": "3 de dezembro: próxima menstruação, início de um novo ciclo."
+        "start": "4 de novembro: a menstruação começa; fluxo médio; cólica à noite.",
+        "end": "8 de novembro: último dia de sangramento; fluxo leve.",
+        "next": "3 de dezembro: começa a menstruação seguinte; novo ciclo."
       },
-      "note": "É um exemplo inventado para explicar a contagem, não uma duração ideal nem uma previsão para você."
+      "note": "Este exemplo é inventado e só mostra como contar. Não é uma duração de ciclo ideal nem uma previsão para você."
     },
     "when-to-start": {
       "title": "Quando começar?",
       "paragraphs": {
-        "first": "Na primeira menstruação ou a qualquer momento depois. Se estiver no meio do ciclo, registre o que sabe e deixe as datas incertas em branco.",
-        "second": "Escolha um momento fácil, como ao guardar seus produtos menstruais. Reduza os lembretes se incomodarem. A rotina precisa caber na sua vida."
+        "first": "Você pode registrar a menstruação desde a primeira ou começar a qualquer momento. Se está lendo isto no meio do ciclo, comece pelo que você sabe. Deixe em branco as datas incertas em vez de chutar.",
+        "second": "Escolha um momento fácil para abrir seu registro, como quando guarda seus absorventes. Se os lembretes diários incomodarem, use menos. A rotina precisa caber na sua vida.",
+        "third": ["Em dúvida entre papel, calendário do celular ou aplicativo? Nosso comparativo ", { "postId": "methods", "label": "aplicativo menstrual ou calendário" }, " mostra as vantagens e limitações de cada opção, incluindo privacidade."]
       }
     },
     "understanding-estimates": {
       "title": "Datas previstas são estimativas",
       "paragraphs": {
-        "first": "Os ciclos variam e o sangramento pode começar em outra data. Registre a data real quando acontecer. Um aplicativo não diagnostica a causa de uma mudança, e as previsões do Mochi não devem ser usadas como contracepção.",
-        "second": "Mesmo sem sangrar, você pode anotar sintomas. Eles sozinhos não identificam com segurança a fase nem confirmam a ovulação. Converse sobre mudanças inesperadas com um profissional de saúde."
+        "first": "Os ciclos variam, então um aplicativo pode sugerir uma data que não bate com o início real do sangramento. Registre a data real quando ela chegar. Um aplicativo de menstruação não consegue diagnosticar o motivo de uma mudança, e as previsões do Mochi não devem ser usadas como método contraceptivo.",
+        "second": ["Mesmo sem sangramento, você pode manter um diário de sintomas. Sintomas sozinhos não identificam com segurança a fase do ciclo nem confirmam a ovulação. Se sua menstruação atrasou, nosso guia sobre ", { "postId": "latePeriod", "label": "menstruação atrasada sem gravidez" }, " explica os motivos mais comuns."]
       }
     },
     "when-to-get-advice": {
-      "title": "Use as anotações para pedir ajuda",
+      "title": "Quais mudanças vale mostrar a um médico?",
       "paragraphs": {
-        "first": "O NHS orienta consultar um médico se três menstruações seguidas não ocorrerem ou se ficarem irregulares. Procure ajuda antes se estiver preocupada. Se houver possibilidade de gravidez, faça um teste conforme as instruções sem esperar novos registros.",
-        "second": "Segundo nossa política de privacidade, os recursos essenciais do Mochi funcionam offline e sem conta. Comece pelas datas e adicione humor ou sintomas quando forem úteis."
+        "first": "O Office on Women's Health recomenda conversar com um médico ou enfermeiro se o seu registro mostrar alguma destas situações. Procure orientação antes se algo no seu ciclo preocupar você."
+      },
+      "items": {
+        "length": "Seus ciclos costumam durar menos de 24 dias ou mais de 38 dias.",
+        "missed": "Você está há 90 dias sem menstruar e não está grávida nem amamentando. O NHS também recomenda procurar um médico se três menstruações seguidas não vierem.",
+        "heavy": "Você encharca um absorvente ou tampão a cada 1 ou 2 horas, elimina coágulos maiores que cerca de 2,5 cm ou sangra por mais de 8 dias.",
+        "pain": "A dor ou o sangramento impedem você de fazer suas atividades habituais.",
+        "first-period": "Você não menstruou pela primeira vez até os 15 anos, ou até três anos depois do início do desenvolvimento dos seios."
+      },
+      "note": "Se houver possibilidade de gravidez, faça um teste seguindo as instruções em vez de esperar por mais anotações."
+    },
+    "mochi": {
+      "title": "Acompanhando a menstruação com o Mochi",
+      "paragraphs": {
+        "first": "Se você escolher o Mochi, os recursos principais de acompanhamento funcionam offline e sem conta, segundo nossa política de privacidade. Você pode começar pelas datas da menstruação e acrescentar humor ou sintomas quando for útil."
       }
     }
   },
   "faq": {
     "meaning": {
-      "question": "O que significa acompanhar a menstruação?",
-      "answer": "É anotar as datas de sangramento e os sintomas associados. O ciclo vai do primeiro dia de uma menstruação até o dia anterior à próxima."
+      "question": "O que significa “acompanhar a menstruação”?",
+      "answer": "É registrar ao longo do tempo seus dias de sangramento e os sintomas relacionados. O dia 1 é o primeiro dia da menstruação. A duração do ciclo é contada desse dia até a véspera da menstruação seguinte."
+    },
+    "how": {
+      "question": "Como acompanhar a menstruação pela primeira vez?",
+      "answer": "Anote a data em que o sangramento começa e a data em que termina. Quando a próxima menstruação começar, conte os dias desde o último início: essa é a duração do seu ciclo. Acrescente sintomas só se forem úteis."
+    },
+    "normal-length": {
+      "question": "Quanto dura um ciclo menstrual normal?",
+      "answer": "Um ciclo típico dura 28 dias, mas ciclos de 24 a 38 dias são considerados regulares. Na adolescência, os ciclos costumam ser mais longos e irregulares por alguns anos."
+    },
+    "spotting": {
+      "question": "Escape conta como dia 1 da menstruação?",
+      "answer": "O dia 1 costuma ser o primeiro dia de sangramento de verdade. Registre o escape separadamente para que ele não altere a contagem do ciclo."
     },
     "start": {
-      "question": "Quando devo começar a registrar a menstruação?",
-      "answer": "Na primeira menstruação ou depois. Comece com as datas conhecidas e deixe em branco as que não lembra com segurança."
+      "question": "Quando começar a acompanhar a menstruação?",
+      "answer": "Você pode começar desde a primeira menstruação ou a qualquer momento. Comece pelas datas que você conhece e continue anotando. Se começar no meio do ciclo, deixe em branco as datas incertas."
+    },
+    "how-many": {
+      "question": "Quantos ciclos preciso acompanhar para ver um padrão?",
+      "answer": "Alguns ciclos já mostram sua faixa habitual. Quanto mais ciclos você registrar, mais fácil fica separar uma mudança pontual de um padrão novo."
     },
     "estimates": {
       "question": "Posso usar o Mochi como contraceptivo?",

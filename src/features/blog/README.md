@@ -169,3 +169,14 @@ treatments, the NHS list of underlying conditions and when to see a doctor. Same
 signs (sudden new pain, fever, unusual discharge) follow the MSD Manual. Emergency numbers are
 localised (NHS 111 in English, 15/112 in French, 112, SAMU 192 in Brazil, SNS 24 in Portugal).
 Internal links point to the tracking and blood-loss guides. No clinician review is claimed.
+
+## Tracking and app-vs-calendar expansion (5 December 2026)
+
+`how-to-track-your-period` and `period-app-vs-calendar` (both `updatedAt` 2026-12-05) were the
+next-thinnest guides. Tracking adds why to track, a cycle-counting section with an age table and
+the full list of "see a doctor" signs, all from the US Office on Women's Health page already cited
+as `menstrualCycle` (24–38 days regular, 90 days without a period, heavy-bleeding thresholds), plus
+the NHS three-missed-periods line. App vs calendar adds cycle-length and prediction rows to the
+table, a privacy checklist sourced to Apple's App Store privacy labels (`appPrivacy`) and the 2021
+FTC Flo order (`floFtc`), and a section on switching methods. Both link to related guides (late
+period, Flo alternatives, private iPhone app). No new sources; no clinician review is claimed.

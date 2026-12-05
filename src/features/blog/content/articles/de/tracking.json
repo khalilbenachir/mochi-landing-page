@@ -1,71 +1,126 @@
 {
-  "title": "Periode tracken: So fängst du an",
-  "description": "Lerne, deine Periode zu dokumentieren, Daten und Symptome festzuhalten und Schätzungen einzuordnen, mit Kalenderbeispiel und Hinweisen zu ärztlichem Rat.",
-  "imageAlt": "Mochi mit einem Stift neben einem rosa Kalender vor mintgrünem Hintergrund",
-  "intro": "Notiere zunächst, wann deine Periode beginnt und endet. Dafür eignen sich Notizbuch, Kalender oder Perioden-App. Wähle einen Ort, an dem du deine Einträge wiederfindest, und ergänze hilfreiche Details.",
+  "title": "Periode tracken: So fängst du an – eine einfache Anleitung",
+  "description": "So trackst du deine Periode Schritt für Schritt: was du notierst, wie du deine Zykluslänge berechnest, was üblich ist und welche Veränderungen du ärztlich zeigen solltest.",
+  "imageAlt": "Mochi hält einen Bleistift neben einem rosa Kalender auf mintgrünem Hintergrund",
+  "intro": "Um deine Periode zu tracken, notierst du in jedem Zyklus den Tag, an dem die Blutung beginnt, und den Tag, an dem sie endet, immer am selben Ort. Notizbuch, Kalender oder Perioden-App funktionieren alle. Nach ein paar Zyklen kannst du deine Zykluslänge berechnen, Veränderungen früh erkennen und einer Ärztin oder einem Arzt klare Angaben machen, wenn sich etwas anders anfühlt.",
   "sections": {
     "what-tracking-means": {
-      "title": "Was heißt Periodentracking?",
+      "title": "Was bedeutet es, die Periode zu tracken?",
       "paragraphs": {
-        "first": "Du dokumentierst Blutungstage und auf Wunsch Symptome oder Stimmung. Dein Zyklus beginnt am ersten Tag der Periode. Zähle bis zum Tag vor der nächsten Periode, um seine Länge zu bestimmen.",
-        "second": "Ein Eintrag hält fest, was passiert ist. Eine Vorhersage schätzt, was als Nächstes passieren könnte. Wenn du beides trennst, bleiben deine Aufzeichnungen verständlich."
+        "first": "Beim Periodentracking hältst du deine Blutungstage fest und, wenn du möchtest, auch Symptome oder Stimmungen. Dein Menstruationszyklus beginnt am ersten Tag deiner Periode. Zähl von diesem Tag bis zum Tag vor deiner nächsten Periode, um die Länge dieses Zyklus zu erhalten.",
+        "second": "Ein Periodentagebuch hält fest, was passiert ist. Eine Vorhersage schätzt, was als Nächstes passieren könnte. Wenn du beides trennst, verstehst du deine Einträge leichter."
+      }
+    },
+    "why-track": {
+      "title": "Warum solltest du deine Periode tracken?",
+      "paragraphs": {
+        "first": "Das US Office on Women's Health empfiehlt, die Periode zu tracken, damit du weißt, was für dich normal ist. Kennst du dein übliches Muster, fällt dir leichter auf, wenn eine Periode viel früher oder später als erwartet kommt, länger dauert oder sich anders anfühlt.",
+        "second": "Ein Tagebuch macht auch Arzttermine einfacher. Statt zu raten, wann deine letzte Periode begann oder wie lange die Schmerzen dauerten, kannst du deine Notizen zeigen. Außerdem kannst du besser planen, zum Beispiel indem du in den Tagen vor der erwarteten Periode Produkte dabeihast."
       }
     },
     "what-to-record": {
-      "title": "Halte die ersten Einträge einfach",
+      "title": "Was solltest du notieren?",
       "paragraphs": {
-        "first": "Du musst nicht jedes App-Feld ausfüllen. Beginne mit den Daten und ergänze nur Informationen, die du später nachlesen möchtest."
+        "first": "Du musst nicht jedes Feld einer App ausfüllen. Fang mit den Daten an und ergänze dann die Details, die das Office on Women's Health zum Tracken empfiehlt, wenn sie für dich relevant sind."
       },
       "items": {
-        "dates": "Beginn und Ende: Halte die Blutungstage mit einer gleichbleibenden Methode fest.",
-        "flow": "Blutungsstärke: etwa leicht, mittel oder stark. Notiere Schmierblutungen gesondert.",
-        "symptoms": "Symptome: Was hast du wann bemerkt und wie hat es deinen Tag beeinflusst?",
-        "mood": "Stimmung oder Energie: Ergänze sie, wenn sie dir helfen. Du darfst die Felder auch leer lassen."
+        "dates": "Beginn und Ende: Notiere jeden Blutungstag, immer auf dieselbe Weise.",
+        "flow": "Blutungsstärke: Eine kurze Angabe wie leicht, mittel oder stark reicht. Wie viele Binden oder Tampons du an starken Tagen brauchst, ist eine hilfreiche Ergänzung. Schmierblutungen notierst du separat.",
+        "symptoms": "Symptome: Krämpfe, Kopfschmerzen, Blähungen, empfindliche Brüste oder alles andere, was dir auffällt, mit dem Zeitpunkt.",
+        "impact": "Auswirkungen: ob du wegen Schmerzen oder Blutung Schule, Arbeit oder Pläne verpasst hast.",
+        "mood": "Stimmung oder Energie: Trag sie ein, wenn sie dir helfen zu beschreiben, wie es dir ging. Leer lassen ist auch in Ordnung."
       },
-      "after": "Ein kurzer, später verständlicher Eintrag reicht. Du kannst deine Notizen zu einem Arzttermin mitnehmen, um Veränderungen zu erklären."
+      "after": "Ein kurzer Eintrag, den du später verstehst, reicht. Du kannst deine Notizen auch zu einem Arzttermin mitnehmen, wenn du Hilfe beim Erklären einer Veränderung möchtest."
+    },
+    "how-to-count": {
+      "title": "So berechnest du deine Zykluslänge",
+      "paragraphs": {
+        "first": "Tag 1 deines Zyklus ist der erste Tag mit richtiger Blutung, nicht mit Schmierblutung. Der Zyklus endet am Tag vor deiner nächsten Periode. Die Anzahl der Tage dazwischen, Tag 1 mitgezählt, ist deine Zykluslänge. Die Periodenlänge ist einfach die Anzahl deiner Blutungstage.",
+        "second": "Laut Office on Women's Health dauert ein typischer Zyklus 28 Tage, aber die Länge ist von Person zu Person und von Monat zu Monat verschieden. Als regelmäßig gilt die Periode, wenn sie meist alle 24 bis 38 Tage kommt.",
+        "third": "Nach ein paar Zyklen kannst du dir den kürzesten und den längsten Abstand ansehen, den du notiert hast. Diese Spanne sagt mehr als ein Durchschnitt, weil sie zeigt, wie stark dein eigener Zyklus normalerweise schwankt."
+      },
+      "table": {
+        "caption": "Was das US Office on Women's Health in verschiedenen Altersgruppen als üblich beschreibt.",
+        "columns": ["Alter", "Was üblich ist"],
+        "rows": [
+          ["Teenager", "Zyklen über 38 Tage sind in den ersten Jahren nach der ersten Periode häufig. Meist werden sie innerhalb von drei Jahren regelmäßiger."],
+          ["20er und 30er", "Zyklen sind meist regelmäßig und dauern 24 bis 38 Tage."],
+          ["40er", "Zyklen können vor den Wechseljahren unregelmäßig werden."]
+        ]
+      }
     },
     "a-simple-example": {
       "title": "Ein einfaches Beispiel",
       "paragraphs": {
-        "first": "Angenommen, deine Periode beginnt am 4. November und endet am 8. November. Die nächste beginnt am 3. Dezember. Der abgeschlossene Zyklus dauerte 29 Tage."
+        "first": "Angenommen, deine Periode beginnt am 4. November und die Blutung endet am 8. November. Deine nächste Periode beginnt am 3. Dezember. Dieser Zyklus war also 29 Tage lang, und die Periode dauerte fünf Tage."
       },
       "items": {
-        "start": "4. November: Periodenbeginn, mittlere Blutung, abends Krämpfe.",
-        "end": "8. November: letzter Blutungstag, leichte Blutung.",
-        "next": "3. Dezember: nächste Periode, ein neuer Zyklus beginnt."
+        "start": "4. November: Periode beginnt; mittlere Blutung; abends Krämpfe.",
+        "end": "8. November: letzter Blutungstag; leichte Blutung.",
+        "next": "3. Dezember: nächste Periode beginnt; neuen Zyklus anlegen."
       },
-      "note": "Dieses erfundene Beispiel zeigt nur die Zählweise. Es ist keine Ziel-Zykluslänge und keine persönliche Vorhersage."
+      "note": "Dieses Beispiel ist erfunden und zeigt nur, wie man zählt. Es ist weder eine Ziel-Zykluslänge noch eine Vorhersage für dich."
     },
     "when-to-start": {
-      "title": "Wann kannst du anfangen?",
+      "title": "Wann solltest du anfangen?",
       "paragraphs": {
-        "first": "Bei der ersten Periode oder jederzeit später. Auch mitten im Zyklus kannst du mit bekannten Daten anfangen. Lasse unsichere Daten offen, statt sie zu schätzen.",
-        "second": "Suche einen passenden Moment, etwa beim Wegräumen deiner Periodenprodukte. Reduziere störende Erinnerungen. Die Gewohnheit soll zu deinem Alltag passen."
+        "first": "Du kannst ab deiner ersten Periode tracken oder jederzeit später beginnen. Wenn du das mitten im Zyklus liest, fang mit dem an, was du weißt. Lass unsichere Daten leer, statt zu raten.",
+        "second": "Such dir einen einfachen Moment, um dein Tagebuch zu öffnen, zum Beispiel wenn du deine Periodenprodukte wegräumst. Wenn tägliche Erinnerungen nerven, reduziere sie. Die Routine muss zu deinem Leben passen.",
+        "third": ["Unsicher, ob Papier, Handykalender oder App? Unser Vergleich ", { "postId": "methods", "label": "Perioden-App oder Kalender" }, " zeigt die Vor- und Nachteile, auch beim Datenschutz."]
       }
     },
     "understanding-estimates": {
-      "title": "Vorhergesagte Daten sind Schätzungen",
+      "title": "Vorhergesagte Termine sind Schätzungen",
       "paragraphs": {
-        "first": "Zyklen können variieren. Der tatsächliche Blutungsbeginn kann von der Vorhersage abweichen. Trage das echte Datum ein, sobald es feststeht. Eine App kann die Ursache einer Veränderung nicht diagnostizieren. Mochi-Vorhersagen dürfen nicht zur Verhütung genutzt werden.",
-        "second": "Auch ohne Blutung kannst du Symptome aufschreiben. Sie allein zeigen weder die Zyklusphase noch einen Eisprung zuverlässig an. Besprich unerwartete Veränderungen mit medizinischem Fachpersonal."
+        "first": "Zyklen schwanken, deshalb kann eine App ein Datum vorschlagen, das nicht zum echten Blutungsbeginn passt. Trag das tatsächliche Datum ein, wenn es so weit ist. Eine Perioden-App kann den Grund für eine Veränderung nicht diagnostizieren, und Mochis Vorhersagen dürfen nicht zur Verhütung genutzt werden.",
+        "second": ["Auch ohne Blutung kannst du ein Symptomtagebuch führen. Symptome allein bestimmen deine Zyklusphase nicht zuverlässig und bestätigen keinen Eisprung. Wenn deine Periode später kommt als sonst, erklärt unser Ratgeber zur ", { "postId": "latePeriod", "label": "ausbleibenden Periode ohne Schwangerschaft" }, " die häufigsten Gründe."]
       }
     },
     "when-to-get-advice": {
-      "title": "Mit Notizen leichter um Rat fragen",
+      "title": "Welche Veränderungen solltest du ärztlich zeigen?",
       "paragraphs": {
-        "first": "Der NHS empfiehlt ärztlichen Rat, wenn drei Perioden hintereinander ausbleiben oder die Periode unregelmäßig wird. Suche früher Hilfe, wenn du besorgt bist. Ist eine Schwangerschaft möglich, nutze einen Test nach Anleitung, statt weitere Einträge abzuwarten.",
-        "second": "Laut unserer Datenschutzerklärung funktionieren Mochis Kernfunktionen offline ohne Konto. Beginne mit Periodendaten und ergänze Stimmung oder Symptome, wenn sie dir helfen."
+        "first": "Das Office on Women's Health rät, mit einer Ärztin, einem Arzt oder einer Pflegekraft zu sprechen, wenn dein Tagebuch einen der folgenden Punkte zeigt. Hol dir früher Rat, wenn dich etwas an deinem Zyklus beunruhigt."
+      },
+      "items": {
+        "length": "Deine Zyklen sind regelmäßig kürzer als 24 oder länger als 38 Tage.",
+        "missed": "Du hattest seit 90 Tagen keine Periode und bist weder schwanger noch stillst du. Der NHS rät außerdem zum Arztbesuch, wenn drei Perioden hintereinander ausbleiben.",
+        "heavy": "Du blutest alle 1 bis 2 Stunden durch eine Binde oder einen Tampon, hast Blutklumpen größer als etwa 2,5 cm oder blutest länger als 8 Tage.",
+        "pain": "Schmerzen oder Blutungen hindern dich an deinem normalen Alltag.",
+        "first-period": "Du hattest mit 15 Jahren noch keine erste Periode oder drei Jahre nach Beginn der Brustentwicklung."
+      },
+      "note": "Wenn eine Schwangerschaft möglich ist, mach einen Schwangerschaftstest nach Anleitung, statt auf weitere Einträge zu warten."
+    },
+    "mochi": {
+      "title": "Tracken mit Mochi",
+      "paragraphs": {
+        "first": "Wenn du dich für Mochi entscheidest, funktionieren die zentralen Tracking-Funktionen laut unserer Datenschutzerklärung offline und ohne Konto. Du kannst mit den Periodendaten beginnen und Stimmung oder Symptome ergänzen, wenn sie dir nützen."
       }
     }
   },
   "faq": {
     "meaning": {
-      "question": "Was bedeutet Periodentracking?",
-      "answer": "Du dokumentierst Blutungstage und begleitende Symptome. Der Zyklus zählt vom ersten Tag einer Periode bis zum Tag vor der nächsten."
+      "question": "Was bedeutet „Periode tracken“?",
+      "answer": "Periode tracken heißt, deine Blutungstage und begleitende Symptome über die Zeit festzuhalten. Tag 1 ist der erste Tag der Periode. Die Zykluslänge zählt von diesem Tag bis zum Tag vor der nächsten Periode."
+    },
+    "how": {
+      "question": "Wie tracke ich meine Periode zum ersten Mal?",
+      "answer": "Notiere das Datum, an dem die Blutung beginnt, und das Datum, an dem sie endet. Wenn die nächste Periode beginnt, zähl die Tage seit dem letzten Beginn: Das ist deine Zykluslänge. Symptome ergänzt du nur, wenn sie dir nützen."
+    },
+    "normal-length": {
+      "question": "Wie lang ist ein normaler Menstruationszyklus?",
+      "answer": "Ein typischer Zyklus dauert 28 Tage, aber Zyklen zwischen 24 und 38 Tagen gelten als regelmäßig. Teenager haben in den ersten Jahren nach der ersten Periode oft längere und unregelmäßigere Zyklen."
+    },
+    "spotting": {
+      "question": "Zählt eine Schmierblutung als Tag 1 der Periode?",
+      "answer": "Tag 1 ist meist der erste Tag mit richtiger Blutung. Notiere Schmierblutungen separat, damit sie deine Zykluszählung nicht verändern."
     },
     "start": {
-      "question": "Wann sollte ich mit dem Tracking beginnen?",
-      "answer": "Ab deiner ersten Periode oder später. Beginne mit bekannten Daten und lasse unsichere Einträge offen."
+      "question": "Wann sollte ich anfangen, meine Periode zu tracken?",
+      "answer": "Du kannst ab deiner ersten Periode oder jederzeit später beginnen. Fang mit den Blutungstagen an, die du kennst, und trag weiter ein. Wenn du mitten im Zyklus startest, lass unsichere Daten leer."
+    },
+    "how-many": {
+      "question": "Wie viele Zyklen muss ich tracken, um ein Muster zu sehen?",
+      "answer": "Ein paar Zyklen reichen, um deine übliche Spanne zu sehen. Je mehr Zyklen du notierst, desto leichter erkennst du, ob eine Veränderung einmalig ist oder ein neues Muster."
     },
     "estimates": {
       "question": "Kann ich Mochi zur Verhütung nutzen?",
