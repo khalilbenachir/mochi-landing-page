@@ -1,98 +1,111 @@
 {
-  "title": "Application de règles ou calendrier : que choisir ?",
-  "description": "Comparez application de règles, carnet et calendrier du téléphone pour le suivi, la confidentialité et les rappels, puis choisissez votre routine.",
-  "imageAlt": "Mochi entre un calendrier rose et un téléphone avec des coches",
-  "intro": "Choisissez surtout une méthode que vous pourrez garder. Un calendrier papier peut suffire pour les dates. Une application peut réunir plusieurs types de notes. Vous pouvez commencer simplement et changer plus tard.",
+  "title": "Application de règles ou calendrier : quelle est la meilleure façon de suivre son cycle ?",
+  "description": "Calendrier papier, calendrier du téléphone ou application de règles ? Comparez installation, détails, rappels et confidentialité, et choisissez votre routine.",
+  "imageAlt": "Mochi entre un calendrier rose et un téléphone avec de simples coches",
+  "intro": "La meilleure façon de suivre ses règles, c’est celle que vous continuerez à utiliser. Un calendrier papier suffit si vous voulez seulement noter vos jours de saignement. Le calendrier du téléphone convient si vous l’utilisez déjà tous les jours. Une application de règles vaut le coup si vous voulez que la durée des cycles soit calculée, vos symptômes réunis au même endroit et des rappels, à condition d’être à l’aise avec la façon dont elle stocke vos données.",
   "sections": {
     "paper-calendar": {
-      "title": "Le calendrier papier : peu de préparation",
+      "title": "Le calendrier papier : le plus simple à mettre en place",
       "paragraphs": {
-        "first": "Marquez les jours de saignement et ajoutez une courte note si nécessaire. Pas d’application à apprendre ni de compte à créer. Gardez le calendrier à portée de main.",
-        "second": "Pensez aux personnes qui peuvent le voir et à ce qui se passerait si vous le perdiez. Le papier évite le partage de données par une application, mais un carnet ouvert reste visible."
+        "first": "Marquez les jours de saignement et ajoutez une courte note quand quelque chose mérite d’être retenu. Pas d’application à apprendre ni de compte à créer. Gardez le calendrier à portée de main pour pouvoir noter facilement.",
+        "second": "En contrepartie, les calculs sont pour vous. Pour connaître la durée d’un cycle, il faut compter les jours d’un début de règles au suivant. C’est simple pour un cycle, plus long quand on veut en comparer plusieurs.",
+        "third": "Pensez aussi à qui peut voir ce calendrier. Si vous l’emportez avec vous, que se passerait-il en cas de perte ? Le papier évite le partage de données par une application, mais un carnet ouvert sur un bureau partagé reste visible."
       }
     },
     "phone-calendar": {
-      "title": "Le calendrier du téléphone : une habitude existante",
+      "title": "Le calendrier du téléphone : idéal si c’est déjà une habitude",
       "paragraphs": {
-        "first": "Si vous consultez déjà votre calendrier chaque jour, y ajouter les règles peut être pratique. Utilisez des intitulés clairs et choisissez le niveau de détail.",
-        "second": "Vérifiez le partage, la synchronisation et les comptes professionnels ou familiaux associés. Examinez l’aperçu des notifications avant d’ajouter un rappel sensible."
+        "first": "Si vous consultez déjà un calendrier chaque jour, y ajouter vos dates de règles peut être naturel. Utilisez des intitulés que vous comprenez et choisissez le niveau de détail de chaque événement. Un événement récurrent peut servir de rappel simple, mais il ne s’adaptera pas si votre cycle change.",
+        "second": "Vérifiez si ce calendrier est partagé, synchronisé avec un autre appareil ou lié à un compte professionnel ou familial. Contrôlez aussi l’aperçu des notifications avant d’ajouter un rappel au libellé sensible : il peut s’afficher sur l’écran verrouillé."
       }
     },
     "period-app": {
-      "title": "Une application pour réunir vos observations",
+      "title": "L’application de règles : tout au même endroit",
       "paragraphs": {
-        "first": "Selon l’application, vous pouvez noter le flux, les symptômes et l’humeur en plus des dates. Vérifiez les fonctions réelles : elles ne sont pas identiques partout.",
-        "second": "Mochi propose suivi des règles, humeur, symptômes, rappels et personnages à collectionner. Selon nos informations produit et notre politique, ses fonctions essentielles marchent hors ligne et sans compte. Nous développons Mochi : ceci n’est pas un classement indépendant."
+        "first": "Selon l’application, vous pouvez noter le flux, les symptômes et l’humeur avec vos dates de règles, voir la durée de vos cycles calculée automatiquement et obtenir une estimation des prochaines règles. Vérifiez la liste réelle des fonctions plutôt que de supposer que toutes les applications se ressemblent.",
+        "second": "Les prévisions ne valent que par les dates saisies, et les cycles varient naturellement. Considérez une date prévue comme une estimation et notez la vraie date quand vos règles arrivent.",
+        "third": "Mochi propose le suivi des règles, l’enregistrement de l’humeur et des symptômes, des rappels et des personnages à collectionner. Ses fonctions principales marchent hors ligne et sans compte, d’après nos informations produit et notre politique de confidentialité. Nous développons Mochi : il s’agit donc d’une description de notre application, pas d’un classement indépendant."
       }
     },
     "compare-the-options": {
-      "title": "Comparez les aspects pratiques",
+      "title": "Comparer les avantages au quotidien",
       "paragraphs": {
-        "first": "Ces questions peuvent vous aider à choisir. Pour les outils numériques, les réponses dépendent du produit et des réglages."
+        "first": "Ces questions vous aident à faire votre choix. Pour les applications et les calendriers numériques, la réponse dépend du produit et des réglages choisis."
       },
       "table": {
         "caption": "Les questions à poser pour choisir sa méthode",
-        "columns": [
-          "Ce qui compte pour vous",
-          "Calendrier papier",
-          "Calendrier du téléphone",
-          "Application de règles"
-        ],
+        "columns": ["Ce qui compte pour vous", "Calendrier papier", "Calendrier du téléphone", "Application de règles"],
         "rows": [
-          [
-            "Commencer",
-            "Un calendrier et un stylo",
-            "Votre calendrier habituel",
-            "Choisir et configurer l’application"
-          ],
-          [
-            "Ajouter des détails",
-            "Écrire vos notes",
-            "Utiliser les notes des événements",
-            "Vérifier les champs disponibles"
-          ],
-          [
-            "Rappels",
-            "Prévoir votre propre rappel",
-            "Vérifier les notifications",
-            "Vérifier les rappels proposés"
-          ],
-          [
-            "Confidentialité",
-            "Qui peut voir le papier ?",
-            "Calendrier partagé ou synchronisé ?",
-            "Où vont les données ?"
-          ]
+          ["Commencer", "Un calendrier et un stylo", "Votre calendrier habituel", "Choisir et configurer l’application"],
+          ["Durée du cycle", "À compter vous-même", "À compter vous-même", "En général calculée pour vous"],
+          ["Prochaines règles", "À estimer vous-même", "Au mieux un événement récurrent fixe", "En général estimées à partir de votre historique"],
+          ["Ajouter des détails", "Écrire vos notes", "Utiliser les notes des événements", "Vérifier les champs disponibles"],
+          ["Rappels", "Prévoir votre propre rappel", "Vérifier les notifications", "Vérifier les rappels proposés"],
+          ["Confidentialité", "Qui peut voir le papier ?", "Calendrier partagé ou synchronisé ?", "Où vont les données, et qui peut y accéder ?"]
         ]
       }
     },
-    "try-a-small-routine": {
-      "title": "Essayez une routine facile à garder",
+    "privacy-questions": {
+      "title": "Ce qu’il faut vérifier avant de confier ses données à une application",
       "paragraphs": {
-        "first": "Choisissez un seul endroit pour les prochaines dates. Ajoutez un symptôme si vous voulez vous en souvenir. Évitez de disperser les mêmes informations, sauf si vous souhaitez une seconde copie.",
-        "second": "Après quelque temps, relisez vos notes. Retrouvez-vous ce dont vous avez besoin ? Corrigez ce qui complique le suivi avant d’ajouter des champs ou des rappels."
+        "first": "Les données de règles sont des données de santé : mieux vaut vérifier comment une application les traite avant de commencer. En 2021, la Federal Trade Commission américaine a reproché à l’application Flo d’avoir transmis des informations de santé de ses utilisatrices à des sociétés d’analyse, malgré sa promesse de les garder privées, et a rendu une décision définitive contre l’entreprise.",
+        "second": "Sur iPhone, chaque fiche de l’App Store comporte une section confidentialité où le développeur indique les données utilisées pour vous suivre, celles liées à votre identité et celles qui ne le sont pas. Apple précise que ces informations sont déclarées par les développeurs eux-mêmes : lisez-les avec la politique de confidentialité de l’application.",
+        "third": ["Notre guide des ", { "postId": "floAlternatives", "label": "alternatives privées à Flo" }, " compare la gestion des comptes et des données de plusieurs applications, et notre guide de l’", { "postId": "privacy", "label": "application de règles privée sur iPhone" }, " détaille les réglages à vérifier."]
+      },
+      "items": {
+        "account": "Faut-il créer un compte, ou peut-on suivre ses règles sans compte ?",
+        "storage": "Vos notes restent-elles sur votre téléphone, ou sont-elles synchronisées sur les serveurs du développeur ?",
+        "sharing": "La section confidentialité de l’App Store mentionne-t-elle des données utilisées pour vous suivre ?",
+        "export": "Pouvez-vous exporter votre historique si vous changez d’application ?",
+        "delete": "Pouvez-vous supprimer vos données, et la politique explique-t-elle comment ?"
+      }
+    },
+    "try-a-small-routine": {
+      "title": "Adopter une routine tenable",
+      "paragraphs": {
+        "first": "Pour vos prochaines notes, choisissez un seul endroit pour les dates de saignement. Ajoutez une courte note sur vos symptômes si vous voulez vous en souvenir. Évitez de répartir les mêmes informations entre plusieurs outils sans raison de garder une copie.",
+        "second": ["Après quelques cycles, relisez vos notes. Retrouvez-vous ce dont vous avez besoin ? Quelque chose rend-il la saisie pénible ? Changez ce point avant d’ajouter des champs ou des rappels. Notre guide pour ", { "postId": "tracking", "label": "suivre ses règles" }, " explique quoi noter et comment calculer la durée de son cycle."]
+      }
+    },
+    "switching-methods": {
+      "title": "Changer de méthode sans perdre son historique",
+      "paragraphs": {
+        "first": "Inutile de tout recopier quand vous changez de méthode. La date de début de chaque règles est l’information la plus utile à garder, car elle permet de continuer à calculer la durée des cycles. Ajoutez les dates de fin et les notes que vous voudriez montrer à un médecin.",
+        "second": "Si vous quittez une application, cherchez une option d’export avant de supprimer votre compte. À défaut, une capture d’écran de vos cycles passés vaut mieux que rien."
       }
     },
     "know-the-limits": {
       "title": "Chaque méthode a ses limites",
       "paragraphs": {
-        "first": "Les notes aident à décrire une observation, sans en expliquer la cause. Les prédictions Mochi restent des estimations et ne servent ni de contraception ni de diagnostic.",
-        "second": "Si un changement vous inquiète, apportez vos notes à un professionnel de santé. Un suivi parfait n’est pas nécessaire pour demander de l’aide."
+        "first": "Un journal aide à décrire ce que vous avez remarqué. Il ne peut pas expliquer pourquoi un symptôme est apparu. Les prévisions de Mochi sont des estimations et ne doivent servir ni de contraception ni de diagnostic.",
+        "second": "Si un changement vous inquiète, apportez vos notes à un professionnel de santé. Un journal parfait n’est pas nécessaire pour demander de l’aide."
       }
     }
   },
   "faq": {
     "app": {
       "question": "Faut-il une application pour suivre ses règles ?",
-      "answer": "Non. Un carnet, un calendrier papier, celui du téléphone ou une application peuvent convenir. Choisissez une méthode régulière que vous pouvez relire."
+      "answer": "Non. Vous pouvez noter vos jours de saignement dans un carnet, un calendrier papier, le calendrier du téléphone ou une application. Choisissez une méthode que vous utiliserez régulièrement et que vous pourrez relire."
     },
     "record": {
-      "question": "Quelle est la meilleure façon de suivre mes règles ?",
-      "answer": "Celle que vous pouvez garder : application, calendrier ou carnet. Notez le début, la fin, le flux et les symptômes utiles pour repérer les évolutions."
+      "question": "Quelle est la meilleure façon de suivre ses règles ?",
+      "answer": "Choisissez une méthode que vous utiliserez vraiment : application, calendrier ou carnet. Notez le début et la fin des saignements, leur abondance et les symptômes que vous voulez suivre. Relire vos notes aide à repérer les tendances et les changements."
+    },
+    "calendar-enough": {
+      "question": "Un calendrier suffit-il pour suivre ses règles ?",
+      "answer": "Oui, si vous voulez surtout noter vos jours de saignement. Vous calculerez vous-même la durée des cycles. Une application est plus pratique si vous voulez ces calculs, un journal de symptômes et des rappels au même endroit."
+    },
+    "private": {
+      "question": "Les applications de suivi des règles respectent-elles la vie privée ?",
+      "answer": "Cela dépend de l’application. Vérifiez si elle exige un compte, où elle stocke vos notes, ce qu’indique sa section confidentialité sur l’App Store et si vous pouvez exporter et supprimer vos données."
+    },
+    "accurate": {
+      "question": "Les prévisions des applications de règles sont-elles fiables ?",
+      "answer": "Ce sont des estimations fondées sur les dates que vous saisissez. Les cycles varient naturellement, donc une date prévue peut être décalée. Notez toujours la date réelle du début de vos règles."
     },
     "estimates": {
       "question": "Puis-je utiliser Mochi comme contraception ?",
-      "answer": "Non. Ses prédictions sont des estimations de suivi, sans valeur de contraception, de diagnostic ou de conseil médical."
+      "answer": "Non. Les prévisions de Mochi sont des estimations pour mieux connaître son cycle, pas une contraception, un diagnostic ou un avis médical."
     }
   }
 }

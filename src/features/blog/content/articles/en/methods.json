@@ -1,76 +1,77 @@
 {
-  "title": "Period app or calendar: which fits your routine?",
-  "description": "Compare a period app, paper notebook and phone calendar for everyday tracking, privacy and reminders, then choose a routine that works for you.",
+  "title": "Period app vs calendar: which is the best way to track your period?",
+  "description": "Paper calendar, phone calendar or period app? Compare setup, detail, reminders and privacy, learn what to check before trusting an app, and pick a routine.",
   "imageAlt": "Mochi between a pink calendar and a phone with simple check marks",
-  "intro": "Choose the tracking method you are likely to keep using. A paper calendar may be enough if you only want bleeding dates. A period app can be useful if you want several kinds of entries together. You can start small and change methods later.",
+  "intro": "The best way to track your period is the one you will keep using. A paper calendar is enough if you only want your bleeding dates. A phone calendar suits you if you already live in it. A period app is worth it if you want cycle lengths calculated, symptoms in one place and reminders, as long as you are comfortable with where it stores your data.",
   "sections": {
     "paper-calendar": {
       "title": "A paper calendar keeps the setup small",
       "paragraphs": {
         "first": "Mark the days you bleed and add a short note when something is worth remembering. There is no app to learn or account to set up. Keep the calendar somewhere you can reach it when you need to make an entry.",
-        "second": "Think about who else can see the calendar. If you carry it around, consider what would happen if you lost it. Paper avoids app data sharing, but a notebook left open on a shared desk is still visible."
+        "second": "The trade-off is that you do the maths yourself. To find your cycle length, you count the days from one period start to the next. That is easy for one cycle and slower when you want to compare several.",
+        "third": "Think about who else can see the calendar. If you carry it around, consider what would happen if you lost it. Paper avoids app data sharing, but a notebook left open on a shared desk is still visible."
       }
     },
     "phone-calendar": {
       "title": "A phone calendar can fit an existing habit",
       "paragraphs": {
-        "first": "If you already check a calendar every day, adding period dates there may feel straightforward. Use labels you understand, and decide how much detail belongs in each entry.",
-        "second": "Check whether that calendar is shared, synced to another device, or connected to a work or family account. Review notification previews before adding a reminder with sensitive wording."
+        "first": "If you already check a calendar every day, adding period dates there may feel straightforward. Use labels you understand, and decide how much detail belongs in each entry. A recurring event can work as a simple reminder, although it will not adjust when your cycle changes.",
+        "second": "Check whether that calendar is shared, synced to another device, or connected to a work or family account. Review notification previews before adding a reminder with sensitive wording, because previews can appear on a locked screen."
       }
     },
     "period-app": {
       "title": "A period app groups your entries together",
       "paragraphs": {
-        "first": "Depending on the app, you may be able to record flow, symptoms, and moods alongside period dates. Check the actual feature list rather than assuming every tracker has the same tools.",
-        "second": "Mochi offers period tracking, mood and symptom logging, reminders, and collectible characters. Its core features work offline without an account, according to our published product information and privacy policy. We make Mochi, so this is a description of our app, not an independent product ranking."
+        "first": "Depending on the app, you may be able to record flow, symptoms and moods alongside period dates, see your cycle lengths calculated for you and get an estimate of your next period. Check the actual feature list rather than assuming every tracker has the same tools.",
+        "second": "Predictions are only as good as the dates you enter, and cycles naturally vary. Treat a predicted date as an estimate and record the real date when your period arrives.",
+        "third": "Mochi offers period tracking, mood and symptom logging, reminders and collectible characters. Its core features work offline without an account, according to our published product information and privacy policy. We make Mochi, so this is a description of our app, not an independent product ranking."
       }
     },
     "compare-the-options": {
-      "title": "Compare the everyday tradeoffs",
+      "title": "Compare the everyday trade-offs",
       "paragraphs": {
         "first": "Use these questions to narrow down your choice. For apps and digital calendars, the answer depends on the product and the settings you choose."
       },
       "table": {
         "caption": "Questions to ask when choosing a tracking method",
-        "columns": [
-          "What matters to you?",
-          "Paper calendar",
-          "Phone calendar",
-          "Period app"
-        ],
+        "columns": ["What matters to you?", "Paper calendar", "Phone calendar", "Period app"],
         "rows": [
-          [
-            "Getting started",
-            "A calendar and pen",
-            "A calendar you already use",
-            "Choose and set up an app"
-          ],
-          [
-            "Adding detail",
-            "Write your own notes",
-            "Use the event notes",
-            "Check which logs are supported"
-          ],
-          [
-            "Reminders",
-            "Arrange your own prompt",
-            "Check notification settings",
-            "Check available reminders"
-          ],
-          [
-            "Privacy check",
-            "Who can see the paper?",
-            "Is the calendar shared or synced?",
-            "Where do entries go?"
-          ]
+          ["Getting started", "A calendar and pen", "A calendar you already use", "Choose and set up an app"],
+          ["Cycle length", "Count the days yourself", "Count the days yourself", "Usually calculated for you"],
+          ["Next period estimate", "Work it out yourself", "A fixed repeating event at most", "Usually estimated from your history"],
+          ["Adding detail", "Write your own notes", "Use the event notes", "Check which logs are supported"],
+          ["Reminders", "Arrange your own prompt", "Check notification settings", "Check available reminders"],
+          ["Privacy check", "Who can see the paper?", "Is the calendar shared or synced?", "Where do entries go, and who can access them?"]
         ]
+      }
+    },
+    "privacy-questions": {
+      "title": "What to check before you trust a period app with your data",
+      "paragraphs": {
+        "first": "Period data is health data, so it is worth checking how an app handles it before you start. In 2021 the US Federal Trade Commission alleged that the period app Flo had passed users' health information to outside analytics companies despite promising to keep it private, and finalised an order against the company.",
+        "second": "On iPhone, every App Store page has a privacy section where developers declare which data is used to track you, which is linked to your identity and which is not. Apple notes that developers report this information themselves, so read it alongside the app's privacy policy.",
+        "third": ["Our guide to ", { "postId": "floAlternatives", "label": "private alternatives to Flo" }, " compares how several period apps handle accounts and data, and our ", { "postId": "privacy", "label": "private period app guide for iPhone" }, " explains the settings to check."]
+      },
+      "items": {
+        "account": "Do you need an account to use it, or can you track without one?",
+        "storage": "Are your entries stored only on your phone, or synced to the developer's servers?",
+        "sharing": "Does the App Store privacy section list any data used to track you?",
+        "export": "Can you export your history if you want to switch apps?",
+        "delete": "Can you delete your data, and does the policy explain how?"
       }
     },
     "try-a-small-routine": {
       "title": "Try a routine you can maintain",
       "paragraphs": {
         "first": "For your next entries, choose one place to record bleeding dates. Add a short symptom note if you want to remember it. Avoid splitting the same information across several tools unless you have a reason to keep a second copy.",
-        "second": "After using it for a while, look back at your entries. Can you find the information you need? Is anything making logging awkward? Change that part of the routine before adding more fields or reminders."
+        "second": ["After a few cycles, look back at your entries. Can you find the information you need? Is anything making logging awkward? Change that part of the routine before adding more fields or reminders. Our guide on ", { "postId": "tracking", "label": "how to track your period" }, " explains what to record and how to count your cycle length."]
+      }
+    },
+    "switching-methods": {
+      "title": "Switching methods without losing your history",
+      "paragraphs": {
+        "first": "You do not need to copy every detail when you change method. The start date of each period is the most useful thing to carry over, because it lets you keep counting cycle lengths. Add end dates and any notes you would want to show a doctor.",
+        "second": "If you are leaving an app, look for an export option before deleting your account. A screenshot of past cycles is better than nothing if there is no export."
       }
     },
     "know-the-limits": {
@@ -84,11 +85,23 @@
   "faq": {
     "app": {
       "question": "Do I need an app to track my period?",
-      "answer": "No. You can record bleeding dates in a notebook, paper calendar, phone calendar, or period app. Choose a method you can use consistently and review later."
+      "answer": "No. You can record bleeding dates in a notebook, paper calendar, phone calendar or period app. Choose a method you can use consistently and review later."
     },
     "record": {
       "question": "What is the best way to track my period?",
-      "answer": "Choose a method you can use consistently: a period app, calendar, or notebook. Record when bleeding starts and ends, its heaviness, and any symptoms you want to follow. Reviewing your entries can help you notice patterns and changes."
+      "answer": "Choose a method you can use consistently: a period app, calendar or notebook. Record when bleeding starts and ends, its heaviness and any symptoms you want to follow. Reviewing your entries can help you notice patterns and changes."
+    },
+    "calendar-enough": {
+      "question": "Is a calendar enough to track my period?",
+      "answer": "Yes, if you mainly want your bleeding dates. You will count cycle lengths yourself. An app is more convenient if you want those calculations, symptom logs and reminders in one place."
+    },
+    "private": {
+      "question": "Are period tracking apps safe for my privacy?",
+      "answer": "It depends on the app. Check whether it needs an account, where it stores your entries, what its App Store privacy section declares and whether you can export and delete your data."
+    },
+    "accurate": {
+      "question": "Are period app predictions accurate?",
+      "answer": "They are estimates based on the dates you enter. Cycles naturally vary, so a predicted date can be off. Always record the actual date your period starts."
     },
     "estimates": {
       "question": "Can I use Mochi as birth control?",

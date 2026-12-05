@@ -1,71 +1,126 @@
 {
-  "title": "Cómo llevar un registro de tu regla: guía para empezar",
-  "description": "Aprende a registrar tu regla, qué fechas y síntomas anotar y cómo interpretar las estimaciones, con un ejemplo de calendario y señales para consultar.",
-  "imageAlt": "Mochi con un lápiz junto a un calendario rosa sobre fondo verde menta",
-  "intro": "Empieza anotando cuándo comienza y termina tu regla. Puedes usar una libreta, un calendario o una aplicación. Elige un lugar donde encuentres las notas con facilidad y añade los detalles que te resulten útiles.",
+  "title": "Cómo llevar un registro de tu regla: guía sencilla para empezar",
+  "description": "Cómo registrar tu regla paso a paso: qué anotar, cómo calcular la duración de tu ciclo, qué es lo habitual y qué cambios conviene enseñar a un médico.",
+  "imageAlt": "Mochi sostiene un lápiz junto a un calendario rosa sobre fondo menta",
+  "intro": "Para llevar el registro de tu regla, anota el día en que empieza el sangrado y el día en que termina, en cada ciclo y siempre en el mismo sitio. Sirve una libreta, un calendario o una app de la regla. Tras unos cuantos ciclos podrás calcular cuánto duran tus ciclos, notar cambios pronto y dar a un médico información clara si algo te parece distinto.",
   "sections": {
     "what-tracking-means": {
-      "title": "¿Qué significa registrar la regla?",
+      "title": "¿Qué significa llevar un registro de la regla?",
       "paragraphs": {
-        "first": "Es guardar las fechas de sangrado y, si quieres, los síntomas o el ánimo. El ciclo empieza el primer día de la regla. Cuenta desde ese día hasta el anterior a la siguiente regla para conocer su duración.",
-        "second": "Un registro describe lo que ocurrió. Una predicción estima lo que podría pasar después. Distinguirlos facilita entender tus entradas."
+        "first": "Registrar la regla es anotar los días de sangrado y, si quieres, los síntomas o el estado de ánimo. El ciclo menstrual empieza el primer día de la regla. Cuenta desde ese día hasta el día anterior a la siguiente regla para saber cuánto duró ese ciclo.",
+        "second": "Un registro anota lo que ha pasado. Una predicción estima lo que podría pasar después. Mantener ambas cosas separadas hace que tus notas sean más fáciles de entender."
+      }
+    },
+    "why-track": {
+      "title": "¿Por qué registrar la regla?",
+      "paragraphs": {
+        "first": "La Office on Women's Health de EE. UU. recomienda llevar el control de la regla para saber qué es normal para ti. Cuando conoces tu patrón habitual, es más fácil notar si una regla llega mucho antes o después de lo esperado, dura más o se siente distinta.",
+        "second": "Un registro también facilita las consultas. En lugar de adivinar cuándo empezó tu última regla o cuánto duró el dolor, puedes enseñar tus notas. Además te ayuda a organizarte, por ejemplo, para llevar productos menstruales encima los días en que esperas la regla."
       }
     },
     "what-to-record": {
-      "title": "Empieza con notas sencillas",
+      "title": "¿Qué deberías anotar?",
       "paragraphs": {
-        "first": "No tienes que rellenar todos los campos. Empieza por las fechas y elige qué otros detalles te gustaría consultar más adelante."
+        "first": "No hace falta rellenar todos los campos de una app. Empieza por las fechas y añade los detalles que la Office on Women's Health recomienda registrar cuando sean relevantes para ti."
       },
       "items": {
-        "dates": "Inicio y fin: anota los días de sangrado con un método constante.",
-        "flow": "Flujo: por ejemplo, leve, medio o abundante. Anota el manchado por separado.",
-        "symptoms": "Síntomas: qué notaste, cuándo ocurrió y cómo afectó a tu día.",
-        "mood": "Ánimo o energía: inclúyelos si te ayudan. También puedes dejarlos en blanco."
+        "dates": "Fechas de inicio y fin: anota cada día de sangrado, siempre de la misma forma.",
+        "flow": "Flujo: basta con una descripción corta como leve, moderado o abundante. Anotar cuántas compresas o tampones usas los días abundantes aporta información útil. Anota el manchado por separado.",
+        "symptoms": "Síntomas: cólicos, dolor de cabeza, hinchazón, pechos sensibles o cualquier otra cosa que notes, y cuándo ocurrió.",
+        "impact": "Impacto: si el dolor o el sangrado te hicieron faltar a clase, al trabajo o cancelar planes.",
+        "mood": "Ánimo o energía: inclúyelos si te ayudan a describir cómo te sentiste. Dejarlos en blanco también está bien."
       },
-      "after": "Basta con una nota breve que entiendas después. Puedes llevarla a una consulta para explicar un cambio."
+      "after": "Basta con una nota breve que entiendas más adelante. También puedes llevar tus notas a una consulta si quieres ayuda para explicar un cambio."
+    },
+    "how-to-count": {
+      "title": "Cómo calcular la duración de tu ciclo",
+      "paragraphs": {
+        "first": "El día 1 del ciclo es el primer día de sangrado real, no de manchado. El ciclo termina el día anterior a la siguiente regla. El número de días entre ambos, contando el día 1, es la duración del ciclo. La duración de la regla es simplemente el número de días que sangras.",
+        "second": "Según la Office on Women's Health, un ciclo típico dura 28 días, pero la duración varía entre personas y de un mes a otro. Se considera que la regla es regular si suele llegar cada 24 a 38 días.",
+        "third": "Tras unos cuantos ciclos, fíjate en el intervalo más corto y el más largo que hayas anotado. Ese rango dice más que una media, porque muestra cuánto suele variar tu propio ciclo."
+      },
+      "table": {
+        "caption": "Lo que la Office on Women's Health de EE. UU. describe como habitual según la edad.",
+        "columns": ["Edad", "Qué es lo habitual"],
+        "rows": [
+          ["Adolescencia", "Durante unos años tras la primera regla son frecuentes los ciclos de más de 38 días. Suelen hacerse más regulares en tres años."],
+          ["De 20 a 39 años", "Los ciclos suelen ser regulares y durar de 24 a 38 días."],
+          ["A partir de los 40", "Los ciclos pueden volverse irregulares al acercarse la menopausia."]
+        ]
+      }
     },
     "a-simple-example": {
-      "title": "Un ejemplo de registro",
+      "title": "Un ejemplo sencillo",
       "paragraphs": {
-        "first": "Imagina que la regla empieza el 4 de noviembre y termina el 8. La siguiente empieza el 3 de diciembre. Ese ciclo completo duró 29 días."
+        "first": "Imagina que tu regla empieza el 4 de noviembre y el sangrado termina el 8 de noviembre. La siguiente regla empieza el 3 de diciembre. Ese ciclo duró 29 días y la regla, cinco días."
       },
       "items": {
-        "start": "4 de noviembre: empieza la regla, flujo medio, cólicos por la tarde.",
-        "end": "8 de noviembre: último día de sangrado, flujo leve.",
-        "next": "3 de diciembre: empieza la siguiente regla y un nuevo ciclo."
+        "start": "4 de noviembre: empieza la regla; flujo moderado; cólicos por la tarde.",
+        "end": "8 de noviembre: último día de sangrado; flujo leve.",
+        "next": "3 de diciembre: empieza la siguiente regla; nuevo ciclo."
       },
-      "note": "Es un ejemplo inventado para explicar el cálculo, no una duración que debas alcanzar ni una predicción personal."
+      "note": "Este ejemplo es inventado y solo muestra cómo contar. No es una duración de ciclo a alcanzar ni una predicción para ti."
     },
     "when-to-start": {
-      "title": "¿Cuándo puedes empezar?",
+      "title": "¿Cuándo empezar?",
       "paragraphs": {
-        "first": "Desde la primera regla o en cualquier momento. Si estás a mitad de ciclo, empieza por lo que sabes y deja las fechas inciertas en blanco.",
-        "second": "Busca un momento cómodo, como cuando guardas tus productos menstruales. Reduce los recordatorios si molestan. La rutina debe encajar en tu vida."
+        "first": "Puedes registrar tus reglas desde la primera o empezar en cualquier momento. Si estás leyendo esto a mitad de ciclo, empieza por lo que sabes. Deja en blanco las fechas dudosas en lugar de adivinarlas.",
+        "second": "Elige un momento fácil para abrir tu registro, como cuando guardas tus productos menstruales. Si los recordatorios diarios te molestan, usa menos. La rutina tiene que adaptarse a tu vida.",
+        "third": ["¿No sabes si usar papel, el calendario del móvil o una app? Nuestra comparativa ", { "postId": "methods", "label": "app de la regla o calendario" }, " explica las ventajas y limitaciones de cada opción, incluida la privacidad."]
       }
     },
     "understanding-estimates": {
       "title": "Las fechas previstas son estimaciones",
       "paragraphs": {
-        "first": "Los ciclos varían y la regla puede empezar otro día. Anota la fecha real cuando ocurra. Una aplicación no diagnostica la causa de un cambio y las predicciones de Mochi no deben usarse como anticonceptivo.",
-        "second": "Si no sangras, puedes registrar síntomas, pero estos no identifican de forma fiable la fase ni confirman la ovulación. Consulta los cambios inesperados con un profesional sanitario."
+        "first": "Los ciclos varían, así que una app puede sugerir una fecha que no coincide con el inicio real del sangrado. Anota la fecha real cuando llegue. Una app de la regla no puede diagnosticar el motivo de un cambio, y las predicciones de Mochi no deben usarse como anticonceptivo.",
+        "second": ["Aunque no sangres, puedes llevar un diario de síntomas. Los síntomas por sí solos no identifican con fiabilidad la fase del ciclo ni confirman la ovulación. Si tu regla se retrasa, nuestra guía sobre el ", { "postId": "latePeriod", "label": "retraso de la regla sin embarazo" }, " explica los motivos más frecuentes."]
       }
     },
     "when-to-get-advice": {
-      "title": "Usa tus notas para pedir ayuda",
+      "title": "¿Qué cambios conviene enseñar a un médico?",
       "paragraphs": {
-        "first": "El NHS recomienda consultar si faltan tres reglas seguidas o se vuelven irregulares. Consulta antes si te preocupa. Si puede haber embarazo, hazte una prueba siguiendo sus instrucciones sin esperar más registros.",
-        "second": "Según nuestra política de privacidad, las funciones esenciales de Mochi funcionan sin conexión ni cuenta. Empieza por las fechas y añade ánimo o síntomas cuando te resulte útil."
+        "first": "La Office on Women's Health aconseja hablar con un médico o una enfermera si tu registro muestra alguna de estas situaciones. Consulta antes si algo de tu ciclo te preocupa."
+      },
+      "items": {
+        "length": "Tus ciclos duran a menudo menos de 24 días o más de 38.",
+        "missed": "No has tenido la regla en 90 días y no estás embarazada ni dando el pecho. El NHS también aconseja consultar si faltan tres reglas seguidas.",
+        "heavy": "Empapas una compresa o un tampón cada 1 o 2 horas, expulsas coágulos de más de unos 2,5 cm o sangras más de 8 días.",
+        "pain": "El dolor o el sangrado te impiden hacer tus actividades habituales.",
+        "first-period": "No has tenido la primera regla a los 15 años, o a los tres años de empezar a desarrollarse el pecho."
+      },
+      "note": "Si existe la posibilidad de embarazo, hazte una prueba siguiendo sus instrucciones en lugar de esperar a tener más anotaciones."
+    },
+    "mochi": {
+      "title": "Registrar la regla con Mochi",
+      "paragraphs": {
+        "first": "Si decides usar Mochi, sus funciones de registro principales funcionan sin conexión y sin cuenta, según nuestra política de privacidad. Puedes empezar por las fechas de la regla y añadir ánimo o síntomas cuando te resulten útiles."
       }
     }
   },
   "faq": {
     "meaning": {
-      "question": "¿Qué significa registrar la regla?",
-      "answer": "Es anotar las fechas de sangrado y los síntomas asociados. El ciclo se cuenta del primer día de una regla al día anterior a la siguiente."
+      "question": "¿Qué significa «llevar el registro de la regla»?",
+      "answer": "Significa anotar a lo largo del tiempo tus días de sangrado y los síntomas relacionados. El día 1 es el primer día de la regla. La duración del ciclo se cuenta desde ese día hasta el día anterior a la siguiente regla."
+    },
+    "how": {
+      "question": "¿Cómo registro mi regla por primera vez?",
+      "answer": "Anota la fecha en que empieza el sangrado y la fecha en que termina. Cuando empiece la siguiente regla, cuenta los días desde el último inicio: esa es la duración de tu ciclo. Añade síntomas solo si te resultan útiles."
+    },
+    "normal-length": {
+      "question": "¿Cuánto dura un ciclo menstrual normal?",
+      "answer": "Un ciclo típico dura 28 días, pero se consideran regulares los ciclos de 24 a 38 días. En la adolescencia, los ciclos suelen ser más largos e irregulares durante unos años."
+    },
+    "spotting": {
+      "question": "¿El manchado cuenta como el día 1 de la regla?",
+      "answer": "El día 1 suele ser el primer día de sangrado real. Anota el manchado por separado para que no altere el cálculo de tu ciclo."
     },
     "start": {
-      "question": "¿Cuándo debería empezar a registrar mi regla?",
-      "answer": "Desde la primera regla o más adelante. Empieza por las fechas conocidas y deja en blanco las que no recuerdes con seguridad."
+      "question": "¿Cuándo empezar a registrar la regla?",
+      "answer": "Puedes empezar desde tu primera regla o en cualquier momento. Comienza con las fechas que conoces y sigue anotando. Si empiezas a mitad de ciclo, deja en blanco las fechas dudosas."
+    },
+    "how-many": {
+      "question": "¿Cuántos ciclos hay que registrar para ver un patrón?",
+      "answer": "Con unos cuantos ciclos ya ves tu rango habitual. Cuantos más registres, más fácil será distinguir un cambio puntual de un patrón nuevo."
     },
     "estimates": {
       "question": "¿Puedo usar Mochi como anticonceptivo?",

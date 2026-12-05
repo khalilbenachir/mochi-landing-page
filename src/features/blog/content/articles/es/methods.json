@@ -1,98 +1,111 @@
 {
-  "title": "Aplicación de regla o calendario: ¿qué te conviene?",
-  "description": "Compara una aplicación menstrual, un cuaderno y el calendario del móvil para registrar tu ciclo, gestionar la privacidad y elegir recordatorios.",
-  "imageAlt": "Mochi entre un calendario rosa y un teléfono con marcas de verificación",
-  "intro": "Elige un método que puedas mantener. Un calendario de papel puede bastar para las fechas. Una aplicación puede reunir distintos tipos de notas. Puedes empezar con poco y cambiar después.",
+  "title": "App de la regla o calendario: ¿cuál es la mejor forma de registrar tu ciclo?",
+  "description": "¿Calendario de papel, calendario del móvil o app de la regla? Compara configuración, detalle, recordatorios y privacidad, y elige una rutina que te funcione.",
+  "imageAlt": "Mochi entre un calendario rosa y un teléfono con marcas de verificación sencillas",
+  "intro": "La mejor forma de registrar tu regla es la que vas a seguir usando. Un calendario de papel basta si solo quieres anotar los días de sangrado. El calendario del móvil te sirve si ya lo usas a diario. Una app de la regla merece la pena si quieres que calcule la duración de tus ciclos, reúna tus síntomas y te envíe recordatorios, siempre que te parezca bien cómo guarda tus datos.",
   "sections": {
     "paper-calendar": {
-      "title": "El calendario de papel requiere poca preparación",
+      "title": "Un calendario de papel apenas necesita preparación",
       "paragraphs": {
-        "first": "Marca los días de sangrado y añade notas breves. No hay que aprender una aplicación ni crear una cuenta. Guarda el calendario a mano.",
-        "second": "Piensa en quién puede verlo y qué pasaría si lo pierdes. El papel evita compartir datos mediante una app, pero una libreta abierta sigue siendo visible."
+        "first": "Marca los días de sangrado y añade una nota corta cuando algo merezca recordarse. No hay app que aprender ni cuenta que crear. Ten el calendario a mano para poder anotar cuando lo necesites.",
+        "second": "La contrapartida es que las cuentas las haces tú. Para saber cuánto dura tu ciclo, cuentas los días desde el inicio de una regla hasta el siguiente. Es fácil para un ciclo y más lento si quieres comparar varios.",
+        "third": "Piensa en quién más puede ver el calendario. Si lo llevas contigo, ¿qué pasaría si lo perdieras? El papel evita que una app comparta datos, pero una libreta abierta en un escritorio compartido sigue estando a la vista."
       }
     },
     "phone-calendar": {
-      "title": "El calendario del móvil aprovecha una costumbre",
+      "title": "El calendario del móvil encaja con un hábito que ya tienes",
       "paragraphs": {
-        "first": "Si ya lo consultas cada día, añadir la regla puede resultar cómodo. Usa nombres claros y decide cuánto detalle necesitas.",
-        "second": "Comprueba si está compartido, sincronizado o conectado a cuentas de trabajo o familiares. Revisa las vistas previas antes de añadir recordatorios sensibles."
+        "first": "Si ya miras un calendario cada día, añadir ahí las fechas de la regla puede resultarte natural. Usa etiquetas que entiendas y decide cuánto detalle pones en cada evento. Un evento repetido puede servir de recordatorio sencillo, aunque no se ajustará si tu ciclo cambia.",
+        "second": "Comprueba si ese calendario está compartido, sincronizado con otro dispositivo o vinculado a una cuenta del trabajo o de la familia. Revisa también la vista previa de las notificaciones antes de crear un recordatorio con un texto delicado, porque puede aparecer en la pantalla bloqueada."
       }
     },
     "period-app": {
-      "title": "Una aplicación reúne tus registros",
+      "title": "Una app de la regla reúne todas tus notas",
       "paragraphs": {
-        "first": "Según la app, podrás añadir flujo, síntomas y ánimo junto a las fechas. Consulta las funciones reales: no todas ofrecen las mismas herramientas.",
-        "second": "Mochi incluye seguimiento, ánimo, síntomas, recordatorios y personajes coleccionables. Según nuestra documentación y política, sus funciones esenciales funcionan sin conexión ni cuenta. Desarrollamos Mochi: esta descripción no es una clasificación independiente."
+        "first": "Según la app, puedes anotar el flujo, los síntomas y el ánimo junto con las fechas de la regla, ver calculada la duración de tus ciclos y recibir una estimación de la próxima regla. Revisa la lista real de funciones en lugar de suponer que todas las apps hacen lo mismo.",
+        "second": "Las predicciones dependen de las fechas que introduces, y los ciclos varían de forma natural. Toma una fecha prevista como una estimación y anota la fecha real cuando llegue la regla.",
+        "third": "Mochi incluye seguimiento, ánimo, síntomas, recordatorios y personajes coleccionables. Según nuestra documentación y política, sus funciones esenciales funcionan sin conexión ni cuenta. Desarrollamos Mochi: esta descripción no es una clasificación independiente."
       }
     },
     "compare-the-options": {
-      "title": "Compara las diferencias del día a día",
+      "title": "Compara las ventajas en el día a día",
       "paragraphs": {
-        "first": "Estas preguntas ayudan a elegir. En herramientas digitales, las respuestas dependen del producto y la configuración."
+        "first": "Usa estas preguntas para decidirte. En apps y calendarios digitales, la respuesta depende del producto y de los ajustes que elijas."
       },
       "table": {
         "caption": "Preguntas para elegir un método de registro",
-        "columns": [
-          "¿Qué te importa?",
-          "Calendario de papel",
-          "Calendario del móvil",
-          "Aplicación de regla"
-        ],
+        "columns": ["¿Qué te importa?", "Calendario de papel", "Calendario del móvil", "App de la regla"],
         "rows": [
-          [
-            "Empezar",
-            "Calendario y bolígrafo",
-            "Tu calendario habitual",
-            "Elegir y configurar la app"
-          ],
-          [
-            "Añadir detalles",
-            "Escribir notas propias",
-            "Usar las notas del evento",
-            "Revisar los campos disponibles"
-          ],
-          [
-            "Recordatorios",
-            "Organizarlos por tu cuenta",
-            "Revisar notificaciones",
-            "Consultar los recordatorios"
-          ],
-          [
-            "Privacidad",
-            "¿Quién ve el papel?",
-            "¿Está compartido o sincronizado?",
-            "¿Adónde van los datos?"
-          ]
+          ["Empezar", "Un calendario y un bolígrafo", "Un calendario que ya usas", "Elegir y configurar una app"],
+          ["Duración del ciclo", "La cuentas tú", "La cuentas tú", "Suele calcularse por ti"],
+          ["Próxima regla", "La calculas tú", "Como mucho, un evento repetido fijo", "Suele estimarse a partir de tu historial"],
+          ["Añadir detalles", "Escribe tus notas", "Usa las notas del evento", "Comprueba qué registros admite"],
+          ["Recordatorios", "Organiza tu propio aviso", "Revisa las notificaciones", "Comprueba los recordatorios disponibles"],
+          ["Privacidad", "¿Quién puede ver el papel?", "¿El calendario está compartido o sincronizado?", "¿Adónde van los datos y quién puede verlos?"]
         ]
+      }
+    },
+    "privacy-questions": {
+      "title": "Qué comprobar antes de confiar tus datos a una app de la regla",
+      "paragraphs": {
+        "first": "Los datos de la regla son datos de salud, así que conviene revisar cómo los trata una app antes de empezar. En 2021, la Comisión Federal de Comercio de EE. UU. (FTC) acusó a la app Flo de haber pasado información de salud de sus usuarias a empresas de análisis externas pese a haber prometido mantenerla en privado, y dictó una orden definitiva contra la empresa.",
+        "second": "En el iPhone, cada página de la App Store tiene una sección de privacidad en la que el desarrollador indica qué datos se usan para rastrearte, cuáles están vinculados a tu identidad y cuáles no. Apple señala que son los propios desarrolladores quienes declaran esta información, así que léela junto con la política de privacidad de la app.",
+        "third": ["Nuestra guía de ", { "postId": "floAlternatives", "label": "alternativas privadas a Flo" }, " compara cómo gestionan cuentas y datos varias apps de la regla, y nuestra guía de la ", { "postId": "privacy", "label": "app de la regla privada para iPhone" }, " explica qué ajustes revisar."]
+      },
+      "items": {
+        "account": "¿Necesitas una cuenta o puedes registrar la regla sin ella?",
+        "storage": "¿Tus notas se quedan solo en el teléfono o se sincronizan con los servidores del desarrollador?",
+        "sharing": "¿La sección de privacidad de la App Store indica datos usados para rastrearte?",
+        "export": "¿Puedes exportar tu historial si quieres cambiar de app?",
+        "delete": "¿Puedes borrar tus datos y la política explica cómo hacerlo?"
       }
     },
     "try-a-small-routine": {
       "title": "Prueba una rutina que puedas mantener",
       "paragraphs": {
-        "first": "Elige un lugar para las próximas fechas. Añade una nota sobre síntomas si te interesa. Evita repartir la misma información entre herramientas sin un motivo para guardar otra copia.",
-        "second": "Revisa tus notas después de un tiempo. ¿Encuentras lo que necesitas? Ajusta lo que dificulte registrar antes de añadir más campos o recordatorios."
+        "first": "Para tus próximas notas, elige un único lugar para las fechas de sangrado. Añade una nota breve sobre síntomas si quieres recordarlos. Evita repartir la misma información entre varias herramientas salvo que tengas un motivo para guardar una copia.",
+        "second": ["Tras unos cuantos ciclos, repasa tus notas. ¿Encuentras lo que necesitas? ¿Hay algo que haga incómodo anotar? Cambia esa parte antes de añadir más campos o recordatorios. Nuestra guía para ", { "postId": "tracking", "label": "llevar el registro de la regla" }, " explica qué anotar y cómo calcular la duración del ciclo."]
+      }
+    },
+    "switching-methods": {
+      "title": "Cambiar de método sin perder tu historial",
+      "paragraphs": {
+        "first": "No hace falta copiar todos los detalles al cambiar de método. La fecha de inicio de cada regla es lo más útil que puedes conservar, porque te permite seguir calculando la duración de los ciclos. Añade las fechas de fin y las notas que querrías enseñar a un médico.",
+        "second": "Si dejas una app, busca una opción de exportación antes de borrar tu cuenta. Si no la hay, una captura de pantalla de tus ciclos anteriores es mejor que nada."
       }
     },
     "know-the-limits": {
       "title": "Todos los métodos tienen límites",
       "paragraphs": {
-        "first": "Un registro ayuda a describir lo que notas, pero no explica su causa. Las predicciones de Mochi son estimaciones y no deben usarse como anticoncepción ni diagnóstico.",
+        "first": "Un registro te ayuda a describir lo que has notado. No puede explicar por qué apareció un síntoma. Las predicciones de Mochi son estimaciones y no deben usarse como anticonceptivo ni como diagnóstico.",
         "second": "Si te preocupa un cambio, lleva tus notas a un profesional sanitario. No necesitas un registro perfecto para pedir ayuda."
       }
     }
   },
   "faq": {
     "app": {
-      "question": "¿Necesito una aplicación para registrar mi regla?",
-      "answer": "No. Puedes usar libreta, calendario de papel, calendario del móvil o app. Elige un método constante que puedas consultar después."
+      "question": "¿Necesito una app para registrar mi regla?",
+      "answer": "No. Puedes anotar tus días de sangrado en una libreta, un calendario de papel, el calendario del móvil o una app. Elige un método que uses con constancia y que puedas repasar después."
     },
     "record": {
       "question": "¿Cuál es la mejor forma de registrar la regla?",
-      "answer": "La que puedas mantener. Anota inicio, fin, intensidad y síntomas relevantes para reconocer patrones y cambios."
+      "answer": "Elige un método que vayas a usar de verdad: app, calendario o libreta. Anota cuándo empieza y termina el sangrado, su abundancia y los síntomas que quieras seguir. Repasar tus notas te ayuda a ver patrones y cambios."
+    },
+    "calendar-enough": {
+      "question": "¿Basta con un calendario para registrar la regla?",
+      "answer": "Sí, si sobre todo quieres anotar los días de sangrado. Tendrás que contar tú la duración de los ciclos. Una app es más cómoda si quieres esos cálculos, un diario de síntomas y recordatorios en un mismo lugar."
+    },
+    "private": {
+      "question": "¿Las apps de la regla son seguras para mi privacidad?",
+      "answer": "Depende de la app. Comprueba si exige una cuenta, dónde guarda tus notas, qué declara su sección de privacidad en la App Store y si puedes exportar y borrar tus datos."
+    },
+    "accurate": {
+      "question": "¿Son precisas las predicciones de las apps de la regla?",
+      "answer": "Son estimaciones basadas en las fechas que introduces. Los ciclos varían de forma natural, así que una fecha prevista puede no acertar. Anota siempre la fecha real en que empieza tu regla."
     },
     "estimates": {
       "question": "¿Puedo usar Mochi como anticonceptivo?",
-      "answer": "No. Las predicciones sirven como orientación, no como anticoncepción, diagnóstico ni consejo médico."
+      "answer": "No. Sus predicciones son estimaciones informativas y no sirven como anticoncepción, diagnóstico ni consejo médico."
     }
   }
 }

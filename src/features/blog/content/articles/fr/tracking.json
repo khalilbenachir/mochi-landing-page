@@ -1,75 +1,130 @@
 {
-  "title": "Comment suivre ses règles : le guide pour débuter",
-  "description": "Apprenez à suivre vos règles, à noter dates et symptômes et à comprendre les estimations, avec un exemple de calendrier et des repères pour consulter.",
-  "imageAlt": "Mochi tient un crayon près d’un calendrier rose sur fond vert menthe",
-  "intro": "Commencez par noter le début et la fin de vos règles. Un carnet, un calendrier ou une application peuvent convenir. Choisissez un endroit où retrouver facilement vos notes, puis ajoutez les détails qui vous sont utiles.",
+  "title": "Comment suivre ses règles : le guide simple pour débuter",
+  "description": "Comment suivre ses règles pas à pas : quoi noter, comment calculer la durée de son cycle, ce qui est habituel et quels changements montrer à un médecin.",
+  "imageAlt": "Mochi tient un crayon à côté d’un calendrier rose sur fond menthe",
+  "intro": "Pour suivre vos règles, notez le jour où les saignements commencent et celui où ils s’arrêtent, à chaque cycle, au même endroit. Un carnet, un calendrier ou une application de règles conviennent. Après quelques cycles, vous pouvez calculer la durée de vos cycles, repérer vite un changement et donner à un médecin des informations claires si quelque chose vous semble différent.",
   "sections": {
     "what-tracking-means": {
       "title": "Que veut dire suivre ses règles ?",
       "paragraphs": {
-        "first": "C’est garder une trace des saignements et, si vous le souhaitez, des symptômes ou de l’humeur. Le cycle commence au premier jour des règles. Comptez de ce jour jusqu’à la veille des règles suivantes pour connaître sa durée.",
-        "second": "Une note décrit ce qui s’est passé. Une prédiction estime ce qui pourrait arriver. Distinguer les deux rend votre suivi plus facile à comprendre."
+        "first": "Suivre ses règles, c’est garder une trace des jours de saignement et, si vous le souhaitez, de vos symptômes ou de votre humeur. Le cycle menstruel commence le premier jour des règles. Comptez de ce jour jusqu’à la veille des règles suivantes pour connaître la durée de ce cycle.",
+        "second": "Un journal de règles enregistre ce qui s’est passé. Une prévision estime ce qui pourrait arriver. Séparer les deux rend vos notes plus faciles à comprendre."
+      }
+    },
+    "why-track": {
+      "title": "Pourquoi suivre ses règles ?",
+      "paragraphs": {
+        "first": "L’Office on Women’s Health américain conseille de suivre ses règles pour savoir ce qui est normal pour soi. Une fois votre rythme habituel connu, il devient plus facile de remarquer des règles qui arrivent beaucoup plus tôt ou plus tard que prévu, durent plus longtemps ou semblent différentes.",
+        "second": "Un journal facilite aussi les consultations. Au lieu de deviner la date de vos dernières règles ou la durée d’une douleur, vous pouvez montrer vos notes. Il aide aussi à s’organiser, par exemple pour avoir des protections sur soi les jours où les règles sont attendues."
       }
     },
     "what-to-record": {
-      "title": "Des premières notes toutes simples",
+      "title": "Que faut-il noter ?",
       "paragraphs": {
-        "first": "Vous n’avez pas besoin de remplir tous les champs d’une application. Commencez par les dates, puis choisissez les détails que vous aimeriez retrouver."
+        "first": "Inutile de remplir tous les champs d’une application. Commencez par les dates, puis ajoutez les détails que l’Office on Women’s Health conseille de suivre quand ils vous concernent."
       },
       "items": {
-        "dates": "Dates de début et de fin : notez les jours de saignement avec une méthode constante.",
-        "flow": "Flux : léger, moyen ou abondant, par exemple. Notez les petits saignements hors règles séparément.",
-        "symptoms": "Symptômes : ce que vous avez remarqué, à quel moment et avec quel effet sur votre journée.",
-        "mood": "Humeur ou énergie : ajoutez ces informations si elles vous aident. Vous pouvez aussi les laisser vides."
+        "dates": "Dates de début et de fin : notez chaque jour de saignement, toujours de la même façon.",
+        "flow": "Flux : une description courte comme léger, moyen ou abondant suffit. Le nombre de serviettes ou de tampons utilisés les jours abondants apporte une information utile. Notez les spottings à part.",
+        "symptoms": "Symptômes : crampes, maux de tête, ballonnements, seins sensibles ou tout autre signe, avec le moment où il est apparu.",
+        "impact": "Retentissement : si la douleur ou les saignements vous ont fait manquer les cours, le travail ou une activité.",
+        "mood": "Humeur ou énergie : ajoutez-les si cela vous aide à décrire ce que vous avez ressenti. Les laisser vides est tout à fait possible."
       },
-      "after": "Une note courte que vous comprendrez plus tard suffit. Vous pouvez l’apporter en consultation pour expliquer un changement."
+      "after": "Une note brève que vous comprendrez plus tard suffit. Vous pouvez aussi l’apporter en consultation si vous voulez de l’aide pour expliquer un changement."
+    },
+    "how-to-count": {
+      "title": "Comment calculer la durée de son cycle ?",
+      "paragraphs": {
+        "first": "Le jour 1 du cycle est le premier jour de vrais saignements, pas de spotting. Le cycle se termine la veille des règles suivantes. Le nombre de jours entre les deux, jour 1 compris, correspond à la durée du cycle. La durée des règles, elle, correspond au nombre de jours de saignement.",
+        "second": "Selon l’Office on Women’s Health, un cycle typique dure 28 jours, mais la durée varie d’une personne à l’autre et d’un mois à l’autre. Les règles sont considérées comme régulières si elles reviennent en général tous les 24 à 38 jours.",
+        "third": "Après quelques cycles, regardez l’écart le plus court et le plus long que vous avez notés. Cette fourchette en dit plus qu’une moyenne, car elle montre de combien votre cycle varie habituellement."
+      },
+      "table": {
+        "caption": "Ce que l’Office on Women’s Health américain décrit comme habituel selon l’âge.",
+        "columns": ["Âge", "Ce qui est habituel"],
+        "rows": [
+          ["Adolescence", "Des cycles de plus de 38 jours sont fréquents pendant quelques années après les premières règles. Ils deviennent en général plus réguliers en trois ans."],
+          ["20 à 39 ans", "Les cycles sont en général réguliers et durent de 24 à 38 jours."],
+          ["40 ans et plus", "Les cycles peuvent devenir irréguliers à l’approche de la ménopause."]
+        ]
+      }
     },
     "a-simple-example": {
-      "title": "Un exemple concret de suivi",
+      "title": "Un exemple simple",
       "paragraphs": {
-        "first": "Imaginons des règles qui commencent le 4 novembre et se terminent le 8 novembre. Les suivantes débutent le 3 décembre : le cycle achevé a duré 29 jours."
+        "first": "Imaginons que vos règles commencent le 4 novembre et que les saignements s’arrêtent le 8 novembre. Les règles suivantes commencent le 3 décembre. Ce cycle a donc duré 29 jours, et les règles cinq jours."
       },
       "items": {
         "start": "4 novembre : début des règles, flux moyen, crampes le soir.",
         "end": "8 novembre : dernier jour de saignement, flux léger.",
-        "next": "3 décembre : nouvelles règles, début d’un nouveau cycle."
+        "next": "3 décembre : début des règles suivantes, nouveau cycle."
       },
-      "note": "Cet exemple fictif illustre le calcul. Ce n’est ni une durée à atteindre ni une prédiction personnelle."
+      "note": "Cet exemple est inventé pour montrer comment compter. Ce n’est ni une durée de cycle à atteindre ni une prévision pour vous."
     },
     "when-to-start": {
       "title": "Quand commencer ?",
       "paragraphs": {
-        "first": "Dès vos premières règles ou à n’importe quel moment. En milieu de cycle, notez ce que vous savez et laissez les dates incertaines vides.",
-        "second": "Choisissez un moment pratique, par exemple en rangeant vos protections. Réduisez les rappels s’ils vous agacent : cette habitude doit s’adapter à votre vie."
+        "first": "Vous pouvez noter vos règles dès les premières, ou commencer à n’importe quel moment. Si vous lisez ceci en milieu de cycle, partez de ce que vous savez. Laissez les dates incertaines vides plutôt que de les deviner.",
+        "second": "Choisissez un moment facile pour ouvrir votre journal, par exemple quand vous rangez vos protections. Si les rappels quotidiens deviennent pénibles, réduisez-les. La routine doit s’adapter à votre vie.",
+        "third": ["Vous hésitez entre le papier, le calendrier du téléphone et une application ? Notre comparatif ", { "postId": "methods", "label": "application de règles ou calendrier" }, " présente les avantages et les limites de chaque option, confidentialité comprise."]
       }
     },
     "understanding-estimates": {
-      "title": "Les dates prédites restent des estimations",
+      "title": "Les dates prévues restent des estimations",
       "paragraphs": {
-        "first": "Les cycles varient : la date suggérée peut différer du début réel des règles. Notez la date réelle lorsque les saignements commencent. Une application ne diagnostique pas la cause d’un changement. Les prédictions Mochi ne doivent pas servir de contraception.",
-        "second": "Sans saignements, vous pouvez tenir un journal des symptômes. Ils ne permettent pas à eux seuls d’identifier fiablement une phase ou de confirmer l’ovulation. Parlez des changements inattendus à un professionnel de santé."
+        "first": "Les cycles peuvent varier : une application peut donc proposer une date qui ne correspond pas au début réel des saignements. Notez la vraie date quand elle arrive. Une application ne peut pas diagnostiquer la raison d’un changement, et les prévisions de Mochi ne doivent pas servir de contraception.",
+        "second": ["Si vous n’avez pas de saignements, vous pouvez quand même tenir un journal de symptômes. Les symptômes seuls ne permettent pas d’identifier de façon fiable la phase du cycle ni de confirmer l’ovulation. Si vos règles sont en retard, notre guide sur le ", { "postId": "latePeriod", "label": "retard de règles sans grossesse" }, " présente les raisons les plus fréquentes."]
       }
     },
     "when-to-get-advice": {
-      "title": "Vos notes peuvent aider en consultation",
+      "title": "Quels changements montrer à un médecin ?",
       "paragraphs": {
-        "first": "Le NHS conseille de consulter après trois absences de règles consécutives ou si les règles deviennent irrégulières. Consultez plus tôt si vous vous inquiétez. Si une grossesse est possible, faites un test selon sa notice sans attendre d’autres observations.",
-        "second": "D’après notre politique de confidentialité, les fonctions essentielles de Mochi marchent hors ligne et sans compte. Commencez par les dates, puis ajoutez l’humeur ou les symptômes si cela vous aide."
+        "first": "L’Office on Women’s Health conseille d’en parler à un médecin ou une sage-femme si votre journal montre l’une des situations suivantes. Consultez plus tôt si quelque chose dans votre cycle vous inquiète."
+      },
+      "items": {
+        "length": "Vos cycles durent régulièrement moins de 24 jours ou plus de 38 jours.",
+        "missed": "Vous n’avez pas eu de règles depuis 90 jours et vous n’êtes ni enceinte ni en train d’allaiter. Le NHS conseille aussi de consulter après trois cycles sans règles.",
+        "heavy": "Vous traversez une serviette ou un tampon toutes les 1 à 2 heures, perdez des caillots de plus de 2,5 cm environ ou saignez plus de 8 jours.",
+        "pain": "La douleur ou les saignements vous empêchent de mener vos activités habituelles.",
+        "first-period": "Vous n’avez pas eu vos premières règles à 15 ans, ou dans les trois ans suivant le début du développement des seins."
+      },
+      "note": "Si une grossesse est possible, faites un test de grossesse en suivant sa notice plutôt que d’attendre d’autres notes."
+    },
+    "mochi": {
+      "title": "Suivre ses règles avec Mochi",
+      "paragraphs": {
+        "first": "Si vous choisissez Mochi, ses fonctions de suivi principales marchent hors ligne et sans compte, d’après notre politique de confidentialité. Vous pouvez commencer par les dates de règles et ajouter humeur ou symptômes quand cela vous est utile."
       }
     }
   },
   "faq": {
     "meaning": {
-      "question": "Que signifie suivre ses règles ?",
-      "answer": "C’est noter les dates des saignements et les symptômes associés. Le cycle va du premier jour des règles jusqu’à la veille des suivantes."
+      "question": "Que veut dire « suivre ses règles » ?",
+      "answer": "Suivre ses règles, c’est noter dans le temps ses jours de saignement et les symptômes associés. Le jour 1 est le premier jour des règles. La durée du cycle se compte de ce jour jusqu’à la veille des règles suivantes."
+    },
+    "how": {
+      "question": "Comment suivre ses règles pour la première fois ?",
+      "answer": "Notez la date de début et la date de fin des saignements. Quand les règles suivantes commencent, comptez les jours depuis le dernier début pour obtenir la durée du cycle. N’ajoutez les symptômes que s’ils vous sont utiles."
+    },
+    "normal-length": {
+      "question": "Quelle est la durée normale d’un cycle menstruel ?",
+      "answer": "Un cycle typique dure 28 jours, mais un cycle de 24 à 38 jours est considéré comme régulier. À l’adolescence, les cycles sont souvent plus longs et moins réguliers pendant quelques années."
+    },
+    "spotting": {
+      "question": "Le spotting compte-t-il comme premier jour des règles ?",
+      "answer": "Le jour 1 correspond en général au premier jour de vrais saignements. Notez le spotting à part pour qu’il ne fausse pas le calcul de votre cycle."
     },
     "start": {
       "question": "Quand commencer à suivre ses règles ?",
-      "answer": "Dès les premières règles ou plus tard. Commencez avec les dates que vous connaissez et laissez les dates incertaines vides."
+      "answer": "Vous pouvez commencer dès vos premières règles ou à tout moment. Partez des dates que vous connaissez et continuez à noter. Si vous commencez en milieu de cycle, laissez les dates incertaines vides."
+    },
+    "how-many": {
+      "question": "Combien de cycles faut-il suivre pour voir une tendance ?",
+      "answer": "Quelques cycles suffisent pour voir votre fourchette habituelle. Plus vous en notez, plus il est facile de distinguer un changement ponctuel d’une nouvelle tendance."
     },
     "estimates": {
       "question": "Puis-je utiliser Mochi comme contraception ?",
-      "answer": "Non. Les prédictions de Mochi sont des estimations pour mieux connaître vos règles, sans valeur de contraception, de diagnostic ou de conseil médical."
+      "answer": "Non. Les prévisions de Mochi sont des estimations pour mieux connaître son cycle, pas une contraception, un diagnostic ou un avis médical."
     }
   }
 }

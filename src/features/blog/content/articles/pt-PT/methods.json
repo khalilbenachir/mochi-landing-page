@@ -1,98 +1,111 @@
 {
-  "title": "Aplicação menstrual ou calendário: qual escolher?",
-  "description": "Compara uma aplicação menstrual, um caderno e o calendário do telemóvel para registos, privacidade e lembretes e escolhe uma rotina que te seja útil.",
-  "imageAlt": "Mochi entre um calendário rosa e um telemóvel com sinais de confirmação",
-  "intro": "Escolhe um método que consigas manter. Um calendário de papel pode chegar para as datas. Uma aplicação reúne diferentes tipos de registos. Podes começar com pouco e mudar depois.",
+  "title": "Aplicação menstrual ou calendário: qual é a melhor forma de acompanhar o ciclo?",
+  "description": "Calendário de papel, calendário do telemóvel ou aplicação menstrual? Compara configuração, detalhe, lembretes e privacidade e escolhe uma rotina que funcione.",
+  "imageAlt": "Mochi entre um calendário cor-de-rosa e um telemóvel com marcas de verificação simples",
+  "intro": "A melhor forma de acompanhar a menstruação é a que vais continuar a usar. Um calendário de papel chega se só queres registar os dias de hemorragia. O calendário do telemóvel serve se já o usas todos os dias. Uma aplicação menstrual vale a pena se queres a duração dos ciclos calculada, os sintomas no mesmo sítio e lembretes, desde que estejas à vontade com a forma como guarda os teus dados.",
   "sections": {
     "paper-calendar": {
-      "title": "O calendário de papel exige pouca preparação",
+      "title": "Um calendário de papel quase não exige preparação",
       "paragraphs": {
-        "first": "Marca os dias de sangramento e acrescenta notas curtas. Não há aplicação para aprender nem conta para criar. Guarda o calendário à mão.",
-        "second": "Pensa em quem o pode ver e no que aconteceria se o perdesses. O papel evita a partilha por aplicações, mas um caderno aberto continua visível."
+        "first": "Marca os dias de hemorragia e acrescenta uma nota curta quando algo merecer ser lembrado. Não há aplicação para aprender nem conta para criar. Guarda o calendário num sítio à mão para poderes registar quando precisares.",
+        "second": "Em contrapartida, as contas ficam contigo. Para saberes a duração do ciclo, contas os dias desde o início de uma menstruação até à seguinte. É simples para um ciclo e mais demorado quando queres comparar vários.",
+        "third": "Pensa em quem mais pode ver o calendário. Se o levas contigo, o que aconteceria se o perdesses? O papel evita a partilha de dados por aplicações, mas um caderno aberto numa secretária partilhada continua visível."
       }
     },
     "phone-calendar": {
-      "title": "O calendário do telemóvel aproveita um hábito",
+      "title": "O calendário do telemóvel encaixa num hábito que já tens",
       "paragraphs": {
-        "first": "Se já o consultas todos os dias, acrescentar a menstruação pode ser prático. Usa nomes claros e decide quanto detalhe queres registar.",
-        "second": "Verifica se está partilhado, sincronizado ou associado a contas de trabalho ou família. Revê as pré-visualizações antes de criares lembretes sensíveis."
+        "first": "Se já consultas um calendário todos os dias, juntar-lhe as datas da menstruação pode ser natural. Usa nomes que percebas e decide quanto detalhe vai em cada evento. Um evento recorrente pode servir de lembrete simples, mas não se ajusta se o teu ciclo mudar.",
+        "second": "Verifica se esse calendário está partilhado, sincronizado com outro dispositivo ou ligado a uma conta do trabalho ou da família. Confirma também a pré-visualização das notificações antes de criares um lembrete com um texto sensível, porque pode aparecer no ecrã bloqueado."
       }
     },
     "period-app": {
-      "title": "Uma aplicação reúne os teus registos",
+      "title": "Uma aplicação menstrual junta tudo no mesmo sítio",
       "paragraphs": {
-        "first": "Consoante a aplicação, podes acrescentar fluxo, sintomas e humor às datas. Confirma as funcionalidades reais, pois não são iguais em todas.",
-        "second": "O Mochi oferece acompanhamento, humor, sintomas, lembretes e personagens colecionáveis. Segundo a nossa documentação e política, as funcionalidades essenciais funcionam sem internet nem conta. Desenvolvemos o Mochi: esta descrição não é uma classificação independente."
+        "first": "Consoante a aplicação, podes registar o fluxo, os sintomas e o estado de espírito com as datas da menstruação, ver a duração dos ciclos calculada e receber uma estimativa da próxima menstruação. Confirma a lista real de funcionalidades em vez de partires do princípio de que todas as aplicações fazem o mesmo.",
+        "second": "As previsões dependem das datas que registas, e os ciclos variam naturalmente. Encara uma data prevista como uma estimativa e regista a data real quando a menstruação chegar.",
+        "third": "O Mochi oferece acompanhamento, humor, sintomas, lembretes e personagens colecionáveis. Segundo a nossa documentação e política, as funcionalidades essenciais funcionam sem internet nem conta. Desenvolvemos o Mochi: esta descrição não é uma classificação independente."
       }
     },
     "compare-the-options": {
-      "title": "Compara as diferenças no quotidiano",
+      "title": "Compara as vantagens no dia a dia",
       "paragraphs": {
-        "first": "Estas perguntas ajudam-te a escolher. Nas ferramentas digitais, as respostas dependem do produto e das definições."
+        "first": "Usa estas perguntas para decidir. Nas aplicações e nos calendários digitais, a resposta depende do produto e das definições que escolheres."
       },
       "table": {
-        "caption": "Perguntas para escolher um método de acompanhamento",
-        "columns": [
-          "O que te importa?",
-          "Calendário de papel",
-          "Calendário do telemóvel",
-          "Aplicação menstrual"
-        ],
+        "caption": "Perguntas para escolher um método de registo",
+        "columns": ["O que é importante para ti?", "Calendário de papel", "Calendário do telemóvel", "Aplicação menstrual"],
         "rows": [
-          [
-            "Começar",
-            "Calendário e caneta",
-            "O teu calendário habitual",
-            "Escolher e configurar a aplicação"
-          ],
-          [
-            "Detalhes",
-            "Escrever as tuas notas",
-            "Usar as notas do evento",
-            "Verificar os campos disponíveis"
-          ],
-          [
-            "Lembretes",
-            "Organizar por tua conta",
-            "Rever as notificações",
-            "Verificar os lembretes"
-          ],
-          [
-            "Privacidade",
-            "Quem vê o papel?",
-            "Está partilhado ou sincronizado?",
-            "Para onde vão os dados?"
-          ]
+          ["Começar", "Um calendário e uma caneta", "Um calendário que já usas", "Escolher e configurar uma aplicação"],
+          ["Duração do ciclo", "Contas tu", "Contas tu", "Normalmente calculada para ti"],
+          ["Próxima menstruação", "Estimas tu", "No máximo um evento recorrente fixo", "Normalmente estimada a partir do teu histórico"],
+          ["Detalhes", "Escreve as tuas notas", "Usa as notas do evento", "Vê que registos são suportados"],
+          ["Lembretes", "Cria o teu próprio aviso", "Verifica as notificações", "Vê os lembretes disponíveis"],
+          ["Privacidade", "Quem pode ver o papel?", "O calendário está partilhado ou sincronizado?", "Para onde vão os dados e quem lhes pode aceder?"]
         ]
+      }
+    },
+    "privacy-questions": {
+      "title": "O que verificar antes de confiares os teus dados a uma aplicação menstrual",
+      "paragraphs": {
+        "first": "Os dados da menstruação são dados de saúde, por isso vale a pena verificar como uma aplicação os trata antes de começares. Em 2021, a Comissão Federal do Comércio dos EUA (FTC) acusou a aplicação Flo de ter passado informações de saúde das utilizadoras a empresas externas de análise, apesar de ter prometido mantê-las privadas, e emitiu uma ordem definitiva contra a empresa.",
+        "second": "No iPhone, cada página da App Store tem uma secção de privacidade onde o programador indica que dados são usados para te seguir, quais estão ligados à tua identidade e quais não estão. A Apple refere que estas informações são declaradas pelos próprios programadores, por isso lê-as juntamente com a política de privacidade da aplicação.",
+        "third": ["O nosso guia de ", { "postId": "floAlternatives", "label": "alternativas privadas ao Flo" }, " compara como várias aplicações gerem contas e dados, e o nosso guia da ", { "postId": "privacy", "label": "aplicação menstrual privada para iPhone" }, " explica que definições verificar."]
+      },
+      "items": {
+        "account": "É preciso criar uma conta, ou podes registar sem ela?",
+        "storage": "As tuas notas ficam só no telemóvel ou são sincronizadas com os servidores do programador?",
+        "sharing": "A secção de privacidade da App Store indica dados usados para te seguir?",
+        "export": "Podes exportar o teu histórico se quiseres mudar de aplicação?",
+        "delete": "Podes apagar os teus dados, e a política explica como?"
       }
     },
     "try-a-small-routine": {
       "title": "Experimenta uma rotina que consigas manter",
       "paragraphs": {
-        "first": "Escolhe um local para as próximas datas. Acrescenta sintomas se te forem úteis. Evita dividir a mesma informação por várias ferramentas sem motivo para guardar outra cópia.",
-        "second": "Ao fim de algum tempo, relê as notas. Encontras o que precisas? Ajusta o que dificulta o registo antes de acrescentares campos ou lembretes."
+        "first": "Nos próximos registos, escolhe um único sítio para as datas de hemorragia. Acrescenta uma nota curta sobre sintomas se te quiseres lembrar. Evita espalhar a mesma informação por várias ferramentas, a não ser que tenhas razões para guardar uma cópia.",
+        "second": ["Ao fim de alguns ciclos, revê as tuas notas. Encontras o que precisas? Há alguma coisa que torne o registo incómodo? Muda essa parte antes de acrescentares mais campos ou lembretes. O nosso guia sobre ", { "postId": "tracking", "label": "como acompanhar a menstruação" }, " explica o que registar e como calcular a duração do ciclo."]
+      }
+    },
+    "switching-methods": {
+      "title": "Mudar de método sem perder o histórico",
+      "paragraphs": {
+        "first": "Não precisas de copiar todos os detalhes quando mudas de método. A data de início de cada menstruação é a informação mais útil a guardar, porque te permite continuar a calcular a duração dos ciclos. Acrescenta as datas de fim e as notas que mostrarias a um médico.",
+        "second": "Se fores deixar uma aplicação, procura uma opção de exportação antes de apagares a conta. Se não houver, uma captura de ecrã dos ciclos anteriores é melhor do que nada."
       }
     },
     "know-the-limits": {
       "title": "Todos os métodos têm limites",
       "paragraphs": {
-        "first": "O registo descreve uma observação, mas não explica a causa. As previsões do Mochi são estimativas e não devem servir de contraceção ou diagnóstico.",
-        "second": "Se uma mudança te preocupa, leva as notas a um profissional de saúde. Não precisas de um histórico perfeito para pedir ajuda."
+        "first": "Um registo ajuda-te a descrever o que notaste. Não consegue explicar porque surgiu um sintoma. As previsões do Mochi são estimativas e não devem ser usadas como método contracetivo nem como diagnóstico.",
+        "second": "Se uma mudança te preocupar, leva as tuas notas a um profissional de saúde. Não precisas de um registo perfeito para pedir ajuda."
       }
     }
   },
   "faq": {
     "app": {
       "question": "Preciso de uma aplicação para acompanhar a menstruação?",
-      "answer": "Não. Podes usar caderno, calendário de papel, calendário do telemóvel ou aplicação. Escolhe um método consistente que possas consultar depois."
+      "answer": "Não. Podes registar os dias de hemorragia num caderno, calendário de papel, calendário do telemóvel ou aplicação. Escolhe um método que uses com regularidade e que possas rever mais tarde."
     },
     "record": {
       "question": "Qual é a melhor forma de acompanhar a menstruação?",
-      "answer": "A que consegues manter. Regista início, fim, intensidade e sintomas úteis para perceber padrões e mudanças."
+      "answer": "Escolhe um método que vais mesmo usar: aplicação, calendário ou caderno. Regista quando a hemorragia começa e termina, a intensidade e os sintomas que queres acompanhar. Rever as notas ajuda a notar padrões e mudanças."
+    },
+    "calendar-enough": {
+      "question": "Um calendário chega para acompanhar a menstruação?",
+      "answer": "Sim, se queres sobretudo registar os dias de hemorragia. Vais contar tu a duração dos ciclos. Uma aplicação é mais prática se queres esses cálculos, um diário de sintomas e lembretes no mesmo sítio."
+    },
+    "private": {
+      "question": "As aplicações menstruais são seguras para a minha privacidade?",
+      "answer": "Depende da aplicação. Verifica se exige conta, onde guarda as tuas notas, o que indica a secção de privacidade da App Store e se podes exportar e apagar os teus dados."
+    },
+    "accurate": {
+      "question": "As previsões das aplicações menstruais são precisas?",
+      "answer": "São estimativas baseadas nas datas que registas. Os ciclos variam naturalmente, por isso uma data prevista pode falhar. Regista sempre a data real em que a menstruação começa."
     },
     "estimates": {
       "question": "Posso usar o Mochi como contracetivo?",
-      "answer": "Não. As previsões são informativas e não substituem contraceção, diagnóstico ou aconselhamento médico."
+      "answer": "Não. As previsões são estimativas informativas, não contraceção, diagnóstico ou aconselhamento médico."
     }
   }
 }

@@ -1,98 +1,111 @@
 {
-  "title": "Perioden-App oder Kalender: Was passt zu dir?",
-  "description": "Vergleiche Perioden-App, Notizbuch und Handykalender bei Dokumentation, Datenschutz und Erinnerungen und finde eine Routine für deinen Alltag.",
-  "imageAlt": "Mochi zwischen einem rosa Kalender und einem Handy mit Häkchen",
-  "intro": "Wähle eine Methode, die du regelmäßig nutzen kannst. Für Blutungsdaten reicht vielleicht Papier. Eine App kann mehrere Arten von Einträgen bündeln. Du kannst klein anfangen und später wechseln.",
+  "title": "Perioden-App oder Kalender: Wie trackst du deine Periode am besten?",
+  "description": "Papierkalender, Handykalender oder Perioden-App? Vergleiche Aufwand, Details, Erinnerungen und Datenschutz, prüfe Apps richtig und finde deine Routine.",
+  "imageAlt": "Mochi zwischen einem rosa Kalender und einem Handy mit einfachen Häkchen",
+  "intro": "Die beste Methode, deine Periode zu tracken, ist die, die du dauerhaft nutzt. Ein Papierkalender reicht, wenn du nur deine Blutungstage festhalten willst. Ein Handykalender passt, wenn du ihn ohnehin ständig nutzt. Eine Perioden-App lohnt sich, wenn du Zykluslängen berechnet, Symptome an einem Ort und Erinnerungen haben willst, solange du damit einverstanden bist, wie sie deine Daten speichert.",
   "sections": {
     "paper-calendar": {
-      "title": "Ein Papierkalender braucht wenig Vorbereitung",
+      "title": "Ein Papierkalender braucht kaum Einrichtung",
       "paragraphs": {
-        "first": "Markiere Blutungstage und ergänze kurze Notizen. Du brauchst weder eine neue App noch ein Konto. Bewahre den Kalender griffbereit auf.",
-        "second": "Überlege, wer ihn sehen kann und was bei Verlust passiert. Papier verhindert App-Datenfreigaben, ein offenes Notizbuch auf einem gemeinsamen Tisch bleibt aber sichtbar."
+        "first": "Markiere deine Blutungstage und ergänze eine kurze Notiz, wenn etwas erwähnenswert ist. Keine App zum Lernen, kein Konto zum Anlegen. Bewahre den Kalender so auf, dass du ihn beim Eintragen griffbereit hast.",
+        "second": "Der Nachteil: Rechnen musst du selbst. Für deine Zykluslänge zählst du die Tage von einem Periodenbeginn bis zum nächsten. Für einen Zyklus ist das einfach, für den Vergleich mehrerer Zyklen dauert es länger.",
+        "third": "Überleg, wer den Kalender sehen kann. Wenn du ihn mitnimmst, was passiert, wenn du ihn verlierst? Papier vermeidet Datenweitergabe durch Apps, aber ein offenes Notizbuch auf einem geteilten Schreibtisch ist trotzdem sichtbar."
       }
     },
     "phone-calendar": {
-      "title": "Der Handy-Kalender nutzt eine bestehende Gewohnheit",
+      "title": "Ein Handykalender passt zu bestehenden Gewohnheiten",
       "paragraphs": {
-        "first": "Wenn du täglich in den Kalender schaust, kann der Periodeneintrag dort praktisch sein. Wähle verständliche Begriffe und entscheide über den Detailgrad.",
-        "second": "Prüfe Freigaben, Synchronisierung sowie Arbeits- und Familienkonten. Kontrolliere die Benachrichtigungsvorschau, bevor du sensible Erinnerungen anlegst."
+        "first": "Wenn du ohnehin täglich in deinen Kalender schaust, kann es naheliegend sein, dort deine Periode einzutragen. Nutze Bezeichnungen, die du verstehst, und entscheide, wie viel Detail in einen Eintrag gehört. Ein wiederkehrender Termin kann als einfache Erinnerung dienen, passt sich aber nicht an, wenn sich dein Zyklus ändert.",
+        "second": "Prüfe, ob der Kalender geteilt, mit einem anderen Gerät synchronisiert oder mit einem Arbeits- oder Familienkonto verbunden ist. Kontrolliere auch die Mitteilungsvorschau, bevor du eine Erinnerung mit sensibler Formulierung anlegst, denn sie kann auf dem Sperrbildschirm erscheinen."
       }
     },
     "period-app": {
       "title": "Eine Perioden-App bündelt deine Einträge",
       "paragraphs": {
-        "first": "Je nach App kannst du Blutungsstärke, Symptome und Stimmung neben den Daten erfassen. Prüfe die tatsächlichen Funktionen, statt überall dieselben Werkzeuge zu erwarten.",
-        "second": "Mochi bietet Periodentracking, Stimmung, Symptome, Erinnerungen und Sammelfiguren. Laut unseren Produktangaben und unserer Datenschutzerklärung funktionieren die Kernfunktionen offline ohne Konto. Wir entwickeln Mochi selbst; dies ist keine unabhängige Rangliste."
+        "first": "Je nach App kannst du Blutungsstärke, Symptome und Stimmungen zusammen mit den Periodendaten festhalten, deine Zykluslängen automatisch berechnen lassen und eine Schätzung für die nächste Periode erhalten. Prüfe die tatsächliche Funktionsliste, statt anzunehmen, dass jede App dasselbe kann.",
+        "second": "Vorhersagen sind nur so gut wie die eingegebenen Daten, und Zyklen schwanken natürlich. Betrachte ein vorhergesagtes Datum als Schätzung und trag das echte Datum ein, wenn deine Periode kommt.",
+        "third": "Mochi bietet Periodentracking, Stimmung, Symptome, Erinnerungen und Sammelfiguren. Laut unseren Produktangaben und unserer Datenschutzerklärung funktionieren die Kernfunktionen offline ohne Konto. Wir entwickeln Mochi selbst; dies ist keine unabhängige Rangliste."
       }
     },
     "compare-the-options": {
-      "title": "Die praktischen Unterschiede vergleichen",
+      "title": "Vor- und Nachteile im Alltag vergleichen",
       "paragraphs": {
-        "first": "Diese Fragen helfen dir bei der Auswahl. Bei digitalen Kalendern und Apps hängen die Antworten vom Produkt und deinen Einstellungen ab."
+        "first": "Diese Fragen helfen dir bei der Wahl. Bei Apps und digitalen Kalendern hängt die Antwort vom Produkt und deinen Einstellungen ab."
       },
       "table": {
-        "caption": "Fragen zur Wahl einer Tracking-Methode",
-        "columns": [
-          "Was ist dir wichtig?",
-          "Papierkalender",
-          "Handy-Kalender",
-          "Perioden-App"
-        ],
+        "caption": "Fragen zur Wahl der Tracking-Methode",
+        "columns": ["Was ist dir wichtig?", "Papierkalender", "Handykalender", "Perioden-App"],
         "rows": [
-          [
-            "Einstieg",
-            "Kalender und Stift",
-            "Dein gewohnter Kalender",
-            "App auswählen und einrichten"
-          ],
-          [
-            "Details",
-            "Eigene Notizen",
-            "Notizen im Termin",
-            "Verfügbare Eintragsfelder prüfen"
-          ],
-          [
-            "Erinnerungen",
-            "Selbst organisieren",
-            "Benachrichtigungen prüfen",
-            "Erinnerungsfunktionen prüfen"
-          ],
-          [
-            "Datenschutz",
-            "Wer sieht das Papier?",
-            "Geteilt oder synchronisiert?",
-            "Wohin gelangen die Daten?"
-          ]
+          ["Einstieg", "Kalender und Stift", "Ein Kalender, den du schon nutzt", "App auswählen und einrichten"],
+          ["Zykluslänge", "Selbst zählen", "Selbst zählen", "Meist automatisch berechnet"],
+          ["Nächste Periode", "Selbst schätzen", "Höchstens ein fester Serientermin", "Meist aus deinem Verlauf geschätzt"],
+          ["Details", "Eigene Notizen", "Terminnotizen nutzen", "Prüfen, was sich eintragen lässt"],
+          ["Erinnerungen", "Eigene Erinnerung einrichten", "Mitteilungen prüfen", "Verfügbare Erinnerungen prüfen"],
+          ["Datenschutz", "Wer sieht das Papier?", "Ist der Kalender geteilt oder synchronisiert?", "Wohin gehen die Daten und wer hat Zugriff?"]
         ]
       }
     },
-    "try-a-small-routine": {
-      "title": "Eine machbare Routine ausprobieren",
+    "privacy-questions": {
+      "title": "Was du prüfen solltest, bevor du einer Perioden-App deine Daten anvertraust",
       "paragraphs": {
-        "first": "Wähle für die nächsten Blutungsdaten einen Ort. Ergänze bei Bedarf kurze Symptomnotizen. Verteile dieselben Daten nicht ohne Grund auf mehrere Werkzeuge.",
-        "second": "Schaue später zurück: Findest du alles wieder? Was erschwert das Eintragen? Verbessere diese Punkte, bevor du weitere Felder oder Erinnerungen ergänzt."
+        "first": "Periodendaten sind Gesundheitsdaten, deshalb lohnt es sich, vorher zu prüfen, wie eine App damit umgeht. 2021 warf die US-Handelsbehörde FTC der Perioden-App Flo vor, Gesundheitsdaten ihrer Nutzerinnen an externe Analysefirmen weitergegeben zu haben, obwohl sie Vertraulichkeit versprochen hatte, und erließ eine abschließende Anordnung gegen das Unternehmen.",
+        "second": "Auf dem iPhone hat jede App-Store-Seite einen Datenschutzbereich, in dem Entwickler angeben, welche Daten zum Tracking genutzt werden, welche mit deiner Identität verknüpft sind und welche nicht. Apple weist darauf hin, dass Entwickler diese Angaben selbst machen, lies sie also zusammen mit der Datenschutzerklärung der App.",
+        "third": ["Unser Ratgeber zu ", { "postId": "floAlternatives", "label": "privaten Flo-Alternativen" }, " vergleicht, wie mehrere Perioden-Apps mit Konten und Daten umgehen, und unser Ratgeber zur ", { "postId": "privacy", "label": "privaten Perioden-App fürs iPhone" }, " erklärt, welche Einstellungen du prüfen solltest."]
+      },
+      "items": {
+        "account": "Brauchst du ein Konto, oder kannst du auch ohne tracken?",
+        "storage": "Bleiben deine Einträge nur auf dem Handy oder werden sie auf Server des Anbieters synchronisiert?",
+        "sharing": "Nennt der Datenschutzbereich im App Store Daten, die zum Tracking verwendet werden?",
+        "export": "Kannst du deinen Verlauf exportieren, wenn du die App wechseln willst?",
+        "delete": "Kannst du deine Daten löschen, und erklärt die Datenschutzerklärung, wie?"
+      }
+    },
+    "try-a-small-routine": {
+      "title": "Probier eine Routine, die du durchhältst",
+      "paragraphs": {
+        "first": "Wähle für deine nächsten Einträge einen einzigen Ort für die Blutungstage. Ergänze eine kurze Symptomnotiz, wenn du dich daran erinnern willst. Verteile dieselben Informationen nicht ohne Grund auf mehrere Werkzeuge.",
+        "second": ["Schau dir nach ein paar Zyklen deine Einträge an. Findest du, was du brauchst? Macht etwas das Eintragen mühsam? Ändere diesen Teil, bevor du weitere Felder oder Erinnerungen hinzufügst. Unser Ratgeber ", { "postId": "tracking", "label": "Periode tracken" }, " erklärt, was du notieren solltest und wie du deine Zykluslänge berechnest."]
+      }
+    },
+    "switching-methods": {
+      "title": "Methode wechseln, ohne den Verlauf zu verlieren",
+      "paragraphs": {
+        "first": "Du musst beim Wechsel nicht jedes Detail übertragen. Das Startdatum jeder Periode ist am wichtigsten, weil du damit weiter Zykluslängen berechnen kannst. Ergänze Enddaten und Notizen, die du ärztlich zeigen würdest.",
+        "second": "Wenn du eine App verlässt, such vor dem Löschen deines Kontos nach einer Exportfunktion. Gibt es keine, ist ein Screenshot vergangener Zyklen besser als nichts."
       }
     },
     "know-the-limits": {
       "title": "Jede Methode hat Grenzen",
       "paragraphs": {
-        "first": "Aufzeichnungen helfen, Beobachtungen zu beschreiben. Sie erklären nicht die Ursache eines Symptoms. Mochi-Vorhersagen sind Schätzungen und dürfen weder zur Verhütung noch zur Diagnose genutzt werden.",
-        "second": "Wenn dich eine Veränderung beunruhigt, besprich deine Notizen mit medizinischem Fachpersonal. Du brauchst keine perfekten Aufzeichnungen, um Hilfe zu suchen."
+        "first": "Ein Tagebuch hilft dir zu beschreiben, was dir aufgefallen ist. Es kann nicht erklären, warum ein Symptom aufgetreten ist. Mochis Vorhersagen sind Schätzungen und dürfen nicht zur Verhütung oder Diagnose genutzt werden.",
+        "second": "Wenn dich eine Veränderung beunruhigt, nimm deine Notizen zu medizinischem Fachpersonal mit. Du brauchst kein perfektes Tagebuch, um dir Hilfe zu holen."
       }
     }
   },
   "faq": {
     "app": {
-      "question": "Brauche ich eine App zum Periodentracking?",
-      "answer": "Nein. Notizbuch, Papierkalender, Handy-Kalender oder App eignen sich. Wähle eine Methode, die du regelmäßig nutzen und später nachlesen kannst."
+      "question": "Brauche ich eine App, um meine Periode zu tracken?",
+      "answer": "Nein. Du kannst deine Blutungstage in einem Notizbuch, Papierkalender, Handykalender oder einer Perioden-App festhalten. Wähle eine Methode, die du regelmäßig nutzt und später nachlesen kannst."
     },
     "record": {
-      "question": "Wie verfolge ich meine Periode am besten?",
-      "answer": "Mit einer Methode, die du beibehältst. Notiere Beginn, Ende, Blutungsstärke und relevante Symptome, um Muster und Veränderungen zu erkennen."
+      "question": "Wie tracke ich meine Periode am besten?",
+      "answer": "Wähle eine Methode, die du wirklich nutzt: App, Kalender oder Notizbuch. Notiere Beginn und Ende der Blutung, ihre Stärke und Symptome, die du verfolgen willst. Wenn du deine Einträge durchsiehst, erkennst du Muster und Veränderungen."
+    },
+    "calendar-enough": {
+      "question": "Reicht ein Kalender, um die Periode zu tracken?",
+      "answer": "Ja, wenn du vor allem deine Blutungstage festhalten willst. Die Zykluslänge zählst du dann selbst. Eine App ist praktischer, wenn du Berechnungen, Symptome und Erinnerungen an einem Ort möchtest."
+    },
+    "private": {
+      "question": "Sind Perioden-Apps sicher für meine Privatsphäre?",
+      "answer": "Das hängt von der App ab. Prüfe, ob sie ein Konto verlangt, wo sie deine Einträge speichert, was der Datenschutzbereich im App Store angibt und ob du deine Daten exportieren und löschen kannst."
+    },
+    "accurate": {
+      "question": "Wie genau sind die Vorhersagen von Perioden-Apps?",
+      "answer": "Sie sind Schätzungen auf Basis der Daten, die du einträgst. Zyklen schwanken natürlich, daher kann ein vorhergesagtes Datum abweichen. Trag immer das tatsächliche Startdatum deiner Periode ein."
     },
     "estimates": {
       "question": "Kann ich Mochi zur Verhütung nutzen?",
-      "answer": "Nein. Die Vorhersagen dienen der Orientierung und ersetzen weder Verhütung noch Diagnose oder medizinische Beratung."
+      "answer": "Nein. Mochis Vorhersagen sind Schätzungen zur Orientierung, keine Verhütung, Diagnose oder medizinische Beratung."
     }
   }
 }
