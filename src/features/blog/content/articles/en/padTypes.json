@@ -1,0 +1,184 @@
+{
+  "title": "Types of pads: how to choose the right one for your flow",
+  "description": "Liners, regular, super, overnight, ultra-thin or reusable: the main types of period pads, what each one is for and how to pick the right pad for every day.",
+  "imageAlt": "Mochi, a pink mascot, next to three period pads of different sizes",
+  "intro": "The main types of period pads are panty liners, regular day pads, super or maxi pads and overnight pads, plus ultra-thin versions, reusable cloth pads and period underwear. The NHS says pads come in many sizes so you can match one to how heavy or light your period is. The right pad is the smallest one that keeps you dry and comfortable for the next few hours.",
+  "sections": {
+    "types-overview": {
+      "title": "What are the main types of pads?",
+      "paragraphs": {
+        "first": "All pads work the same way: an absorbent layer faces your body and a sticky strip holds the pad inside your underwear. The FDA explains that they come in different sizes and designs for different levels of flow and for overnight use. What changes from one type to another is length, thickness and how much they can hold.",
+        "second": "Here are the types you'll find in most shops and what each one is usually for:"
+      },
+      "table": {
+        "caption": "The main types of period pads and when to use them",
+        "columns": [
+          "Type",
+          "Best for",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Panty liner",
+            "Spotting, the last light days, discharge",
+            "Thin and small, not made for a regular flow."
+          ],
+          [
+            "Regular or day pad",
+            "Light to medium days",
+            "The everyday choice for most people."
+          ],
+          [
+            "Super or maxi pad",
+            "Heavy days",
+            "Thicker and holds more, can feel bulky."
+          ],
+          [
+            "Ultra-thin pad",
+            "Any flow level, if you want less bulk",
+            "Thinner than a maxi but made to absorb as well."
+          ],
+          [
+            "Overnight pad",
+            "Sleep and long stretches",
+            "Longer and wider at the back to stop leaks lying down."
+          ],
+          [
+            "Reusable cloth pad",
+            "Any flow, if you prefer washable",
+            "Made of fabric, washed after each use."
+          ],
+          [
+            "Period underwear",
+            "Light days or as backup",
+            "Absorbent pants you wash and wear again."
+          ]
+        ]
+      },
+      "note": "Most packs show absorbency with drops or a number. The symbols vary between brands, so compare pads within the same brand."
+    },
+    "liners": {
+      "title": "Panty liners vs pads: what's the difference?",
+      "paragraphs": {
+        "first": "A panty liner is a thinner, smaller version of a pad. The FDA describes liners as made for light-flow days or as a backup to tampons and menstrual cups to catch leaks. The NHS suggests them for days when your period is very light.",
+        "second": "Liners are not built for a normal period flow. If blood reaches the edges of your liner within a few hours, switch to a regular pad. They're useful at the very start and end of your period, for spotting between periods, or for everyday discharge.",
+        "third": [
+          "If you mostly use liners for discharge, our guide to ",
+          {
+            "postId": "discharge",
+            "label": "discharge before your period"
+          },
+          " explains what's normal and when a change is worth checking with a doctor."
+        ]
+      }
+    },
+    "absorbency": {
+      "title": "Regular, super or overnight: which absorbency do you need?",
+      "paragraphs": {
+        "first": "Choose the absorbency that matches your flow on that day, not one size for the whole period. Cleveland Clinic suggests liners for very light days or spotting, and super or overnight pads for heavier days. Many people use two or three types across one period.",
+        "second": "A simple test: if your pad is soaked well before your next change, go up one absorbency. If it's still mostly dry after several hours, you can go down a size for more comfort.",
+        "third": "Very heavy bleeding is worth a doctor's attention. Cleveland Clinic advises talking to a healthcare provider if you soak through a regular pad in an hour or less, and the NHS lists needing to change products every 1 to 2 hours, or using two at once, as signs of heavy periods."
+      }
+    },
+    "overnight": {
+      "title": "When do you need an overnight pad?",
+      "paragraphs": {
+        "first": "Use an overnight pad when you'll be lying down for several hours or can't change for a while. These pads are longer and usually wider at the back, so blood is caught even when you move in your sleep. The New Jersey Department of Health notes that overnight pads are typically more absorbent to help prevent leaks, although accidents can still happen.",
+        "second": [
+          "Put a fresh one on just before bed and change it when you wake up. Our guide on ",
+          {
+            "postId": "pads",
+            "label": "how often to change your pad"
+          },
+          " covers how long you can wear one overnight and how to tell when it's full."
+        ]
+      }
+    },
+    "wings-and-thickness": {
+      "title": "Wings, ultra-thin or maxi: what's the difference?",
+      "paragraphs": {
+        "first": "Wings are the side flaps that fold around the edges of your underwear. The FDA and Cleveland Clinic both describe them as a way to hold the pad in place and reduce leaks and bunching, which makes them handy for long days, sport and heavier flow.",
+        "second": "Maxi pads are thicker and hold a lot, but Cleveland Clinic notes that higher-absorbency pads can feel bulky or show through tight clothes. Ultra-thin pads are thinner and less bulky, and the New Jersey Department of Health says they are made to absorb as well as regular maxis. Many people find them more comfortable.",
+        "third": "Shape matters too. Some pads are curved or narrower at the front, and Cleveland Clinic mentions thin pads designed for thong underwear. Pick a shape that suits the underwear you're wearing that day."
+      }
+    },
+    "materials": {
+      "title": "Scented, cotton or organic: which material is best?",
+      "paragraphs": {
+        "first": "Choose unscented pads. Cleveland Clinic says scented pads can irritate the sensitive skin around the vulva, and an OB-GYN there recommends unscented products to lower the risk of rashes or allergic reactions. The FDA also notes that some people react to scents, deodorants or other added materials.",
+        "second": "Pads range from synthetic blends to organic cotton or bamboo. If your skin gets irritated, Cleveland Clinic suggests trying breathable materials. Changing regularly helps as well: the FDA says wearing a pad for too long may irritate the skin."
+      },
+      "note": "Stop using a pad and see a doctor if you notice itching, a rash, pain, swelling or discomfort, as the FDA advises."
+    },
+    "reusable": {
+      "title": "Reusable cloth pads and period underwear",
+      "paragraphs": {
+        "first": "Reusable pads are made of soft fabrics such as organic cotton or bamboo, and you wash them after each use. Many snap or clip around your underwear instead of sticking. People choose them to cut waste and save money over time.",
+        "second": "Period underwear is underwear made from absorbent fabric with a leak-proof layer, designed to be washed and reused, according to the NHS. It works well on light days, overnight as a backup, or alongside a tampon or cup.",
+        "third": "For both, follow the washing instructions on the label and replace them when the manufacturer recommends. The FDA advises against reusing pads or period underwear beyond what the maker says."
+      }
+    },
+    "choosing": {
+      "title": "How to choose the right pad for each day",
+      "paragraphs": {
+        "first": "Match the pad to your flow and your plans for the next few hours. Most people end up with a small mix: liners for light days, regular or ultra-thin pads for most days, and overnight pads for nights and heavy days.",
+        "second": [
+          "Pads aren't suitable for swimming, as Cleveland Clinic points out, and they can shift during intense exercise. For pool days or sport, a ",
+          {
+            "postId": "cups",
+            "label": "menstrual cup"
+          },
+          " or a ",
+          {
+            "postId": "tampons",
+            "label": "tampon"
+          },
+          " may suit you better."
+        ],
+        "third": "Whatever you choose, change it every few hours. Mochi's change reminder has presets for a day pad, an overnight pad and a panty liner: you start it when you put one on and it lets you know when it's time for a fresh one, with a discreet countdown on your Lock Screen."
+      },
+      "items": {
+        "first-period": "First period or new to pads: a regular pad, big enough that you don't worry about leaks but small enough to be comfortable.",
+        "light": "Spotting or the last light days: a panty liner or a light pad.",
+        "medium": "Normal days: a regular or ultra-thin pad.",
+        "heavy": "Heavy days: a super or maxi pad, changed more often.",
+        "night": "At night or on a long trip: an overnight pad.",
+        "sensitive": "Sensitive skin: unscented pads in a breathable material."
+      }
+    }
+  },
+  "faq": {
+    "three-types": {
+      "question": "What are the three types of pads?",
+      "answer": "The three basic types are panty liners for very light days, regular day pads for a normal flow, and overnight or super pads for heavy days and sleep. Ultra-thin, maxi, reusable and period underwear are variations on these."
+    },
+    "best-type": {
+      "question": "Which type of pad is best?",
+      "answer": "There's no single best pad. The best one is the smallest pad that keeps you dry and comfortable until your next change. Most people use a mix: liners on light days, regular pads on most days and overnight pads at night."
+    },
+    "gynecologists": {
+      "question": "Which pads do gynecologists recommend?",
+      "answer": "Doctors generally recommend unscented pads, since scents can irritate the skin around the vulva. A Cleveland Clinic OB-GYN also suggests breathable materials such as cotton if your skin gets irritated, and changing pads regularly."
+    },
+    "choose": {
+      "question": "How do I choose the right pad?",
+      "answer": "Look at your flow that day. If a pad is soaked well before your next change, go up one absorbency. If it's almost dry after several hours, go down one. Add wings for long days or sport and use an overnight pad for sleep."
+    },
+    "three-a-day": {
+      "question": "Is using 3 pads a day normal?",
+      "answer": "Yes. Changing every 4 to 8 hours works out at roughly 3 to 6 pads a day, and you may need more on heavy days. If you need a new pad every 1 to 2 hours, talk to a doctor, as the NHS lists this as a sign of heavy periods."
+    },
+    "liner-period": {
+      "question": "Can you use a panty liner instead of a pad on your period?",
+      "answer": "Only on very light days or for spotting. Liners are thin and hold little, so on a normal flow they can leak quickly. Switch to a regular pad if blood reaches the edges within a few hours."
+    },
+    "swim": {
+      "question": "Can you swim with a pad?",
+      "answer": "No. A pad soaks up water as soon as you get in, so it stops working and can come loose. For swimming, use a tampon, a menstrual cup or swimwear made for periods."
+    },
+    "wings": {
+      "question": "Are pads with wings better?",
+      "answer": "Wings fold around your underwear to keep the pad in place and reduce leaks at the sides. They're helpful on heavy days, during sport and at night. On light days, a pad without wings is often enough."
+    }
+  }
+}

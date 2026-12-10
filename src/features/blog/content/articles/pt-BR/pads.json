@@ -116,7 +116,15 @@
         "first": "Em geral, você deve trocar o protetor diário a cada poucas horas, ou antes, se ele estiver úmido ou causando desconforto. Confira também as orientações na embalagem, pois o tempo de uso pode variar entre os produtos.",
         "second": "O protetor diário é mais fino e menos absorvente que um absorvente menstrual convencional. Ele pode ser usado para absorver secreções vaginais naturais, pequenos sangramentos de escape ou o fluxo leve dos últimos dias da menstruação.",
         "third": "Mesmo que o protetor diário pareça limpo, ele pode acumular umidade ao longo do dia. Fazer a troca na hora do almoço ou depois de uma atividade física pode ajudar você a se sentir mais confortável.",
-        "fourth": "Se o sangramento aumentar e o protetor diário ficar encharcado rapidamente, prefira um absorvente menstrual com capacidade de absorção adequada ao seu fluxo."
+        "fourth": "Se o sangramento aumentar e o protetor diário ficar encharcado rapidamente, prefira um absorvente menstrual com capacidade de absorção adequada ao seu fluxo.",
+        "fifth": [
+          "Na dúvida sobre qual absorvente comprar? Nosso guia dos ",
+          {
+            "postId": "padTypes",
+            "label": "tipos de absorvente"
+          },
+          " compara protetor diário, absorvente normal, para fluxo intenso, noturno e de pano."
+        ]
       }
     },
     "comfort-and-skin": {

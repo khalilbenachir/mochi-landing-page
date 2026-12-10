@@ -1,0 +1,184 @@
+{
+  "title": "Welche Binden gibt es? So findest du die richtige",
+  "description": "Slipeinlage, normale Binde, Maxi, Nachtbinde, ultradünn oder Stoffbinde: welche Binden es gibt, wofür jede gedacht ist und wie du die richtige findest.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, neben drei Binden in verschiedenen Größen",
+  "intro": "Die wichtigsten Arten von Binden sind Slipeinlagen, normale Tagesbinden, Super- oder Maxibinden und Nachtbinden, dazu ultradünne Varianten, Stoffbinden und Periodenunterwäsche. Laut dem britischen Gesundheitsdienst NHS gibt es Binden in vielen Größen, damit du sie an deine Blutung anpassen kannst. Die richtige Binde ist die kleinste, die dich bis zum nächsten Wechsel trocken und bequem hält.",
+  "sections": {
+    "types-overview": {
+      "title": "Welche Arten von Binden gibt es?",
+      "paragraphs": {
+        "first": "Alle Binden funktionieren gleich: Eine saugfähige Schicht liegt am Körper, ein Klebestreifen hält die Binde in der Unterhose. Die FDA erklärt, dass es sie in verschiedenen Größen und Formen für unterschiedlich starke Blutungen und für die Nacht gibt. Was sich ändert, sind Länge, Dicke und wie viel sie aufnehmen können.",
+        "second": "Diese Arten findest du in den meisten Drogerien, und dafür sind sie meistens gedacht:"
+      },
+      "table": {
+        "caption": "Die wichtigsten Arten von Binden und wann du sie nutzt",
+        "columns": [
+          "Art",
+          "Am besten für",
+          "Gut zu wissen"
+        ],
+        "rows": [
+          [
+            "Slipeinlage",
+            "Schmierblutung, letzte leichte Tage, Ausfluss",
+            "Dünn und klein, nicht für eine normale Blutung gedacht."
+          ],
+          [
+            "Normale Binde",
+            "Leichte bis mittlere Tage",
+            "Für die meisten die Binde für jeden Tag."
+          ],
+          [
+            "Super- oder Maxibinde",
+            "Starke Tage",
+            "Dicker, nimmt mehr auf, kann auftragen."
+          ],
+          [
+            "Ultradünne Binde",
+            "Jede Stärke, wenn du es flacher magst",
+            "Dünner als eine Maxi, aber genauso saugfähig gebaut."
+          ],
+          [
+            "Nachtbinde",
+            "Schlaf und lange Zeiten ohne Wechsel",
+            "Länger und hinten breiter gegen Auslaufen im Liegen."
+          ],
+          [
+            "Stoffbinde",
+            "Jede Stärke, wenn du lieber wäschst",
+            "Aus Stoff, nach jedem Tragen gewaschen."
+          ],
+          [
+            "Periodenunterwäsche",
+            "Leichte Tage oder als Backup",
+            "Saugfähige Unterhose zum Waschen und Wiedertragen."
+          ]
+        ]
+      },
+      "note": "Die meisten Packungen zeigen die Saugstärke mit Tropfen oder einer Zahl. Die Symbole unterscheiden sich je nach Marke, also vergleiche am besten innerhalb einer Marke."
+    },
+    "liners": {
+      "title": "Slipeinlage oder Binde: Was ist der Unterschied?",
+      "paragraphs": {
+        "first": "Eine Slipeinlage ist eine dünnere, kleinere Version der Binde. Die FDA beschreibt sie als passend für Tage mit leichter Blutung oder als Backup zu Tampon und Menstruationstasse. Der NHS empfiehlt sie für Tage, an denen die Periode sehr leicht ist.",
+        "second": "Slipeinlagen sind nicht für eine normale Blutung gemacht. Erreicht das Blut nach ein paar Stunden die Ränder, wechsel zu einer normalen Binde. Praktisch sind sie ganz am Anfang und Ende der Periode, bei Schmierblutungen zwischen den Perioden und für den alltäglichen Ausfluss.",
+        "third": [
+          "Nutzt du Slipeinlagen vor allem wegen Ausfluss, erklärt unser Ratgeber zum ",
+          {
+            "postId": "discharge",
+            "label": "Ausfluss vor der Periode"
+          },
+          ", was normal ist und wann du ärztlichen Rat holen solltest."
+        ]
+      }
+    },
+    "absorbency": {
+      "title": "Normal, super oder Nacht: Welche Saugstärke brauchst du?",
+      "paragraphs": {
+        "first": "Wähle die Saugstärke passend zur Blutung des jeweiligen Tages, nicht eine Größe für die ganze Periode. Die Cleveland Clinic empfiehlt Slipeinlagen für sehr leichte Tage und Schmierblutungen, Super- oder Nachtbinden für stärkere Tage. Viele nutzen zwei oder drei Arten in einer Periode.",
+        "second": "Ein einfacher Test: Ist deine Binde lange vor dem nächsten Wechsel durchgeblutet, nimm eine Stufe mehr. Ist sie nach mehreren Stunden fast trocken, kannst du für mehr Komfort eine Stufe runtergehen.",
+        "third": "Sehr starke Blutungen solltest du ärztlich abklären lassen. Die Cleveland Clinic rät dazu, wenn du eine normale Binde in einer Stunde oder schneller durchblutest, und der NHS nennt es ein Zeichen für eine starke Periode, wenn du alle 1 bis 2 Stunden wechseln oder zwei Produkte gleichzeitig tragen musst."
+      }
+    },
+    "overnight": {
+      "title": "Wann brauchst du eine Nachtbinde?",
+      "paragraphs": {
+        "first": "Nimm eine Nachtbinde, wenn du mehrere Stunden liegst oder eine Weile nicht wechseln kannst. Sie ist länger und hinten meist breiter, damit sie das Blut auch auffängt, wenn du dich im Schlaf bewegst. Das Gesundheitsministerium von New Jersey schreibt, dass Nachtbinden meist saugfähiger sind, um Auslaufen zu verhindern, auch wenn mal etwas danebengehen kann.",
+        "second": [
+          "Leg direkt vor dem Schlafen eine frische an und wechsel sie nach dem Aufstehen. In unserem Ratgeber ",
+          {
+            "postId": "pads",
+            "label": "wie oft man die Binde wechseln sollte"
+          },
+          " liest du, wie lange du sie nachts tragen kannst und woran du merkst, dass sie voll ist."
+        ]
+      }
+    },
+    "wings-and-thickness": {
+      "title": "Mit Flügeln, ultradünn oder Maxi: Was ist der Unterschied?",
+      "paragraphs": {
+        "first": "Flügel sind die seitlichen Laschen, die du um den Rand der Unterhose klappst. FDA und Cleveland Clinic beschreiben sie als Halt für die Binde, der Auslaufen und Verrutschen verringert. Das hilft an langen Tagen, beim Sport und bei starker Blutung.",
+        "second": "Maxibinden sind dicker und nehmen viel auf, aber laut Cleveland Clinic können Binden mit hoher Saugstärke auftragen oder sich unter enger Kleidung abzeichnen. Ultradünne Binden sind flacher, und das Gesundheitsministerium von New Jersey schreibt, dass sie genauso saugfähig gebaut sind wie Maxibinden. Viele finden sie bequemer.",
+        "third": "Auch die Form zählt. Manche Binden sind gebogen oder vorne schmaler, und die Cleveland Clinic erwähnt dünne Binden für Strings. Wähl eine Form, die zur Unterwäsche des Tages passt."
+      }
+    },
+    "materials": {
+      "title": "Parfümiert, Baumwolle oder Bio: Welches Material ist am besten?",
+      "paragraphs": {
+        "first": "Greif zu Binden ohne Duft. Die Cleveland Clinic erklärt, dass parfümierte Binden die empfindliche Haut der Vulva reizen können, und eine Frauenärztin dort empfiehlt unparfümierte Produkte, um Ausschlägen und allergischen Reaktionen vorzubeugen. Auch die FDA weist darauf hin, dass manche auf Duftstoffe, Deos oder andere Zusätze reagieren.",
+        "second": "Binden gibt es aus Kunstfaser-Mischungen bis hin zu Bio-Baumwolle oder Bambus. Wenn deine Haut gereizt ist, schlägt die Cleveland Clinic atmungsaktive Materialien vor. Regelmäßiges Wechseln hilft auch: Laut FDA kann eine zu lange getragene Binde die Haut reizen."
+      },
+      "note": "Hör mit der Binde auf und geh zur Ärztin oder zum Arzt, wenn Juckreiz, Ausschlag, Schmerzen, Schwellungen oder Beschwerden auftreten, so die FDA."
+    },
+    "reusable": {
+      "title": "Stoffbinden und Periodenunterwäsche",
+      "paragraphs": {
+        "first": "Stoffbinden bestehen aus weichen Stoffen wie Bio-Baumwolle oder Bambus und werden nach jedem Tragen gewaschen. Viele werden mit einem Druckknopf um die Unterhose geschlossen, statt zu kleben. Man wählt sie, um Müll zu sparen und auf Dauer Geld zu sparen.",
+        "second": "Periodenunterwäsche ist eine Unterhose aus saugfähigem Stoff mit einer auslaufsicheren Schicht, gemacht zum Waschen und Wiedertragen, so der NHS. Sie passt gut zu leichten Tagen, nachts als Backup oder zusammen mit Tampon oder Tasse.",
+        "third": "Bei beiden gilt: Wasch sie nach den Angaben auf dem Etikett und ersetze sie, wann der Hersteller es empfiehlt. Die FDA rät davon ab, sie länger zu nutzen, als der Hersteller angibt."
+      }
+    },
+    "choosing": {
+      "title": "So findest du die richtige Binde für jeden Tag",
+      "paragraphs": {
+        "first": "Passe die Binde an deine Blutung und an das an, was die nächsten Stunden ansteht. Die meisten landen bei einer kleinen Auswahl: Slipeinlagen für leichte Tage, normale oder ultradünne Binden für die meisten Tage und Nachtbinden für Nächte und starke Tage.",
+        "second": [
+          "Zum Schwimmen sind Binden nicht geeignet, wie die Cleveland Clinic betont, und bei intensivem Sport können sie verrutschen. Fürs Schwimmbad oder Training passt eine ",
+          {
+            "postId": "cups",
+            "label": "Menstruationstasse"
+          },
+          " oder ein ",
+          {
+            "postId": "tampons",
+            "label": "Tampon"
+          },
+          " vielleicht besser."
+        ],
+        "third": "Egal wofür du dich entscheidest: Wechsel alle paar Stunden. Die Wechselerinnerung in Mochi hat Voreinstellungen für Tagesbinde, Nachtbinde und Slipeinlage. Du startest sie beim Anlegen, und sie sagt dir mit einem unauffälligen Countdown auf dem Sperrbildschirm Bescheid, wann eine frische fällig ist."
+      },
+      "items": {
+        "first-period": "Erste Periode oder neu mit Binden: eine normale Binde, groß genug, dass du dir keine Sorgen ums Auslaufen machst, aber klein genug, um bequem zu sein.",
+        "light": "Schmierblutung oder letzte leichte Tage: eine Slipeinlage oder eine leichte Binde.",
+        "medium": "Normale Tage: eine normale oder ultradünne Binde.",
+        "heavy": "Starke Tage: eine Super- oder Maxibinde, öfter gewechselt.",
+        "night": "Nachts oder auf langen Fahrten: eine Nachtbinde.",
+        "sensitive": "Empfindliche Haut: Binden ohne Duft aus atmungsaktivem Material."
+      }
+    }
+  },
+  "faq": {
+    "which-exist": {
+      "question": "Welche Binden gibt es?",
+      "answer": "Die wichtigsten sind Slipeinlagen, normale Tagesbinden, Super- oder Maxibinden und Nachtbinden. Dazu kommen ultradünne Varianten, Binden mit oder ohne Flügel, Stoffbinden und Periodenunterwäsche."
+    },
+    "which-for-period": {
+      "question": "Welche Binde bei Periode?",
+      "answer": "Die, die zu deiner Blutung am jeweiligen Tag passt: an leichten Tagen eine Slipeinlage oder dünne Binde, an normalen Tagen eine normale Binde, an starken Tagen und nachts eine Super- oder Nachtbinde."
+    },
+    "heavy": {
+      "question": "Welche Binden sind die besten bei starker Periode?",
+      "answer": "Super-, Maxi- oder Nachtbinden mit Flügeln nehmen am meisten auf und verrutschen weniger. Musst du trotzdem alle 1 bis 2 Stunden wechseln, ist das laut NHS ein Zeichen für eine starke Periode, die du ärztlich abklären lassen solltest."
+    },
+    "very-heavy": {
+      "question": "Was nehmen bei sehr starker Periode?",
+      "answer": "Nimm die saugfähigste Binde, etwa eine Nacht- oder Maxibinde, und wechsel sie öfter. Wenn du eine normale Binde in einer Stunde oder schneller durchblutest, rät die Cleveland Clinic, ärztlichen Rat einzuholen."
+    },
+    "wings": {
+      "question": "Binden mit oder ohne Flügel?",
+      "answer": "Flügel halten die Binde in Position und verringern Auslaufen an den Seiten. Sie lohnen sich an starken Tagen, beim Sport und nachts. An leichten Tagen reicht oft eine Binde ohne Flügel."
+    },
+    "downsides": {
+      "question": "Welche Nachteile haben Binden?",
+      "answer": "Binden mit hoher Saugstärke können auftragen oder sich unter enger Kleidung abzeichnen, beim Sport verrutschen und taugen nicht zum Schwimmen. Zu lange getragen können sie die Haut reizen, deshalb alle paar Stunden wechseln."
+    },
+    "liner-instead": {
+      "question": "Kann man eine Slipeinlage statt einer Binde nehmen?",
+      "answer": "Nur an sehr leichten Tagen oder bei Schmierblutung. Slipeinlagen sind dünn und nehmen wenig auf, bei normaler Blutung laufen sie schnell aus. Wechsel zur Binde, wenn das Blut nach wenigen Stunden die Ränder erreicht."
+    },
+    "swim": {
+      "question": "Kann man mit Binde schwimmen?",
+      "answer": "Nein. Eine Binde saugt sich im Wasser sofort voll, hält dann nichts mehr und kann sich lösen. Zum Schwimmen eignen sich Tampon, Menstruationstasse oder spezielle Periodenbademode."
+    }
+  }
+}

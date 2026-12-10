@@ -116,7 +116,15 @@
         "first": "Eine Slipeinlage solltest du alle paar Stunden wechseln, bei Feuchtigkeit oder einem unangenehmen Tragegefühl auch früher. Beachte zusätzlich die Hinweise zur Tragedauer auf der Verpackung.",
         "second": "Slipeinlagen sind dünner und weniger saugfähig als normale Damenbinden. Sie eignen sich für natürlichen Ausfluss, leichte Schmierblutungen oder die letzten Tage deiner Periode, wenn du nur noch wenig blutest.",
         "third": "Auch wenn deine Slipeinlage noch sauber aussieht, kann sich im Laufe des Tages Feuchtigkeit ansammeln. Ein Wechsel in der Mittagspause oder nach dem Sport kann deshalb angenehmer sein.",
-        "fourth": "Wird deine Blutung stärker und ist deine Slipeinlage schon nach kurzer Zeit vollgesogen, greif lieber zu einer normalen Binde mit passender Saugstärke."
+        "fourth": "Wird deine Blutung stärker und ist deine Slipeinlage schon nach kurzer Zeit vollgesogen, greif lieber zu einer normalen Binde mit passender Saugstärke.",
+        "fifth": [
+          "Du weißt nicht, welche Binde du kaufen sollst? Unser Ratgeber ",
+          {
+            "postId": "padTypes",
+            "label": "welche Binden es gibt"
+          },
+          " vergleicht Slipeinlagen, normale Binden, Super-, Nacht- und Stoffbinden."
+        ]
       }
     },
     "comfort-and-skin": {

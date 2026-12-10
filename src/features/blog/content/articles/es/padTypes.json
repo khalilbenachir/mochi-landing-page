@@ -1,0 +1,184 @@
+{
+  "title": "Tipos de compresas: cómo elegir la adecuada",
+  "description": "Salvaslip, compresa normal, súper, de noche, ultrafina o de tela: los tipos de compresas, para qué sirve cada una y cómo elegir la adecuada para cada día.",
+  "imageAlt": "Mochi, una mascota rosa, junto a tres compresas de distintos tamaños",
+  "intro": "Los principales tipos de compresas son el salvaslip, la compresa normal de día, la compresa súper o maxi y la compresa de noche, además de las versiones ultrafinas, las compresas de tela y las bragas menstruales. El NHS, el servicio de salud británico, recuerda que hay muchos tamaños para adaptarse a una regla más o menos abundante. La compresa adecuada es la más pequeña que te mantiene seca y cómoda hasta el siguiente cambio.",
+  "sections": {
+    "types-overview": {
+      "title": "¿Qué tipos de compresas existen?",
+      "paragraphs": {
+        "first": "Todas las compresas funcionan igual: una capa absorbente hacia el cuerpo y una tira adhesiva que la sujeta a la braga. La FDA explica que las hay de distintos tamaños y formas según la cantidad de flujo y para la noche. Lo que cambia de un tipo a otro es la longitud, el grosor y cuánto pueden absorber.",
+        "second": "Estos son los tipos que encontrarás en casi cualquier supermercado y para qué suele servir cada uno:"
+      },
+      "table": {
+        "caption": "Los principales tipos de compresas y cuándo usarlos",
+        "columns": [
+          "Tipo",
+          "Ideal para",
+          "Conviene saber"
+        ],
+        "rows": [
+          [
+            "Salvaslip",
+            "Manchado, últimos días suaves, flujo",
+            "Fino y pequeño, no pensado para una regla normal."
+          ],
+          [
+            "Compresa normal o de día",
+            "Días suaves a moderados",
+            "La opción de diario para la mayoría."
+          ],
+          [
+            "Compresa súper o maxi",
+            "Días abundantes",
+            "Más gruesa y absorbente, puede notarse."
+          ],
+          [
+            "Compresa ultrafina",
+            "Cualquier flujo, si quieres menos grosor",
+            "Más fina que una maxi pero hecha para absorber igual."
+          ],
+          [
+            "Compresa de noche",
+            "Dormir y ratos largos sin cambiar",
+            "Más larga y ancha por detrás para evitar fugas tumbada."
+          ],
+          [
+            "Compresa de tela",
+            "Cualquier flujo, si prefieres reutilizable",
+            "De tejido, se lava después de cada uso."
+          ],
+          [
+            "Braga menstrual",
+            "Días suaves o como refuerzo",
+            "Braga absorbente que se lava y se reutiliza."
+          ]
+        ]
+      },
+      "note": "La mayoría de paquetes indican la absorción con gotas o un número. Los símbolos cambian según la marca, así que compara dentro de la misma marca."
+    },
+    "liners": {
+      "title": "Salvaslip o compresa: ¿cuál es la diferencia?",
+      "paragraphs": {
+        "first": "El salvaslip es una versión más fina y pequeña de la compresa. La FDA lo describe como pensado para días de flujo suave o como refuerzo del tampón o la copa para recoger escapes. El NHS lo recomienda para los días en que la regla es muy ligera.",
+        "second": "El salvaslip no está hecho para una regla normal. Si la sangre llega a los bordes en pocas horas, cambia a una compresa normal. Es útil al principio y al final de la regla, si manchas entre reglas o para el flujo de todos los días.",
+        "third": [
+          "Si usas salvaslips sobre todo por el flujo, nuestra guía sobre el ",
+          {
+            "postId": "discharge",
+            "label": "flujo antes de la regla"
+          },
+          " explica qué es normal y cuándo conviene consultar."
+        ]
+      }
+    },
+    "absorbency": {
+      "title": "Normal, súper o de noche: ¿qué absorción necesitas?",
+      "paragraphs": {
+        "first": "Elige la absorción que encaje con tu flujo de ese día, no un solo tamaño para toda la regla. La Cleveland Clinic recomienda salvaslips para los días muy suaves o el manchado, y compresas súper o de noche para los días abundantes. Mucha gente usa dos o tres tipos en una misma regla.",
+        "second": "Un truco sencillo: si la compresa se empapa mucho antes del siguiente cambio, sube un nivel. Si sigue casi seca después de varias horas, puedes bajar un tamaño y estar más cómoda.",
+        "third": "Un sangrado muy abundante merece una consulta. La Cleveland Clinic aconseja hablar con un profesional si traspasas una compresa normal en una hora o menos, y el NHS cita tener que cambiarte cada 1 o 2 horas, o llevar dos productos a la vez, como señales de reglas abundantes."
+      }
+    },
+    "overnight": {
+      "title": "¿Cuándo usar una compresa de noche?",
+      "paragraphs": {
+        "first": "Usa una compresa de noche cuando vayas a estar tumbada varias horas o no puedas cambiarte en un buen rato. Es más larga y suele ser más ancha por detrás, para recoger la sangre aunque te muevas al dormir. El Departamento de Salud de Nueva Jersey indica que suelen ser más absorbentes para evitar fugas, aunque puede haber algún escape.",
+        "second": [
+          "Ponte una nueva justo antes de dormir y cámbiala al levantarte. En nuestra guía sobre ",
+          {
+            "postId": "pads",
+            "label": "cada cuánto cambiar la compresa"
+          },
+          " tienes cuánto tiempo puedes llevarla por la noche y cómo saber si está llena."
+        ]
+      }
+    },
+    "wings-and-thickness": {
+      "title": "Con alas, ultrafina o maxi: ¿qué cambia?",
+      "paragraphs": {
+        "first": "Las alas son las solapas laterales que se doblan alrededor de la braga. La FDA y la Cleveland Clinic las describen como una forma de sujetar la compresa y reducir fugas y arrugas, algo útil en días largos, haciendo deporte y con flujo abundante.",
+        "second": "Las maxi son más gruesas y absorben mucho, pero la Cleveland Clinic advierte que las de alta absorción pueden abultar o notarse con ropa ajustada. Las ultrafinas son más finas y discretas, y el Departamento de Salud de Nueva Jersey indica que están hechas para absorber igual que las maxi. Muchas personas las encuentran más cómodas.",
+        "third": "La forma también cuenta. Algunas compresas son curvas o más estrechas por delante, y la Cleveland Clinic menciona modelos finos pensados para tangas. Elige la forma que vaya con la ropa interior que llevas ese día."
+      }
+    },
+    "materials": {
+      "title": "Con perfume, de algodón o ecológicas: ¿qué material elegir?",
+      "paragraphs": {
+        "first": "Elige compresas sin perfume. La Cleveland Clinic explica que las perfumadas pueden irritar la piel sensible de la vulva, y una ginecóloga del centro recomienda productos sin perfume para reducir irritaciones y alergias. La FDA también señala que algunas personas reaccionan a perfumes, desodorantes u otros añadidos.",
+        "second": "Hay compresas de mezclas sintéticas y otras de algodón ecológico o bambú. Si tu piel se irrita, la Cleveland Clinic sugiere materiales transpirables. Cambiarla a menudo también ayuda: según la FDA, llevar una compresa demasiado tiempo puede irritar la piel."
+      },
+      "note": "Deja de usar la compresa y consulta si notas picor, erupción, dolor, hinchazón o molestias, como aconseja la FDA."
+    },
+    "reusable": {
+      "title": "Compresas de tela y bragas menstruales",
+      "paragraphs": {
+        "first": "Las compresas de tela están hechas de tejidos suaves como algodón ecológico o bambú, y se lavan después de cada uso. Muchas se cierran con un corchete alrededor de la braga en lugar de pegarse. Se eligen para generar menos residuos y ahorrar a la larga.",
+        "second": "La braga menstrual es una braga de tejido absorbente con una capa antifugas, pensada para lavarse y reutilizarse, según el NHS. Va bien para los días suaves, por la noche como refuerzo o junto con un tampón o una copa.",
+        "third": "En ambos casos, sigue las instrucciones de lavado de la etiqueta y cámbialas cuando lo indique el fabricante. La FDA desaconseja usarlas más allá de lo que recomienda el fabricante."
+      }
+    },
+    "choosing": {
+      "title": "Cómo elegir la compresa adecuada para cada día",
+      "paragraphs": {
+        "first": "Adapta la compresa a tu flujo y a lo que vas a hacer las próximas horas. La mayoría acaba con un pequeño surtido: salvaslips para los días suaves, compresas normales o ultrafinas para casi todos los días y de noche para las noches y los días abundantes.",
+        "second": [
+          "Las compresas no sirven para bañarse, como recuerda la Cleveland Clinic, y pueden moverse con el ejercicio intenso. Para la piscina o el deporte, una ",
+          {
+            "postId": "cups",
+            "label": "copa menstrual"
+          },
+          " o un ",
+          {
+            "postId": "tampons",
+            "label": "tampón"
+          },
+          " pueden irte mejor."
+        ],
+        "third": "Elijas lo que elijas, cámbiala cada pocas horas. El recordatorio de cambio de Mochi tiene ajustes para compresa de día, compresa de noche y salvaslip: lo activas al ponértela y te avisa cuando toca una nueva, con una cuenta atrás discreta en la pantalla de bloqueo."
+      },
+      "items": {
+        "first-period": "Primera regla o primera vez con compresas: una compresa normal, lo bastante grande para no preocuparte por las fugas y lo bastante pequeña para ir cómoda.",
+        "light": "Manchado o últimos días suaves: un salvaslip o una compresa fina.",
+        "medium": "Días normales: una compresa normal o ultrafina.",
+        "heavy": "Días abundantes: una compresa súper o maxi, cambiada más a menudo.",
+        "night": "Por la noche o en un viaje largo: una compresa de noche.",
+        "sensitive": "Piel sensible: compresas sin perfume de un material transpirable."
+      }
+    }
+  },
+  "faq": {
+    "types": {
+      "question": "¿Qué tipos de compresas existen?",
+      "answer": "Las principales son el salvaslip, la compresa normal de día, la súper o maxi y la de noche. También hay versiones ultrafinas, con o sin alas, compresas de tela y bragas menstruales."
+    },
+    "healthiest": {
+      "question": "¿Cuáles son las compresas más saludables?",
+      "answer": "Los médicos recomiendan compresas sin perfume, porque los perfumes pueden irritar la vulva. Un material transpirable como el algodón ayuda si tienes la piel sensible. Lo más importante es cambiarla cada pocas horas."
+    },
+    "most-absorbent": {
+      "question": "¿Qué compresas absorben más?",
+      "answer": "Las de noche y las súper o maxi suelen ser las más absorbentes. Si traspasas una compresa normal en una hora o menos, consúltalo con tu médico, porque puede ser una regla abundante."
+    },
+    "how-many": {
+      "question": "¿Cuántas compresas es normal usar al día?",
+      "answer": "Si te cambias cada 4 a 8 horas, salen unas 3 a 6 compresas al día, y alguna más los días abundantes. Si necesitas una nueva cada 1 o 2 horas, coméntaselo a tu médico."
+    },
+    "tampons-or-pads": {
+      "question": "¿Qué es mejor, tampones o compresas?",
+      "answer": "Depende de ti. Las compresas no se introducen y son fáciles de revisar, pero no sirven para bañarse. Los tampones permiten nadar y hacer deporte, pero hay que cambiarlos como máximo cada 8 horas. Mucha gente combina los dos."
+    },
+    "first-period": {
+      "question": "¿Qué compresas usar para la primera regla?",
+      "answer": "Una compresa normal con alas, lo bastante grande para no preocuparte por las fugas y cómoda para todo el día, más una de noche para dormir. Llevar alguna de repuesto en la mochila da tranquilidad."
+    },
+    "sizes": {
+      "question": "¿Cuáles son los tamaños de las compresas?",
+      "answer": "Van de menor a mayor: salvaslip, compresa normal, súper o maxi y de noche. Cada marca indica la absorción con gotas o números, así que compara dentro de la misma marca."
+    },
+    "wings": {
+      "question": "¿Compresas con alas o sin alas?",
+      "answer": "Las alas sujetan la compresa y evitan fugas por los lados. Vienen bien los días abundantes, con deporte y por la noche. Los días suaves, una compresa sin alas suele bastar."
+    }
+  }
+}

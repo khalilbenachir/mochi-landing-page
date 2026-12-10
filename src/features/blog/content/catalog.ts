@@ -18,7 +18,8 @@ export type BlogPostId =
   | "latePeriod"
   | "tampons"
   | "cups"
-  | "discharge";
+  | "discharge"
+  | "padTypes";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -48,6 +49,24 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "padTypes",
+    category: "period-care",
+    slug: "types-of-pads",
+    image: "/blog-art/pad-types-mochi.webp",
+    tone: "bg-blog-lavender",
+    publishedAt: "2026-12-10",
+    sections: [
+      { id: "types-overview", sources: ["menstrualPads", "periodOverview"] },
+      { id: "liners", sources: ["menstrualPads", "periodOverview"] },
+      { id: "absorbency", sources: ["padGuide", "heavyPeriods"] },
+      { id: "overnight", sources: ["padTypesGuide", "menstrualPads"] },
+      { id: "wings-and-thickness", sources: ["menstrualPads", "padGuide", "padTypesGuide"] },
+      { id: "materials", sources: ["padGuide", "menstrualPads"] },
+      { id: "reusable", sources: ["periodOverview", "padTypesGuide", "teenPeriodSupplies", "menstrualPads"] },
+      { id: "choosing", sources: ["padGuide", "teenPeriodSupplies", "mochiFeatures"] },
+    ],
+  },
   {
     id: "discharge",
     category: "symptoms-moods",

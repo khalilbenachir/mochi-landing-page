@@ -116,7 +116,15 @@
         "first": "You should generally change your panty liner every few hours, or sooner if it feels damp or uncomfortable. Follow the wear-time instructions on the packaging, as these can vary between products.",
         "second": "Panty liners are thinner and less absorbent than regular period pads. They're useful for everyday vaginal discharge, light spotting or the last few days of your period when bleeding is minimal.",
         "third": "Even if your liner looks clean, moisture can build up throughout the day. Changing it during a lunch break or after exercising can help you feel more comfortable.",
-        "fourth": "If your period becomes heavier and you're frequently soaking through your liner, switch to a regular period pad with suitable absorbency."
+        "fourth": "If your period becomes heavier and you're frequently soaking through your liner, switch to a regular period pad with suitable absorbency.",
+        "fifth": [
+          "Not sure which pad to buy? Our guide to the ",
+          {
+            "postId": "padTypes",
+            "label": "types of pads"
+          },
+          " compares liners, regular, super, overnight and reusable pads."
+        ]
       }
     },
     "comfort-and-skin": {

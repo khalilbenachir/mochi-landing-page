@@ -116,7 +116,15 @@
         "first": "Regra geral, deves trocar o penso diário de poucas em poucas horas, ou mais cedo se estiver húmido ou te causar desconforto. Consulta também as indicações da embalagem, pois o tempo de utilização pode variar consoante o produto.",
         "second": "Os pensos diários são mais finos e menos absorventes do que os pensos higiénicos convencionais. São úteis para absorver o corrimento vaginal natural, pequenas perdas de sangue ou o fluxo ligeiro dos últimos dias do período.",
         "third": "Mesmo que o penso diário pareça limpo, pode acumular humidade ao longo do dia. Trocá-lo durante a pausa para almoço ou depois de fazeres exercício físico pode ajudar-te a sentir mais conforto.",
-        "fourth": "Se o fluxo menstrual aumentar e o penso diário ficar ensopado rapidamente, opta por um penso higiénico com uma capacidade de absorção adequada."
+        "fourth": "Se o fluxo menstrual aumentar e o penso diário ficar ensopado rapidamente, opta por um penso higiénico com uma capacidade de absorção adequada.",
+        "fifth": [
+          "Não sabes que penso comprar? O nosso guia dos ",
+          {
+            "postId": "padTypes",
+            "label": "tipos de pensos higiénicos"
+          },
+          " compara pensos diários, normais, para fluxo abundante, noturnos e de pano."
+        ]
       }
     },
     "comfort-and-skin": {

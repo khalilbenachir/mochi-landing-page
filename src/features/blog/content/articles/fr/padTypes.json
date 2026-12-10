@@ -1,0 +1,184 @@
+{
+  "title": "Types de serviettes hygiéniques : comment bien choisir",
+  "description": "Protège-slip, serviette normale, super, de nuit, ultra-fine ou lavable : les types de serviettes hygiéniques, à quoi sert chacune et comment choisir la bonne.",
+  "imageAlt": "Mochi, une mascotte rose, à côté de trois serviettes hygiéniques de tailles différentes",
+  "intro": "Les principaux types de serviettes hygiéniques sont le protège-slip, la serviette normale de jour, la serviette super ou maxi et la serviette de nuit, sans oublier les versions ultra-fines, les serviettes lavables et les culottes menstruelles. Le NHS, le service de santé britannique, rappelle qu'il existe de nombreuses tailles pour s'adapter à un flux plus ou moins abondant. La bonne serviette, c'est la plus petite qui vous garde au sec et à l'aise jusqu'au prochain change.",
+  "sections": {
+    "types-overview": {
+      "title": "Quels sont les différents types de serviettes hygiéniques ?",
+      "paragraphs": {
+        "first": "Toutes les serviettes fonctionnent de la même façon : une couche absorbante côté corps et une bande adhésive qui se colle dans la culotte. La FDA explique qu'elles existent en plusieurs tailles et formes selon l'abondance du flux et pour la nuit. Ce qui change d'un type à l'autre, c'est la longueur, l'épaisseur et la quantité qu'elles peuvent absorber.",
+        "second": "Voici les types que l'on trouve dans la plupart des magasins, et à quoi chacun sert en général :"
+      },
+      "table": {
+        "caption": "Les principaux types de serviettes hygiéniques et quand les utiliser",
+        "columns": [
+          "Type",
+          "Idéal pour",
+          "Bon à savoir"
+        ],
+        "rows": [
+          [
+            "Protège-slip",
+            "Spotting, derniers jours légers, pertes blanches",
+            "Fin et petit, pas fait pour un flux normal."
+          ],
+          [
+            "Serviette normale ou de jour",
+            "Jours légers à moyens",
+            "Le choix de tous les jours pour la plupart."
+          ],
+          [
+            "Serviette super ou maxi",
+            "Jours abondants",
+            "Plus épaisse et plus absorbante, peut sembler encombrante."
+          ],
+          [
+            "Serviette ultra-fine",
+            "Tous les flux, avec moins d'épaisseur",
+            "Plus fine qu'une maxi mais conçue pour absorber autant."
+          ],
+          [
+            "Serviette de nuit",
+            "Le sommeil et les longues durées",
+            "Plus longue et plus large à l'arrière contre les fuites en position allongée."
+          ],
+          [
+            "Serviette lavable",
+            "Tous les flux, si vous préférez le réutilisable",
+            "En tissu, lavée après chaque utilisation."
+          ],
+          [
+            "Culotte menstruelle",
+            "Jours légers ou en complément",
+            "Culotte absorbante que l'on lave et réutilise."
+          ]
+        ]
+      },
+      "note": "La plupart des paquets indiquent l'absorption par des gouttes ou un chiffre. Ces repères varient selon les marques : comparez plutôt au sein d'une même marque."
+    },
+    "liners": {
+      "title": "Protège-slip ou serviette : quelle différence ?",
+      "paragraphs": {
+        "first": "Le protège-slip est une version plus fine et plus petite de la serviette. La FDA le décrit comme adapté aux jours de flux léger, ou en complément d'un tampon ou d'une cup pour rattraper les fuites. Le NHS le conseille pour les jours où les règles sont très légères.",
+        "second": "Le protège-slip n'est pas conçu pour un flux normal. Si le sang atteint les bords au bout de quelques heures, passez à une serviette normale. Il est pratique au tout début et à la fin des règles, en cas de spotting entre les règles ou pour les pertes blanches du quotidien.",
+        "third": [
+          "Si vous utilisez surtout des protège-slips pour vos pertes, notre guide sur les ",
+          {
+            "postId": "discharge",
+            "label": "pertes blanches avant les règles"
+          },
+          " explique ce qui est normal et quand un changement mérite l'avis d'un médecin."
+        ]
+      }
+    },
+    "absorbency": {
+      "title": "Normale, super ou de nuit : quelle absorption choisir ?",
+      "paragraphs": {
+        "first": "Choisissez l'absorption qui correspond à votre flux du jour, pas une seule taille pour toutes vos règles. La Cleveland Clinic conseille les protège-slips pour les jours très légers ou le spotting, et les serviettes super ou de nuit pour les jours abondants. Beaucoup de femmes utilisent deux ou trois types pendant un même cycle.",
+        "second": "Un repère simple : si votre serviette est trempée bien avant le prochain change, montez d'un cran. Si elle est encore presque sèche après plusieurs heures, vous pouvez descendre d'une taille pour plus de confort.",
+        "third": "Des saignements très abondants méritent l'avis d'un médecin. La Cleveland Clinic conseille de consulter si vous traversez une serviette normale en une heure ou moins, et le NHS cite le fait de devoir changer de protection toutes les 1 à 2 heures, ou d'en porter deux à la fois, parmi les signes de règles abondantes."
+      }
+    },
+    "overnight": {
+      "title": "Quand utiliser une serviette de nuit ?",
+      "paragraphs": {
+        "first": "Utilisez une serviette de nuit quand vous restez allongée plusieurs heures ou que vous ne pourrez pas vous changer avant un moment. Elle est plus longue et souvent plus large à l'arrière, pour rattraper le sang même si vous bougez en dormant. Le département de la Santé du New Jersey précise qu'elle est en général plus absorbante pour limiter les fuites, même si un accident reste possible.",
+        "second": [
+          "Mettez-en une neuve juste avant de dormir et changez-la au réveil. Notre guide sur ",
+          {
+            "postId": "pads",
+            "label": "la fréquence de changement de serviette"
+          },
+          " explique combien de temps la garder la nuit et comment savoir qu'elle est pleine."
+        ]
+      }
+    },
+    "wings-and-thickness": {
+      "title": "Avec ailettes, ultra-fine ou maxi : quelles différences ?",
+      "paragraphs": {
+        "first": "Les ailettes sont les rabats latéraux qui se replient autour de la culotte. La FDA et la Cleveland Clinic les présentent comme un moyen de maintenir la serviette en place et de limiter les fuites et les plis, ce qui est utile pour les longues journées, le sport et les flux abondants.",
+        "second": "Les serviettes maxi sont plus épaisses et absorbent beaucoup, mais la Cleveland Clinic note qu'une forte absorption peut sembler encombrante ou se voir sous des vêtements moulants. Les ultra-fines sont plus fines et plus discrètes, et le département de la Santé du New Jersey indique qu'elles sont conçues pour absorber autant que les maxi. Beaucoup les trouvent plus confortables.",
+        "third": "La forme compte aussi. Certaines serviettes sont incurvées ou plus étroites à l'avant, et la Cleveland Clinic cite des modèles fins prévus pour les strings. Choisissez une forme adaptée à la culotte que vous portez ce jour-là."
+      }
+    },
+    "materials": {
+      "title": "Parfumée, en coton ou bio : quelle matière choisir ?",
+      "paragraphs": {
+        "first": "Choisissez des serviettes non parfumées. La Cleveland Clinic explique que les serviettes parfumées peuvent irriter la peau sensible de la vulve, et une gynécologue de l'établissement recommande des produits sans parfum pour limiter les irritations et les réactions allergiques. La FDA note aussi que certaines personnes réagissent aux parfums, déodorants ou autres additifs.",
+        "second": "Les serviettes vont des mélanges synthétiques au coton bio ou au bambou. Si votre peau s'irrite, la Cleveland Clinic suggère des matières plus respirantes. Changer régulièrement aide aussi : selon la FDA, porter une serviette trop longtemps peut irriter la peau."
+      },
+      "note": "Arrêtez la serviette et consultez en cas de démangeaisons, d'éruption, de douleur, de gonflement ou d'inconfort, comme le conseille la FDA."
+    },
+    "reusable": {
+      "title": "Serviettes lavables et culottes menstruelles",
+      "paragraphs": {
+        "first": "Les serviettes lavables sont faites de tissus doux comme le coton bio ou le bambou, et se lavent après chaque utilisation. Beaucoup se ferment par un bouton-pression autour de la culotte au lieu de se coller. On les choisit pour réduire les déchets et faire des économies sur la durée.",
+        "second": "La culotte menstruelle est une culotte en tissu absorbant avec une couche anti-fuites, conçue pour être lavée et réutilisée, selon le NHS. Elle convient bien aux jours légers, la nuit en complément, ou avec un tampon ou une cup.",
+        "third": "Dans les deux cas, suivez les consignes de lavage de l'étiquette et remplacez-les quand le fabricant le recommande. La FDA déconseille de les réutiliser au-delà de ce qu'indique le fabricant."
+      }
+    },
+    "choosing": {
+      "title": "Comment choisir la bonne serviette pour chaque jour",
+      "paragraphs": {
+        "first": "Adaptez la serviette à votre flux et à votre programme des prochaines heures. La plupart des femmes finissent avec un petit assortiment : protège-slips pour les jours légers, serviettes normales ou ultra-fines pour la plupart des jours, et serviettes de nuit pour les nuits et les jours abondants.",
+        "second": [
+          "Les serviettes ne conviennent pas à la baignade, rappelle la Cleveland Clinic, et elles peuvent bouger pendant un effort intense. Pour la piscine ou le sport, une ",
+          {
+            "postId": "cups",
+            "label": "cup menstruelle"
+          },
+          " ou un ",
+          {
+            "postId": "tampons",
+            "label": "tampon"
+          },
+          " peut mieux vous convenir."
+        ],
+        "third": "Quel que soit votre choix, changez-la toutes les quelques heures. Le rappel de change de Mochi propose des préréglages pour une serviette de jour, une serviette de nuit et un protège-slip : vous le lancez en mettant votre protection, et il vous prévient quand il est temps d'en changer, avec un compte à rebours discret sur l'écran verrouillé."
+      },
+      "items": {
+        "first-period": "Premières règles ou débutante : une serviette normale, assez grande pour ne pas craindre les fuites mais assez petite pour rester confortable.",
+        "light": "Spotting ou derniers jours légers : un protège-slip ou une serviette fine.",
+        "medium": "Jours normaux : une serviette normale ou ultra-fine.",
+        "heavy": "Jours abondants : une serviette super ou maxi, changée plus souvent.",
+        "night": "La nuit ou pendant un long trajet : une serviette de nuit.",
+        "sensitive": "Peau sensible : des serviettes non parfumées dans une matière respirante."
+      }
+    }
+  },
+  "faq": {
+    "types": {
+      "question": "Quels sont les différents types de serviettes hygiéniques ?",
+      "answer": "Les principaux sont le protège-slip, la serviette normale de jour, la serviette super ou maxi et la serviette de nuit. Il existe aussi des versions ultra-fines, avec ou sans ailettes, des serviettes lavables et des culottes menstruelles."
+    },
+    "healthiest": {
+      "question": "Quelles sont les serviettes hygiéniques les plus saines ?",
+      "answer": "Les médecins conseillent des serviettes non parfumées, car les parfums peuvent irriter la vulve. Une matière respirante comme le coton aide si votre peau est sensible. Le plus important reste de changer de serviette régulièrement."
+    },
+    "most-absorbent": {
+      "question": "Quelle est la serviette hygiénique la plus absorbante ?",
+      "answer": "Les serviettes de nuit et les maxi sont en général les plus absorbantes. Si vous traversez une serviette normale en une heure ou moins, parlez-en à un médecin : cela peut être le signe de règles abondantes."
+    },
+    "choose": {
+      "question": "Comment bien choisir sa serviette hygiénique ?",
+      "answer": "Regardez votre flux du jour. Si la serviette est trempée bien avant le prochain change, prenez une absorption supérieure. Si elle est presque sèche après plusieurs heures, prenez-en une plus fine. Ajoutez des ailettes pour le sport et une serviette de nuit pour dormir."
+    },
+    "best-protection": {
+      "question": "Quelle est la meilleure protection hygiénique pour les règles ?",
+      "answer": "Il n'y en a pas une meilleure pour tout le monde. Les serviettes sont simples et sans insertion, les tampons et les cups permettent de se baigner, les culottes menstruelles sont lavables. Beaucoup combinent plusieurs protections selon les jours."
+    },
+    "without-wings": {
+      "question": "Serviette avec ou sans ailettes : laquelle choisir ?",
+      "answer": "Les ailettes maintiennent la serviette en place et limitent les fuites sur les côtés : elles sont utiles les jours abondants, pendant le sport et la nuit. Les jours légers, une serviette sans ailettes suffit souvent."
+    },
+    "dangerous": {
+      "question": "Les serviettes hygiéniques sont-elles dangereuses ?",
+      "answer": "Utilisées normalement, non. La FDA les encadre comme des dispositifs médicaux. Pour limiter les irritations, préférez des modèles non parfumés, changez-les toutes les quelques heures et arrêtez-les en cas de démangeaisons ou d'éruption."
+    },
+    "incontinence": {
+      "question": "Quelle différence entre une serviette hygiénique et une serviette pour fuites urinaires ?",
+      "answer": "Les serviettes hygiéniques sont conçues pour le sang des règles, les serviettes pour fuites urinaires pour l'urine, qui arrive plus vite et en plus grande quantité. Utilisez celle qui correspond à votre besoin pour rester au sec."
+    }
+  }
+}

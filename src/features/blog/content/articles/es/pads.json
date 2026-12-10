@@ -116,7 +116,15 @@
         "first": "Por lo general, conviene cambiar el salvaslip cada pocas horas, o antes si está húmedo o te resulta incómodo. Consulta también las indicaciones del envase, ya que el tiempo de uso puede variar de un producto a otro.",
         "second": "Los salvaslips son más finos y menos absorbentes que las compresas convencionales. Son útiles para recoger el flujo vaginal habitual, pequeños manchados o el sangrado escaso de los últimos días de la regla.",
         "third": "Aunque el salvaslip parezca limpio, puede acumular humedad a lo largo del día. Cambiarlo durante la pausa para comer o después de hacer deporte puede ayudarte a sentirte más cómoda.",
-        "fourth": "Si aumenta el sangrado menstrual y tu salvaslip se empapa rápidamente, utiliza una compresa con una capacidad de absorción adecuada para tu flujo."
+        "fourth": "Si aumenta el sangrado menstrual y tu salvaslip se empapa rápidamente, utiliza una compresa con una capacidad de absorción adecuada para tu flujo.",
+        "fifth": [
+          "¿No sabes qué compresa comprar? Nuestra guía de ",
+          {
+            "postId": "padTypes",
+            "label": "tipos de compresas"
+          },
+          " compara salvaslips, compresas normales, súper, de noche y de tela."
+        ]
       }
     },
     "comfort-and-skin": {
