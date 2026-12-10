@@ -11,10 +11,10 @@ import { EDUCATION_FAQ } from "../../src/features/landing/content/education-faq"
 import { BLOG_LOCALES, blogPath, FALLBACK_BLOG_LOCALE, parseBlogRoute } from "../../src/features/blog/locales";
 import { BLOG_PAGE_SEGMENTS, BLOG_POSTS, postModifiedAt } from "../../src/features/blog/content/catalog";
 import { CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG } from "../../src/features/calculator/content/calculate";
-import { LEGAL_PAGE_SLUGS } from "../../src/features/legal/pages";
 
 /** Every non-blog page routed under each locale home, besides the home itself. */
-const LOCALIZED_SLUGS = [CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG, ...LEGAL_PAGE_SLUGS];
+// Localized site pages listed in the sitemap. Legal pages are noindex and left out.
+const LOCALIZED_SLUGS = [CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG];
 import { INDEXED_LOCALES, isIndexedLocale, LOCALE_META, localePath, localeRoutePath, routing, type AppLocale } from "../../src/i18n/routing";
 import { baseOrigin } from "./origin";
 
@@ -27,7 +27,7 @@ const MESSAGES = { en, fr, de, es, "pt-BR": ptBR, "pt-PT": ptPT } satisfies Reco
 >;
 
 const indexedSegments = BLOG_PAGE_SEGMENTS.filter((segments) => !BLOG_POSTS.some((post) => post.noindex && segments.length === 1 && segments[0] === post.slug));
-const blogUrls = BLOG_LOCALES.filter(isIndexedLocale).flatMap((locale) => indexedSegments.map((segments) => new URL(blogPath(locale, ...segments), baseOrigin).href));
+const blogUrls = BLOG_LOCALES.flatMap((locale) => indexedSegments.map((segments) => new URL(blogPath(locale, ...segments), baseOrigin).href));
 const SOCIAL_CARD_URL = `${baseOrigin}${LANDING_ASSETS.socialCard}`;
 
 function pageUrl(locale: AppLocale): string {
@@ -275,7 +275,7 @@ test.describe("crawler endpoints", () => {
       const slug = LOCALIZED_SLUGS.find((candidate) => new RegExp(`<loc>[^<]*/${candidate}</loc>`).test(block));
       const expectedUrl = (locale: AppLocale) => slug ? new URL(localeRoutePath(locale, slug), baseOrigin).href : pageUrl(locale);
       const expectedAlternates: Record<string, string> = blogRoute ? {
-        ...Object.fromEntries(BLOG_LOCALES.filter(isIndexedLocale).map((locale) => [locale, new URL(blogPath(locale, ...blogRoute.rest), baseOrigin).href])),
+        ...Object.fromEntries(BLOG_LOCALES.map((locale) => [locale, new URL(blogPath(locale, ...blogRoute.rest), baseOrigin).href])),
         "x-default": new URL(blogPath(FALLBACK_BLOG_LOCALE, ...blogRoute.rest), baseOrigin).href,
       } : {
         ...Object.fromEntries(INDEXED_LOCALES.map((locale) => [locale, expectedUrl(locale)])),
