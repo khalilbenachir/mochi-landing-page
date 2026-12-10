@@ -47,13 +47,13 @@ export function localeSwitchPath(locale: AppLocale, route = "") {
 }
 
 /**
- * Languages submitted to search engines. The other locales still render for visitors, but they are
- * `noindex, follow`, absent from the sitemap and absent from every hreflang cluster. A young domain gets a
- * small crawl budget: concentrating it on fewer, stronger pages gets them indexed. Re-enable one language at a
- * time once these are indexed. Must include the default locale (it is every cluster's x-default).
- * The blog is the exception: articles are indexed in every published language (see `blogAlternates`).
+ * Languages submitted to search engines: every page in these languages is `index, follow`, listed in the
+ * sitemap and part of each hreflang cluster. A locale left out still renders for visitors but becomes
+ * `noindex, follow` and drops out of the sitemap and hreflang (the blog is indexed in every published language
+ * regardless, see `blogAlternates`). All six are indexed; remove one here to take it out of search again.
+ * Must include the default locale (it is every cluster's x-default).
  */
-export const INDEXED_LOCALES = ["en", "fr"] as const satisfies readonly AppLocale[];
+export const INDEXED_LOCALES = ["en", "fr", "de", "es", "pt-BR", "pt-PT"] as const satisfies readonly AppLocale[];
 
 export function isIndexedLocale(locale: string): boolean {
   return (INDEXED_LOCALES as readonly string[]).includes(locale);
