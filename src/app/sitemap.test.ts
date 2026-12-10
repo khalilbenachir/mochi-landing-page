@@ -10,7 +10,7 @@ import { INDEXED_LOCALES, isIndexedLocale, localePath, localeRoutePath, routing 
 import sitemap from "./sitemap";
 
 const entries = sitemap();
-const slugs = ["", ...CALCULATOR_SLUGS, ...LEGAL_PAGE_SLUGS];
+const slugs = ["", ...CALCULATOR_SLUGS];
 
 describe("sitemap", () => {
   const indexedSegments = BLOG_PAGE_SEGMENTS.filter((segments) => !BLOG_POSTS.some((post) => post.noindex && segments.length === 1 && segments[0] === post.slug));
@@ -49,7 +49,7 @@ describe("sitemap", () => {
           "x-default": url(FALLBACK_BLOG_LOCALE),
         });
       } else {
-        const slug = [...CALCULATOR_SLUGS, ...LEGAL_PAGE_SLUGS].find((candidate) => path.endsWith(`/${candidate}`));
+        const slug = CALCULATOR_SLUGS.find((candidate) => path.endsWith(`/${candidate}`));
         const urlFor = (locale: (typeof routing.locales)[number]) => `${SITE_URL}${slug ? localeRoutePath(locale, slug) : localePath(locale)}`;
         expect(entry.alternates?.languages).toEqual({
           ...Object.fromEntries(INDEXED_LOCALES.map((locale) => [locale, urlFor(locale)])),
@@ -69,11 +69,16 @@ describe("sitemap", () => {
     }
   });
 
-  it("keeps home first, then the calculator, blog pages and legal pages by priority", () => {
+  it("keeps home first, then the calculators, then blog pages by priority", () => {
     for (const entry of entries) {
       const path = new URL(entry.url).pathname;
-      const isLegal = LEGAL_PAGE_SLUGS.some((slug) => path.endsWith(`/${slug}`));
-      expect(entry.priority).toBe(parseBlogRoute(path) ? 0.5 : CALCULATOR_SLUGS.some((calculator) => path.endsWith(`/${calculator}`)) ? 0.8 : isLegal ? 0.3 : 1);
+      expect(entry.priority).toBe(parseBlogRoute(path) ? 0.5 : CALCULATOR_SLUGS.some((calculator) => path.endsWith(`/${calculator}`)) ? 0.8 : 1);
     }
+  });
+
+  it("never lists the legal pages, which are noindex", () => {
+    // Blog pages are skipped: the "privacy" topic hub (/blog/topics/privacy) is a blog page, not the legal page.
+    const sitePages = entries.map(({ url }) => new URL(url).pathname).filter((path) => !parseBlogRoute(path));
+    for (const slug of LEGAL_PAGE_SLUGS) expect(sitePages.some((path) => path.endsWith(`/${slug}`))).toBe(false);
   });
 });
