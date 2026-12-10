@@ -59,6 +59,11 @@ export const EDITORIAL_SOURCE_URLS = {
   padTypesGuide: "https://www.nj.gov/health/womenshealth/reproductive-health/periods-menstruation/period-products/pads.shtml",
   teenPeriodSupplies: "https://kidshealth.org/en/teens/supplies.html",
   pmsNhs: "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+  bleedingBetweenPeriods: "https://www.nhs.uk/symptoms/vaginal-bleeding-between-periods-or-after-sex/",
+  bleedingBetweenHealthdirect: "https://www.healthdirect.gov.au/bleeding-between-periods",
+  bleedingBetweenNidirect: "https://www.nidirect.gov.uk/conditions/bleeding-between-periods",
+  ironDeficiency: "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+  cycleSleep: "https://www.sleephealthfoundation.org.au/menstral-cycle-and-sleep.html",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;

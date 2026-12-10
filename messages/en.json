@@ -614,7 +614,12 @@
       "padGuide": "Cleveland Clinic: Menstrual pads 101",
       "padTypesGuide": "New Jersey Department of Health: Pads",
       "teenPeriodSupplies": "KidsHealth: Tampons, pads and other period supplies",
-      "pmsNhs": "NHS: Premenstrual syndrome (PMS)"
+      "pmsNhs": "NHS: Premenstrual syndrome (PMS)",
+      "bleedingBetweenPeriods": "NHS: Bleeding between periods or after sex",
+      "bleedingBetweenHealthdirect": "healthdirect: Bleeding between periods",
+      "bleedingBetweenNidirect": "nidirect: Bleeding between periods",
+      "ironDeficiency": "NHS: Iron deficiency anaemia",
+      "cycleSleep": "Sleep Health Foundation: Menstrual cycle and sleep"
     },
     "editorial": {
       "title": "Our editorial approach",
