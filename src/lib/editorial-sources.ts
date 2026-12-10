@@ -58,6 +58,7 @@ export const EDITORIAL_SOURCE_URLS = {
   padGuide: "https://health.clevelandclinic.org/sanitary-pads",
   padTypesGuide: "https://www.nj.gov/health/womenshealth/reproductive-health/periods-menstruation/period-products/pads.shtml",
   teenPeriodSupplies: "https://kidshealth.org/en/teens/supplies.html",
+  pmsNhs: "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;

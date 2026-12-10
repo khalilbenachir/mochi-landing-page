@@ -1,0 +1,165 @@
+{
+  "title": "Syndrome prémenstruel : symptômes et ce qui soulage",
+  "description": "Quels sont les symptômes du syndrome prémenstruel ? Quand ils commencent, combien de temps ils durent, SPM ou grossesse, et ce qui soulage vraiment.",
+  "imageAlt": "Mochi, une mascotte rose, blottie avec une bouillotte et une tasse de thé",
+  "intro": "Le syndrome prémenstruel (SPM) regroupe les symptômes physiques et émotionnels que beaucoup de femmes ressentent dans les jours qui précèdent leurs règles : ballonnements, seins sensibles, fatigue, fringales, sautes d'humeur. Selon l'Office on Women's Health américain, plus de 90 % des femmes ont des symptômes prémenstruels. Ils commencent en général après l'ovulation et disparaissent quelques jours après le début des règles.",
+  "sections": {
+    "what-is-pms": {
+      "title": "Qu'est-ce que le syndrome prémenstruel ?",
+      "paragraphs": {
+        "first": "Le SPM désigne les symptômes qui peuvent apparaître dans la semaine ou les deux semaines avant les règles. Le NHS, le service de santé britannique, le définit comme les symptômes que l'on peut ressentir dans les semaines qui précèdent les règles, et rappelle qu'ils peuvent varier d'un mois à l'autre.",
+        "second": "On ne sait pas exactement pourquoi certaines femmes ont un SPM plus marqué que d'autres. Le NHS indique que les variations hormonales du cycle y jouent sans doute un rôle, et que certaines personnes y sont simplement plus sensibles. Avoir un SPM ne veut pas dire que quelque chose ne va pas dans votre corps.",
+        "third": [
+          "Le SPM se situe pendant la phase lutéale, entre l'ovulation et les règles. Notre guide sur ",
+          {
+            "postId": "phases",
+            "label": "les quatre phases du cycle menstruel"
+          },
+          " explique ce qui se passe dans votre corps à chaque étape."
+        ]
+      }
+    },
+    "symptoms": {
+      "title": "Quels sont les symptômes du syndrome prémenstruel ?",
+      "paragraphs": {
+        "first": "Le SPM touche à la fois le corps et l'humeur. La plupart des femmes ont quelques symptômes, pas tous, et la combinaison change d'un cycle à l'autre. Le NHS et l'Office on Women's Health citent les plus fréquents :"
+      },
+      "items": {
+        "bloating": "Ballonnements, gaz, constipation ou diarrhée.",
+        "breasts": "Seins gonflés ou sensibles.",
+        "pain": "Crampes, maux de tête ou mal de dos.",
+        "skin": "Boutons ou cheveux plus gras.",
+        "tiredness": "Fatigue ou mauvais sommeil.",
+        "cravings": "Changements d'appétit ou fringales.",
+        "mood": "Sautes d'humeur, irritabilité ou moral en baisse.",
+        "anxiety": "Anxiété, tension ou émotions plus vives que d'habitude.",
+        "focus": "Difficultés à se concentrer ou à se souvenir."
+      },
+      "after": "Noter lesquels vous ressentez, et à quel moment, aide beaucoup à distinguer le SPM d'autre chose."
+    },
+    "timing": {
+      "title": "Combien de temps avant les règles commence le SPM, et combien de temps dure-t-il ?",
+      "paragraphs": {
+        "first": "Les symptômes du SPM commencent en général après l'ovulation et culminent dans les derniers jours avant les règles. L'Office on Women's Health précise qu'ils disparaissent quelques jours après le début des règles.",
+        "second": "C'est aussi ce calendrier qui permet aux médecins de reconnaître le SPM. Selon l'Office on Women's Health, il s'agit probablement d'un SPM si vos symptômes apparaissent dans les cinq jours qui précèdent les règles pendant au moins trois cycles d'affilée, disparaissent dans les quatre jours suivant le début des règles et vous empêchent de faire certaines activités habituelles."
+      },
+      "table": {
+        "caption": "Quand les symptômes du SPM apparaissent dans un cycle type",
+        "columns": ["Moment du cycle", "Ce qui se passe souvent"],
+        "rows": [
+          ["Après l'ovulation", "Premiers signes chez certaines, comme des seins sensibles ou des ballonnements."],
+          ["Environ 5 jours avant les règles", "Les symptômes sont en général les plus forts."],
+          ["Premiers jours des règles", "Les symptômes s'atténuent, souvent avec les douleurs de règles."],
+          ["Après les règles", "En général une période sans symptômes jusqu'au cycle suivant."]
+        ]
+      },
+      "note": "Des symptômes présents tout le mois, ou sans lien avec votre cycle, ont moins de chances d'être un SPM. Un médecin peut vous aider à comprendre ce qui se passe."
+    },
+    "pms-or-pregnancy": {
+      "title": "Syndrome prémenstruel ou début de grossesse : comment faire la différence ?",
+      "paragraphs": {
+        "first": "Souvent, on ne peut pas distinguer le SPM d'un début de grossesse à ce que l'on ressent. Seins sensibles, fatigue, crampes, ballonnements et changements d'humeur existent dans les deux cas. Le NHS cite par exemple les seins douloureux et la fatigue parmi les premiers signes de grossesse.",
+        "second": "La différence la plus nette, c'est la suite. Le SPM s'estompe quand les règles arrivent. Si elles ne viennent pas et qu'une grossesse est possible, faites un test. Selon le NHS, la plupart des tests fonctionnent dès le premier jour de retard.",
+        "third": [
+          "Si vos règles sont en retard et que le test est négatif, notre guide sur le ",
+          {
+            "postId": "latePeriod",
+            "label": "retard de règles sans grossesse"
+          },
+          " passe en revue les causes fréquentes. Les ",
+          {
+            "postId": "discharge",
+            "label": "pertes blanches avant les règles"
+          },
+          " sont aussi normales et ne permettent pas, seules, de confirmer une grossesse."
+        ]
+      }
+    },
+    "pmdd": {
+      "title": "Quand s'agit-il d'un trouble dysphorique prémenstruel ?",
+      "paragraphs": {
+        "first": "Le trouble dysphorique prémenstruel (TDPM) est une forme beaucoup plus sévère du SPM. Le NHS décrit des symptômes semblables mais bien plus intenses, avec un impact plus fort sur la vie quotidienne. Selon l'Office on Women's Health, moins de 5 % des femmes en âge d'avoir des enfants sont concernées.",
+        "second": "Il peut se manifester par une anxiété, une colère ou une déprime très fortes avant les règles, ainsi que par des maux de tête, des douleurs articulaires et musculaires, des excès alimentaires et des troubles du sommeil. Si ces symptômes reviennent avant vos règles et vous empêchent de travailler, d'étudier ou d'être avec les autres, parlez-en à un médecin. Le TDPM est un trouble reconnu, et il existe des traitements."
+      },
+      "note": "Si vous avez des idées suicidaires ou peur de vous faire du mal, demandez de l'aide maintenant : appelez le 3114 (numéro national de prévention du suicide, 24 h/24) ou le 112."
+    },
+    "relief": {
+      "title": "Comment calmer le syndrome prémenstruel ?",
+      "paragraphs": {
+        "first": "De petits changements tout au long du mois aident souvent plus que ce que l'on fait le jour le plus difficile. Voici ce que conseillent le NHS et l'Office on Women's Health :",
+        "second": [
+          "Pour des symptômes précis, nos guides sur les ",
+          {
+            "postId": "cramps",
+            "label": "douleurs de règles et ce qui soulage"
+          },
+          " et sur les ",
+          {
+            "postId": "moods",
+            "label": "changements d'humeur au fil du cycle"
+          },
+          " vont plus loin."
+        ]
+      },
+      "items": {
+        "exercise": "Faites une activité physique d'endurance régulière tout au long du mois.",
+        "food": "Mangez équilibré ; de petits repas toutes les 2 à 3 heures peuvent aider.",
+        "cut-back": "Réduisez la caféine, le sel et le sucre dans les deux semaines avant les règles.",
+        "sleep": "Visez environ huit heures de sommeil par nuit.",
+        "stress": "Trouvez un moyen de gérer le stress, comme le yoga ou la méditation.",
+        "smoking": "Évitez de fumer et de boire beaucoup d'alcool.",
+        "painkillers": "Pour les crampes et les maux de tête, un antidouleur comme l'ibuprofène ou le paracétamol peut aider."
+      },
+      "after": "Certains compléments, comme le calcium et la vitamine B6, pourraient soulager quelques symptômes, mais le NHS indique qu'il y a peu de preuves de leur efficacité. Demandez d'abord conseil à un pharmacien si vous prenez d'autres médicaments."
+    },
+    "age": {
+      "title": "Le syndrome prémenstruel est-il plus fort en vieillissant ?",
+      "paragraphs": {
+        "first": "C'est possible. Selon l'Office on Women's Health, les symptômes du SPM peuvent s'aggraver vers la fin de la trentaine ou la quarantaine, à l'approche de la ménopause, et les femmes de 30 à 40 ans sont les plus susceptibles d'en avoir.",
+        "second": "Le SPM disparaît quand on n'a plus de règles. Après une grossesse, il peut revenir, parfois avec des symptômes différents."
+      }
+    },
+    "tracking": {
+      "title": "Pourquoi noter ses symptômes prémenstruels ?",
+      "paragraphs": {
+        "first": "Noter vos symptômes montre s'ils suivent vraiment votre cycle, et c'est la clé pour savoir s'il s'agit d'un SPM. Le NHS conseille de tenir un journal pendant au moins deux cycles et de l'apporter à votre médecin si les symptômes gênent votre quotidien.",
+        "second": "Dans Mochi, vous pouvez noter chaque jour vos symptômes, comme les ballonnements, les seins sensibles, les maux de tête, les fringales, la fatigue ou les sautes d'humeur, avec vos règles. Au bout de quelques cycles, vous voyez quels symptômes arrivent avant vos règles et combien de jours avant, pour prévoir une semaine plus légère. Mochi est un suivi de règles gratuit et privé pour iPhone, qui garde vos données sur votre téléphone.",
+        "third": "Consultez un médecin si les changements d'hygiène de vie ne suffisent pas et que le SPM pèse sur votre travail, vos études ou vos relations. Parmi les traitements possibles : des traitements hormonaux, une thérapie comme la TCC et, pour certaines, des antidépresseurs."
+      }
+    }
+  },
+  "faq": {
+    "symptoms-before": {
+      "question": "Quels sont les symptômes avant l'arrivée des règles ?",
+      "answer": "Les plus fréquents sont les seins sensibles, les ballonnements, les crampes, les maux de tête, les boutons, la fatigue, les fringales et les sautes d'humeur. Ils apparaissent dans les jours qui précèdent les règles et s'atténuent quand elles arrivent."
+    },
+    "three-days": {
+      "question": "Quels sont les symptômes possibles 3 jours avant les règles ?",
+      "answer": "Trois jours avant, c'est souvent le moment où les symptômes sont les plus forts : seins tendus, ventre gonflé, crampes, fatigue, irritabilité ou moral en baisse. Les pertes blanches peuvent aussi changer."
+    },
+    "age": {
+      "question": "Le syndrome prémenstruel est-il plus fort en vieillissant ?",
+      "answer": "Il peut s'aggraver vers la fin de la trentaine et la quarantaine, à l'approche de la ménopause, selon l'Office on Women's Health. Si vos symptômes changent nettement, parlez-en à votre médecin."
+    },
+    "how-long": {
+      "question": "Combien de temps durent les symptômes du syndrome prémenstruel ?",
+      "answer": "De quelques jours à environ deux semaines avant les règles. Ils disparaissent en général dans les quatre jours qui suivent le début des règles."
+    },
+    "seven-days": {
+      "question": "Comment se sent-on 7 jours avant les règles ?",
+      "answer": "Une semaine avant, certaines femmes ressentent déjà les premiers symptômes, comme des seins sensibles, des ballonnements ou une fatigue inhabituelle, tandis que d'autres ne sentent encore rien. Cela varie d'une personne et d'un cycle à l'autre."
+    },
+    "severe": {
+      "question": "Quels sont les symptômes du syndrome prémenstruel sévère ?",
+      "answer": "Un SPM très intense peut être un trouble dysphorique prémenstruel : anxiété, colère ou déprime fortes, troubles du sommeil, douleurs, avec un vrai impact sur la vie quotidienne. Dans ce cas, consultez un médecin."
+    },
+    "pregnancy": {
+      "question": "Quelle est la différence entre le syndrome prémenstruel et le début de la grossesse ?",
+      "answer": "Les symptômes se ressemblent beaucoup. La différence, c'est que le SPM disparaît quand les règles arrivent. Si vos règles sont en retard et qu'une grossesse est possible, faites un test dès le premier jour de retard."
+    },
+    "calm": {
+      "question": "Comment puis-je calmer le syndrome prémenstruel ?",
+      "answer": "Une activité physique régulière, moins de caféine, de sel et de sucre avant les règles, un bon sommeil et la gestion du stress aident souvent. Un antidouleur peut soulager les crampes. Si cela ne suffit pas, parlez-en à un médecin."
+    }
+  }
+}

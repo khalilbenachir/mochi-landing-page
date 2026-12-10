@@ -1,0 +1,152 @@
+{
+  "title": "Unregelmäßige Periode: Ursachen und wann zum Arzt",
+  "description": "Wann gilt der Zyklus als unregelmäßig? Normale Zykluslänge, häufige Ursachen wie Stress, wann du zum Arzt solltest und wie du deine Periode trackst.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, schaut auf einen Kalender mit unregelmäßig markierten Tagen",
+  "intro": "Deine Periode ist unregelmäßig, wenn der Abstand zwischen den Blutungen ständig schwankt oder außerhalb des üblichen Bereichs liegt. Der britische Gesundheitsdienst NHS spricht von einem unregelmäßigen Zyklus, wenn er kürzer als 21 oder länger als 35 Tage ist, das US-amerikanische Office on Women's Health nennt 24 bis 38 Tage als normal für Erwachsene. Unregelmäßige Perioden sind häufig, vor allem in den ersten Jahren und in den 40ern, und meist harmlos.",
+  "sections": {
+    "what-counts": {
+      "title": "Wann gilt der Zyklus als unregelmäßig?",
+      "paragraphs": {
+        "first": "Dein Zyklus reicht vom ersten Tag einer Periode bis zum Tag vor der nächsten. Laut NHS dauert ein Zyklus im Schnitt etwa 28 Tage, und die Periode gilt als unregelmäßig, wenn der Abstand kürzer als 21 oder länger als 35 Tage ist.",
+        "second": "Nicht alle Quellen ziehen die Grenze an derselben Stelle. Das Office on Women's Health nennt für Erwachsene 24 bis 38 Tage als normal. Einig sind sich alle darin, dass ein Zyklus von Monat zu Monat um ein paar Tage schwanken darf und trotzdem völlig normal ist.",
+        "third": "Eine einzelne frühe oder späte Periode heißt also nicht, dass etwas nicht stimmt. Entscheidend ist das Muster: Zyklen, die oft sehr kurz oder sehr lang sind oder so unvorhersehbar, dass du nie weißt, wann die nächste Periode kommt."
+      },
+      "table": {
+        "caption": "Zykluslängen und was sie meist bedeuten, nach NHS und Office on Women's Health",
+        "columns": ["Zykluslänge", "Was sie meist bedeutet"],
+        "rows": [
+          ["Kürzer als 21 Tage", "Kurz: laut NHS unregelmäßig."],
+          ["21 bis 35 Tage", "Im üblichen Bereich; im Schnitt etwa 28 Tage."],
+          ["Bis 38 Tage", "Laut Office on Women's Health für Erwachsene noch normal."],
+          ["Länger als 38 Tage", "Lang: bei Jugendlichen häufig, sonst ärztlich ansprechen."],
+          ["90 Tage keine Periode", "Zum Arzt, wenn du nicht schwanger bist und nicht stillst."]
+        ]
+      }
+    },
+    "normal-changes": {
+      "title": "Wann ist eine unregelmäßige Periode normal?",
+      "paragraphs": {
+        "first": "Manche Lebensphasen bringen weniger vorhersehbare Zyklen mit sich. Laut NHS ist die Periode eher unregelmäßig, wenn sie in der Pubertät gerade beginnt und wenn die Wechseljahre näher rücken.",
+        "second": "Bei Jugendlichen sind laut Office on Women's Health Zyklen über 38 Tage in den ersten Jahren nach der ersten Periode häufig und werden meist innerhalb von drei Jahren regelmäßiger. In den 40ern, wenn der Übergang in die Wechseljahre beginnt, können Zyklen wieder unregelmäßig werden.",
+        "third": "Eine Schwangerschaft stoppt die Periode, und Stillen kann ihre Rückkehr verzögern. Auch manche hormonelle Verhütung, etwa die Gestagen-Pille, die Dreimonatsspritze oder die Hormonspirale, kann laut NHS das Blutungsmuster verändern oder die Periode ausbleiben lassen."
+      }
+    },
+    "causes": {
+      "title": "Was sind Gründe für eine unregelmäßige Periode?",
+      "paragraphs": {
+        "first": "Meist gibt es eine alltägliche Erklärung. Der NHS nennt diese häufigen Ursachen:"
+      },
+      "items": {
+        "puberty": "Die Pubertät, wenn sich der Zyklus noch einpendelt.",
+        "menopause": "Der Beginn der Wechseljahre, meist zwischen 45 und 55.",
+        "pregnancy": "Eine Schwangerschaft: Eine ausbleibende Periode ist oft das erste Anzeichen.",
+        "contraception": "Hormonelle Verhütung wie Gestagen-Pille, Dreimonatsspritze oder Hormonspirale.",
+        "weight": "Starke Gewichtsabnahme oder -zunahme.",
+        "stress": "Stress und Angst.",
+        "exercise": "Zu viel Sport."
+      },
+      "after": "Auch Erkrankungen können eine Rolle spielen. Der NHS nennt das polyzystische Ovarialsyndrom (PCOS) und Schilddrüsenprobleme, die deine Ärztin oder dein Arzt abklären kann."
+    },
+    "pregnancy": {
+      "title": "Kann man mit unregelmäßigem Zyklus schwanger werden?",
+      "paragraphs": {
+        "first": "Ja. Ein unregelmäßiger Zyklus macht es schwerer, den Eisprung vorherzusagen, aber er findet trotzdem statt. Wenn du schwanger sein könntest und deine Periode überfällig ist, bringt ein Test am schnellsten Klarheit. Laut NHS funktionieren die meisten Tests ab dem ersten Tag der ausgebliebenen Periode.",
+        "second": "Wenn du schwanger werden möchtest, empfiehlt der NHS, im ganzen Zyklus alle 2 bis 3 Tage Sex zu haben, statt den Eisprung abzupassen. Geh zur Ärztin oder zum Arzt, wenn deine Periode unregelmäßig ist und es mit der Schwangerschaft nicht klappt.",
+        "third": [
+          "Ist deine Periode verspätet und der Test negativ, findest du die üblichen Gründe in unserem Ratgeber zur ",
+          {
+            "postId": "latePeriod",
+            "label": "verspäteten Periode ohne Schwangerschaft"
+          },
+          ". Vorhersagen einer Perioden-App sind nie eine Verhütungsmethode, erst recht nicht bei unregelmäßigem Zyklus."
+        ]
+      }
+    },
+    "twice-a-month": {
+      "title": "Ist es normal, nach 15 Tagen wieder die Periode zu haben?",
+      "paragraphs": {
+        "first": "Ein kurzer Zyklus kann zwei Perioden in einen Kalendermonat bringen. Bei einem Zyklus von etwa 21 bis 24 Tagen kann auf eine Periode ganz am Monatsanfang eine zweite am Monatsende folgen, und das kann normal sein.",
+        "second": "Blutungen zwischen deinen üblichen Perioden sind etwas anderes. Der NHS rät, bei Zwischenblutungen zum Arzt zu gehen. Kommt die Periode schon nach 15 Tagen wieder, ist der Zyklus kürzer als 21 Tage, und auch das solltest du ärztlich abklären lassen."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann sollte ich bei einer unregelmäßigen Periode zum Arzt gehen?",
+      "paragraphs": {
+        "first": "Meist steckt nichts Ernstes dahinter, aber in diesen Fällen lohnt sich ein Termin, laut NHS und Office on Women's Health:"
+      },
+      "items": {
+        "range": "Deine Zyklen sind oft kürzer als 21 bis 24 Tage oder länger als 35 bis 38 Tage.",
+        "missed": "Du hattest 90 Tage keine Periode und bist weder schwanger noch stillst du.",
+        "long-periods": "Deine Periode dauert länger als 7 Tage.",
+        "between": "Du hast Zwischenblutungen.",
+        "heavy": "Du blutest alle 1 bis 2 Stunden durch eine Binde oder einen Tampon.",
+        "symptoms": "Dazu kommen Gewichtszunahme, Müdigkeit, Haarwuchs im Gesicht oder trockene oder fettige Haut.",
+        "conceiving": "Deine Periode ist unregelmäßig und es klappt nicht mit der Schwangerschaft."
+      },
+      "after": "Nimm deine Periodendaten mit, wenn du kannst: So erkennt die Ärztin oder der Arzt das Muster schnell. Laut NHS ist nicht immer eine Behandlung nötig."
+    },
+    "treatment": {
+      "title": "Was tun, wenn die Periode unregelmäßig kommt?",
+      "paragraphs": {
+        "first": "Das hängt von der Ursache ab, und manchmal ist gar nichts nötig. Laut NHS muss eine unregelmäßige Periode nicht immer behandelt werden. Wenn doch, richtet sich die Behandlung nach dem Grund: Bei PCOS kann zum Beispiel die kombinierte Pille helfen, Schilddrüsenprobleme lassen sich mit Medikamenten behandeln.",
+        "second": "Wenn Stress, eine starke Gewichtsveränderung oder sehr intensives Training dahinterzustecken scheint, pendelt sich der Zyklus oft wieder ein, sobald sich das ändert. Deine Ärztin oder dein Arzt kann helfen, die Ursache zu finden, und bei Bedarf Untersuchungen veranlassen."
+      }
+    },
+    "tracking": {
+      "title": "So trackst du eine unregelmäßige Periode",
+      "paragraphs": {
+        "first": "Am einfachsten siehst du, ob deine Periode unregelmäßig ist, wenn du den Starttag jeder Periode notierst. Laut NHS hilft eine App oder ein Tagebuch dabei, und das Office on Women's Health rät, auch Stärke, Dauer und Schmerzen festzuhalten.",
+        "second": [
+          "Mochi berechnet deine nächste Periode aus dem Median deiner letzten sechs Zyklen. So bringt ein ungewöhnlich langer oder kurzer Zyklus nicht die ganze Vorhersage durcheinander. Bei unregelmäßigem Zyklus ist das Datum eine Schätzung, kein Versprechen. Warum, erklärt unser Ratgeber, ",
+          {
+            "postId": "predictions",
+            "label": "wie Perioden-Apps vorhersagen"
+          },
+          "."
+        ],
+        "third": [
+          "Wenn du auch Schmierblutungen, Beschwerden und Stimmung einträgst, hast du ein vollständigeres Bild für deine Ärztin oder deinen Arzt. Für den Einstieg hilft unser Ratgeber, ",
+          {
+            "postId": "tracking",
+            "label": "wie du deine Periode trackst"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "how-irregular": {
+      "question": "Wie unregelmäßig darf die Periode sein?",
+      "answer": "Ein paar Tage Schwankung von Monat zu Monat sind normal. Laut NHS gilt der Zyklus als unregelmäßig, wenn er kürzer als 21 oder länger als 35 Tage ist; das Office on Women's Health nennt 24 bis 38 Tage als normal."
+    },
+    "reasons": {
+      "question": "Was können Gründe für eine unregelmäßige Periode sein?",
+      "answer": "Häufig sind Pubertät, beginnende Wechseljahre, Schwangerschaft, hormonelle Verhütung, starke Gewichtsveränderungen, Stress und zu viel Sport. Auch PCOS und Schilddrüsenprobleme können den Zyklus durcheinanderbringen."
+    },
+    "what-to-do": {
+      "question": "Was tun, wenn die Periode unregelmäßig kommt?",
+      "answer": "Notiere ein paar Monate lang deine Periodendaten. Wenn du schwanger sein könntest, mach einen Test. Halten die Unregelmäßigkeiten an oder kommen andere Beschwerden dazu, sprich mit deiner Frauenärztin oder deinem Frauenarzt."
+    },
+    "when-irregular": {
+      "question": "Wann gilt der Zyklus als unregelmäßig?",
+      "answer": "Wenn der Abstand zwischen zwei Perioden oft kürzer als 21 oder länger als 35 Tage ist, oder so stark schwankt, dass du die nächste Periode nicht vorhersagen kannst."
+    },
+    "age": {
+      "question": "In welchem Alter wird die Periode unregelmäßig?",
+      "answer": "Oft in den ersten Jahren nach der ersten Periode und wieder in den 40ern, wenn der Übergang in die Wechseljahre beginnt. Die Wechseljahre selbst setzen meist zwischen 45 und 55 ein."
+    },
+    "when-to-test": {
+      "question": "Wann testen bei unregelmäßiger Periode?",
+      "answer": "Wenn du dein Periodendatum nicht kennst, empfiehlt der NHS, frühestens 21 Tage nach dem letzten ungeschützten Sex zu testen. Ist die Periode deutlich überfällig, kannst du auch direkt testen."
+    },
+    "fifteen-days": {
+      "question": "Ist es normal, nach 15 Tagen schon wieder die Periode zu haben?",
+      "answer": "Ein Zyklus von 15 Tagen ist kürzer als die üblichen 21 Tage. Wenn das passiert oder du Zwischenblutungen hast, lass es ärztlich abklären."
+    },
+    "doctor": {
+      "question": "Wann sollte ich bei einer unregelmäßigen Periode zum Arzt gehen?",
+      "answer": "Wenn deine Zyklen oft kürzer als 21 oder länger als 35 bis 38 Tage sind, du 90 Tage keine Periode hattest, du Zwischenblutungen hast, die Periode länger als 7 Tage dauert oder es mit der Schwangerschaft nicht klappt."
+    }
+  }
+}

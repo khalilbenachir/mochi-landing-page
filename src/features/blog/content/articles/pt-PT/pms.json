@@ -1,0 +1,165 @@
+{
+  "title": "Sintomas pré-menstruais: sinais do período e o que ajuda",
+  "description": "Quais são os sintomas pré-menstruais? Quando começam, quanto tempo duram, como os distinguir de uma gravidez ou da PDPM e o que ajuda mesmo antes do período.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, aconchegada com um saco de água quente e uma chávena de chá",
+  "intro": "A síndrome pré-menstrual, também conhecida como TPM (tensão pré-menstrual), é o conjunto de sintomas físicos e emocionais que muitas pessoas sentem nos dias antes do período, como inchaço, mamas sensíveis, cansaço, desejos por comida e alterações de humor. O Office on Women's Health dos Estados Unidos refere que mais de 90% das mulheres têm algum sintoma pré-menstrual. Costumam começar depois da ovulação e desaparecem poucos dias depois de o período começar.",
+  "sections": {
+    "what-is-pms": {
+      "title": "O que é a síndrome pré-menstrual?",
+      "paragraphs": {
+        "first": "A síndrome pré-menstrual descreve os sintomas que podem surgir uma ou duas semanas antes do período. O NHS, o serviço de saúde britânico, define-a como os sintomas das semanas antes do período e lembra que podem mudar de um mês para o outro.",
+        "second": "Não se sabe ao certo porque algumas pessoas têm sintomas mais fortes do que outras. Segundo o NHS, as alterações hormonais do ciclo terão um papel, e há quem seja mais sensível a elas. Ter TPM não significa que haja algo de errado com o teu corpo.",
+        "third": [
+          "A TPM acontece na fase lútea, entre a ovulação e o período. O nosso guia sobre as ",
+          {
+            "postId": "phases",
+            "label": "quatro fases do ciclo menstrual"
+          },
+          " explica o que acontece no teu corpo em cada fase."
+        ]
+      }
+    },
+    "symptoms": {
+      "title": "Quais são os sintomas pré-menstruais?",
+      "paragraphs": {
+        "first": "A TPM afeta o corpo e o humor. A maioria tem alguns sintomas, não todos, e a combinação muda de ciclo para ciclo. O NHS e o Office on Women's Health referem estes como os mais frequentes:"
+      },
+      "items": {
+        "bloating": "Inchaço, gases, obstipação ou diarreia.",
+        "breasts": "Mamas inchadas ou sensíveis.",
+        "pain": "Cólicas, dores de cabeça ou de costas.",
+        "skin": "Borbulhas ou cabelo mais oleoso.",
+        "tiredness": "Cansaço ou dormir mal.",
+        "cravings": "Alterações do apetite ou desejos por comida.",
+        "mood": "Alterações de humor, irritabilidade ou tristeza.",
+        "anxiety": "Ansiedade, tensão ou emoções mais à flor da pele.",
+        "focus": "Dificuldade em concentrar-te ou em lembrar-te das coisas."
+      },
+      "after": "Registar quais sentes, e quando, torna muito mais fácil distinguir a TPM de outra coisa."
+    },
+    "timing": {
+      "title": "Quantos dias antes do período começam os sintomas, e quanto tempo duram?",
+      "paragraphs": {
+        "first": "Os sintomas pré-menstruais costumam começar depois da ovulação e ficam mais fortes nos últimos dias antes do período. Segundo o Office on Women's Health, desaparecem poucos dias depois de o período começar.",
+        "second": "É também por este padrão que os médicos reconhecem a TPM. Segundo o Office on Women's Health, é provável que seja TPM se os sintomas surgirem nos cinco dias antes do período durante pelo menos três ciclos seguidos, passarem até quatro dias depois de o período começar e te impedirem de fazer algumas atividades normais."
+      },
+      "table": {
+        "caption": "Quando surgem os sintomas pré-menstruais num ciclo típico",
+        "columns": ["Momento do ciclo", "O que costuma acontecer"],
+        "rows": [
+          ["Depois da ovulação", "Algumas pessoas notam os primeiros sinais, como mamas sensíveis ou inchaço."],
+          ["Cerca de 5 dias antes do período", "Os sintomas costumam estar no auge."],
+          ["Primeiros dias do período", "Os sintomas aliviam, muitas vezes junto com as dores menstruais."],
+          ["Depois do período", "Normalmente uma fase sem sintomas até ao ciclo seguinte."]
+        ]
+      },
+      "note": "Sintomas que duram o mês inteiro, ou que não seguem o teu ciclo, têm menos probabilidade de ser TPM. O teu médico de família pode ajudar a perceber o que se passa."
+    },
+    "pms-or-pregnancy": {
+      "title": "Sintomas pré-menstruais ou gravidez: como distinguir?",
+      "paragraphs": {
+        "first": "Muitas vezes não é possível distinguir a TPM de uma gravidez no início pelo que sentes. Mamas sensíveis, cansaço, cólicas, inchaço e alterações de humor surgem nos dois casos. O NHS refere, por exemplo, as mamas doridas e o cansaço entre os primeiros sinais de gravidez.",
+        "second": "A diferença mais clara é o que acontece a seguir. A TPM passa quando o período chega. Se não vier e houver possibilidade de gravidez, faz um teste. Segundo o NHS, a maioria dos testes funciona a partir do primeiro dia de atraso.",
+        "third": [
+          "Se o período está atrasado e o teste deu negativo, o nosso guia sobre o ",
+          {
+            "postId": "latePeriod",
+            "label": "período atrasado sem gravidez"
+          },
+          " apresenta as razões mais comuns. O ",
+          {
+            "postId": "discharge",
+            "label": "corrimento antes do período"
+          },
+          " também é normal e não confirma uma gravidez por si só."
+        ]
+      }
+    },
+    "pmdd": {
+      "title": "Quando é perturbação disfórica pré-menstrual e não TPM?",
+      "paragraphs": {
+        "first": "A perturbação disfórica pré-menstrual (PDPM) é uma forma muito mais forte da TPM. O NHS descreve sintomas semelhantes, mas bem mais intensos, com mais impacto no dia a dia. Segundo o Office on Women's Health, afeta menos de 5% das mulheres em idade fértil.",
+        "second": "Pode manifestar-se como muita ansiedade, raiva ou tristeza antes do período, além de dores de cabeça, dores nas articulações e nos músculos, compulsão alimentar e problemas de sono. Se estes sintomas voltam antes de cada período e te dificultam trabalhar, estudar ou estar com os outros, fala com o teu médico. A PDPM é uma condição reconhecida e tem tratamento."
+      },
+      "note": "Se tiveres pensamentos de suicídio ou medo de te magoares, pede ajuda agora: liga para o SNS 24 (808 24 24 24) ou para o 112."
+    },
+    "relief": {
+      "title": "O que ajuda a aliviar a TPM?",
+      "paragraphs": {
+        "first": "Pequenas mudanças ao longo do mês costumam ajudar mais do que qualquer coisa no pior dia. Eis o que recomendam o NHS e o Office on Women's Health:",
+        "second": [
+          "Para sintomas concretos, os nossos guias sobre ",
+          {
+            "postId": "cramps",
+            "label": "dores menstruais e o que ajuda"
+          },
+          " e sobre ",
+          {
+            "postId": "moods",
+            "label": "alterações de humor ao longo do ciclo"
+          },
+          " entram em mais pormenor."
+        ]
+      },
+      "items": {
+        "exercise": "Faz exercício aeróbico com regularidade durante todo o mês.",
+        "food": "Come de forma equilibrada; refeições mais pequenas a cada 2 ou 3 horas podem ajudar.",
+        "cut-back": "Reduz a cafeína, o sal e o açúcar nas duas semanas antes do período.",
+        "sleep": "Tenta dormir cerca de oito horas por noite.",
+        "stress": "Encontra uma forma de lidar com o stress, como ioga ou meditação.",
+        "smoking": "Evita fumar e beber muito álcool.",
+        "painkillers": "Para as cólicas e as dores de cabeça, analgésicos como o ibuprofeno ou o paracetamol podem ajudar."
+      },
+      "after": "Alguns suplementos, como o cálcio e a vitamina B6, podem aliviar certos sintomas, mas o NHS refere que há pouca evidência de que funcionem. Fala primeiro com o farmacêutico se tomas outros medicamentos."
+    },
+    "age": {
+      "title": "A TPM piora com a idade?",
+      "paragraphs": {
+        "first": "Pode piorar. Segundo o Office on Women's Health, os sintomas podem ficar mais fortes no final dos 30 ou nos 40 anos, à medida que a menopausa se aproxima, e as mulheres na casa dos 30 são as que mais têm TPM.",
+        "second": "A TPM desaparece quando deixas de ter período. Depois de uma gravidez pode voltar, às vezes com sintomas diferentes."
+      }
+    },
+    "tracking": {
+      "title": "Porque vale a pena registar os sintomas pré-menstruais?",
+      "paragraphs": {
+        "first": "Registar os sintomas mostra se seguem mesmo o teu ciclo, e é isso que permite reconhecer a TPM. O NHS aconselha manter um diário de sintomas durante pelo menos dois ciclos e levá-lo à consulta se te afetarem o dia a dia.",
+        "second": "No Mochi podes registar todos os dias sintomas como inchaço, mamas sensíveis, dores de cabeça, desejos por comida, cansaço ou alterações de humor, junto com o período. Ao fim de alguns ciclos vês que sintomas chegam antes do período e com quantos dias de antecedência, para planeares uma semana mais leve. O Mochi é uma app de acompanhamento do período gratuita e privada para iPhone, que guarda os teus dados no teu telemóvel.",
+        "third": "Fala com o teu médico se as mudanças de hábitos não chegarem e a TPM estiver a afetar o trabalho, os estudos ou as relações. Entre os tratamentos possíveis estão medicamentos hormonais, terapias como a cognitivo-comportamental e, para algumas pessoas, antidepressivos."
+      }
+    }
+  },
+  "faq": {
+    "signs": {
+      "question": "Quais são os sinais de que a menstruação vai descer?",
+      "answer": "Os mais comuns são mamas sensíveis, inchaço, cólicas, dores de cabeça, borbulhas, cansaço, desejos por comida e alterações de humor nos dias antes. O corrimento também pode mudar."
+    },
+    "days-before": {
+      "question": "Quantos dias antes da menstruação começam os sintomas?",
+      "answer": "Podem começar desde alguns dias até cerca de duas semanas antes. O mais habitual é serem mais fortes nos cinco dias antes do período."
+    },
+    "period-coming": {
+      "question": "Como saber se o período está para vir?",
+      "answer": "Os sintomas pré-menstruais dão pistas, mas a forma mais fiável é registar o teu ciclo: ao fim de alguns meses, as datas mostram quando é provável que o período chegue."
+    },
+    "pmdd": {
+      "question": "Quais são os sintomas da perturbação disfórica pré-menstrual?",
+      "answer": "São semelhantes aos da TPM, mas muito mais intensos: ansiedade, raiva ou tristeza fortes, problemas de sono, dores e compulsão alimentar, com grande impacto no dia a dia. Nesse caso, fala com o teu médico."
+    },
+    "pregnancy": {
+      "question": "Que sintomas podem indicar gravidez ou TPM?",
+      "answer": "Mamas sensíveis, cansaço, cólicas e inchaço surgem nos dois casos. A TPM passa quando o período chega; se houver atraso e possibilidade de gravidez, faz um teste a partir do primeiro dia de atraso."
+    },
+    "nausea": {
+      "question": "É normal sentir enjoo durante a TPM?",
+      "answer": "Pode acontecer, mas não está entre os sintomas mais frequentes. Se o enjoo for forte ou persistente, ou se houver possibilidade de gravidez, faz um teste e fala com o teu médico."
+    },
+    "belly-pain": {
+      "question": "É normal ter dores de barriga antes da menstruação?",
+      "answer": "Sim, as cólicas antes do período são um dos sintomas pré-menstruais mais comuns. Se a dor for muito forte ou te impedir de fazer a tua vida normal, consulta um médico."
+    },
+    "what-is": {
+      "question": "O que é a síndrome pré-menstrual?",
+      "answer": "É o conjunto de sintomas físicos e emocionais que surgem nos dias antes do período e passam pouco depois de ele começar. Afeta a maioria das mulheres em algum momento, com intensidades muito diferentes."
+    }
+  }
+}

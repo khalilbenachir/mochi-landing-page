@@ -1,0 +1,16 @@
+{
+  "tool": "ChatGPT built-in image generation",
+  "generatedOn": "2026-12-10",
+  "file": "public/blog-art/pms-mochi.webp",
+  "references": ["public/blog-art/pad-types-mochi.webp"],
+  "use": "Article hero, blog cards, related reading and generated social cards in all six languages",
+  "output": {
+    "format": "WebP",
+    "width": 1200,
+    "height": 800,
+    "quality": 82,
+    "transparent": true,
+    "note": "Trimmed to the alpha bounding box, fitted into 1120x740 and centred on a 1200x800 transparent canvas from 1536x1024."
+  },
+  "prompt": "Same character, same style and same cushion as the images you made in this chat. New scene for a blog article about PMS (premenstrual symptoms). Mochi sits on the cushion wrapped in a small soft lavender blanket around its shoulders, with a tired but cozy, gently comforted expression (eyes softly half-closed, small calm smile, pink cheeks), hugging a round pastel pink hot-water bottle with a little knitted cover. Beside Mochi on the right: a cream mug of tea with a thin curl of steam and a tiny tea-bag tag (blank, no text), and a small plate with two little round cookies. Floating around: a small pink heart, a tiny lavender crescent moon and two little sparkles. Gentle, caring, self-care mood, not sad, not clinical. No numbers, no letters, no words, no logos anywhere. Landscape 3:2, Mochi left of centre, tea and cookies right, generous margins, everything fully visible. Background: genuinely TRANSPARENT (alpha), no floor, no shadow panel, no backdrop. Clean antialiased cutout edges. Output only the illustration."
+}

@@ -6,6 +6,8 @@ import enTampons from "./articles/en/tampons.json";
 import enCups from "./articles/en/cups.json";
 import enDischarge from "./articles/en/discharge.json";
 import enPadTypes from "./articles/en/padTypes.json";
+import enPms from "./articles/en/pms.json";
+import enIrregular from "./articles/en/irregular.json";
 import enBloodLoss from "./articles/en/bloodLoss.json";
 import enCramps from "./articles/en/cramps.json";
 import enFloAlternatives from "./articles/en/floAlternatives.json";
@@ -23,6 +25,8 @@ import frTampons from "./articles/fr/tampons.json";
 import frCups from "./articles/fr/cups.json";
 import frDischarge from "./articles/fr/discharge.json";
 import frPadTypes from "./articles/fr/padTypes.json";
+import frPms from "./articles/fr/pms.json";
+import frIrregular from "./articles/fr/irregular.json";
 import frBloodLoss from "./articles/fr/bloodLoss.json";
 import frCramps from "./articles/fr/cramps.json";
 import frFloAlternatives from "./articles/fr/floAlternatives.json";
@@ -40,6 +44,8 @@ import deTampons from "./articles/de/tampons.json";
 import deCups from "./articles/de/cups.json";
 import deDischarge from "./articles/de/discharge.json";
 import dePadTypes from "./articles/de/padTypes.json";
+import dePms from "./articles/de/pms.json";
+import deIrregular from "./articles/de/irregular.json";
 import deBloodLoss from "./articles/de/bloodLoss.json";
 import deCramps from "./articles/de/cramps.json";
 import deFloAlternatives from "./articles/de/floAlternatives.json";
@@ -57,6 +63,8 @@ import esTampons from "./articles/es/tampons.json";
 import esCups from "./articles/es/cups.json";
 import esDischarge from "./articles/es/discharge.json";
 import esPadTypes from "./articles/es/padTypes.json";
+import esPms from "./articles/es/pms.json";
+import esIrregular from "./articles/es/irregular.json";
 import esBloodLoss from "./articles/es/bloodLoss.json";
 import esCramps from "./articles/es/cramps.json";
 import esFloAlternatives from "./articles/es/floAlternatives.json";
@@ -74,6 +82,8 @@ import ptBRTampons from "./articles/pt-BR/tampons.json";
 import ptBRCups from "./articles/pt-BR/cups.json";
 import ptBRDischarge from "./articles/pt-BR/discharge.json";
 import ptBRPadTypes from "./articles/pt-BR/padTypes.json";
+import ptBRPms from "./articles/pt-BR/pms.json";
+import ptBRIrregular from "./articles/pt-BR/irregular.json";
 import ptBRBloodLoss from "./articles/pt-BR/bloodLoss.json";
 import ptBRCramps from "./articles/pt-BR/cramps.json";
 import ptBRFloAlternatives from "./articles/pt-BR/floAlternatives.json";
@@ -91,6 +101,8 @@ import ptPTTampons from "./articles/pt-PT/tampons.json";
 import ptPTCups from "./articles/pt-PT/cups.json";
 import ptPTDischarge from "./articles/pt-PT/discharge.json";
 import ptPTPadTypes from "./articles/pt-PT/padTypes.json";
+import ptPTPms from "./articles/pt-PT/pms.json";
+import ptPTIrregular from "./articles/pt-PT/irregular.json";
 import ptPTBloodLoss from "./articles/pt-PT/bloodLoss.json";
 import ptPTCramps from "./articles/pt-PT/cramps.json";
 import ptPTFloAlternatives from "./articles/pt-PT/floAlternatives.json";
@@ -149,6 +161,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     cups: enCups,
     discharge: enDischarge,
     padTypes: enPadTypes,
+    pms: enPms,
+    irregular: enIrregular,
     bloodLoss: enBloodLoss,
     floAlternatives: enFloAlternatives,
     cramps: enCramps,
@@ -168,6 +182,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     cups: frCups,
     discharge: frDischarge,
     padTypes: frPadTypes,
+    pms: frPms,
+    irregular: frIrregular,
     bloodLoss: frBloodLoss,
     floAlternatives: frFloAlternatives,
     cramps: frCramps,
@@ -187,6 +203,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     cups: deCups,
     discharge: deDischarge,
     padTypes: dePadTypes,
+    pms: dePms,
+    irregular: deIrregular,
     bloodLoss: deBloodLoss,
     floAlternatives: deFloAlternatives,
     cramps: deCramps,
@@ -206,6 +224,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     cups: esCups,
     discharge: esDischarge,
     padTypes: esPadTypes,
+    pms: esPms,
+    irregular: esIrregular,
     bloodLoss: esBloodLoss,
     floAlternatives: esFloAlternatives,
     cramps: esCramps,
@@ -225,6 +245,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     cups: ptBRCups,
     discharge: ptBRDischarge,
     padTypes: ptBRPadTypes,
+    pms: ptBRPms,
+    irregular: ptBRIrregular,
     bloodLoss: ptBRBloodLoss,
     floAlternatives: ptBRFloAlternatives,
     cramps: ptBRCramps,
@@ -244,6 +266,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     cups: ptPTCups,
     discharge: ptPTDischarge,
     padTypes: ptPTPadTypes,
+    pms: ptPTPms,
+    irregular: ptPTIrregular,
     bloodLoss: ptPTBloodLoss,
     floAlternatives: ptPTFloAlternatives,
     cramps: ptPTCramps,

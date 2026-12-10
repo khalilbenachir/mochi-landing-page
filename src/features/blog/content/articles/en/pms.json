@@ -1,0 +1,165 @@
+{
+  "title": "PMS symptoms: signs your period is coming and what helps",
+  "description": "What are the symptoms of PMS? When they start, how long they last, how to tell PMS from early pregnancy or PMDD, and what actually helps before your period.",
+  "imageAlt": "Mochi, a pink mascot, curled up with a hot-water bottle and a cup of tea",
+  "intro": "PMS (premenstrual syndrome) is the set of physical and emotional symptoms many people get in the days before their period, such as bloating, tender breasts, tiredness, cravings and mood swings. The US Office on Women's Health says over 90% of women get some premenstrual symptoms. They usually start after ovulation and go away within a few days of your period starting.",
+  "sections": {
+    "what-is-pms": {
+      "title": "What is PMS?",
+      "paragraphs": {
+        "first": "PMS describes the symptoms that can show up in the week or two before a period. The NHS defines it as the symptoms women can experience in the weeks before their period, and notes that they can change from one month to the next.",
+        "second": "Nobody knows exactly why some people get stronger PMS than others. The NHS says changes in hormone levels during the menstrual cycle may play a part, and that some people are simply more sensitive to them. Having PMS doesn't mean anything is wrong with your body.",
+        "third": [
+          "PMS sits in the luteal phase, the stretch between ovulation and your period. Our guide to the ",
+          {
+            "postId": "phases",
+            "label": "four phases of the menstrual cycle"
+          },
+          " explains what happens in your body at each stage."
+        ]
+      }
+    },
+    "symptoms": {
+      "title": "What are the symptoms of PMS?",
+      "paragraphs": {
+        "first": "PMS can affect both your body and your mood. Most people get a few symptoms rather than all of them, and the mix can vary from cycle to cycle. The NHS and the Office on Women's Health list these as the most common:"
+      },
+      "items": {
+        "bloating": "Bloating, gassiness, constipation or diarrhea.",
+        "breasts": "Swollen or tender breasts.",
+        "pain": "Cramping, headaches or backache.",
+        "skin": "Spotty skin or greasy hair.",
+        "tiredness": "Tiredness or poor sleep.",
+        "cravings": "Changes in appetite or food cravings.",
+        "mood": "Mood swings, irritability or feeling low.",
+        "anxiety": "Feeling anxious, tense or more emotional than usual.",
+        "focus": "Trouble concentrating or remembering things."
+      },
+      "after": "Keeping track of which ones you get, and when, makes it much easier to tell PMS apart from something else."
+    },
+    "timing": {
+      "title": "When does PMS start and how long does it last?",
+      "paragraphs": {
+        "first": "PMS symptoms usually start after ovulation and peak in the last few days before your period. The Office on Women's Health says they go away within a few days after your period starts.",
+        "second": "That timing is also how doctors recognize PMS. According to the Office on Women's Health, you probably have PMS if your symptoms happen in the five days before your period for at least three cycles in a row, end within four days after your period starts, and get in the way of normal activities."
+      },
+      "table": {
+        "caption": "When PMS symptoms usually appear in a typical cycle",
+        "columns": ["Time in your cycle", "What often happens"],
+        "rows": [
+          ["After ovulation", "Some people notice the first symptoms, such as tender breasts or bloating."],
+          ["About 5 days before your period", "Symptoms are usually at their strongest."],
+          ["First days of your period", "Symptoms ease, often alongside period cramps."],
+          ["After your period", "Usually a symptom-free stretch until the next cycle."]
+        ]
+      },
+      "note": "Symptoms that last all month, or don't follow your cycle, are less likely to be PMS. A doctor can help work out what's going on."
+    },
+    "pms-or-pregnancy": {
+      "title": "PMS or early pregnancy: how can you tell?",
+      "paragraphs": {
+        "first": "You often can't tell PMS and early pregnancy apart by how you feel. Tender breasts, tiredness, cramps, bloating and mood changes can appear in both. The NHS lists sore breasts and tiredness among early signs of pregnancy, for example.",
+        "second": "The clearest difference is what happens next. PMS fades once your period starts. If your period doesn't come and there's a chance you could be pregnant, take a test. The NHS says most pregnancy tests work from the first day of a missed period.",
+        "third": [
+          "If your period is late and the test is negative, our guide to a ",
+          {
+            "postId": "latePeriod",
+            "label": "late period when you're not pregnant"
+          },
+          " covers the common reasons. Changes in ",
+          {
+            "postId": "discharge",
+            "label": "discharge before your period"
+          },
+          " are also normal and can't confirm pregnancy on their own."
+        ]
+      }
+    },
+    "pmdd": {
+      "title": "When is it PMDD rather than PMS?",
+      "paragraphs": {
+        "first": "PMDD (premenstrual dysphoric disorder) is a much more severe form of PMS. The NHS describes the symptoms as similar but far more intense, with a bigger impact on daily life. The Office on Women's Health says fewer than 5% of women of childbearing age have PMDD.",
+        "second": "Possible signs include feeling very anxious, angry or depressed before your period, as well as headaches, joint and muscle pain, overeating and sleep problems. If symptoms like these keep coming back before your period and make it hard to work, study or get along with people, talk to a doctor. PMDD is a recognized condition, and there are treatments."
+      },
+      "note": "If you feel suicidal or that you might harm yourself, get help now: call 988 in the US, 999 in the UK, or your local emergency number."
+    },
+    "relief": {
+      "title": "What helps PMS symptoms?",
+      "paragraphs": {
+        "first": "Small changes across the whole month often help more than anything you do on the worst day. These are the steps the NHS and the Office on Women's Health suggest:",
+        "second": [
+          "For specific symptoms, our guides to ",
+          {
+            "postId": "cramps",
+            "label": "period cramps and what helps"
+          },
+          " and ",
+          {
+            "postId": "moods",
+            "label": "mood changes during your cycle"
+          },
+          " go into more detail."
+        ]
+      },
+      "items": {
+        "exercise": "Get regular aerobic exercise throughout the month.",
+        "food": "Eat balanced meals; smaller meals every 2 to 3 hours may help.",
+        "cut-back": "Cut back on caffeine, salt and sugar in the two weeks before your period.",
+        "sleep": "Aim for about eight hours of sleep a night.",
+        "stress": "Find a way to manage stress, such as yoga or meditation.",
+        "smoking": "Avoid smoking and drinking a lot of alcohol.",
+        "painkillers": "For cramps and headaches, painkillers such as ibuprofen or paracetamol can help."
+      },
+      "after": "Some supplements, such as calcium and vitamin B6, may ease certain symptoms, but the NHS says there isn't much evidence that supplements work. Check with a pharmacist first if you take other medicines."
+    },
+    "age": {
+      "title": "Does PMS get worse with age?",
+      "paragraphs": {
+        "first": "It can. The Office on Women's Health says PMS symptoms may get worse in your late 30s or 40s as you approach menopause, and that women in their 30s are the most likely to have PMS.",
+        "second": "PMS goes away once you no longer have periods. After a pregnancy it can come back, sometimes with different symptoms than before."
+      }
+    },
+    "tracking": {
+      "title": "Why track your PMS symptoms?",
+      "paragraphs": {
+        "first": "Tracking shows whether your symptoms really follow your cycle, which is the key to knowing it's PMS. The NHS suggests keeping a symptom diary for at least two cycles and taking it to your GP if your symptoms affect daily life.",
+        "second": "In Mochi you can log symptoms like bloating, tender breasts, headaches, cravings, tiredness and mood swings each day, along with your period. After a few cycles, you'll see which symptoms tend to arrive before your period and how many days ahead, so you can plan a lighter week. Mochi is a free, private period tracker for iPhone that keeps your data on your phone.",
+        "third": "See a doctor if lifestyle changes don't help and PMS is affecting your work, studies or relationships. Treatment options include hormonal medicine, talking therapies such as CBT and, for some people, antidepressants."
+      }
+    }
+  },
+  "faq": {
+    "know-if-pms": {
+      "question": "How do I know if I am having PMS?",
+      "answer": "PMS symptoms follow a pattern: they show up in the days before your period and ease within a few days of it starting. Tracking your symptoms for two or three cycles is the best way to see that pattern clearly."
+    },
+    "emotional": {
+      "question": "What are the emotional symptoms of PMS?",
+      "answer": "Common emotional symptoms include mood swings, irritability, feeling low, anxiety or tension, crying more easily, trouble concentrating and less interest in sex. They usually ease once your period starts."
+    },
+    "how-long": {
+      "question": "How long does PMS last?",
+      "answer": "PMS usually lasts from a few days up to about two weeks before your period, and symptoms go away within a few days after your period starts. For many people, the worst stretch is the last five days before bleeding."
+    },
+    "worst-days": {
+      "question": "What are the worst days for PMS?",
+      "answer": "For most people, symptoms peak in the few days just before the period starts. Tracking your cycle shows your own worst days, so you can plan around them."
+    },
+    "pmdd": {
+      "question": "How can I tell if it's PMS or PMDD?",
+      "answer": "PMDD has similar symptoms to PMS but they are much more intense, especially anxiety, anger or depression, and they disrupt daily life. If your premenstrual symptoms make it hard to function, talk to a doctor."
+    },
+    "no-period": {
+      "question": "Can you have PMS symptoms but no period?",
+      "answer": "Yes. Cramps, tender breasts and bloating can come before a late period, and they're also possible early signs of pregnancy. If your period is late and you could be pregnant, take a pregnancy test."
+    },
+    "age": {
+      "question": "At what age does PMS get worse?",
+      "answer": "PMS can get worse in your late 30s and 40s as you approach menopause, according to the Office on Women's Health. Women in their 30s are the most likely to have PMS."
+    },
+    "period-coming": {
+      "question": "What are the signs your period is coming?",
+      "answer": "Common signs are tender breasts, bloating, cramps, headaches, spots, tiredness, cravings and mood changes in the days before. Changes in discharge are common too. Tracking your cycle gives you the most reliable date."
+    }
+  }
+}

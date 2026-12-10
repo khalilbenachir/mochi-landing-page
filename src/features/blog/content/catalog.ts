@@ -19,7 +19,9 @@ export type BlogPostId =
   | "tampons"
   | "cups"
   | "discharge"
-  | "padTypes";
+  | "padTypes"
+  | "pms"
+  | "irregular";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -49,6 +51,42 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "pms",
+    category: "symptoms-moods",
+    slug: "pms-symptoms",
+    image: "/blog-art/pms-mochi.webp",
+    tone: "bg-blog-pink",
+    publishedAt: "2026-12-10",
+    sections: [
+      { id: "what-is-pms", sources: ["pmsNhs", "pms"] },
+      { id: "symptoms", sources: ["pmsNhs", "pms"] },
+      { id: "timing", sources: ["pms"] },
+      { id: "pms-or-pregnancy", sources: ["pregnancySigns", "pregnancyTests"] },
+      { id: "pmdd", sources: ["pmsNhs", "pms"] },
+      { id: "relief", sources: ["pms", "pmsNhs"] },
+      { id: "age", sources: ["pms"] },
+      { id: "tracking", sources: ["pmsNhs", "mochiFeatures"] },
+    ],
+  },
+  {
+    id: "irregular",
+    category: "cycle-basics",
+    slug: "irregular-periods",
+    image: "/blog-art/irregular-periods-mochi.webp",
+    tone: "bg-blog-mint",
+    publishedAt: "2026-12-10",
+    sections: [
+      { id: "what-counts", sources: ["irregularPeriods", "menstrualCycle"] },
+      { id: "normal-changes", sources: ["menstrualCycle", "irregularPeriods"] },
+      { id: "causes", sources: ["irregularPeriods"] },
+      { id: "pregnancy", sources: ["irregularPeriods", "pregnancyTests"] },
+      { id: "twice-a-month", sources: ["irregularPeriods"] },
+      { id: "when-to-see-a-doctor", sources: ["irregularPeriods", "menstrualCycle"] },
+      { id: "treatment", sources: ["irregularPeriods"] },
+      { id: "tracking", sources: ["irregularPeriods", "menstrualCycle", "mochiFeatures"] },
+    ],
+  },
   {
     id: "padTypes",
     category: "period-care",
