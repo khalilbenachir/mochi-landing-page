@@ -1,0 +1,152 @@
+{
+  "title": "Regla irregular: qué es normal, causas y cuándo preocuparse",
+  "description": "¿Cuándo es irregular la regla? Duración normal del ciclo, causas habituales como el estrés, cuándo ir al médico y cómo seguir un ciclo irregular.",
+  "imageAlt": "Mochi, una mascota rosa, mirando un calendario con días marcados de forma irregular",
+  "intro": "Tu regla es irregular cuando el tiempo entre una y otra cambia mucho o se sale de lo habitual. El NHS, el servicio de salud británico, considera irregular un ciclo de menos de 21 días o de más de 35, mientras que la Office on Women's Health de Estados Unidos sitúa lo normal entre 24 y 38 días en adultas. La regla irregular es frecuente, sobre todo en los primeros años y a partir de los 40, y muchas veces no es nada grave.",
+  "sections": {
+    "what-counts": {
+      "title": "¿Cuándo se considera irregular la regla?",
+      "paragraphs": {
+        "first": "El ciclo va desde el primer día de una regla hasta el día antes de la siguiente. El NHS indica que el ciclo medio dura unos 28 días y que la regla es irregular si el tiempo entre una y otra es de menos de 21 días o de más de 35.",
+        "second": "No todas las fuentes ponen el límite en el mismo sitio. La Office on Women's Health considera normal un ciclo de entre 24 y 38 días en adultas. En lo que todas coinciden es en que un ciclo puede variar unos días de un mes a otro y seguir siendo totalmente normal.",
+        "third": "Así que una regla que se adelanta o se retrasa una vez no significa que algo vaya mal. Lo que importa es el patrón: ciclos que a menudo son muy cortos, muy largos o tan impredecibles que nunca sabes cuándo te va a bajar."
+      },
+      "table": {
+        "caption": "Duración del ciclo y lo que suele significar, según el NHS y la Office on Women's Health",
+        "columns": ["Duración del ciclo", "Lo que suele significar"],
+        "rows": [
+          ["Menos de 21 días", "Corto: irregular según el NHS."],
+          ["De 21 a 35 días", "Dentro de lo habitual; unos 28 días de media."],
+          ["Hasta 38 días", "Todavía normal en adultas según la Office on Women's Health."],
+          ["Más de 38 días", "Largo: frecuente en adolescentes, si no, coméntalo con tu médico."],
+          ["90 días sin regla", "Ve al médico si no estás embarazada ni dando el pecho."]
+        ]
+      }
+    },
+    "normal-changes": {
+      "title": "¿Cuándo es normal tener la regla irregular?",
+      "paragraphs": {
+        "first": "Algunas etapas de la vida vienen con ciclos menos predecibles. El NHS indica que es más probable que la regla sea irregular cuando empieza, en la pubertad, y al acercarse la menopausia.",
+        "second": "En adolescentes, la Office on Women's Health explica que los ciclos de más de 38 días son frecuentes durante unos años tras la primera regla y que suelen regularizarse en unos tres años. A partir de los 40, cuando el cuerpo empieza la transición a la menopausia, los ciclos pueden volver a ser irregulares.",
+        "third": "El embarazo detiene la regla y la lactancia puede retrasar su vuelta. Según el NHS, algunos anticonceptivos hormonales, como la píldora de solo progestágeno, la inyección o el DIU hormonal, también pueden cambiar o cortar el sangrado."
+      }
+    },
+    "causes": {
+      "title": "¿Qué causa la regla irregular?",
+      "paragraphs": {
+        "first": "La regla irregular suele tener una explicación del día a día. El NHS cita estas causas frecuentes:"
+      },
+      "items": {
+        "puberty": "La pubertad, cuando el ciclo todavía se está ajustando.",
+        "menopause": "El inicio de la menopausia, normalmente entre los 45 y los 55 años.",
+        "pregnancy": "Un embarazo: el retraso suele ser la primera señal.",
+        "contraception": "Anticonceptivos hormonales, como la píldora de solo progestágeno, la inyección o el DIU hormonal.",
+        "weight": "Perder o ganar mucho peso.",
+        "stress": "El estrés y la ansiedad.",
+        "exercise": "Hacer demasiado ejercicio."
+      },
+      "after": "Algunos problemas de salud también influyen. El NHS menciona el síndrome de ovario poliquístico (SOP) y los problemas de tiroides, que tu médico puede descartar."
+    },
+    "pregnancy": {
+      "title": "¿Es posible quedarse embarazada con la regla irregular?",
+      "paragraphs": {
+        "first": "Sí. Con un ciclo irregular es más difícil saber cuándo ovulas, pero la ovulación sigue ocurriendo. Si puede haber embarazo y la regla se retrasa, una prueba es la forma más rápida de saberlo. Según el NHS, la mayoría funcionan desde el primer día de retraso.",
+        "second": "Si buscas un embarazo, el NHS recomienda tener relaciones cada 2 o 3 días durante todo el ciclo en lugar de intentar acertar con la ovulación. Ve al médico si tu regla es irregular y te está costando quedarte embarazada.",
+        "third": [
+          "Si la regla se retrasa y la prueba da negativo, nuestra guía sobre el ",
+          {
+            "postId": "latePeriod",
+            "label": "retraso de la regla sin embarazo"
+          },
+          " repasa los motivos habituales. Las predicciones de una app de la regla nunca son un método anticonceptivo, y menos con un ciclo irregular."
+        ]
+      }
+    },
+    "twice-a-month": {
+      "title": "¿Qué pasa si me viene la regla dos veces en un mes?",
+      "paragraphs": {
+        "first": "Un ciclo corto puede meter dos reglas en el mismo mes. Con un ciclo de unos 21 a 24 días, una regla a principios de mes puede ir seguida de otra a final, y eso puede ser normal.",
+        "second": "Sangrar entre tus reglas habituales es otra cosa. El NHS aconseja ir al médico si tienes sangrados entre reglas, así que conviene saber cuál de las dos situaciones es la tuya. Apuntar también el manchado te ayudará a distinguirlo."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "¿Cuándo preocuparse por la regla irregular?",
+      "paragraphs": {
+        "first": "La mayoría de las reglas irregulares no indican nada grave, pero conviene ir al médico en estos casos, según el NHS y la Office on Women's Health:"
+      },
+      "items": {
+        "range": "Tus ciclos duran a menudo menos de 21 a 24 días o más de 35 a 38 días.",
+        "missed": "Llevas 90 días sin regla y no estás embarazada ni dando el pecho.",
+        "long-periods": "La regla te dura más de 7 días.",
+        "between": "Sangras entre reglas.",
+        "heavy": "Traspasas una compresa o un tampón cada 1 o 2 horas.",
+        "symptoms": "Además notas aumento de peso, cansancio, vello en la cara o piel seca o grasa.",
+        "conceiving": "Tu regla es irregular y te cuesta quedarte embarazada."
+      },
+      "after": "Lleva las fechas de tus reglas si puedes: ayudan al médico a ver el patrón enseguida. El NHS recuerda que no siempre hace falta tratamiento."
+    },
+    "treatment": {
+      "title": "¿Qué hacer si tengo la regla irregular?",
+      "paragraphs": {
+        "first": "Depende de la causa, y a veces no hace falta nada. El NHS indica que la regla irregular no siempre necesita tratamiento. Cuando sí, depende de lo que haya detrás: por ejemplo, la píldora combinada puede ayudar con el SOP y los problemas de tiroides tienen tratamiento.",
+        "second": "Si el estrés, un gran cambio de peso o un entrenamiento muy intenso parecen el motivo, el ciclo suele normalizarse cuando eso cambia. Tu médico puede ayudarte a encontrar la causa y pedir pruebas si hace falta."
+      }
+    },
+    "tracking": {
+      "title": "Cómo llevar el control de una regla irregular",
+      "paragraphs": {
+        "first": "La forma más sencilla de saber si tu regla es irregular es apuntar el día en que empieza cada una. Según el NHS, una app o un diario ayudan a verlo, y la Office on Women's Health sugiere anotar también la cantidad, la duración y el dolor.",
+        "second": [
+          "Mochi calcula tu próxima regla con la mediana de tus últimos seis ciclos, así que un ciclo especialmente largo o corto no descoloca toda la predicción. Con un ciclo irregular, toma la fecha como una estimación, no como una promesa. Nuestra guía sobre ",
+          {
+            "postId": "predictions",
+            "label": "cómo predicen la regla las apps"
+          },
+          " explica por qué."
+        ],
+        "third": [
+          "Registrar también el manchado, los síntomas y el ánimo te da una imagen más completa para enseñar a tu médico. Si estás empezando, nuestra guía sobre ",
+          {
+            "postId": "tracking",
+            "label": "cómo seguir tu regla"
+          },
+          " repasa lo básico."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "what-happens": {
+      "question": "¿Qué pasa cuando tu regla es irregular?",
+      "answer": "Muchas veces nada grave: es frecuente en la adolescencia, a partir de los 40 y con estrés, cambios de peso o mucho ejercicio. Conviene consultar si va acompañada de otros síntomas, sangrado muy abundante o dificultad para quedarte embarazada."
+    },
+    "cycle-length": {
+      "question": "¿Cuánto dura el ciclo menstrual de una mujer irregular?",
+      "answer": "No hay una duración fija: es justamente un ciclo que varía o que a menudo se sale del rango de 21 a 35 días. Apuntar tus fechas unos meses te muestra tu propio patrón."
+    },
+    "what-to-do": {
+      "question": "¿Qué hacer si tengo la regla irregular?",
+      "answer": "Apunta tus fechas unos meses. Si puede haber embarazo, hazte una prueba. Si la irregularidad sigue o aparecen otros síntomas, habla con tu médico para encontrar la causa."
+    },
+    "one-month-yes-no": {
+      "question": "¿Por qué tengo la regla un mes sí y otro no?",
+      "answer": "Puede deberse a estrés, cambios de peso, ejercicio intenso, la etapa de la vida o un problema como el SOP o la tiroides. Si llevas 90 días sin regla y no estás embarazada, ve al médico."
+    },
+    "pregnant": {
+      "question": "¿Es posible quedar embarazada si una mujer tiene menstruación irregular?",
+      "answer": "Sí. La ovulación es más difícil de prever, pero sigue ocurriendo. Si la regla se retrasa y puede haber embarazo, hazte una prueba desde el primer día de retraso."
+    },
+    "how-late": {
+      "question": "¿Cuántos días es normal que se me retrase la regla si soy irregular?",
+      "answer": "Con un ciclo irregular, la regla puede llegar una semana o más tarde de lo esperado. Si puede haber embarazo, hazte una prueba. Si pasan 90 días sin regla y no estás embarazada, consulta."
+    },
+    "forties": {
+      "question": "¿Es normal tener menstruación irregular a los 40 años?",
+      "answer": "Sí, es frecuente. A partir de los 40 el cuerpo empieza la transición a la menopausia, que suele llegar entre los 45 y los 55, y los ciclos pueden volverse irregulares. Consulta si el sangrado es muy abundante o entre reglas."
+    },
+    "twice": {
+      "question": "¿Qué pasa si me viene la regla dos veces en un mes?",
+      "answer": "Con un ciclo de unos 21 a 24 días puede ser normal. Si los ciclos son más cortos que 21 días o sangras entre reglas, coméntalo con tu médico."
+    }
+  }
+}

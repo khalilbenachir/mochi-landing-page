@@ -1,0 +1,165 @@
+{
+  "title": "Sintomas de TPM: sinais de que a menstruação vai descer",
+  "description": "Quais são os sintomas de TPM? Quando começam, quanto tempo duram, como diferenciar TPM de gravidez ou de TDPM e o que realmente ajuda antes da menstruação.",
+  "imageAlt": "Mochi, um mascote rosa, aconchegado com uma bolsa de água quente e uma xícara de chá",
+  "intro": "A TPM (tensão pré-menstrual) é o conjunto de sintomas físicos e emocionais que muita gente sente nos dias antes da menstruação, como inchaço, seios doloridos, cansaço, vontade de comer doce e mudanças de humor. O Office on Women's Health, dos Estados Unidos, diz que mais de 90% das mulheres têm algum sintoma pré-menstrual. Eles costumam começar depois da ovulação e passam poucos dias depois que a menstruação desce.",
+  "sections": {
+    "what-is-pms": {
+      "title": "O que é TPM?",
+      "paragraphs": {
+        "first": "TPM é o nome dado aos sintomas que podem aparecer uma ou duas semanas antes da menstruação. O NHS, o serviço de saúde britânico, define a síndrome pré-menstrual como os sintomas das semanas antes da menstruação e lembra que eles podem mudar de um mês para o outro.",
+        "second": "Não se sabe exatamente por que algumas pessoas têm TPM mais forte que outras. Segundo o NHS, as mudanças hormonais do ciclo provavelmente têm um papel, e algumas pessoas são mais sensíveis a elas. Ter TPM não quer dizer que há algo errado com o seu corpo.",
+        "third": [
+          "A TPM acontece na fase lútea, entre a ovulação e a menstruação. Nosso guia sobre as ",
+          {
+            "postId": "phases",
+            "label": "quatro fases do ciclo menstrual"
+          },
+          " explica o que acontece no seu corpo em cada fase."
+        ]
+      }
+    },
+    "symptoms": {
+      "title": "Quais são os sintomas de TPM?",
+      "paragraphs": {
+        "first": "A TPM mexe com o corpo e com o humor. A maioria tem alguns sintomas, não todos, e a combinação muda de um ciclo para outro. O NHS e o Office on Women's Health citam estes como os mais comuns:"
+      },
+      "items": {
+        "bloating": "Inchaço, gases, intestino preso ou diarreia.",
+        "breasts": "Seios inchados ou doloridos.",
+        "pain": "Cólica, dor de cabeça ou dor nas costas.",
+        "skin": "Espinhas ou cabelo mais oleoso.",
+        "tiredness": "Cansaço ou sono ruim.",
+        "cravings": "Mudanças no apetite ou vontade de comer doce.",
+        "mood": "Mudanças de humor, irritação ou tristeza.",
+        "anxiety": "Ansiedade, tensão ou emoções mais à flor da pele.",
+        "focus": "Dificuldade de concentração ou de memória."
+      },
+      "after": "Anotar quais você sente, e quando, deixa muito mais fácil diferenciar a TPM de outra coisa."
+    },
+    "timing": {
+      "title": "Quantos dias antes começa a TPM e quanto tempo dura?",
+      "paragraphs": {
+        "first": "Os sintomas da TPM costumam começar depois da ovulação e ficam mais fortes nos últimos dias antes da menstruação. Segundo o Office on Women's Health, eles passam poucos dias depois que a menstruação começa.",
+        "second": "É por esse padrão que os médicos reconhecem a TPM. Segundo o Office on Women's Health, provavelmente é TPM se os sintomas aparecem nos cinco dias antes da menstruação por pelo menos três ciclos seguidos, passam em até quatro dias depois que ela desce e atrapalham atividades do dia a dia."
+      },
+      "table": {
+        "caption": "Quando os sintomas de TPM aparecem em um ciclo típico",
+        "columns": ["Momento do ciclo", "O que costuma acontecer"],
+        "rows": [
+          ["Depois da ovulação", "Algumas notam os primeiros sinais, como seios doloridos ou inchaço."],
+          ["Cerca de 5 dias antes da menstruação", "Os sintomas costumam estar no auge."],
+          ["Primeiros dias da menstruação", "Os sintomas melhoram, muitas vezes junto com a cólica."],
+          ["Depois da menstruação", "Normalmente um período sem sintomas até o próximo ciclo."]
+        ]
+      },
+      "note": "Sintomas que duram o mês todo ou não seguem o seu ciclo têm menos chance de ser TPM. Sua ginecologista pode ajudar a entender o que está acontecendo."
+    },
+    "pms-or-pregnancy": {
+      "title": "TPM ou gravidez: qual a diferença?",
+      "paragraphs": {
+        "first": "Muitas vezes não dá para diferenciar TPM de começo de gravidez pelo que você sente. Seios doloridos, cansaço, cólica, inchaço e mudanças de humor aparecem nos dois casos. O NHS cita, por exemplo, seios doloridos e cansaço entre os primeiros sinais de gravidez.",
+        "second": "A diferença mais clara é o que acontece depois. A TPM passa quando a menstruação desce. Se ela não vier e houver chance de gravidez, faça um teste. Segundo o NHS, a maioria dos testes funciona a partir do primeiro dia de atraso.",
+        "third": [
+          "Se a menstruação atrasou e o teste deu negativo, nosso guia sobre ",
+          {
+            "postId": "latePeriod",
+            "label": "menstruação atrasada sem gravidez"
+          },
+          " traz os motivos mais comuns. O ",
+          {
+            "postId": "discharge",
+            "label": "corrimento antes da menstruação"
+          },
+          " também é normal e não confirma gravidez sozinho."
+        ]
+      }
+    },
+    "pmdd": {
+      "title": "Quando é TDPM e não TPM?",
+      "paragraphs": {
+        "first": "O transtorno disfórico pré-menstrual (TDPM) é uma forma bem mais forte da TPM. O NHS descreve sintomas parecidos, mas muito mais intensos, que afetam mais a vida diária. Segundo o Office on Women's Health, menos de 5% das mulheres em idade fértil têm TDPM.",
+        "second": "Pode aparecer como muita ansiedade, raiva ou tristeza antes da menstruação, além de dor de cabeça, dor nas articulações e nos músculos, compulsão alimentar e problemas de sono. Se esses sintomas voltam antes de toda menstruação e atrapalham trabalho, estudos ou convivência, converse com sua médica. O TDPM é uma condição reconhecida e tem tratamento."
+      },
+      "note": "Se você tiver pensamentos de suicídio ou medo de se machucar, peça ajuda agora: ligue para o CVV no 188, 24 horas, ou para o SAMU no 192."
+    },
+    "relief": {
+      "title": "O que ajuda a aliviar a TPM?",
+      "paragraphs": {
+        "first": "Pequenas mudanças ao longo do mês costumam ajudar mais do que qualquer coisa no pior dia. Isto é o que o NHS e o Office on Women's Health recomendam:",
+        "second": [
+          "Para sintomas específicos, nossos guias sobre ",
+          {
+            "postId": "cramps",
+            "label": "cólica menstrual e o que ajuda"
+          },
+          " e sobre ",
+          {
+            "postId": "moods",
+            "label": "mudanças de humor no ciclo"
+          },
+          " entram em mais detalhes."
+        ]
+      },
+      "items": {
+        "exercise": "Faça exercício aeróbico com regularidade durante o mês todo.",
+        "food": "Coma de forma equilibrada; refeições menores a cada 2 ou 3 horas podem ajudar.",
+        "cut-back": "Diminua cafeína, sal e açúcar nas duas semanas antes da menstruação.",
+        "sleep": "Tente dormir cerca de oito horas por noite.",
+        "stress": "Encontre um jeito de lidar com o estresse, como ioga ou meditação.",
+        "smoking": "Evite fumar e beber muito álcool.",
+        "painkillers": "Para cólica e dor de cabeça, analgésicos como ibuprofeno ou paracetamol podem ajudar."
+      },
+      "after": "Alguns suplementos, como cálcio e vitamina B6, podem aliviar certos sintomas, mas o NHS diz que há pouca evidência de que funcionem. Converse com o farmacêutico antes se você toma outros remédios."
+    },
+    "age": {
+      "title": "A TPM piora com a idade?",
+      "paragraphs": {
+        "first": "Pode piorar. Segundo o Office on Women's Health, os sintomas podem ficar mais fortes no fim dos 30 ou nos 40 anos, quando a menopausa se aproxima, e as mulheres na faixa dos 30 são as que mais têm TPM.",
+        "second": "A TPM some quando você para de menstruar. Depois de uma gravidez ela pode voltar, às vezes com sintomas diferentes."
+      }
+    },
+    "tracking": {
+      "title": "Por que anotar os sintomas da TPM?",
+      "paragraphs": {
+        "first": "Anotar os sintomas mostra se eles realmente seguem o seu ciclo, e isso é o que confirma a TPM. O NHS recomenda manter um diário de sintomas por pelo menos dois ciclos e levá-lo à consulta se eles atrapalham o seu dia a dia.",
+        "second": "No Mochi você registra todo dia sintomas como inchaço, seios doloridos, dor de cabeça, vontade de comer doce, cansaço ou mudanças de humor, junto com a menstruação. Depois de alguns ciclos, você vê quais sintomas chegam antes da menstruação e com quantos dias de antecedência, para planejar uma semana mais leve. O Mochi é um app de acompanhamento menstrual gratuito e privado para iPhone que guarda seus dados no seu celular.",
+        "third": "Procure sua médica se as mudanças de hábito não bastarem e a TPM estiver afetando trabalho, estudos ou relacionamentos. Entre os tratamentos possíveis estão remédios hormonais, terapias como a cognitivo-comportamental e, para algumas pessoas, antidepressivos."
+      }
+    }
+  },
+  "faq": {
+    "signs": {
+      "question": "Quais são os sinais de que a menstruação vai descer?",
+      "answer": "Os mais comuns são seios doloridos, inchaço, cólica, dor de cabeça, espinhas, cansaço, vontade de comer doce e mudanças de humor nos dias antes. O corrimento também pode mudar."
+    },
+    "how-to-know": {
+      "question": "Como saber se você está de TPM?",
+      "answer": "A TPM segue um padrão: os sintomas aparecem nos dias antes da menstruação e passam poucos dias depois que ela desce. Anotar os sintomas por dois ou três ciclos é a melhor forma de enxergar esse padrão."
+    },
+    "three-days": {
+      "question": "O que sentimos 3 dias antes de menstruar?",
+      "answer": "Três dias antes é quando os sintomas costumam estar mais fortes: seios doloridos, barriga inchada, cólica, cansaço, irritação ou tristeza. Cada pessoa sente uma combinação diferente."
+    },
+    "pregnancy": {
+      "question": "Qual a diferença entre os sinais de TPM e gravidez?",
+      "answer": "Os sinais são muito parecidos. A diferença é que a TPM passa quando a menstruação desce. Se ela atrasar e houver chance de gravidez, faça um teste a partir do primeiro dia de atraso."
+    },
+    "age": {
+      "question": "A TPM piora com a idade?",
+      "answer": "Pode piorar no fim dos 30 e nos 40 anos, quando a menopausa se aproxima, segundo o Office on Women's Health. Se os seus sintomas mudarem muito, converse com sua ginecologista."
+    },
+    "worst-days": {
+      "question": "Quais são os piores dias da TPM?",
+      "answer": "Para a maioria, os últimos dias antes da menstruação descer. Acompanhar o ciclo mostra quais são os seus piores dias, para você se organizar."
+    },
+    "what-comes-first": {
+      "question": "O que vem primeiro, a menstruação ou a TPM?",
+      "answer": "A TPM vem primeiro: os sintomas aparecem nos dias ou semanas antes da menstruação e costumam melhorar quando ela desce."
+    },
+    "how-long": {
+      "question": "A TPM dura quantos dias?",
+      "answer": "Pode durar de alguns dias até cerca de duas semanas antes da menstruação. Os sintomas costumam passar em até quatro dias depois que ela começa."
+    }
+  }
+}

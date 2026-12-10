@@ -1,0 +1,152 @@
+{
+  "title": "Menstruação irregular: causas e quando se preocupar",
+  "description": "Quando a menstruação é irregular? Duração normal do ciclo, causas comuns como estresse, quando procurar um médico e como acompanhar um ciclo irregular.",
+  "imageAlt": "Mochi, um mascote rosa, olhando um calendário com dias marcados de forma irregular",
+  "intro": "Sua menstruação é irregular quando o intervalo entre uma e outra muda muito ou fica fora do habitual. O NHS, o serviço de saúde britânico, considera irregular um ciclo com menos de 21 dias ou mais de 35, enquanto o Office on Women's Health, dos Estados Unidos, coloca o normal entre 24 e 38 dias em adultas. Menstruação irregular é comum, principalmente nos primeiros anos e a partir dos 40, e muitas vezes não é nada grave.",
+  "sections": {
+    "what-counts": {
+      "title": "Como saber se a menstruação é irregular?",
+      "paragraphs": {
+        "first": "O ciclo vai do primeiro dia de uma menstruação até o dia anterior à próxima. O NHS diz que o ciclo médio dura cerca de 28 dias e que a menstruação é irregular se o intervalo for menor que 21 dias ou maior que 35.",
+        "second": "Nem todas as fontes colocam o limite no mesmo lugar. O Office on Women's Health considera normal um ciclo de 24 a 38 dias em adultas. Em uma coisa todas concordam: o ciclo pode variar alguns dias de um mês para outro e continuar totalmente normal.",
+        "third": "Então uma menstruação que adianta ou atrasa uma vez não quer dizer que algo está errado. O que importa é o padrão: ciclos que muitas vezes são muito curtos, muito longos ou tão imprevisíveis que você nunca sabe quando a menstruação vai descer."
+      },
+      "table": {
+        "caption": "Duração do ciclo e o que costuma significar, segundo o NHS e o Office on Women's Health",
+        "columns": ["Duração do ciclo", "O que costuma significar"],
+        "rows": [
+          ["Menos de 21 dias", "Curto: irregular segundo o NHS."],
+          ["De 21 a 35 dias", "Dentro do habitual; cerca de 28 dias em média."],
+          ["Até 38 dias", "Ainda normal em adultas segundo o Office on Women's Health."],
+          ["Mais de 38 dias", "Longo: comum na adolescência, senão vale falar com a médica."],
+          ["90 dias sem menstruar", "Procure atendimento se não estiver grávida nem amamentando."]
+        ]
+      }
+    },
+    "normal-changes": {
+      "title": "Quando a menstruação irregular é normal?",
+      "paragraphs": {
+        "first": "Algumas fases da vida vêm com ciclos menos previsíveis. O NHS diz que a menstruação tende a ser irregular quando começa, na puberdade, e quando a menopausa se aproxima.",
+        "second": "Nas adolescentes, o Office on Women's Health explica que ciclos com mais de 38 dias são comuns nos primeiros anos depois da primeira menstruação e costumam ficar mais regulares em até três anos. A partir dos 40, quando o corpo começa a transição para a menopausa, os ciclos podem voltar a ficar irregulares.",
+        "third": "A gravidez interrompe a menstruação, e a amamentação pode atrasar a volta dela. Segundo o NHS, alguns anticoncepcionais hormonais, como a pílula só de progestagênio, a injeção ou o DIU hormonal, também podem mudar ou suspender o sangramento."
+      }
+    },
+    "causes": {
+      "title": "O que pode causar a menstruação irregular?",
+      "paragraphs": {
+        "first": "Na maioria das vezes há uma explicação do dia a dia. O NHS cita estas causas comuns:"
+      },
+      "items": {
+        "puberty": "A puberdade, quando o ciclo ainda está se ajustando.",
+        "menopause": "O começo da menopausa, geralmente entre os 45 e os 55 anos.",
+        "pregnancy": "Gravidez: o atraso costuma ser o primeiro sinal.",
+        "contraception": "Anticoncepcionais hormonais, como a pílula só de progestagênio, a injeção ou o DIU hormonal.",
+        "weight": "Perder ou ganhar muito peso.",
+        "stress": "Estresse e ansiedade.",
+        "exercise": "Exercício em excesso."
+      },
+      "after": "Alguns problemas de saúde também influenciam. O NHS cita a síndrome dos ovários policísticos (SOP) e problemas de tireoide, que sua médica pode investigar."
+    },
+    "pregnancy": {
+      "title": "Quem tem menstruação irregular pode engravidar?",
+      "paragraphs": {
+        "first": "Pode. Com o ciclo irregular é mais difícil saber quando você ovula, mas a ovulação continua acontecendo. Se houver chance de gravidez e a menstruação atrasar, um teste é o jeito mais rápido de saber. Segundo o NHS, a maioria dos testes funciona a partir do primeiro dia de atraso.",
+        "second": "Se você está tentando engravidar, o NHS recomenda ter relações a cada 2 ou 3 dias durante o ciclo todo, em vez de tentar acertar a ovulação. Procure sua médica se a menstruação é irregular e está difícil engravidar.",
+        "third": [
+          "Se a menstruação atrasou e o teste deu negativo, nosso guia sobre ",
+          {
+            "postId": "latePeriod",
+            "label": "menstruação atrasada sem gravidez"
+          },
+          " traz os motivos mais comuns. As previsões de um app de menstruação nunca são um método anticoncepcional, ainda mais com o ciclo irregular."
+        ]
+      }
+    },
+    "twice-a-month": {
+      "title": "É normal menstruar duas vezes no mesmo mês?",
+      "paragraphs": {
+        "first": "Um ciclo curto pode encaixar duas menstruações no mesmo mês. Com um ciclo de cerca de 21 a 24 dias, uma menstruação no começo do mês pode ser seguida de outra no fim, e isso pode ser normal.",
+        "second": "Sangrar entre as menstruações é outra coisa. O NHS recomenda procurar um médico se houver sangramento entre as menstruações, então vale saber qual é o seu caso. Se o intervalo for de 20 dias ou menos, o ciclo está mais curto que 21 dias, e também vale conversar com sua ginecologista."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando se preocupar com a menstruação desregulada?",
+      "paragraphs": {
+        "first": "Na maioria das vezes não é nada sério, mas vale marcar uma consulta nestes casos, segundo o NHS e o Office on Women's Health:"
+      },
+      "items": {
+        "range": "Seus ciclos costumam ter menos de 21 a 24 dias ou mais de 35 a 38 dias.",
+        "missed": "Você está há 90 dias sem menstruar e não está grávida nem amamentando.",
+        "long-periods": "A menstruação dura mais de 7 dias.",
+        "between": "Você tem sangramento entre as menstruações.",
+        "heavy": "Você encharca um absorvente a cada 1 ou 2 horas.",
+        "symptoms": "Você também nota ganho de peso, cansaço, pelos no rosto ou pele seca ou oleosa.",
+        "conceiving": "A menstruação é irregular e está difícil engravidar."
+      },
+      "after": "Leve as datas das suas menstruações se puder: elas ajudam a médica a ver o padrão rapidinho. O NHS lembra que nem sempre é preciso tratamento."
+    },
+    "treatment": {
+      "title": "Quando a menstruação está irregular, o que fazer?",
+      "paragraphs": {
+        "first": "Depende da causa, e às vezes nada é necessário. O NHS diz que a menstruação irregular nem sempre precisa de tratamento. Quando precisa, ele depende do que está por trás: por exemplo, a pílula combinada pode ajudar na SOP, e problemas de tireoide têm tratamento com remédio.",
+        "second": "Se estresse, uma grande mudança de peso ou treino muito intenso parecem ser o motivo, o ciclo costuma se ajustar quando isso muda. Sua médica pode ajudar a encontrar a causa e pedir exames se for preciso."
+      }
+    },
+    "tracking": {
+      "title": "Como acompanhar a menstruação irregular",
+      "paragraphs": {
+        "first": "O jeito mais simples de saber se a menstruação é irregular é anotar o dia em que cada uma começa. Segundo o NHS, um app ou um diário ajuda a perceber isso, e o Office on Women's Health sugere anotar também o volume, a duração e se houve dor.",
+        "second": [
+          "O Mochi prevê sua próxima menstruação pela mediana dos seus últimos seis ciclos, então um ciclo muito longo ou curto não bagunça a previsão inteira. Com o ciclo irregular, encare a data como uma estimativa, não como uma promessa. Nosso guia sobre ",
+          {
+            "postId": "predictions",
+            "label": "como os apps preveem a menstruação"
+          },
+          " explica por quê."
+        ],
+        "third": [
+          "Registrar também escapes, sintomas e humor dá uma visão mais completa para mostrar à sua médica. Se você está começando, nosso guia sobre ",
+          {
+            "postId": "tracking",
+            "label": "como acompanhar a menstruação"
+          },
+          " explica o básico."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "causes": {
+      "question": "O que pode causar a menstruação irregular?",
+      "answer": "As causas mais comuns são puberdade, chegada da menopausa, gravidez, anticoncepcionais hormonais, grandes mudanças de peso, estresse e exercício em excesso. SOP e problemas de tireoide também podem desregular o ciclo."
+    },
+    "worry": {
+      "question": "Quando devo me preocupar com a menstruação desregulada?",
+      "answer": "Procure atendimento se os ciclos costumam ter menos de 21 ou mais de 35 a 38 dias, se você está há 90 dias sem menstruar e não está grávida, se tem sangramento entre as menstruações ou se a menstruação dura mais de 7 dias."
+    },
+    "what-to-do": {
+      "question": "Quando a menstruação está irregular, o que fazer?",
+      "answer": "Anote as datas por alguns meses. Se houver chance de gravidez, faça um teste. Se a irregularidade continuar ou vier com outros sintomas, converse com sua ginecologista para descobrir a causa."
+    },
+    "how-to-know": {
+      "question": "Como saber se a menstruação é irregular?",
+      "answer": "Conte os dias do primeiro dia de uma menstruação até o primeiro dia da próxima, por alguns meses. Se o intervalo costuma ficar abaixo de 21 dias, acima de 35 ou muda muito, ela é irregular."
+    },
+    "age": {
+      "question": "Qual a idade em que a menstruação começa a falhar?",
+      "answer": "É comum falhar nos primeiros anos depois da primeira menstruação e de novo a partir dos 40, quando começa a transição para a menopausa, que geralmente chega entre os 45 e os 55 anos."
+    },
+    "how-late": {
+      "question": "Quantos dias a menstruação irregular pode atrasar?",
+      "answer": "Com o ciclo irregular, a menstruação pode vir uma semana ou mais depois do esperado. Se houver chance de gravidez, faça um teste. Se passarem 90 dias sem menstruar e você não estiver grávida, procure atendimento."
+    },
+    "fertile": {
+      "question": "Quem tem menstruação irregular tem período fértil?",
+      "answer": "Tem, sim. A ovulação continua acontecendo, só é mais difícil de prever. Por isso, previsões de app nunca devem ser usadas como anticoncepcional, ainda mais com o ciclo irregular."
+    },
+    "twenty-days": {
+      "question": "É normal ter 20 dias entre uma menstruação e outra?",
+      "answer": "Um intervalo de 20 dias é um pouco mais curto que os 21 dias considerados habituais. Se isso acontece com frequência, ou se você tem sangramento entre as menstruações, converse com sua ginecologista."
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "title": "Síntomas premenstruales: señales de la regla y qué ayuda",
+  "description": "¿Cuáles son los síntomas premenstruales? Cuándo empiezan, cuánto duran, cómo distinguirlos de un embarazo o del TDPM y qué ayuda de verdad antes de la regla.",
+  "imageAlt": "Mochi, una mascota rosa, acurrucada con una bolsa de agua caliente y una taza de té",
+  "intro": "El síndrome premenstrual (SPM) son los síntomas físicos y emocionales que muchas personas notan en los días antes de la regla, como hinchazón, pechos sensibles, cansancio, antojos y cambios de humor. La Office on Women's Health de Estados Unidos indica que más del 90 % de las mujeres tiene algún síntoma premenstrual. Suelen empezar después de la ovulación y desaparecen pocos días después de que te baje la regla.",
+  "sections": {
+    "what-is-pms": {
+      "title": "¿Qué es el síndrome premenstrual?",
+      "paragraphs": {
+        "first": "El SPM son los síntomas que pueden aparecer una o dos semanas antes de la regla. El NHS, el servicio de salud británico, lo define como los síntomas que se pueden tener en las semanas previas a la regla, y recuerda que cambian de un mes a otro.",
+        "second": "No se sabe del todo por qué unas personas tienen un SPM más fuerte que otras. Según el NHS, los cambios hormonales del ciclo probablemente influyen, y hay quien es más sensible a ellos. Tener SPM no significa que algo vaya mal en tu cuerpo.",
+        "third": [
+          "El SPM ocurre en la fase lútea, entre la ovulación y la regla. Nuestra guía sobre las ",
+          {
+            "postId": "phases",
+            "label": "cuatro fases del ciclo menstrual"
+          },
+          " explica qué pasa en tu cuerpo en cada etapa."
+        ]
+      }
+    },
+    "symptoms": {
+      "title": "¿Cuáles son los síntomas premenstruales?",
+      "paragraphs": {
+        "first": "El SPM afecta al cuerpo y al estado de ánimo. La mayoría tiene algunos síntomas, no todos, y la combinación cambia de un ciclo a otro. El NHS y la Office on Women's Health citan estos como los más habituales:"
+      },
+      "items": {
+        "bloating": "Hinchazón, gases, estreñimiento o diarrea.",
+        "breasts": "Pechos hinchados o sensibles.",
+        "pain": "Dolor tipo cólico, de cabeza o de espalda.",
+        "skin": "Granitos o pelo más graso.",
+        "tiredness": "Cansancio o dormir mal.",
+        "cravings": "Cambios de apetito o antojos.",
+        "mood": "Cambios de humor, irritabilidad o bajón de ánimo.",
+        "anxiety": "Ansiedad, tensión o emociones más a flor de piel.",
+        "focus": "Problemas para concentrarte o recordar cosas."
+      },
+      "after": "Apuntar cuáles tienes, y cuándo, hace mucho más fácil distinguir el SPM de otra cosa."
+    },
+    "timing": {
+      "title": "¿Cuántos días antes empiezan los síntomas premenstruales y cuánto duran?",
+      "paragraphs": {
+        "first": "Los síntomas del SPM suelen empezar después de la ovulación y son más fuertes en los últimos días antes de la regla. Según la Office on Women's Health, desaparecen pocos días después de que empiece la regla.",
+        "second": "Ese calendario es también lo que usan los médicos para reconocer el SPM. Según la Office on Women's Health, probablemente tienes SPM si tus síntomas aparecen en los cinco días antes de la regla durante al menos tres ciclos seguidos, se van en los cuatro días siguientes al inicio de la regla y te impiden hacer algunas actividades normales."
+      },
+      "table": {
+        "caption": "Cuándo aparecen los síntomas premenstruales en un ciclo típico",
+        "columns": ["Momento del ciclo", "Qué suele pasar"],
+        "rows": [
+          ["Después de la ovulación", "Algunas notan las primeras señales, como pechos sensibles o hinchazón."],
+          ["Unos 5 días antes de la regla", "Los síntomas suelen estar en su punto más fuerte."],
+          ["Primeros días de la regla", "Los síntomas se calman, a menudo junto con el dolor de regla."],
+          ["Después de la regla", "Normalmente una etapa sin síntomas hasta el siguiente ciclo."]
+        ]
+      },
+      "note": "Si los síntomas duran todo el mes o no siguen tu ciclo, es menos probable que sean SPM. Tu médico puede ayudarte a ver qué pasa."
+    },
+    "pms-or-pregnancy": {
+      "title": "¿Síntomas premenstruales o embarazo? Cómo distinguirlos",
+      "paragraphs": {
+        "first": "Muchas veces no se puede distinguir el SPM de un embarazo temprano por cómo te sientes. Pechos sensibles, cansancio, dolor tipo cólico, hinchazón y cambios de humor aparecen en los dos casos. El NHS cita, por ejemplo, los pechos doloridos y el cansancio entre las primeras señales de embarazo.",
+        "second": "La diferencia más clara es lo que pasa después. El SPM se va cuando llega la regla. Si no te baja y existe la posibilidad de embarazo, hazte una prueba. Según el NHS, la mayoría de pruebas funcionan desde el primer día de retraso.",
+        "third": [
+          "Si la regla se retrasa y la prueba da negativo, nuestra guía sobre el ",
+          {
+            "postId": "latePeriod",
+            "label": "retraso de la regla sin embarazo"
+          },
+          " repasa los motivos más habituales. El ",
+          {
+            "postId": "discharge",
+            "label": "flujo antes de la regla"
+          },
+          " también es normal y no confirma un embarazo por sí solo."
+        ]
+      }
+    },
+    "pmdd": {
+      "title": "¿Cuándo es trastorno disfórico premenstrual y no SPM?",
+      "paragraphs": {
+        "first": "El trastorno disfórico premenstrual (TDPM) es una forma mucho más fuerte del SPM. El NHS describe síntomas parecidos pero bastante más intensos, que afectan más a la vida diaria. Según la Office on Women's Health, lo tiene menos del 5 % de las mujeres en edad fértil.",
+        "second": "Puede notarse como mucha ansiedad, rabia o tristeza antes de la regla, además de dolor de cabeza, dolor en articulaciones y músculos, atracones y problemas de sueño. Si estos síntomas vuelven antes de cada regla y te cuesta trabajar, estudiar o estar con otras personas, habla con tu médico. El TDPM es un trastorno reconocido y tiene tratamiento."
+      },
+      "note": "Si tienes pensamientos de suicidio o miedo a hacerte daño, pide ayuda ahora: llama al 024 (línea de atención a la conducta suicida, 24 horas) o al 112."
+    },
+    "relief": {
+      "title": "¿Qué ayuda con el síndrome premenstrual?",
+      "paragraphs": {
+        "first": "Los pequeños cambios a lo largo del mes suelen ayudar más que lo que hagas el peor día. Esto es lo que recomiendan el NHS y la Office on Women's Health:",
+        "second": [
+          "Para síntomas concretos, nuestras guías sobre el ",
+          {
+            "postId": "cramps",
+            "label": "dolor de regla y qué ayuda"
+          },
+          " y los ",
+          {
+            "postId": "moods",
+            "label": "cambios de humor durante el ciclo"
+          },
+          " entran en más detalle."
+        ]
+      },
+      "items": {
+        "exercise": "Haz ejercicio aeróbico de forma regular durante todo el mes.",
+        "food": "Come equilibrado; hacer comidas más pequeñas cada 2 o 3 horas puede ayudar.",
+        "cut-back": "Reduce la cafeína, la sal y el azúcar las dos semanas antes de la regla.",
+        "sleep": "Intenta dormir unas ocho horas cada noche.",
+        "stress": "Busca una forma de manejar el estrés, como yoga o meditación.",
+        "smoking": "Evita fumar y beber mucho alcohol.",
+        "painkillers": "Para el dolor y la cabeza, un analgésico como ibuprofeno o paracetamol puede ayudar."
+      },
+      "after": "Algunos suplementos, como el calcio y la vitamina B6, podrían aliviar ciertos síntomas, pero el NHS indica que hay poca evidencia de que funcionen. Consulta antes en la farmacia si tomas otros medicamentos."
+    },
+    "age": {
+      "title": "¿El síndrome premenstrual empeora con la edad?",
+      "paragraphs": {
+        "first": "Puede pasar. Según la Office on Women's Health, los síntomas pueden empeorar a finales de los 30 o en los 40, al acercarse la menopausia, y las mujeres de 30 a 40 años son las que más SPM tienen.",
+        "second": "El SPM desaparece cuando ya no tienes la regla. Después de un embarazo puede volver, a veces con síntomas distintos."
+      }
+    },
+    "tracking": {
+      "title": "¿Por qué apuntar tus síntomas premenstruales?",
+      "paragraphs": {
+        "first": "Apuntar tus síntomas muestra si de verdad siguen tu ciclo, y esa es la clave para saber si es SPM. El NHS aconseja llevar un diario de síntomas durante al menos dos ciclos y llevarlo al médico si te afectan en el día a día.",
+        "second": "En Mochi puedes registrar cada día síntomas como hinchazón, pechos sensibles, dolor de cabeza, antojos, cansancio o cambios de humor, junto con tu regla. Tras unos ciclos verás qué síntomas llegan antes de la regla y con cuántos días de antelación, para organizar una semana más tranquila. Mochi es una app de seguimiento de la regla gratuita y privada para iPhone que guarda tus datos en tu teléfono.",
+        "third": "Ve al médico si los cambios de hábitos no bastan y el SPM afecta a tu trabajo, tus estudios o tus relaciones. Entre los tratamientos posibles están los hormonales, terapias como la cognitivo-conductual y, en algunos casos, antidepresivos."
+      }
+    }
+  },
+  "faq": {
+    "days-before": {
+      "question": "¿Cuántos días antes comienzan los síntomas premenstruales?",
+      "answer": "Pueden empezar desde unos días hasta unas dos semanas antes de la regla. Lo más habitual es que sean más fuertes en los cinco días previos."
+    },
+    "symptoms": {
+      "question": "¿Qué síntomas tienes cuando te va a bajar la regla?",
+      "answer": "Los más comunes son pechos sensibles, hinchazón, dolor tipo cólico, dolor de cabeza, granitos, cansancio, antojos y cambios de humor. Suelen calmarse cuando empieza la regla."
+    },
+    "how-to-know": {
+      "question": "¿Cómo saber si estoy en el síndrome premenstrual?",
+      "answer": "El SPM sigue un patrón: los síntomas aparecen en los días antes de la regla y se van pocos días después de que empiece. Apuntarlos durante dos o tres ciclos es la mejor forma de verlo."
+    },
+    "feeling": {
+      "question": "¿Cómo se siente una mujer en la fase premenstrual?",
+      "answer": "Cada una lo vive distinto: hay quien nota sobre todo hinchazón y pechos sensibles, y quien siente más irritabilidad, tristeza o cansancio. La combinación puede cambiar de un ciclo a otro."
+    },
+    "pregnancy": {
+      "question": "¿Cómo saber si son síntomas premenstruales o de embarazo?",
+      "answer": "Se parecen mucho. La diferencia es que el SPM se va cuando llega la regla. Si se retrasa y puede haber embarazo, hazte una prueba desde el primer día de retraso."
+    },
+    "where-pain": {
+      "question": "¿Qué parte del cuerpo te duele cuando te va a bajar la regla?",
+      "answer": "Lo más habitual es el bajo vientre, pero también pueden doler los pechos, la cabeza, la espalda o las piernas. Si el dolor es muy fuerte o no te deja hacer tu vida, consulta."
+    },
+    "ten-days": {
+      "question": "¿Qué pasa 10 días antes de la regla?",
+      "answer": "Diez días antes ya has pasado la ovulación. Algunas personas empiezan a notar pechos sensibles, hinchazón o cansancio; otras no notan nada hasta unos días antes de la regla."
+    },
+    "forties": {
+      "question": "¿El síndrome premenstrual empeora a los 40 años?",
+      "answer": "Puede empeorar a finales de los 30 y en los 40, al acercarse la menopausia, según la Office on Women's Health. Si tus síntomas cambian mucho, coméntalo con tu médico."
+    }
+  }
+}

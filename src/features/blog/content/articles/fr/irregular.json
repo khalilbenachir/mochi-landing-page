@@ -1,0 +1,152 @@
+{
+  "title": "Règles irrégulières : causes et quand s'inquiéter",
+  "description": "Qu'est-ce qu'un cycle irrégulier ? Durée normale du cycle, causes fréquentes comme le stress, quand consulter et comment suivre des règles irrégulières.",
+  "imageAlt": "Mochi, une mascotte rose, regardant un calendrier aux dates entourées de façon irrégulière",
+  "intro": "Vos règles sont irrégulières quand l'écart entre elles change souvent ou sort de la fourchette habituelle. Le NHS, le service de santé britannique, considère un cycle comme irrégulier s'il dure moins de 21 jours ou plus de 35, tandis que l'Office on Women's Health américain situe la normale entre 24 et 38 jours chez l'adulte. Les règles irrégulières sont fréquentes, surtout dans les premières années et vers la quarantaine, et souvent sans gravité.",
+  "sections": {
+    "what-counts": {
+      "title": "Qu'appelle-t-on des règles irrégulières ?",
+      "paragraphs": {
+        "first": "Le cycle va du premier jour des règles à la veille des règles suivantes. Le NHS indique qu'un cycle dure en moyenne environ 28 jours, et que les règles sont irrégulières si l'écart entre elles est inférieur à 21 jours ou supérieur à 35 jours.",
+        "second": "Toutes les sources ne placent pas la limite au même endroit. L'Office on Women's Health estime qu'un cycle normal dure entre 24 et 38 jours chez l'adulte. Toutes s'accordent en revanche sur un point : un cycle peut varier de quelques jours d'un mois à l'autre tout en restant parfaitement normal.",
+        "third": "Des règles une fois en avance ou en retard ne signifient donc pas que quelque chose ne va pas. Ce qui compte, c'est la tendance : des cycles souvent très courts, très longs, ou si imprévisibles que vous ne savez jamais quand les prochaines règles arriveront."
+      },
+      "table": {
+        "caption": "Durées de cycle et ce qu'elles signifient en général, selon le NHS et l'Office on Women's Health",
+        "columns": ["Durée du cycle", "Ce que cela signifie en général"],
+        "rows": [
+          ["Moins de 21 jours", "Court : considéré comme irrégulier par le NHS."],
+          ["21 à 35 jours", "Dans la fourchette habituelle ; environ 28 jours en moyenne."],
+          ["Jusqu'à 38 jours", "Encore normal chez l'adulte selon l'Office on Women's Health."],
+          ["Plus de 38 jours", "Long : fréquent à l'adolescence, sinon à signaler à un médecin."],
+          ["Pas de règles depuis 90 jours", "Consultez si vous n'êtes ni enceinte ni en train d'allaiter."]
+        ]
+      }
+    },
+    "normal-changes": {
+      "title": "Quand des règles irrégulières sont-elles normales ?",
+      "paragraphs": {
+        "first": "Certaines périodes de la vie s'accompagnent de cycles moins prévisibles. Le NHS indique que les règles ont plus de chances d'être irrégulières quand elles commencent, à la puberté, et à l'approche de la ménopause.",
+        "second": "Chez les adolescentes, l'Office on Women's Health précise que des cycles de plus de 38 jours sont fréquents pendant quelques années après les premières règles, et qu'ils deviennent en général plus réguliers en trois ans. Vers la quarantaine, quand le corps entame la transition vers la ménopause, les cycles peuvent redevenir irréguliers.",
+        "third": "La grossesse arrête les règles, et l'allaitement peut retarder leur retour. Selon le NHS, certaines contraceptions hormonales, comme la pilule progestative, l'injection ou le stérilet hormonal, peuvent aussi modifier ou arrêter les saignements."
+      }
+    },
+    "causes": {
+      "title": "Quelles sont les causes des règles irrégulières ?",
+      "paragraphs": {
+        "first": "Les règles irrégulières ont le plus souvent une explication du quotidien. Le NHS cite ces causes fréquentes :"
+      },
+      "items": {
+        "puberty": "La puberté, quand les cycles se mettent en place.",
+        "menopause": "Le début de la ménopause, en général entre 45 et 55 ans.",
+        "pregnancy": "Une grossesse : un retard de règles en est souvent le premier signe.",
+        "contraception": "Une contraception hormonale, comme la pilule progestative, l'injection ou le stérilet hormonal.",
+        "weight": "Une perte ou une prise de poids importante.",
+        "stress": "Le stress et l'anxiété.",
+        "exercise": "Un excès d'activité physique."
+      },
+      "after": "Des problèmes de santé peuvent aussi jouer. Le NHS cite le syndrome des ovaires polykystiques (SOPK) et les troubles de la thyroïde, qu'un médecin peut rechercher."
+    },
+    "pregnancy": {
+      "title": "Peut-on tomber enceinte avec un cycle irrégulier ?",
+      "paragraphs": {
+        "first": "Oui. Un cycle irrégulier rend l'ovulation plus difficile à situer, mais elle peut quand même avoir lieu. S'il y a une chance que vous soyez enceinte et que vos règles sont en retard, un test est le moyen le plus rapide de savoir. Selon le NHS, la plupart des tests fonctionnent dès le premier jour de retard.",
+        "second": "Si vous essayez d'avoir un bébé, le NHS conseille d'avoir des rapports tous les 2 ou 3 jours pendant tout le cycle plutôt que d'essayer de viser l'ovulation. Consultez si vos règles sont irrégulières et que vous avez du mal à tomber enceinte.",
+        "third": [
+          "Si vos règles sont en retard et que le test est négatif, notre guide sur le ",
+          {
+            "postId": "latePeriod",
+            "label": "retard de règles sans grossesse"
+          },
+          " passe en revue les causes habituelles. Les prévisions d'une application de suivi ne sont jamais une méthode de contraception, surtout avec un cycle irrégulier."
+        ]
+      }
+    },
+    "twice-a-month": {
+      "title": "Est-il normal d'avoir ses règles deux fois dans le mois ?",
+      "paragraphs": {
+        "first": "Un cycle court peut faire tenir deux règles dans le même mois. Avec un cycle d'environ 21 à 24 jours, des règles au tout début du mois peuvent être suivies d'autres à la fin, et cela peut rester normal.",
+        "second": "Des saignements entre vos règles habituelles, c'est autre chose. Le NHS conseille de consulter en cas de saignements entre les règles, d'où l'intérêt de savoir à quoi vous avez affaire. Si vous avez vos règles deux fois en 15 jours, le cycle est plus court que 21 jours : parlez-en à un médecin."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quand s'inquiéter de règles irrégulières ?",
+      "paragraphs": {
+        "first": "La plupart des règles irrégulières ne sont pas le signe d'un problème grave, mais il vaut mieux consulter dans les situations suivantes, d'après le NHS et l'Office on Women's Health :"
+      },
+      "items": {
+        "range": "Vos cycles durent souvent moins de 21 à 24 jours ou plus de 35 à 38 jours.",
+        "missed": "Vous n'avez pas eu vos règles depuis 90 jours sans être enceinte ni allaiter.",
+        "long-periods": "Vos règles durent plus de 7 jours.",
+        "between": "Vous saignez entre les règles.",
+        "heavy": "Vous traversez une serviette ou un tampon toutes les 1 à 2 heures.",
+        "symptoms": "Vous remarquez aussi une prise de poids, de la fatigue, une pilosité sur le visage ou une peau sèche ou grasse.",
+        "conceiving": "Vos règles sont irrégulières et vous avez du mal à tomber enceinte."
+      },
+      "after": "Apportez vos dates de règles si vous le pouvez : elles aident le médecin à repérer la tendance rapidement. Le NHS précise qu'un traitement n'est pas toujours nécessaire."
+    },
+    "treatment": {
+      "title": "Comment régulariser des règles irrégulières ?",
+      "paragraphs": {
+        "first": "Tout dépend de la cause, et parfois rien n'est nécessaire. Le NHS indique que les règles irrégulières ne demandent pas toujours de traitement. Quand il en faut un, il dépend de ce qui se cache derrière : par exemple, la pilule combinée peut aider en cas de SOPK, et un traitement peut corriger un trouble de la thyroïde.",
+        "second": "Si le stress, un grand changement de poids ou un entraînement très intense semble en cause, les cycles se stabilisent souvent quand la situation change. Un médecin peut vous aider à identifier la cause et prescrire des examens si besoin."
+      }
+    },
+    "tracking": {
+      "title": "Comment suivre des règles irrégulières",
+      "paragraphs": {
+        "first": "Le plus simple pour savoir si vos règles sont irrégulières est de noter le jour où elles commencent. Le NHS indique qu'une application ou un carnet aide à voir si les règles sont irrégulières, et l'Office on Women's Health suggère de noter aussi l'abondance, la durée et les éventuelles douleurs.",
+        "second": [
+          "Mochi prévoit vos prochaines règles à partir de la médiane de vos six derniers cycles : un cycle inhabituellement long ou court ne fausse donc pas toute la prévision. Avec un cycle irrégulier, voyez la date comme une estimation plutôt qu'une certitude. Notre guide sur ",
+          {
+            "postId": "predictions",
+            "label": "la façon dont les applis prévoient les règles"
+          },
+          " explique pourquoi."
+        ],
+        "third": [
+          "Noter aussi le spotting, les symptômes et l'humeur donne une image plus complète à montrer à un médecin. Pour débuter, notre guide ",
+          {
+            "postId": "tracking",
+            "label": "pour suivre ses règles"
+          },
+          " reprend les bases."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "causes": {
+      "question": "Quelles sont les causes des règles irrégulières ?",
+      "answer": "Les plus fréquentes sont la puberté, l'approche de la ménopause, une grossesse, une contraception hormonale, un grand changement de poids, le stress et un excès de sport. Le SOPK et les troubles de la thyroïde peuvent aussi dérégler les règles."
+    },
+    "worry": {
+      "question": "Quand s'inquiéter de règles irrégulières ?",
+      "answer": "Consultez si vos cycles durent souvent moins de 21 jours ou plus de 35 à 38 jours, si vous n'avez pas de règles depuis 90 jours sans être enceinte, si vous saignez entre les règles ou si vos règles durent plus de 7 jours."
+    },
+    "cycle-length": {
+      "question": "Quelle est la durée d'un cycle irrégulier ?",
+      "answer": "Il n'y a pas de durée fixe : c'est justement un cycle qui varie, ou qui sort souvent de la fourchette de 21 à 35 jours. Noter vos dates sur quelques mois montre votre propre tendance."
+    },
+    "forties": {
+      "question": "Est-il normal d'avoir des règles irrégulières à 40 ans ?",
+      "answer": "Oui, c'est fréquent. Vers la quarantaine, le corps entame la transition vers la ménopause, qui a lieu en général entre 45 et 55 ans, et les cycles peuvent devenir irréguliers. Signalez toutefois des saignements très abondants ou entre les règles."
+    },
+    "treat": {
+      "question": "Comment faire pour soigner les règles irrégulières ?",
+      "answer": "Un traitement n'est pas toujours nécessaire. Quand il en faut un, il dépend de la cause, par exemple la pilule pour un SOPK ou un traitement de la thyroïde. Un médecin peut identifier la cause."
+    },
+    "twice-in-15-days": {
+      "question": "Est-il normal d'avoir ses règles deux fois en 15 jours ?",
+      "answer": "Un cycle de 15 jours est plus court que 21 jours, la limite habituelle. Si cela arrive, ou si vous saignez entre vos règles, parlez-en à un médecin pour en trouver la cause."
+    },
+    "pregnant": {
+      "question": "Est-ce qu'on peut tomber enceinte avec un cycle irrégulier ?",
+      "answer": "Oui. L'ovulation est plus difficile à prévoir, mais elle a quand même lieu. Si vos règles sont en retard et qu'une grossesse est possible, faites un test dès le premier jour de retard."
+    },
+    "hormonal-signs": {
+      "question": "Quels sont les signes d'un trouble hormonal ?",
+      "answer": "Avec des règles irrégulières, le NHS conseille de consulter si vous remarquez aussi une prise de poids, de la fatigue, une pilosité sur le visage ou une peau sèche ou grasse. Seul un médecin peut confirmer un trouble hormonal."
+    }
+  }
+}

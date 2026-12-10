@@ -1,0 +1,165 @@
+{
+  "title": "PMS-Symptome: Anzeichen vor der Periode und was hilft",
+  "description": "Welche PMS-Symptome gibt es? Wann sie anfangen, wie lange sie dauern, wie du PMS von einer Schwangerschaft oder PMDS unterscheidest und was wirklich hilft.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, eingekuschelt mit Wärmflasche und einer Tasse Tee",
+  "intro": "PMS (prämenstruelles Syndrom) sind die körperlichen und seelischen Beschwerden, die viele in den Tagen vor der Periode haben, etwa Blähbauch, empfindliche Brüste, Müdigkeit, Heißhunger und Stimmungsschwankungen. Laut dem US-amerikanischen Office on Women's Health haben über 90 % der Frauen prämenstruelle Beschwerden. Sie beginnen meist nach dem Eisprung und verschwinden wenige Tage nach Beginn der Periode.",
+  "sections": {
+    "what-is-pms": {
+      "title": "Was ist PMS?",
+      "paragraphs": {
+        "first": "PMS bezeichnet Beschwerden, die in den ein, zwei Wochen vor der Periode auftreten können. Der britische Gesundheitsdienst NHS beschreibt PMS als Symptome in den Wochen vor der Periode und weist darauf hin, dass sie sich von Monat zu Monat verändern können.",
+        "second": "Warum manche stärkeres PMS haben als andere, ist nicht genau geklärt. Laut NHS spielen die Hormonschwankungen im Zyklus wahrscheinlich eine Rolle, und manche reagieren einfach empfindlicher darauf. PMS bedeutet nicht, dass mit deinem Körper etwas nicht stimmt.",
+        "third": [
+          "PMS fällt in die Lutealphase, die Zeit zwischen Eisprung und Periode. Unser Ratgeber zu den ",
+          {
+            "postId": "phases",
+            "label": "vier Phasen des Menstruationszyklus"
+          },
+          " erklärt, was in jeder Phase in deinem Körper passiert."
+        ]
+      }
+    },
+    "symptoms": {
+      "title": "Welche PMS-Symptome gibt es?",
+      "paragraphs": {
+        "first": "PMS betrifft Körper und Stimmung. Die meisten haben einige Symptome, nicht alle, und die Mischung kann sich von Zyklus zu Zyklus ändern. NHS und Office on Women's Health nennen diese als die häufigsten:"
+      },
+      "items": {
+        "bloating": "Blähbauch, Blähungen, Verstopfung oder Durchfall.",
+        "breasts": "Geschwollene oder empfindliche Brüste.",
+        "pain": "Krämpfe, Kopf- oder Rückenschmerzen.",
+        "skin": "Pickel oder fettigere Haare.",
+        "tiredness": "Müdigkeit oder schlechter Schlaf.",
+        "cravings": "Veränderter Appetit oder Heißhunger.",
+        "mood": "Stimmungsschwankungen, Gereiztheit oder Niedergeschlagenheit.",
+        "anxiety": "Ängstlichkeit, Anspannung oder stärkere Gefühle als sonst.",
+        "focus": "Konzentrations- oder Gedächtnisprobleme."
+      },
+      "after": "Wenn du notierst, welche du hast und wann, kannst du PMS viel leichter von anderen Ursachen unterscheiden."
+    },
+    "timing": {
+      "title": "Wie viele Tage vorher hat man PMS, und wie lange dauert es?",
+      "paragraphs": {
+        "first": "PMS-Symptome beginnen meist nach dem Eisprung und sind in den letzten Tagen vor der Periode am stärksten. Laut Office on Women's Health verschwinden sie wenige Tage nach Beginn der Periode.",
+        "second": "An diesem Muster erkennen Ärztinnen und Ärzte auch PMS. Laut Office on Women's Health hast du wahrscheinlich PMS, wenn deine Symptome mindestens drei Zyklen hintereinander in den fünf Tagen vor der Periode auftreten, innerhalb von vier Tagen nach Periodenbeginn aufhören und dich bei normalen Aktivitäten einschränken."
+      },
+      "table": {
+        "caption": "Wann PMS-Symptome in einem typischen Zyklus auftreten",
+        "columns": ["Zeitpunkt im Zyklus", "Was oft passiert"],
+        "rows": [
+          ["Nach dem Eisprung", "Bei manchen erste Anzeichen, etwa empfindliche Brüste oder Blähbauch."],
+          ["Etwa 5 Tage vor der Periode", "Die Symptome sind meist am stärksten."],
+          ["Erste Tage der Periode", "Die Symptome lassen nach, oft zusammen mit Regelschmerzen."],
+          ["Nach der Periode", "Meist eine beschwerdefreie Zeit bis zum nächsten Zyklus."]
+        ]
+      },
+      "note": "Beschwerden, die den ganzen Monat anhalten oder nicht zum Zyklus passen, sind eher kein PMS. Deine Frauenärztin oder dein Frauenarzt kann helfen, die Ursache zu finden."
+    },
+    "pms-or-pregnancy": {
+      "title": "PMS oder Schwangerschaft: Wie erkennt man den Unterschied?",
+      "paragraphs": {
+        "first": "Am Gefühl allein lässt sich PMS oft nicht von einer frühen Schwangerschaft unterscheiden. Empfindliche Brüste, Müdigkeit, Krämpfe, Blähbauch und Stimmungsschwankungen kommen bei beidem vor. Der NHS nennt zum Beispiel schmerzende Brüste und Müdigkeit als frühe Schwangerschaftsanzeichen.",
+        "second": "Der deutlichste Unterschied ist, was danach passiert. PMS klingt ab, sobald die Periode einsetzt. Bleibt sie aus und du könntest schwanger sein, mach einen Test. Laut NHS funktionieren die meisten Tests ab dem ersten Tag der ausgebliebenen Periode.",
+        "third": [
+          "Ist deine Periode verspätet und der Test negativ, findest du die häufigsten Gründe in unserem Ratgeber zur ",
+          {
+            "postId": "latePeriod",
+            "label": "verspäteten Periode ohne Schwangerschaft"
+          },
+          ". Auch ",
+          {
+            "postId": "discharge",
+            "label": "Ausfluss vor der Periode"
+          },
+          " ist normal und kann eine Schwangerschaft allein nicht bestätigen."
+        ]
+      }
+    },
+    "pmdd": {
+      "title": "Wann ist es PMDS statt PMS?",
+      "paragraphs": {
+        "first": "Die prämenstruelle dysphorische Störung (PMDS) ist eine deutlich stärkere Form von PMS. Der NHS beschreibt ähnliche, aber viel intensivere Symptome, die den Alltag stärker beeinträchtigen. Laut Office on Women's Health betrifft PMDS weniger als 5 % der Frauen im gebärfähigen Alter.",
+        "second": "Mögliche Anzeichen sind starke Angst, Wut oder Niedergeschlagenheit vor der Periode, außerdem Kopfschmerzen, Gelenk- und Muskelschmerzen, Essanfälle und Schlafprobleme. Wenn solche Beschwerden immer wieder vor der Periode kommen und dir Arbeit, Schule oder den Umgang mit anderen schwer machen, sprich mit deiner Ärztin oder deinem Arzt. PMDS ist eine anerkannte Erkrankung, und es gibt Behandlungen."
+      },
+      "note": "Wenn du Suizidgedanken hast oder Angst, dir etwas anzutun, hol dir sofort Hilfe: Die TelefonSeelsorge ist rund um die Uhr unter 0800 111 0 111 erreichbar, im Notfall wähl die 112."
+    },
+    "relief": {
+      "title": "Was hilft wirklich gegen PMS?",
+      "paragraphs": {
+        "first": "Kleine Veränderungen über den ganzen Monat helfen oft mehr als alles, was du am schlimmsten Tag tust. Das empfehlen NHS und Office on Women's Health:",
+        "second": [
+          "Für einzelne Beschwerden findest du mehr in unseren Ratgebern zu ",
+          {
+            "postId": "cramps",
+            "label": "Regelschmerzen und was hilft"
+          },
+          " und zu ",
+          {
+            "postId": "moods",
+            "label": "Stimmungsschwankungen im Zyklus"
+          },
+          "."
+        ]
+      },
+      "items": {
+        "exercise": "Beweg dich den ganzen Monat über regelmäßig, am besten mit Ausdauersport.",
+        "food": "Iss ausgewogen; kleinere Mahlzeiten alle 2 bis 3 Stunden können helfen.",
+        "cut-back": "Reduziere Koffein, Salz und Zucker in den zwei Wochen vor der Periode.",
+        "sleep": "Versuch, etwa acht Stunden pro Nacht zu schlafen.",
+        "stress": "Finde einen Weg, mit Stress umzugehen, etwa Yoga oder Meditation.",
+        "smoking": "Verzichte aufs Rauchen und auf viel Alkohol.",
+        "painkillers": "Bei Krämpfen und Kopfschmerzen können Schmerzmittel wie Ibuprofen oder Paracetamol helfen."
+      },
+      "after": "Manche Nahrungsergänzungsmittel wie Kalzium und Vitamin B6 könnten einzelne Beschwerden lindern, laut NHS gibt es aber wenig Belege dafür. Frag zuerst in der Apotheke nach, wenn du andere Medikamente nimmst."
+    },
+    "age": {
+      "title": "Wird PMS mit dem Alter schlimmer?",
+      "paragraphs": {
+        "first": "Das kann sein. Laut Office on Women's Health können PMS-Symptome Ende 30 oder in den 40ern, wenn die Wechseljahre näher rücken, stärker werden. Am häufigsten haben Frauen in ihren 30ern PMS.",
+        "second": "PMS hört auf, wenn du keine Periode mehr hast. Nach einer Schwangerschaft kann es zurückkommen, manchmal mit anderen Symptomen als vorher."
+      }
+    },
+    "tracking": {
+      "title": "Warum lohnt es sich, PMS-Symptome zu notieren?",
+      "paragraphs": {
+        "first": "Notizen zeigen, ob deine Beschwerden wirklich dem Zyklus folgen, und genau das ist der Schlüssel, um PMS zu erkennen. Der NHS rät, mindestens zwei Zyklen lang ein Symptomtagebuch zu führen und es zur Ärztin oder zum Arzt mitzunehmen, wenn die Beschwerden den Alltag beeinträchtigen.",
+        "second": "In Mochi kannst du jeden Tag Symptome wie Blähbauch, empfindliche Brüste, Kopfschmerzen, Heißhunger, Müdigkeit oder Stimmungsschwankungen eintragen, zusammen mit deiner Periode. Nach ein paar Zyklen siehst du, welche Beschwerden vor der Periode kommen und wie viele Tage vorher, und kannst eine ruhigere Woche einplanen. Mochi ist ein kostenloser, privater Periodentracker fürs iPhone, der deine Daten auf deinem Handy behält.",
+        "third": "Geh zur Ärztin oder zum Arzt, wenn Veränderungen im Alltag nicht helfen und PMS deine Arbeit, Ausbildung oder Beziehungen belastet. Mögliche Behandlungen sind hormonelle Medikamente, Gesprächstherapien wie die kognitive Verhaltenstherapie und bei manchen Antidepressiva."
+      }
+    }
+  },
+  "faq": {
+    "days-before": {
+      "question": "Wie viele Tage vorher hat man PMS?",
+      "answer": "PMS kann einige Tage bis etwa zwei Wochen vor der Periode beginnen. Am stärksten sind die Beschwerden meist in den letzten fünf Tagen vor der Blutung."
+    },
+    "what-helps": {
+      "question": "Was hilft wirklich gegen PMS?",
+      "answer": "Regelmäßige Bewegung, weniger Koffein, Salz und Zucker vor der Periode, genug Schlaf und weniger Stress helfen vielen. Bei Krämpfen können Schmerzmittel helfen. Reicht das nicht, sprich mit deiner Frauenärztin oder deinem Frauenarzt."
+    },
+    "worst": {
+      "question": "Wann ist PMS am schlimmsten?",
+      "answer": "Bei den meisten in den letzten Tagen vor Beginn der Periode. Wenn du deinen Zyklus trackst, siehst du deine eigenen schwierigsten Tage und kannst sie besser planen."
+    },
+    "ten-days": {
+      "question": "Welche Symptome hat man 10 Tage vor der Periode?",
+      "answer": "Zehn Tage vorher spüren manche schon erste Anzeichen wie empfindliche Brüste, Blähbauch oder Müdigkeit, andere noch gar nichts. Die stärksten Symptome kommen meist erst kurz vor der Periode."
+    },
+    "how-do-i-know": {
+      "question": "Woher weiß ich, ob ich PMS habe?",
+      "answer": "PMS folgt einem Muster: Die Beschwerden kommen in den Tagen vor der Periode und lassen wenige Tage nach ihrem Beginn nach. Notiere deine Symptome zwei bis drei Zyklen lang, dann siehst du das Muster."
+    },
+    "magnesium": {
+      "question": "Ist Magnesium gut bei PMS?",
+      "answer": "Die Studienlage ist gemischt. Laut Office on Women's Health kann Magnesium bei manchen Symptomen helfen, etwa bei Migräne, und der NHS sieht wenig Belege für Nahrungsergänzungsmittel allgemein. Sprich vorher mit deiner Apotheke oder Ärztin."
+    },
+    "gynecologist": {
+      "question": "Was macht der Frauenarzt bei PMS?",
+      "answer": "Meist geht es zuerst um dein Symptomtagebuch. Je nach Stärke der Beschwerden kommen hormonelle Medikamente, eine Gesprächstherapie wie die kognitive Verhaltenstherapie oder bei manchen Antidepressiva infrage."
+    },
+    "dangerous": {
+      "question": "Ist PMS gefährlich?",
+      "answer": "Nein, PMS ist sehr häufig und nicht gefährlich. Wenn die Beschwerden aber so stark sind, dass sie deinen Alltag bestimmen, oder du sehr niedergeschlagen bist, kann es PMDS sein, und dann solltest du ärztliche Hilfe suchen."
+    }
+  }
+}

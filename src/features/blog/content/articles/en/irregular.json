@@ -1,0 +1,152 @@
+{
+  "title": "Irregular periods: what's normal, causes and when to worry",
+  "description": "What counts as an irregular period? Normal cycle lengths, common causes like stress and puberty, when to see a doctor, and how to track an irregular cycle.",
+  "imageAlt": "Mochi, a pink mascot, looking at a calendar with uneven dates circled",
+  "intro": "Your periods are irregular when the gap between them keeps changing or falls outside the usual range. The NHS counts a cycle as irregular if it's shorter than 21 days or longer than 35, while the US Office on Women's Health puts the normal range for adults at 24 to 38 days. Irregular periods are common, especially in the first years after periods start and in your 40s, and they're often nothing to worry about.",
+  "sections": {
+    "what-counts": {
+      "title": "What counts as an irregular period?",
+      "paragraphs": {
+        "first": "Your cycle runs from the first day of one period to the day before the next one starts. The NHS says the average cycle is around 28 days and that periods are irregular if the gap between them is less than 21 days or more than 35 days.",
+        "second": "Not every source draws the line in the same place. The Office on Women's Health says a normal adult cycle lasts between 24 and 38 days. What both agree on is that a cycle can shift by a few days from month to month and still be perfectly normal.",
+        "third": "So a single early or late period isn't a sign that something is wrong. A pattern is what matters: cycles that are often very short, very long, or so unpredictable that you can't tell when the next one will come."
+      },
+      "table": {
+        "caption": "Cycle lengths and what they usually mean, based on the NHS and the Office on Women's Health",
+        "columns": ["Cycle length", "What it usually means"],
+        "rows": [
+          ["Shorter than 21 days", "Short: counts as irregular for the NHS."],
+          ["21 to 35 days", "Within the usual range; around 28 days is the average."],
+          ["Up to 38 days", "Still normal for adults, according to the Office on Women's Health."],
+          ["Longer than 38 days", "Long: common in teens, otherwise worth mentioning to a doctor."],
+          ["No period for 90 days", "See a doctor if you're not pregnant or breastfeeding."]
+        ]
+      }
+    },
+    "normal-changes": {
+      "title": "When are irregular periods normal?",
+      "paragraphs": {
+        "first": "Some stages of life come with less predictable cycles. The NHS says periods are more likely to be irregular when they first start during puberty and as you approach menopause.",
+        "second": "For teens, the Office on Women's Health says cycles longer than 38 days are common for a few years after a first period and usually become more regular within three years. In your 40s, as your body starts the transition to menopause, cycles can become irregular again.",
+        "third": "Pregnancy stops periods, and breastfeeding can delay their return. Some hormonal contraception, such as the progestogen-only pill, the injection or a hormonal IUD, can also change or stop your bleeding pattern, according to the NHS."
+      }
+    },
+    "causes": {
+      "title": "What causes irregular periods?",
+      "paragraphs": {
+        "first": "Irregular periods usually have an everyday explanation. The NHS lists these as common causes:"
+      },
+      "items": {
+        "puberty": "Puberty, when periods are still settling.",
+        "menopause": "The start of menopause, usually between 45 and 55.",
+        "pregnancy": "Pregnancy: a missed period is often an early sign.",
+        "contraception": "Hormonal contraception, such as the progestogen-only pill, the injection or a hormonal IUD.",
+        "weight": "Losing or gaining a lot of weight.",
+        "stress": "Stress and anxiety.",
+        "exercise": "Exercising too much."
+      },
+      "after": "Health conditions can also play a part. The NHS mentions polycystic ovary syndrome (PCOS) and thyroid problems, which a doctor can check for."
+    },
+    "pregnancy": {
+      "title": "Can you get pregnant with irregular periods?",
+      "paragraphs": {
+        "first": "Yes. Irregular cycles make it harder to know when you ovulate, but you can still ovulate and get pregnant. If there's any chance you're pregnant and your period is late, a test is the quickest way to know. The NHS says most tests work from the first day of a missed period.",
+        "second": "If you're trying for a baby, the NHS suggests having sex every 2 or 3 days throughout your cycle rather than trying to time ovulation. See a GP if your periods are irregular and you're struggling to get pregnant.",
+        "third": [
+          "If your period is late and the test is negative, our guide to a ",
+          {
+            "postId": "latePeriod",
+            "label": "late period when you're not pregnant"
+          },
+          " goes through the usual reasons. Predictions in a period app are never a form of birth control, especially with an irregular cycle."
+        ]
+      }
+    },
+    "twice-a-month": {
+      "title": "Why did I get my period twice in one month?",
+      "paragraphs": {
+        "first": "A short cycle can fit two periods into one calendar month. If your cycle is around 21 to 24 days, a period at the very start of the month can be followed by another near the end, and that can still be normal.",
+        "second": "Bleeding that comes between your usual periods is different. The NHS advises seeing a GP if you have bleeding between periods, so it helps to know which one you're dealing with. Light spotting between periods is worth noting down too."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "When should you worry about an irregular period?",
+      "paragraphs": {
+        "first": "Most irregular periods aren't a sign of anything serious, but it's worth seeing a doctor if any of these apply to you. They come from the NHS and the Office on Women's Health:"
+      },
+      "items": {
+        "range": "Your cycles are often shorter than 21 to 24 days or longer than 35 to 38 days.",
+        "missed": "You haven't had a period for 90 days and you're not pregnant or breastfeeding.",
+        "long-periods": "Your periods last longer than 7 days.",
+        "between": "You have bleeding between periods.",
+        "heavy": "You soak through a pad or tampon every 1 to 2 hours.",
+        "symptoms": "You also notice weight gain, tiredness, facial hair growth or dry or oily skin.",
+        "conceiving": "Your periods are irregular and you're struggling to get pregnant."
+      },
+      "after": "Bring your period dates if you can. They help a doctor spot the pattern quickly, and the NHS says treatment isn't always needed."
+    },
+    "treatment": {
+      "title": "What helps irregular periods?",
+      "paragraphs": {
+        "first": "It depends on the cause, and sometimes nothing is needed. The NHS says treatment isn't always necessary for irregular periods. When it is, it depends on what's behind them: for example, the combined pill can help with PCOS, and medicine can treat thyroid problems.",
+        "second": "If stress, a big change in weight or very intense training seems to be the trigger, cycles often settle once that changes. A doctor can help you work out which it is and refer you for tests if needed."
+      }
+    },
+    "tracking": {
+      "title": "How to track irregular periods",
+      "paragraphs": {
+        "first": "The simplest way to see whether your periods are irregular is to note the day each one starts. The NHS says an app or a diary can help you see if your periods are irregular, and the Office on Women's Health suggests also noting how heavy the bleeding is, how long it lasts and any pain.",
+        "second": [
+          "Mochi predicts your next period from the median of your last six cycles, so one unusually long or short cycle doesn't throw the whole prediction off. With an irregular cycle, treat the date as a best guess rather than a promise. Our guide to ",
+          {
+            "postId": "predictions",
+            "label": "how period trackers predict"
+          },
+          " explains why."
+        ],
+        "third": [
+          "Logging spotting, symptoms and moods alongside your dates gives you a fuller picture to share with a doctor. If you're just getting started, our guide on ",
+          {
+            "postId": "tracking",
+            "label": "how to track your period"
+          },
+          " walks through the basics."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "causes": {
+      "question": "What are the causes of irregular periods?",
+      "answer": "The most common causes are puberty, approaching menopause, pregnancy, hormonal contraception, big changes in weight, stress and very intense exercise. Conditions such as PCOS and thyroid problems can also make periods irregular."
+    },
+    "worry": {
+      "question": "When should I worry about an irregular period?",
+      "answer": "See a doctor if your cycles are often shorter than 21 days or longer than 35 to 38, you go 90 days without a period and aren't pregnant, you bleed between periods, or your periods last longer than 7 days."
+    },
+    "how-to-know": {
+      "question": "How do I know if my period is irregular?",
+      "answer": "Count the days from the first day of one period to the first day of the next for a few months. If the gap is often under 21 days, over 35 days, or changes a lot, your periods are irregular."
+    },
+    "back-to-normal": {
+      "question": "Do irregular periods go back to normal?",
+      "answer": "Often, yes. Teens' cycles usually become more regular within about three years, and cycles thrown off by stress, weight changes or intense training often settle when that changes. If they don't, a doctor can look for the cause."
+    },
+    "age": {
+      "question": "At what age do periods become more irregular?",
+      "answer": "Periods are often irregular in the first few years after they start and again in your 40s, as the body starts the transition to menopause, which usually happens between 45 and 55."
+    },
+    "how-late": {
+      "question": "How late can a period be if you're irregular?",
+      "answer": "With an irregular cycle, a period can come a week or more later than expected. If there's any chance you're pregnant, take a test. If you go 90 days without a period and you're not pregnant, see a doctor."
+    },
+    "healthy": {
+      "question": "Can irregular periods be healthy?",
+      "answer": "Yes. Irregular cycles are common and often normal, especially in the teen years and in your 40s. They're worth checking if they come with other symptoms, very heavy bleeding or trouble getting pregnant."
+    },
+    "vitamin": {
+      "question": "What vitamin helps regulate periods?",
+      "answer": "Irregular periods have many different causes, so there isn't one vitamin that fixes them. If you're concerned, see a doctor to find the cause before trying supplements."
+    }
+  }
+}

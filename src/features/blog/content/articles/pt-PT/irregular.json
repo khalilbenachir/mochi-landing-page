@@ -1,0 +1,152 @@
+{
+  "title": "Período irregular: causas e quando te preocupares",
+  "description": "Quando é que o período é irregular? Duração normal do ciclo, causas comuns como o stress, quando ir ao médico e como acompanhar um ciclo menstrual irregular.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, a olhar para um calendário com dias marcados de forma irregular",
+  "intro": "O teu período é irregular quando o intervalo entre um e outro muda muito ou fica fora do habitual. O NHS, o serviço de saúde britânico, considera irregular um ciclo com menos de 21 dias ou mais de 35, enquanto o Office on Women's Health dos Estados Unidos situa o normal entre 24 e 38 dias nas adultas. O período irregular é frequente, sobretudo nos primeiros anos e a partir dos 40, e muitas vezes não é nada grave.",
+  "sections": {
+    "what-counts": {
+      "title": "Como saber se o meu período é regular ou irregular?",
+      "paragraphs": {
+        "first": "O ciclo vai do primeiro dia de um período até ao dia anterior ao seguinte. O NHS indica que o ciclo médio dura cerca de 28 dias e que o período é irregular se o intervalo for inferior a 21 dias ou superior a 35.",
+        "second": "Nem todas as fontes põem o limite no mesmo sítio. O Office on Women's Health considera normal um ciclo de 24 a 38 dias nas adultas. Num ponto todas concordam: o ciclo pode variar alguns dias de mês para mês e continuar perfeitamente normal.",
+        "third": "Por isso, um período que se adianta ou atrasa uma vez não significa que algo esteja mal. O que conta é o padrão: ciclos muitas vezes muito curtos, muito longos ou tão imprevisíveis que nunca sabes quando vem o próximo."
+      },
+      "table": {
+        "caption": "Duração do ciclo e o que costuma significar, segundo o NHS e o Office on Women's Health",
+        "columns": ["Duração do ciclo", "O que costuma significar"],
+        "rows": [
+          ["Menos de 21 dias", "Curto: irregular segundo o NHS."],
+          ["De 21 a 35 dias", "Dentro do habitual; cerca de 28 dias em média."],
+          ["Até 38 dias", "Ainda normal nas adultas segundo o Office on Women's Health."],
+          ["Mais de 38 dias", "Longo: frequente na adolescência, caso contrário fala com o médico."],
+          ["90 dias sem período", "Consulta um médico se não estiveres grávida nem a amamentar."]
+        ]
+      }
+    },
+    "normal-changes": {
+      "title": "Quando é que o período irregular é normal?",
+      "paragraphs": {
+        "first": "Algumas fases da vida trazem ciclos menos previsíveis. O NHS refere que o período tem mais probabilidade de ser irregular quando começa, na puberdade, e quando a menopausa se aproxima.",
+        "second": "Nas adolescentes, o Office on Women's Health explica que ciclos com mais de 38 dias são frequentes nos primeiros anos após o primeiro período e costumam ficar mais regulares em três anos. A partir dos 40, quando o corpo inicia a transição para a menopausa, os ciclos podem voltar a ficar irregulares.",
+        "third": "A gravidez interrompe o período e a amamentação pode atrasar o seu regresso. Segundo o NHS, alguns métodos contracetivos hormonais, como a pílula só com progestagénio, a injeção ou o DIU hormonal, também podem alterar ou suspender a hemorragia."
+      }
+    },
+    "causes": {
+      "title": "O que provoca a menstruação irregular?",
+      "paragraphs": {
+        "first": "Na maior parte das vezes há uma explicação do dia a dia. O NHS refere estas causas frequentes:"
+      },
+      "items": {
+        "puberty": "A puberdade, quando o ciclo ainda se está a ajustar.",
+        "menopause": "O início da menopausa, normalmente entre os 45 e os 55 anos.",
+        "pregnancy": "Uma gravidez: o atraso costuma ser o primeiro sinal.",
+        "contraception": "Contraceção hormonal, como a pílula só com progestagénio, a injeção ou o DIU hormonal.",
+        "weight": "Perder ou ganhar muito peso.",
+        "stress": "Stress e ansiedade.",
+        "exercise": "Exercício em excesso."
+      },
+      "after": "Alguns problemas de saúde também podem influenciar. O NHS refere a síndrome do ovário poliquístico (SOP) e os problemas de tiroide, que o teu médico pode investigar."
+    },
+    "pregnancy": {
+      "title": "É possível engravidar com um período irregular?",
+      "paragraphs": {
+        "first": "Sim. Com um ciclo irregular é mais difícil saber quando ovulas, mas a ovulação continua a acontecer. Se houver possibilidade de gravidez e o período se atrasar, um teste é a forma mais rápida de saber. Segundo o NHS, a maioria dos testes funciona a partir do primeiro dia de atraso.",
+        "second": "Se estás a tentar engravidar, o NHS recomenda ter relações a cada 2 ou 3 dias ao longo de todo o ciclo, em vez de tentar acertar na ovulação. Fala com o teu médico se o período é irregular e estás com dificuldade em engravidar.",
+        "third": [
+          "Se o período está atrasado e o teste deu negativo, o nosso guia sobre o ",
+          {
+            "postId": "latePeriod",
+            "label": "período atrasado sem gravidez"
+          },
+          " apresenta as razões mais habituais. As previsões de uma app de período nunca são um método contracetivo, ainda menos com um ciclo irregular."
+        ]
+      }
+    },
+    "twice-a-month": {
+      "title": "É normal ter o período duas vezes no mesmo mês?",
+      "paragraphs": {
+        "first": "Um ciclo curto pode fazer caber dois períodos no mesmo mês. Com um ciclo de cerca de 21 a 24 dias, um período no início do mês pode ser seguido de outro no fim, e isso pode ser normal.",
+        "second": "Sangrar entre os períodos habituais é outra coisa. O NHS aconselha consultar um médico se tiveres hemorragia entre períodos, por isso convém perceber qual é o teu caso. Registar também as pequenas perdas ajuda a distinguir."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando te deves preocupar com um período irregular?",
+      "paragraphs": {
+        "first": "Na maioria dos casos não é nada grave, mas vale a pena ir ao médico nestas situações, segundo o NHS e o Office on Women's Health:"
+      },
+      "items": {
+        "range": "Os teus ciclos têm muitas vezes menos de 21 a 24 dias ou mais de 35 a 38 dias.",
+        "missed": "Estás há 90 dias sem período e não estás grávida nem a amamentar.",
+        "long-periods": "O período dura mais de 7 dias.",
+        "between": "Tens hemorragia entre períodos.",
+        "heavy": "Encharcas um penso ou um tampão a cada 1 ou 2 horas.",
+        "symptoms": "Notas também aumento de peso, cansaço, pelos no rosto ou pele seca ou oleosa.",
+        "conceiving": "O período é irregular e estás com dificuldade em engravidar."
+      },
+      "after": "Leva as datas dos teus períodos se puderes: ajudam o médico a ver o padrão depressa. O NHS lembra que nem sempre é preciso tratamento."
+    },
+    "treatment": {
+      "title": "Como tratar a menstruação irregular?",
+      "paragraphs": {
+        "first": "Depende da causa, e às vezes não é preciso nada. O NHS refere que o período irregular nem sempre precisa de tratamento. Quando precisa, depende do que está por trás: por exemplo, a pílula combinada pode ajudar na SOP, e os problemas de tiroide tratam-se com medicamentos.",
+        "second": "Se o stress, uma grande mudança de peso ou um treino muito intenso parecem ser a causa, o ciclo costuma estabilizar quando isso muda. O teu médico pode ajudar a encontrar a causa e pedir exames se for preciso."
+      }
+    },
+    "tracking": {
+      "title": "Como acompanhar um período irregular",
+      "paragraphs": {
+        "first": "A forma mais simples de saber se o teu período é irregular é anotar o dia em que cada um começa. Segundo o NHS, uma app ou um diário ajudam a perceber isso, e o Office on Women's Health sugere registar também a quantidade, a duração e as dores.",
+        "second": [
+          "O Mochi prevê o teu próximo período com base na mediana dos teus últimos seis ciclos, por isso um ciclo invulgarmente longo ou curto não estraga a previsão toda. Com um ciclo irregular, vê a data como uma estimativa e não como uma promessa. O nosso guia sobre ",
+          {
+            "postId": "predictions",
+            "label": "como as apps preveem o período"
+          },
+          " explica porquê."
+        ],
+        "third": [
+          "Registar também as pequenas perdas, os sintomas e o humor dá-te uma imagem mais completa para mostrar ao médico. Se estás a começar, o nosso guia sobre ",
+          {
+            "postId": "tracking",
+            "label": "como acompanhar o período"
+          },
+          " explica o essencial."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "causes": {
+      "question": "O que provoca menstruação irregular?",
+      "answer": "As causas mais frequentes são a puberdade, a aproximação da menopausa, a gravidez, a contraceção hormonal, grandes mudanças de peso, o stress e o exercício em excesso. A SOP e os problemas de tiroide também podem desregular o ciclo."
+    },
+    "feels-like-coming": {
+      "question": "Porque é que a minha menstruação parece que vai descer, mas não desce?",
+      "answer": "Os sintomas pré-menstruais podem aparecer e o período atrasar por stress, mudanças de peso, exercício intenso ou uma gravidez. Se houver possibilidade de gravidez, faz um teste. Se o atraso continuar, fala com o teu médico."
+    },
+    "cycle-length": {
+      "question": "Quanto tempo dura o ciclo menstrual irregular?",
+      "answer": "Não há uma duração fixa: é precisamente um ciclo que varia ou que fica muitas vezes fora dos 21 a 35 dias. Registar as datas durante alguns meses mostra o teu próprio padrão."
+    },
+    "regular-or-irregular": {
+      "question": "Como saber se o meu período é regular ou irregular?",
+      "answer": "Conta os dias entre o primeiro dia de um período e o primeiro dia do seguinte, durante alguns meses. Se o intervalo ficar muitas vezes abaixo de 21 dias, acima de 35 ou mudar muito, é irregular."
+    },
+    "treat": {
+      "question": "Como tratar a menstruação irregular?",
+      "answer": "Nem sempre é preciso tratamento. Quando é, depende da causa, por exemplo a pílula para a SOP ou medicamentos para a tiroide. O teu médico de família pode ajudar a encontrar a causa."
+    },
+    "cramps-no-period": {
+      "question": "Tenho cólicas e não menstruei. O que pode ser?",
+      "answer": "As cólicas podem surgir antes de um período que se atrasou, mas também no início de uma gravidez. Faz um teste se houver essa possibilidade. Se a dor for forte ou o atraso continuar, consulta um médico."
+    },
+    "how-late": {
+      "question": "Até quantos dias o período pode atrasar?",
+      "answer": "Com um ciclo irregular, o período pode chegar uma semana ou mais depois do previsto. Se houver possibilidade de gravidez, faz um teste. Se passarem 90 dias sem período e não estiveres grávida, consulta um médico."
+    },
+    "calculate": {
+      "question": "Como calcular o ciclo menstrual irregular?",
+      "answer": "Anota o primeiro dia de cada período e conta os dias até ao seguinte. Com várias datas registadas, uma app como o Mochi calcula a mediana dos teus últimos ciclos para estimar o próximo período."
+    }
+  }
+}
