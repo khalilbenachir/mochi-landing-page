@@ -609,7 +609,11 @@
       "vaginalDischarge": "NHS: corrimento vaginal",
       "dischargeGuide": "Cleveland Clinic: corrimento vaginal",
       "cervicalMucus": "Cleveland Clinic: muco cervical",
-      "pregnancySigns": "NHS: sinais e sintomas de gravidez"
+      "pregnancySigns": "NHS: sinais e sintomas de gravidez",
+      "menstrualPads": "FDA: pensos higiénicos e pensos diários",
+      "padGuide": "Cleveland Clinic: como escolher pensos",
+      "padTypesGuide": "Departamento de Saúde de Nova Jérsia: pensos",
+      "teenPeriodSupplies": "KidsHealth: tampões, pensos e outros produtos"
     },
     "editorial": {
       "title": "A nossa abordagem editorial",

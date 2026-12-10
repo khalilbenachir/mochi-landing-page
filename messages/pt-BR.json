@@ -609,7 +609,11 @@
       "vaginalDischarge": "NHS: corrimento vaginal",
       "dischargeGuide": "Cleveland Clinic: corrimento vaginal",
       "cervicalMucus": "Cleveland Clinic: muco cervical",
-      "pregnancySigns": "NHS: sinais e sintomas de gravidez"
+      "pregnancySigns": "NHS: sinais e sintomas de gravidez",
+      "menstrualPads": "FDA: absorventes e protetores diários",
+      "padGuide": "Cleveland Clinic: como escolher absorventes",
+      "padTypesGuide": "Departamento de Saúde de Nova Jersey: absorventes",
+      "teenPeriodSupplies": "KidsHealth: absorventes e outros produtos menstruais"
     },
     "editorial": {
       "title": "Nossa abordagem editorial",

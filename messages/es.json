@@ -609,7 +609,11 @@
       "vaginalDischarge": "NHS: flujo vaginal",
       "dischargeGuide": "Cleveland Clinic: flujo vaginal",
       "cervicalMucus": "Cleveland Clinic: moco cervical",
-      "pregnancySigns": "NHS: signos y síntomas del embarazo"
+      "pregnancySigns": "NHS: signos y síntomas del embarazo",
+      "menstrualPads": "FDA: compresas y salvaslips",
+      "padGuide": "Cleveland Clinic: cómo elegir compresas",
+      "padTypesGuide": "Departamento de Salud de Nueva Jersey: compresas",
+      "teenPeriodSupplies": "KidsHealth: tampones, compresas y otros productos"
     },
     "editorial": {
       "title": "Nuestro criterio editorial",

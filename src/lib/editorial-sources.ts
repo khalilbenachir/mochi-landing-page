@@ -54,6 +54,10 @@ export const EDITORIAL_SOURCE_URLS = {
   dischargeGuide: "https://my.clevelandclinic.org/health/symptoms/4719-vaginal-discharge",
   cervicalMucus: "https://my.clevelandclinic.org/health/body/21957-cervical-mucus",
   pregnancySigns: "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-of-pregnancy/",
+  menstrualPads: "https://www.fda.gov/medical-devices/menstrual-product-options-facts-and-safe-use/menstrual-pads-and-liners",
+  padGuide: "https://health.clevelandclinic.org/sanitary-pads",
+  padTypesGuide: "https://www.nj.gov/health/womenshealth/reproductive-health/periods-menstruation/period-products/pads.shtml",
+  teenPeriodSupplies: "https://kidshealth.org/en/teens/supplies.html",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;

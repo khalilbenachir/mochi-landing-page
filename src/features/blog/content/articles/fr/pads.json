@@ -116,7 +116,15 @@
         "first": "Il est généralement conseillé de changer son protège-slip toutes les quelques heures, ou plus tôt s'il devient humide ou inconfortable. Respectez également les indications figurant sur l'emballage, car la durée de port peut varier selon les produits.",
         "second": "Plus fin et moins absorbant qu'une serviette hygiénique classique, le protège-slip convient aux pertes vaginales naturelles, aux petits saignements ou aux derniers jours des règles, lorsque le flux est très léger.",
         "third": "Même si votre protège-slip paraît encore propre, de l'humidité peut s'accumuler au fil de la journée. Le changer pendant votre pause déjeuner ou après une séance de sport peut vous apporter davantage de confort.",
-        "fourth": "Si vos règles deviennent plus abondantes et que votre protège-slip se sature rapidement, choisissez plutôt une serviette hygiénique dont la capacité d'absorption est adaptée à votre flux."
+        "fourth": "Si vos règles deviennent plus abondantes et que votre protège-slip se sature rapidement, choisissez plutôt une serviette hygiénique dont la capacité d'absorption est adaptée à votre flux.",
+        "fifth": [
+          "Vous hésitez sur la serviette à acheter ? Notre guide des ",
+          {
+            "postId": "padTypes",
+            "label": "types de serviettes hygiéniques"
+          },
+          " compare protège-slips, serviettes normales, super, de nuit et lavables."
+        ]
       }
     },
     "comfort-and-skin": {

@@ -1,0 +1,19 @@
+{
+  "tool": "ChatGPT built-in image generation",
+  "generatedOn": "2026-12-10",
+  "file": "public/blog-art/pad-types-mochi.webp",
+  "references": [
+    "public/blog-art/discharge-mochi.webp",
+    "public/blog-art/cup-care-mochi.webp"
+  ],
+  "use": "Article hero, blog cards, related reading and generated social cards in all six languages",
+  "output": {
+    "format": "WebP",
+    "width": 1200,
+    "height": 800,
+    "quality": 82,
+    "transparent": true,
+    "note": "Trimmed to the alpha bounding box, fitted into 1120x740 and centred on a 1200x800 transparent canvas from 1536x1024."
+  },
+  "prompt": "Same character, same style and same cushion as the images you made in this chat. New scene for a blog article about the different types of period pads. Mochi sits on the cushion with a curious, helpful smile, one tiny hand pointing at three individually wrapped pads standing upright side by side like a little lineup, from small to large: a small thin panty liner in a soft pastel pink wrapper, a medium pad in a soft lavender wrapper, and a long overnight pad in a soft sky-blue wrapper with a tiny white crescent moon symbol on it. The wrappers are plain and clean, slightly crinkled at the ends. Floating around: two little lavender sparkles and a small pink heart. Nothing graphic, nothing anatomical. Gentle, helpful mood. No numbers, no letters, no words, no logos anywhere. Landscape 3:2, Mochi left of centre, the three pads right, generous margins, everything fully visible. Background: genuinely TRANSPARENT (alpha), no floor, no shadow panel, no backdrop. Clean antialiased cutout edges. Output only the illustration."
+}

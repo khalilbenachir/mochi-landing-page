@@ -609,7 +609,11 @@
       "vaginalDischarge": "NHS: Vaginaler Ausfluss",
       "dischargeGuide": "Cleveland Clinic: Vaginaler Ausfluss",
       "cervicalMucus": "Cleveland Clinic: Zervixschleim",
-      "pregnancySigns": "NHS: Anzeichen einer Schwangerschaft"
+      "pregnancySigns": "NHS: Anzeichen einer Schwangerschaft",
+      "menstrualPads": "FDA: Binden und Slipeinlagen",
+      "padGuide": "Cleveland Clinic: Binden richtig auswählen",
+      "padTypesGuide": "Gesundheitsministerium New Jersey: Binden",
+      "teenPeriodSupplies": "KidsHealth: Tampons, Binden und andere Periodenprodukte"
     },
     "editorial": {
       "title": "Unsere redaktionellen Grundsätze",

@@ -609,7 +609,11 @@
       "vaginalDischarge": "NHS : pertes vaginales",
       "dischargeGuide": "Cleveland Clinic : pertes vaginales",
       "cervicalMucus": "Cleveland Clinic : glaire cervicale",
-      "pregnancySigns": "NHS : signes et symptômes de grossesse"
+      "pregnancySigns": "NHS : signes et symptômes de grossesse",
+      "menstrualPads": "FDA : serviettes et protège-slips",
+      "padGuide": "Cleveland Clinic : bien choisir ses serviettes",
+      "padTypesGuide": "Département de la Santé du New Jersey : serviettes",
+      "teenPeriodSupplies": "KidsHealth : tampons, serviettes et autres protections"
     },
     "editorial": {
       "title": "Notre démarche éditoriale",
