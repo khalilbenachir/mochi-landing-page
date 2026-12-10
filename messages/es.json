@@ -614,7 +614,12 @@
       "padGuide": "Cleveland Clinic: cómo elegir compresas",
       "padTypesGuide": "Departamento de Salud de Nueva Jersey: compresas",
       "teenPeriodSupplies": "KidsHealth: tampones, compresas y otros productos",
-      "pmsNhs": "NHS: síndrome premenstrual"
+      "pmsNhs": "NHS: síndrome premenstrual",
+      "bleedingBetweenPeriods": "NHS: sangrado entre reglas o después de las relaciones",
+      "bleedingBetweenHealthdirect": "healthdirect: sangrado entre reglas",
+      "bleedingBetweenNidirect": "nidirect: sangrado entre reglas",
+      "ironDeficiency": "NHS: anemia ferropénica",
+      "cycleSleep": "Sleep Health Foundation: ciclo menstrual y sueño"
     },
     "editorial": {
       "title": "Nuestro criterio editorial",

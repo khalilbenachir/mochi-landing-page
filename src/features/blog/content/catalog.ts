@@ -21,7 +21,9 @@ export type BlogPostId =
   | "discharge"
   | "padTypes"
   | "pms"
-  | "irregular";
+  | "irregular"
+  | "spotting"
+  | "fatigue";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -51,6 +53,42 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "spotting",
+    category: "symptoms-moods",
+    slug: "spotting-between-periods",
+    image: "/blog-art/spotting-mochi.webp",
+    tone: "bg-blog-lavender",
+    publishedAt: "2026-12-10",
+    sections: [
+      { id: "what-is-spotting", sources: ["bleedingBetweenHealthdirect", "bleedingBetweenPeriods"] },
+      { id: "causes", sources: ["bleedingBetweenPeriods", "bleedingBetweenHealthdirect", "bleedingBetweenNidirect"] },
+      { id: "timing", sources: ["bleedingBetweenHealthdirect", "bleedingBetweenNidirect", "bleedingBetweenPeriods"] },
+      { id: "colour", sources: ["periodBlood"] },
+      { id: "pregnancy", sources: ["bleedingBetweenPeriods", "pregnancyTests"] },
+      { id: "when-to-see-a-doctor", sources: ["bleedingBetweenHealthdirect", "bleedingBetweenNidirect", "bleedingBetweenPeriods"] },
+      { id: "appointment", sources: ["bleedingBetweenPeriods"] },
+      { id: "tracking", sources: ["periodOverview", "mochiFeatures"] },
+    ],
+  },
+  {
+    id: "fatigue",
+    category: "symptoms-moods",
+    slug: "tired-before-period",
+    image: "/blog-art/tired-before-period-mochi.webp",
+    tone: "bg-blog-mint",
+    publishedAt: "2026-12-10",
+    sections: [
+      { id: "why", sources: ["cycleSleep", "pms", "pmsNhs"] },
+      { id: "timing", sources: ["cycleSleep", "pms"] },
+      { id: "sleep", sources: ["cycleSleep", "pms"] },
+      { id: "iron", sources: ["ironDeficiency", "heavyPeriods"] },
+      { id: "pregnancy", sources: ["pregnancySigns", "pregnancyTests"] },
+      { id: "what-helps", sources: ["cycleSleep", "pmsNhs", "ironDeficiency"] },
+      { id: "when-to-see-a-doctor", sources: ["ironDeficiency", "cycleSleep", "pmsNhs"] },
+      { id: "tracking", sources: ["cycleSleep", "mochiFeatures"] },
+    ],
+  },
   {
     id: "pms",
     category: "symptoms-moods",

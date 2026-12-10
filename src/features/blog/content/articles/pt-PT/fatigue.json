@@ -1,0 +1,144 @@
+{
+  "title": "Cansaço antes do período: porque acontece e o que ajuda",
+  "description": "Porque ficas tão cansada antes do período, como as hormonas e o sono mudam, quando um fluxo abundante baixa o ferro, o que ajuda e quando ir ao médico.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, a bocejar na sua almofada debaixo de uma mantinha lilás, com a máscara de dormir levantada e uma lua em quarto crescente por cima",
+  "intro": "Sentires-te esgotada nos dias antes do período é muito comum. O Office on Women's Health dos Estados Unidos e o NHS britânico incluem o cansaço e os problemas de sono entre os sintomas da síndrome pré-menstrual (SPM), e a Sleep Health Foundation australiana refere que até 7 em cada 10 mulheres notam o sono mudar mesmo antes do período. Vê porque acontece, quando pode ser falta de ferro e o que costuma ajudar.",
+  "sections": {
+    "why": {
+      "title": "Porque te sentes cansada antes do período?",
+      "paragraphs": {
+        "first": "Na segunda metade do ciclo, depois da ovulação, a progesterona sobe e depois desce bastante nos dias antes do período. A Sleep Health Foundation explica que essa descida pode perturbar o controlo da temperatura do corpo, o que torna o sono mais leve e menos reparador. Refere também que o sono REM, a fase em que mais sonhamos, diminui nesta altura.",
+        "second": "Parte do cansaço pré-menstrual é, por isso, simplesmente dormir pior. Junta-lhe outros sintomas da SPM, como cólicas, inchaço, dores de cabeça ou desânimo, e esses dias pesam mesmo que passes as mesmas horas na cama."
+      }
+    },
+    "timing": {
+      "title": "Em que fase do ciclo te sentes mais cansada?",
+      "paragraphs": {
+        "first": "Para muitas, nos últimos dias antes de a hemorragia começar. Segundo a Sleep Health Foundation, as alterações do sono são mais frequentes 3 a 6 dias antes do período, e o Office on Women's Health descreve sintomas da SPM que começam uma a duas semanas antes e passam poucos dias depois de o período chegar."
+      },
+      "table": {
+        "caption": "Quando surge o cansaço e a que costuma estar ligado, segundo a Sleep Health Foundation, o Office on Women's Health e o NHS",
+        "columns": ["Quando te sentes cansada", "Costuma estar ligado a"],
+        "rows": [
+          ["Uma a duas semanas antes do período", "A SPM: o cansaço é um dos sintomas frequentes."],
+          ["3 a 6 dias antes do período", "Alterações do sono com a descida da progesterona."],
+          ["Durante um período abundante", "A perda de sangue, que com o tempo pode baixar o ferro."],
+          ["Quase todo o mês", "Provavelmente não é o ciclo: convém falar com um médico."]
+        ]
+      },
+      "note": "Cada ciclo é diferente. Alguns meses de registos mostram o teu padrão melhor do que qualquer tabela."
+    },
+    "sleep": {
+      "title": "Com sono ou sem conseguir dormir: ambos são frequentes",
+      "paragraphs": {
+        "first": "O cansaço pré-menstrual não é igual para todas. A Sleep Health Foundation descreve mulheres que têm dificuldade em adormecer ou em manter o sono e dormem agitadas antes do período, e outras que sentem simplesmente muito sono durante o dia. Para algumas, os problemas de sono são o único sintoma da SPM.",
+        "second": "O Office on Women's Health inclui os problemas de sono, dormir demasiado ou de menos, entre os sintomas da SPM. Se na semana antes do período precisas de uma sesta à tarde, não é impressão tua."
+      }
+    },
+    "iron": {
+      "title": "Período abundante e falta de ferro",
+      "paragraphs": {
+        "first": "Se o cansaço é pior durante ou logo depois do período e o teu fluxo é abundante, a falta de ferro pode estar envolvida. O NHS aponta o período abundante como uma das causas mais frequentes de anemia por falta de ferro, cujos principais sintomas são cansaço, falta de energia, falta de ar, palpitações, pele mais pálida e dores de cabeça.",
+        "second": "O NHS considera o período abundante quando precisas de mudar o penso ou o tampão a cada 1 ou 2 horas, quando dura mais de 7 dias ou quando saem coágulos maiores do que cerca de 2,5 cm. Com umas simples análises ao sangue, o teu médico pode verificar o ferro e tratar tanto a anemia como o fluxo abundante.",
+        "third": [
+          "O nosso guia sobre ",
+          {
+            "postId": "bloodLoss",
+            "label": "quanto sangue se perde no período"
+          },
+          " explica como distinguir um fluxo abundante de um normal."
+        ]
+      }
+    },
+    "pregnancy": {
+      "title": "Cansaço pré-menstrual ou gravidez?",
+      "paragraphs": {
+        "first": "O cansaço é também um dos primeiros sinais de gravidez referidos pelo NHS, a par do atraso, da mama sensível e dos enjoos. Por isso é difícil distinguir os dois nos dias antes da data prevista.",
+        "second": [
+          "Se puderes estar grávida, só um teste confirma. Segundo o NHS, a maioria funciona a partir do primeiro dia de atraso. O nosso guia sobre os ",
+          {
+            "postId": "pms",
+            "label": "sintomas pré-menstruais"
+          },
+          " compara com mais pormenor a SPM e os primeiros sinais de gravidez."
+        ]
+      }
+    },
+    "what-helps": {
+      "title": "Como combater o cansaço pré-menstrual?",
+      "paragraphs": {
+        "first": "Pequenos ajustes nos dias antes do período costumam fazer diferença. A Sleep Health Foundation e o NHS sugerem:"
+      },
+      "items": {
+        "rest": "Reservar mais tempo para descansar e dormir nos dias antes do período.",
+        "caffeine": "Reduzir a cafeína e o álcool, sobretudo ao fim do dia.",
+        "light": "Apanhar luz do dia e manter atividade física regular.",
+        "food": "Fazer refeições regulares e equilibradas, com menos açúcar e sal.",
+        "iron": "Se o teu fluxo é abundante, incluir alimentos ricos em ferro, como legumes de folha verde-escura, leguminosas, carne, cereais enriquecidos e fruta desidratada."
+      },
+      "after": "O NHS lembra que grandes quantidades de chá, café e laticínios reduzem a absorção do ferro, por isso é melhor afastá-los das refeições ricas em ferro ou dos comprimidos de ferro."
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando ir ao médico por causa do cansaço",
+      "paragraphs": {
+        "first": "O cansaço pré-menstrual deve aliviar poucos dias depois de o período começar. Marca consulta com o teu médico de família ou ginecologista se:"
+      },
+      "items": {
+        "all-month": "Te sentes esgotada quase todo o mês, não só perto do período.",
+        "anaemia": "Tens falta de ar, palpitações ou estás mais pálida do que o habitual.",
+        "heavy": "O teu período é abundante, longo ou tem coágulos grandes.",
+        "life": "O cansaço ou o mau sono antes do período afetam o teu trabalho, os estudos ou as relações.",
+        "mood": "Te sentes muito em baixo, sem esperança ou ansiosa antes do período."
+      },
+      "after": "Levar alguns meses de registos ajuda muito: a Sleep Health Foundation sugere um diário de sono e sintomas durante cerca de três meses, com o início e o fim de cada período."
+    },
+    "tracking": {
+      "title": "Como acompanhar o cansaço e o sono",
+      "paragraphs": {
+        "first": "No Mochi podes registar o cansaço e a dificuldade em dormir como sintomas, e anotar quantas horas dormiste. Quando registas menos de seis horas, o Mochi também fica com sono. Ao fim de alguns ciclos vês se os dias de cansaço se juntam antes do período, durante ou em nenhum dos dois.",
+        "second": [
+          "Esse padrão é o que mais ajuda o médico. Se o desânimo vem com o cansaço, o nosso guia sobre as ",
+          {
+            "postId": "moods",
+            "label": "mudanças de humor no ciclo"
+          },
+          " é uma boa leitura a seguir."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "common": {
+      "question": "A fadiga menstrual é comum?",
+      "answer": "É. O cansaço e os problemas de sono são sintomas frequentes da SPM, e até 7 em cada 10 mulheres notam o sono mudar mesmo antes do período. Costuma aliviar poucos dias depois de ele chegar."
+    },
+    "how-many-days": {
+      "question": "Quantos dias antes do período começam os sintomas?",
+      "answer": "Os sintomas da SPM podem começar uma a duas semanas antes. As alterações do sono são mais frequentes 3 a 6 dias antes, segundo a Sleep Health Foundation."
+    },
+    "why": {
+      "question": "Porque me sinto cansada antes do período?",
+      "answer": "A descida da progesterona pode perturbar a temperatura do corpo e tornar o sono menos reparador. Outros sintomas da SPM, como cólicas ou desânimo, juntam-se a isso."
+    },
+    "fight": {
+      "question": "Como combater o cansaço pré-menstrual?",
+      "answer": "Descansa mais nos dias antes, reduz a cafeína e o álcool, apanha luz do dia e mexe-te. Se o teu fluxo é abundante, pede ao teu médico para verificar o ferro."
+    },
+    "pregnant": {
+      "question": "Como distinguir sintomas de gravidez e pré-menstruais?",
+      "answer": "O cansaço, a mama sensível e as mudanças de humor surgem nos dois casos, por isso os sintomas não chegam. Se puderes estar grávida, faz um teste a partir do primeiro dia de atraso."
+    },
+    "dizziness": {
+      "question": "Porque sinto tonturas antes do período?",
+      "answer": "As tonturas podem ter várias causas. Se vierem com cansaço, falta de ar ou palidez, sobretudo com um fluxo abundante, pode ser anemia: fala com o teu médico para fazer análises."
+    },
+    "symptoms": {
+      "question": "Quais são os sintomas da fadiga menstrual?",
+      "answer": "Sono menos reparador, vontade de dormir durante o dia ou noites agitadas, muitas vezes com outros sinais da SPM. Costuma passar quando o período começa."
+    },
+    "anaemia": {
+      "question": "Um período abundante pode causar cansaço?",
+      "answer": "Pode. O período abundante é uma das causas mais frequentes de anemia por falta de ferro, que provoca cansaço, falta de ar e palidez. Umas análises ao sangue esclarecem."
+    }
+  }
+}

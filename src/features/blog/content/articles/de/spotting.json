@@ -1,0 +1,146 @@
+{
+  "title": "Zwischenblutung: Ursachen und wann du zum Arzt solltest",
+  "description": "Warum Zwischenblutungen auftreten, was Zeitpunkt und Farbe verraten, häufige Ursachen, wann du zur Ärztin solltest und wie du Schmierblutungen notierst.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, betrachtet mit einer Lupe einen kleinen rosa Tropfen, neben einer kleinen Packung Slipeinlagen",
+  "intro": "Eine Zwischenblutung ist eine leichte Blutung außerhalb der Periode: ein paar Tropfen oder etwas Braunes oder Rosa im Slip oder auf der Slipeinlage. Der britische Gesundheitsdienst NHS rät bei jeder Blutung zwischen den Perioden oder nach dem Sex zu einem Arzttermin, und das australische Gesundheitsportal healthdirect sieht es genauso, betont aber, dass viele Ursachen harmlos sind. Hier erfährst du, was dahinterstecken kann, was der Zeitpunkt verrät und wann du es abklären lassen solltest.",
+  "sections": {
+    "what-is-spotting": {
+      "title": "Was ist eine Zwischenblutung?",
+      "paragraphs": {
+        "first": "Als Zwischenblutung gilt jede Blutung außerhalb der normalen Periode. Healthdirect beschreibt sie als alles von leichten Schmierblutungen bis zu einer Blutung so stark wie die Periode, einmalig oder wiederkehrend.",
+        "second": "Eine Schmierblutung ist die leichteste Form: nur ein paar Tropfen, für die eine Slipeinlage reicht, und sie wird in den nächsten Tagen nicht zu einer richtigen Blutung. Blutungen nach dem Sex sind eine eigene Kategorie und sollten immer ärztlich abgeklärt werden."
+      }
+    },
+    "causes": {
+      "title": "Was kann der Grund für eine Zwischenblutung sein?",
+      "paragraphs": {
+        "first": "Der NHS, healthdirect und nidirect, das Gesundheitsportal Nordirlands, nennen viele mögliche Ursachen. Die häufigsten sind:"
+      },
+      "items": {
+        "contraception": "Hormonelle Verhütung: Pille, Pflaster, Ring, Implantat, Spritze oder Hormonspirale, vor allem in den ersten drei Monaten.",
+        "missed-pills": "Eine vergessene Pille, ein falsch angewendetes Pflaster oder ein Ring, oder Erbrechen oder Durchfall während der Pilleneinnahme.",
+        "ovulation": "Der Eisprung: Wenn die Eizelle freigesetzt wird, kann es leicht bluten.",
+        "hormones": "Hormonschwankungen in den ersten Jahren der Periode, in den Wechseljahren oder beim polyzystischen Ovarialsyndrom (PCOS).",
+        "pregnancy": "Eine frühe Schwangerschaft mit Einnistungsblutung oder Komplikationen wie eine Eileiterschwangerschaft.",
+        "infection": "Infektionen, auch sexuell übertragbare wie Chlamydien.",
+        "growths": "Kleine Wucherungen in oder an der Gebärmutter wie Polypen oder Myome, und Endometriose.",
+        "other": "Stress, die Pille danach, Scheidentrockenheit oder eine Verletzung."
+      },
+      "after": "Seltener kann eine Blutung zwischen den Perioden oder nach dem Sex auf Gebärmutterhals- oder Gebärmutterkrebs hinweisen. Deshalb rät der NHS, jede ungewöhnliche Blutung abklären zu lassen, statt sie zu ignorieren."
+    },
+    "timing": {
+      "title": "Was der Zeitpunkt der Blutung verrät",
+      "paragraphs": {
+        "first": "Wann die Zwischenblutung auftritt, ist oft der beste Hinweis auf die Ursache. Notiere dir den Zyklustag und was sich in dem Monat geändert hat: Das hilft dir und deiner Ärztin mehr als die Farbe allein."
+      },
+      "table": {
+        "caption": "Zeitpunkt der Zwischenblutung und häufige Ursachen, nach NHS, healthdirect und nidirect",
+        "columns": ["Wann sie auftritt", "Häufig verbunden mit"],
+        "rows": [
+          ["Etwa in der Zyklusmitte", "Dem Eisprung, wenn die Eizelle freigesetzt wird."],
+          ["In den ersten drei Monaten einer neuen hormonellen Verhütung", "Durchbruchblutungen, die am Anfang häufig sind."],
+          ["Nach einer vergessenen Pille oder einem Fehler bei Pflaster oder Ring", "Dem Hormonabfall durch die ausgelassene Dosis."],
+          ["Um den erwarteten Periodenbeginn, wenn du schwanger sein könntest", "Einer frühen Schwangerschaft mit Einnistungsblutung: mach einen Test."],
+          ["Nach dem Sex", "Veränderungen am Gebärmutterhals, Polypen, Trockenheit oder einer Infektion: lass es abklären."]
+        ]
+      },
+      "note": "Die Tabelle ist eine Orientierung, keine Diagnose. Wiederkehrende Zwischenblutungen oder Blutungen mit Schmerzen sollten unabhängig vom Zeitpunkt untersucht werden."
+    },
+    "colour": {
+      "title": "Braun, rosa oder hellrot: Spielt die Farbe eine Rolle?",
+      "paragraphs": {
+        "first": "Laut Cleveland Clinic ist braunes oder dunkles Blut meist älteres Blut, das länger im Körper war. Deshalb sind Schmierblutungen kurz vor oder nach der Periode oft braun. Rosa bedeutet meist wenig Blut, vermischt mit Scheidenflüssigkeit, hellrot eine frischere Blutung.",
+        "second": "Die Farbe verrät aber nicht die Ursache. Eine Zwischenblutung durch Stress, durch die Pille oder durch einen Polypen kann genau gleich aussehen. Zeitpunkt, Häufigkeit und Begleitbeschwerden sagen mehr darüber aus, ob du dir Sorgen machen musst."
+      }
+    },
+    "pregnancy": {
+      "title": "Kann eine Zwischenblutung eine Schwangerschaft bedeuten?",
+      "paragraphs": {
+        "first": "Ja. Der NHS nennt die Einnistungsblutung, eine kleine Blutung ganz am Anfang einer Schwangerschaft. Wenn du seit deiner letzten Periode Sex hattest und die Blutung um den erwarteten Periodenbeginn auftritt, bringt ein Schwangerschaftstest am schnellsten Klarheit. Laut NHS funktionieren die meisten Tests ab dem ersten Tag der ausbleibenden Periode.",
+        "second": "Hol dir sofort Hilfe, wenn deine Periode ausgeblieben ist und du eine ungewöhnliche Blutung mit Bauchschmerzen hast. Der NHS weist darauf hin, dass es sich um eine Eileiterschwangerschaft handeln kann, die schnell untersucht werden muss: Ruf den ärztlichen Bereitschaftsdienst unter 116 117 oder im Notfall die 112 an.",
+        "third": [
+          "Ist der Test negativ und die Periode kommt trotzdem nicht, findest du in unserem Artikel über eine ",
+          {
+            "postId": "latePeriod",
+            "label": "ausbleibende Periode ohne Schwangerschaft"
+          },
+          " die häufigsten Gründe."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann ist eine Zwischenblutung nicht mehr normal?",
+      "paragraphs": {
+        "first": "Healthdirect empfiehlt, jede Blutung zwischen den Perioden ärztlich abklären zu lassen: Viele Ursachen sind harmlos, manche brauchen aber eine Behandlung. Mach einen Termin bei deiner Frauenärztin oder deinem Frauenarzt, wenn:"
+      },
+      "items": {
+        "any": "Du immer wieder zwischen den Perioden blutest, auch wenn es nur wenig ist.",
+        "after-sex": "Du nach dem Sex blutest.",
+        "contraception": "Die Zwischenblutungen mit einer neuen Verhütung länger als drei Monate anhalten oder dich beunruhigen.",
+        "over-40": "Du über 40 bist und neu Zwischenblutungen bekommst.",
+        "pain": "Die Blutung mit Unterleibsschmerzen oder Schmerzen beim Sex einhergeht."
+      },
+      "after": "Ruf sofort die 112 an, wenn die Blutung sehr stark ist oder dir schwindelig wird, oder wenn deine Periode ausgeblieben ist und du Blutungen mit Bauchschmerzen hast."
+    },
+    "appointment": {
+      "title": "Was beim Arzttermin passiert",
+      "paragraphs": {
+        "first": "Laut NHS fragt dich die Ärztin nach deinen Beschwerden und deiner Vorgeschichte. Möglich sind ein Schwangerschaftstest, eine Blutuntersuchung, ein Test auf sexuell übertragbare Infektionen per Urinprobe oder Abstrich und eine Untersuchung von Scheide und Gebärmutterhals.",
+        "second": "Bleibt die Ursache unklar, kann ein Ultraschall, eine Kolposkopie zur genaueren Untersuchung des Gebärmutterhalses oder eine Hysteroskopie, ein Blick in die Gebärmutter, folgen. Die Behandlung richtet sich dann nach der Ursache."
+      }
+    },
+    "tracking": {
+      "title": "Wie du Schmierblutungen notierst",
+      "paragraphs": {
+        "first": "Eine Schmierblutung ist kein Periodentag. In Mochi trägst du sie als Schmierblutung ein: Sie bleibt in deinem Kalender sichtbar, verschiebt aber weder den Beginn deiner Periode noch die nächste Vorhersage. Nur eine leichte, mittlere oder starke Blutung zählt als Periode.",
+        "second": [
+          "Wenn du Zwischenblutungen ein paar Zyklen lang notierst, siehst du, ob sie mit dem Eisprung, einer neuen Pille oder einer vergessenen Einnahme zusammenfallen, und deine Ärztin bekommt genaue Daten statt Schätzungen. Unsere Artikel über eine ",
+          {
+            "postId": "irregular",
+            "label": "unregelmäßige Periode"
+          },
+          " und über ",
+          {
+            "postId": "discharge",
+            "label": "Ausfluss vor der Periode"
+          },
+          " behandeln zwei Dinge, die oft mit Zwischenblutungen verwechselt werden."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "causes": {
+      "question": "Was kann der Grund für Zwischenblutungen sein?",
+      "answer": "Häufig sind hormonelle Verhütung, vor allem am Anfang, vergessene Pillen, der Eisprung, Hormonschwankungen, Stress, Infektionen sowie Polypen oder Myome. Auch eine frühe Schwangerschaft kann dahinterstecken."
+    },
+    "difference": {
+      "question": "Was ist der Unterschied zwischen Schmierblutungen und Zwischenblutungen?",
+      "answer": "Zwischenblutung ist der Oberbegriff für jede Blutung außerhalb der Periode. Eine Schmierblutung ist die leichteste Form, nur ein paar Tropfen, für die eine Slipeinlage reicht."
+    },
+    "normal": {
+      "question": "Wann ist eine Zwischenblutung normal?",
+      "answer": "In den ersten Monaten einer hormonellen Verhütung und um den Eisprung herum kommt sie häufig vor. Wiederkehrende Blutungen oder Blutungen nach dem Sex solltest du trotzdem abklären lassen."
+    },
+    "brown": {
+      "question": "Was bedeutet eine braune Zwischenblutung?",
+      "answer": "Braunes Blut ist meist älteres Blut, das länger im Körper war, oft kurz vor oder nach der Periode. Die Farbe verrät aber nicht die Ursache, deshalb zählen Zeitpunkt und Häufigkeit mehr."
+    },
+    "pill": {
+      "question": "Ist eine Zwischenblutung trotz Pille normal?",
+      "answer": "In den ersten drei Monaten ist sie häufig. Hält sie länger an, tritt sie nach einer vergessenen Pille auf oder beunruhigt sie dich, sprich mit deiner Ärztin."
+    },
+    "stress": {
+      "question": "Kann Stress eine Zwischenblutung auslösen?",
+      "answer": "Ja, nidirect nennt Stress als eine mögliche Ursache. Weil es aber viele andere Gründe gibt, solltest du Schwangerschaft, vergessene Pillen und Infektionen zuerst ausschließen."
+    },
+    "pregnant": {
+      "question": "Kann eine Zwischenblutung ein Zeichen für eine Schwangerschaft sein?",
+      "answer": "Ja, eine Einnistungsblutung kann ganz am Anfang einer Schwangerschaft auftreten. Wenn du schwanger sein könntest, mach ab dem erwarteten Periodenbeginn einen Test. Bei Bauchschmerzen hol dir sofort Hilfe."
+    },
+    "menopause": {
+      "question": "Sind Zwischenblutungen in den Wechseljahren normal?",
+      "answer": "In den Jahren vor der Menopause werden Blutungen oft unregelmäßig. Laut nidirect solltest du aber ab 40 jede neue Zwischenblutung ärztlich abklären lassen."
+    }
+  }
+}

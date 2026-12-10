@@ -1,0 +1,146 @@
+{
+  "title": "Spotting between periods: causes and when to worry",
+  "description": "Why you might spot between periods, what the timing and colour tell you, common causes, when to see a doctor and how to log spotting apart from your period.",
+  "imageAlt": "Mochi, a pink mascot, looking through a magnifying glass at a tiny pink drop, next to a small box of panty liners",
+  "intro": "Spotting is light bleeding outside your period: a few drops or a little brown or pink on your underwear or a liner. The NHS calls any bleeding between periods or after sex a reason to see a GP or sexual health clinic, and Australia's healthdirect says the same, while noting that many causes are not serious. Here is what can cause it, what the timing can tell you and when it needs checking.",
+  "sections": {
+    "what-is-spotting": {
+      "title": "What is spotting?",
+      "paragraphs": {
+        "first": "Spotting, or intermenstrual bleeding, is bleeding at any time other than your normal period. Healthdirect describes it as anything from very light spotting to bleeding as heavy as a period, and it can happen once or keep coming back.",
+        "second": "The difference from a period is mostly the amount. Spotting is usually a few drops that a liner can handle, and it does not build into a steady flow over the next day or two. Bleeding after sex is its own category, called post-coital bleeding, and it always deserves a check with a doctor."
+      }
+    },
+    "causes": {
+      "title": "What causes spotting between periods?",
+      "paragraphs": {
+        "first": "The NHS, healthdirect and Northern Ireland's nidirect list a long range of causes. The most common ones are:"
+      },
+      "items": {
+        "contraception": "Hormonal contraception: the pill, patch, ring, implant, injection or hormonal coil, especially in the first three months.",
+        "missed-pills": "Missed pills, a late patch or ring, or being sick or having diarrhoea while on the pill.",
+        "ovulation": "Ovulation: light spotting can happen when an egg is released.",
+        "hormones": "Hormone changes in the first years of periods, in perimenopause or with polycystic ovary syndrome (PCOS).",
+        "pregnancy": "Early pregnancy, including implantation bleeding, and problems such as an ectopic pregnancy.",
+        "infection": "Infections, including sexually transmitted infections such as chlamydia.",
+        "growths": "Small growths in and around the womb, such as polyps or fibroids, and endometriosis.",
+        "other": "Stress, the emergency contraceptive pill, vaginal dryness or an injury."
+      },
+      "after": "Less often, bleeding between periods or after sex can be a sign of cervical or womb cancer, which is why the NHS asks for any unusual bleeding to be checked rather than ignored."
+    },
+    "timing": {
+      "title": "What the timing of spotting can tell you",
+      "paragraphs": {
+        "first": "When spotting happens is often the best clue to the cause. A note of the day in your cycle and anything that changed that month will help you and your doctor more than the colour alone."
+      },
+      "table": {
+        "caption": "When spotting happens and what it is often linked to, from the NHS, healthdirect and nidirect",
+        "columns": ["When it happens", "Often linked to"],
+        "rows": [
+          ["Around the middle of your cycle", "Ovulation, when an egg is released."],
+          ["In the first three months of a new hormonal method", "Breakthrough bleeding, which is common at the start."],
+          ["After a missed pill or a late patch or ring", "The drop in hormones from the missed dose."],
+          ["Around the time your period is due, if you could be pregnant", "Early pregnancy, including implantation bleeding: take a test."],
+          ["After sex", "Cervical changes, polyps, dryness or an infection: see a doctor."]
+        ]
+      },
+      "note": "This table is a guide, not a diagnosis. Spotting that keeps happening, or comes with pain, needs a check whatever the timing."
+    },
+    "colour": {
+      "title": "Brown, pink or red spotting: does the colour matter?",
+      "paragraphs": {
+        "first": "Cleveland Clinic explains that brown or dark blood is usually older blood that took longer to leave the body, which is why spotting just before or after a period is often brown. Pink usually means a small amount of blood mixed with vaginal fluid, and bright red means fresher bleeding.",
+        "second": "The colour does not tell you the cause. Stress spotting, pill spotting and spotting from a polyp can all look the same. If you are worried about spotting, its colour is less useful than when it happens, how often and what comes with it."
+      }
+    },
+    "pregnancy": {
+      "title": "Could spotting mean you are pregnant?",
+      "paragraphs": {
+        "first": "It can. The NHS mentions implantation bleeding, a small amount of bleeding that can happen at the start of pregnancy. If you have had sex since your last period and your spotting comes around the time your period is due, a pregnancy test is the quickest answer. The NHS says most tests work from the first day of a missed period.",
+        "second": "Get urgent advice if you have recently missed a period, have unusual bleeding and pain in your tummy. The NHS says this could be an ectopic pregnancy, which needs checking as soon as possible: ask for an urgent GP appointment or call 111 in the UK, or your local emergency number elsewhere.",
+        "third": [
+          "If the test is negative and your period still has not come, our guide to a ",
+          {
+            "postId": "latePeriod",
+            "label": "late period when you are not pregnant"
+          },
+          " covers the usual reasons."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "When should you worry about spotting?",
+      "paragraphs": {
+        "first": "Healthdirect advises seeing a doctor for any bleeding between periods, because many causes are minor but some need treatment. Book an appointment, or visit a sexual health clinic, if:"
+      },
+      "items": {
+        "any": "You keep bleeding between periods, even lightly.",
+        "after-sex": "You bleed after sex.",
+        "contraception": "Spotting on a new contraceptive lasts longer than three months or worries you.",
+        "over-40": "You are over 40 and have started bleeding between periods.",
+        "pain": "Spotting comes with pelvic pain or pain during sex."
+      },
+      "after": "Get help at once if the bleeding is very heavy or you feel faint, or if you have missed a period and have bleeding with tummy pain."
+    },
+    "appointment": {
+      "title": "What happens at the appointment",
+      "paragraphs": {
+        "first": "According to the NHS, a doctor or nurse will ask about your symptoms and medical history. You may be offered a pregnancy test, a blood test, a test for sexually transmitted infections, which can be a urine test or a swab, and an examination of your vagina and cervix.",
+        "second": "If the cause is still unclear, you may be referred for an ultrasound scan, a colposcopy to look closely at the cervix or a hysteroscopy to look inside the womb. Treatment then depends on what is causing the bleeding."
+      }
+    },
+    "tracking": {
+      "title": "How to track spotting",
+      "paragraphs": {
+        "first": "Spotting is not a period day. In Mochi you log it as spotting, which keeps it on your calendar without moving the start of your period or your next prediction. Only light, medium or heavy flow counts as a period.",
+        "second": [
+          "Logging spotting for a few cycles shows whether it lines up with ovulation, a new pill or a missed dose, and gives your doctor dates instead of guesses. Our guides on ",
+          {
+            "postId": "irregular",
+            "label": "irregular periods"
+          },
+          " and ",
+          {
+            "postId": "discharge",
+            "label": "discharge before your period"
+          },
+          " cover two things that are often confused with spotting."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "normal": {
+      "question": "Is spotting between periods normal?",
+      "answer": "It can be. Spotting is common in the first months of hormonal contraception and some people spot around ovulation. Spotting that keeps happening, or bleeding after sex, should still be checked by a doctor."
+    },
+    "two-weeks": {
+      "question": "Why am I spotting 2 weeks after my period?",
+      "answer": "Two weeks after a period is around the middle of many cycles, so ovulation is a common reason. Missed pills, a new contraceptive or an infection can also cause it. If it keeps happening, see a doctor."
+    },
+    "how-much": {
+      "question": "How much spotting is normal between periods?",
+      "answer": "Spotting is usually a few drops that a liner can handle. Bleeding heavy enough to need a pad or tampon, or spotting most days of the month, is not something to wait out: see a doctor."
+    },
+    "worry": {
+      "question": "When should I worry about spotting?",
+      "answer": "See a doctor if spotting keeps happening, comes after sex, lasts beyond three months on a new contraceptive, or you are over 40. Get urgent help for heavy bleeding, feeling faint, or bleeding with tummy pain after a missed period."
+    },
+    "stress": {
+      "question": "Can stress cause spotting between periods?",
+      "answer": "Yes, nidirect lists stress among the causes. Because spotting has many other causes too, it is worth ruling out pregnancy, missed pills and infection before putting it down to stress."
+    },
+    "colour": {
+      "question": "What colour is spotting?",
+      "answer": "Spotting can be brown, pink or red. Brown is usually older blood and pink is blood mixed with vaginal fluid. The colour does not show the cause, so timing and other symptoms matter more."
+    },
+    "period-day": {
+      "question": "Does spotting count as a period day?",
+      "answer": "No. Day one of your cycle is the first day of real flow, not spotting. In Mochi you log spotting separately, so it does not change your period start or your predictions."
+    },
+    "pregnancy": {
+      "question": "Can spotting between periods mean pregnancy?",
+      "answer": "It can. Implantation bleeding can happen at the start of pregnancy. If you could be pregnant, take a test from the day your period is due, and get urgent help if you also have tummy pain."
+    }
+  }
+}

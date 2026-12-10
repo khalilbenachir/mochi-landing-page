@@ -614,7 +614,12 @@
       "padGuide": "Cleveland Clinic: como escolher absorventes",
       "padTypesGuide": "Departamento de Saúde de Nova Jersey: absorventes",
       "teenPeriodSupplies": "KidsHealth: absorventes e outros produtos menstruais",
-      "pmsNhs": "NHS: tensão pré-menstrual (TPM)"
+      "pmsNhs": "NHS: tensão pré-menstrual (TPM)",
+      "bleedingBetweenPeriods": "NHS: sangramento entre menstruações ou após a relação",
+      "bleedingBetweenHealthdirect": "healthdirect: sangramento entre menstruações",
+      "bleedingBetweenNidirect": "nidirect: sangramento entre menstruações",
+      "ironDeficiency": "NHS: anemia por deficiência de ferro",
+      "cycleSleep": "Sleep Health Foundation: ciclo menstrual e sono"
     },
     "editorial": {
       "title": "Nossa abordagem editorial",

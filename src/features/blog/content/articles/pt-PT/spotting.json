@@ -1,0 +1,146 @@
+{
+  "title": "Perdas entre períodos: causas e quando te preocupares",
+  "description": "Porque surgem pequenas perdas entre períodos, o que o momento e a cor indicam, as causas frequentes, quando ir ao médico e como as registar à parte.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, a observar com uma lupa uma pequena gota cor-de-rosa, ao lado de uma caixinha de pensinhos diários",
+  "intro": "As pequenas perdas, ou spotting, são uma hemorragia ligeira fora do período: umas gotas ou uma mancha castanha ou cor-de-rosa nas cuecas ou no pensinho diário. O NHS, o serviço de saúde britânico, aconselha consultar um médico por qualquer hemorragia entre períodos ou depois de relações sexuais, e o portal australiano healthdirect diz o mesmo, lembrando que muitas causas não são graves. Vê o que as pode provocar, o que o momento do ciclo indica e quando convém avaliar.",
+  "sections": {
+    "what-is-spotting": {
+      "title": "O que são pequenas perdas entre períodos?",
+      "paragraphs": {
+        "first": "A hemorragia intermenstrual é qualquer perda de sangue fora do período habitual. O healthdirect descreve-a como algo que vai de umas pequenas perdas até uma hemorragia tão abundante como um período, uma vez só ou de forma repetida.",
+        "second": "A diferença em relação ao período está sobretudo na quantidade. As pequenas perdas costumam ser umas gotas que um pensinho diário absorve, e não se transformam num fluxo contínuo nos dias seguintes. A hemorragia depois de relações sexuais é uma categoria à parte e merece sempre uma avaliação médica."
+      }
+    },
+    "causes": {
+      "title": "O que provoca perdas de sangue entre os períodos?",
+      "paragraphs": {
+        "first": "O NHS, o healthdirect e o nidirect, portal de saúde da Irlanda do Norte, apontam muitas causas possíveis. As mais frequentes são:"
+      },
+      "items": {
+        "contraception": "A contraceção hormonal: pílula, adesivo, anel, implante, injeção ou DIU hormonal, sobretudo nos três primeiros meses.",
+        "missed-pills": "Esquecer a pílula, um problema com o adesivo ou o anel, ou vómitos ou diarreia enquanto tomas a pílula.",
+        "ovulation": "A ovulação: podem surgir pequenas perdas quando o óvulo é libertado.",
+        "hormones": "As alterações hormonais dos primeiros anos de período, da perimenopausa ou da síndrome do ovário poliquístico (SOP).",
+        "pregnancy": "Uma gravidez no início, com a hemorragia de implantação, ou complicações como uma gravidez ectópica.",
+        "infection": "Infeções, incluindo as sexualmente transmissíveis, como a clamídia.",
+        "growths": "Pequenos crescimentos dentro ou à volta do útero, como pólipos ou miomas, e a endometriose.",
+        "other": "O stress, a pílula do dia seguinte, a secura vaginal ou uma lesão."
+      },
+      "after": "Com menos frequência, a hemorragia entre períodos ou depois de relações pode ser um sinal de cancro do colo do útero ou do útero. Por isso o NHS pede que qualquer hemorragia fora do habitual seja avaliada, em vez de ignorada."
+    },
+    "timing": {
+      "title": "O que o momento das perdas pode indicar",
+      "paragraphs": {
+        "first": "O momento em que as perdas aparecem é muitas vezes a melhor pista para a causa. Anotar o dia do ciclo e o que mudou nesse mês ajuda-te a ti e ao teu médico mais do que a cor sozinha."
+      },
+      "table": {
+        "caption": "Momento das pequenas perdas e causas habitualmente associadas, segundo o NHS, o healthdirect e o nidirect",
+        "columns": ["Quando acontecem", "Costumam estar ligadas a"],
+        "rows": [
+          ["Por volta do meio do ciclo", "A ovulação, quando o óvulo é libertado."],
+          ["Nos três primeiros meses de uma contraceção hormonal nova", "Hemorragias de escape, frequentes no início."],
+          ["Depois de esqueceres a pílula ou de um erro com o adesivo ou o anel", "A descida de hormonas pela dose em falta."],
+          ["Perto da data do período, se puderes estar grávida", "Uma gravidez no início, com hemorragia de implantação: faz um teste."],
+          ["Depois de relações sexuais", "Alterações do colo do útero, pólipos, secura ou uma infeção: vai ao médico."]
+        ]
+      },
+      "note": "Esta tabela é uma orientação, não um diagnóstico. Perdas que se repetem ou que vêm com dor devem ser avaliadas, seja qual for o momento."
+    },
+    "colour": {
+      "title": "Perdas castanhas, cor-de-rosa ou vermelhas: a cor importa?",
+      "paragraphs": {
+        "first": "A Cleveland Clinic explica que o sangue castanho ou escuro costuma ser sangue mais antigo, que demorou mais a sair do corpo. É por isso que as perdas logo antes ou depois do período são muitas vezes castanhas. O cor-de-rosa costuma ser um pouco de sangue misturado com secreção vaginal, e o vermelho vivo uma hemorragia mais recente.",
+        "second": "A cor não mostra a causa. Perdas por stress, pela pílula ou por um pólipo podem ter exatamente o mesmo aspeto. Para saberes se te deves preocupar, o momento, a frequência e os sintomas associados dizem muito mais do que a cor."
+      }
+    },
+    "pregnancy": {
+      "title": "Pequenas perdas podem ser sinal de gravidez?",
+      "paragraphs": {
+        "first": "Podem. O NHS refere a hemorragia de implantação, uma pequena perda de sangue que pode surgir no início da gravidez. Se tiveste relações desde o último período e as perdas aparecem perto da data prevista, um teste de gravidez é a forma mais rápida de saber. Segundo o NHS, a maioria dos testes funciona a partir do primeiro dia de atraso.",
+        "second": "Procura ajuda urgente se o período está atrasado e tens uma hemorragia fora do habitual com dor na barriga. O NHS alerta que pode ser uma gravidez ectópica, que tem de ser avaliada o mais depressa possível: liga para o SNS 24, 808 24 24 24, ou para o 112.",
+        "third": [
+          "Se o teste deu negativo e o período continua sem vir, o nosso guia sobre o ",
+          {
+            "postId": "latePeriod",
+            "label": "período atrasado sem gravidez"
+          },
+          " reúne os motivos mais habituais."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Hemorragia entre períodos: quando procurar ajuda?",
+      "paragraphs": {
+        "first": "O healthdirect aconselha consultar um médico por qualquer hemorragia entre períodos: muitas causas são ligeiras, mas algumas precisam de tratamento. Marca consulta com o teu médico de família, ginecologista ou numa consulta de planeamento familiar se:"
+      },
+      "items": {
+        "any": "Tens perdas entre períodos com frequência, mesmo que poucas.",
+        "after-sex": "Sangras depois de relações sexuais.",
+        "contraception": "As perdas com uma contraceção nova duram mais de três meses ou te preocupam.",
+        "over-40": "Tens mais de 40 anos e começaste a ter perdas entre períodos.",
+        "pain": "As perdas vêm com dor no fundo da barriga ou durante as relações."
+      },
+      "after": "Liga para o 112 se a hemorragia for muito abundante ou sentires que vais desmaiar, ou se o período está atrasado e tens perdas com dor na barriga."
+    },
+    "appointment": {
+      "title": "Como corre a consulta",
+      "paragraphs": {
+        "first": "Segundo o NHS, o médico ou o enfermeiro vai perguntar pelos teus sintomas e pelo teu historial. Podem propor um teste de gravidez, análises ao sangue, um teste de infeções sexualmente transmissíveis, com amostra de urina ou zaragatoa, e um exame à vagina e ao colo do útero.",
+        "second": "Se a causa não ficar clara, podes ser encaminhada para uma ecografia, uma colposcopia para observar o colo do útero de perto ou uma histeroscopia para ver o interior do útero. O tratamento depende depois da causa."
+      }
+    },
+    "tracking": {
+      "title": "Como registar as pequenas perdas",
+      "paragraphs": {
+        "first": "Um dia de pequenas perdas não é um dia de período. No Mochi registas como pequenas perdas: ficam no teu calendário sem mudar o início do período nem a próxima previsão. Só o fluxo ligeiro, médio ou abundante conta como período.",
+        "second": [
+          "Registar as perdas durante alguns ciclos mostra se coincidem com a ovulação, uma pílula nova ou um esquecimento, e dá ao teu médico datas em vez de suposições. Os nossos guias sobre o ",
+          {
+            "postId": "irregular",
+            "label": "período irregular"
+          },
+          " e o ",
+          {
+            "postId": "discharge",
+            "label": "corrimento antes do período"
+          },
+          " falam de duas coisas que muitas vezes se confundem com pequenas perdas."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "bleeding-no-period": {
+      "question": "Estou a sangrar e não estou no período. O que pode ser?",
+      "answer": "As causas mais frequentes são a contraceção hormonal, esquecer a pílula, a ovulação, alterações hormonais, o stress, infeções e pólipos ou miomas. Se puderes estar grávida, faz um teste."
+    },
+    "meaning": {
+      "question": "O que significa ter pequenas perdas de sangue entre os períodos?",
+      "answer": "Muitas vezes é algo ligeiro, como o início de uma contraceção ou a ovulação. Se as perdas se repetem, surgem depois de relações ou vêm com dor, vai ao médico."
+    },
+    "brown": {
+      "question": "Quais são as causas de perdas de sangue castanho fora do período?",
+      "answer": "O castanho costuma ser sangue mais antigo, muitas vezes logo antes ou depois do período. As causas são as mesmas das outras perdas, por isso conta mais o momento e a frequência do que a cor."
+    },
+    "when-help": {
+      "question": "Hemorragia uterina anormal: quando procurar ajuda?",
+      "answer": "Vai ao médico se as perdas se repetem, surgem depois de relações, duram mais de três meses com uma contraceção nova ou começam depois dos 40. Liga para o 112 se forem abundantes ou vierem com dor e atraso."
+    },
+    "pregnancy": {
+      "question": "As pequenas perdas podem ser gravidez?",
+      "answer": "Podem. A hemorragia de implantação pode surgir no início da gravidez. Faz um teste a partir do dia em que o período devia vir, e procura ajuda se tiveres dor."
+    },
+    "pill": {
+      "question": "Perdas de sangue fora do período a tomar a pílula: é normal?",
+      "answer": "É frequente nos três primeiros meses de uma pílula nova e depois de um esquecimento. Se durar mais do que isso ou te preocupar, fala com o teu médico."
+    },
+    "bright-red": {
+      "question": "Sangramento vermelho vivo fora do período é grave?",
+      "answer": "O vermelho vivo indica uma hemorragia mais recente, mas não mostra a causa. Se for abundante, vier com dor ou se repetir, procura um médico."
+    },
+    "period-day": {
+      "question": "As pequenas perdas contam como dia de período?",
+      "answer": "Não. O primeiro dia do ciclo é o primeiro dia de fluxo a sério, não de perdas. No Mochi as pequenas perdas registam-se à parte e não mudam o início do período nem as previsões."
+    }
+  }
+}

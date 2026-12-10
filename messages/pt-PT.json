@@ -614,7 +614,12 @@
       "padGuide": "Cleveland Clinic: como escolher pensos",
       "padTypesGuide": "Departamento de Saúde de Nova Jérsia: pensos",
       "teenPeriodSupplies": "KidsHealth: tampões, pensos e outros produtos",
-      "pmsNhs": "NHS: síndrome pré-menstrual"
+      "pmsNhs": "NHS: síndrome pré-menstrual",
+      "bleedingBetweenPeriods": "NHS: hemorragia entre períodos ou após relações",
+      "bleedingBetweenHealthdirect": "healthdirect: hemorragia entre períodos",
+      "bleedingBetweenNidirect": "nidirect: hemorragia entre períodos",
+      "ironDeficiency": "NHS: anemia por falta de ferro",
+      "cycleSleep": "Sleep Health Foundation: ciclo menstrual e sono"
     },
     "editorial": {
       "title": "A nossa abordagem editorial",

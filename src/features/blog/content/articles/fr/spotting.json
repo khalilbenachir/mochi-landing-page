@@ -1,0 +1,146 @@
+{
+  "title": "Saignement entre les règles : causes et quand s'inquiéter",
+  "description": "Pourquoi on saigne entre les règles, ce que disent le moment et la couleur, les causes fréquentes, quand consulter et comment noter le spotting à part.",
+  "imageAlt": "Mochi, une mascotte rose, observe une petite goutte rose à la loupe, à côté d'une petite boîte de protège-slips",
+  "intro": "Le spotting, ce sont de petits saignements en dehors des règles : quelques gouttes, ou une trace marron ou rose sur la culotte ou le protège-slip. Le NHS, le service de santé britannique, conseille de consulter pour tout saignement entre les règles ou après un rapport, et l'organisme australien healthdirect dit la même chose tout en précisant que beaucoup de causes sont bénignes. Voici ce qui peut le provoquer, ce que le moment du cycle peut vous apprendre et quand il faut le faire vérifier.",
+  "sections": {
+    "what-is-spotting": {
+      "title": "Qu'est-ce que le spotting ?",
+      "paragraphs": {
+        "first": "Le spotting, ou saignement intermenstruel, désigne tout saignement en dehors des règles habituelles. Healthdirect le décrit comme allant de quelques traces à un saignement aussi abondant que des règles, une seule fois ou de façon répétée.",
+        "second": "La différence avec les règles tient surtout à la quantité. Le spotting se limite en général à quelques gouttes qu'un protège-slip suffit à absorber, et il ne se transforme pas en flux régulier dans les jours qui suivent. Le saignement après un rapport sexuel forme une catégorie à part et mérite toujours un avis médical."
+      }
+    },
+    "causes": {
+      "title": "Pourquoi saigne-t-on entre les règles ?",
+      "paragraphs": {
+        "first": "Le NHS, healthdirect et nidirect, le site de santé d'Irlande du Nord, citent de nombreuses causes. Les plus fréquentes sont :"
+      },
+      "items": {
+        "contraception": "La contraception hormonale : pilule, patch, anneau, implant, injection ou stérilet hormonal, surtout pendant les trois premiers mois.",
+        "missed-pills": "Un oubli de pilule, un patch ou un anneau mal utilisé, ou des vomissements ou une diarrhée sous pilule.",
+        "ovulation": "L'ovulation : de petits saignements peuvent survenir au moment où l'ovule est libéré.",
+        "hormones": "Les variations hormonales des premières années de règles, de la périménopause ou du syndrome des ovaires polykystiques (SOPK).",
+        "pregnancy": "Un début de grossesse, avec le saignement d'implantation, ou une complication comme une grossesse extra-utérine.",
+        "infection": "Les infections, dont les infections sexuellement transmissibles comme la chlamydia.",
+        "growths": "De petites excroissances dans ou autour de l'utérus, comme les polypes ou les fibromes, et l'endométriose.",
+        "other": "Le stress, la pilule du lendemain, la sécheresse vaginale ou une blessure."
+      },
+      "after": "Plus rarement, un saignement entre les règles ou après un rapport peut être un signe de cancer du col ou de l'utérus. C'est pour cela que le NHS demande de faire vérifier tout saignement inhabituel plutôt que de l'ignorer."
+    },
+    "timing": {
+      "title": "Ce que le moment du saignement peut indiquer",
+      "paragraphs": {
+        "first": "Le moment où le spotting survient est souvent le meilleur indice. Noter le jour du cycle et ce qui a changé ce mois-là vous aidera davantage, vous et votre médecin, que la couleur seule."
+      },
+      "table": {
+        "caption": "Moment du spotting et causes souvent associées, d'après le NHS, healthdirect et nidirect",
+        "columns": ["Quand il survient", "Souvent lié à"],
+        "rows": [
+          ["Vers le milieu du cycle", "L'ovulation, au moment où l'ovule est libéré."],
+          ["Les trois premiers mois d'une nouvelle contraception hormonale", "Des saignements d'adaptation, fréquents au début."],
+          ["Après un oubli de pilule, de patch ou d'anneau", "La baisse d'hormones due à l'oubli."],
+          ["Vers la date des règles, si une grossesse est possible", "Un début de grossesse, dont le saignement d'implantation : faites un test."],
+          ["Après un rapport sexuel", "Une modification du col, un polype, une sécheresse ou une infection : consultez."]
+        ]
+      },
+      "note": "Ce tableau est un repère, pas un diagnostic. Un spotting qui se répète ou qui s'accompagne de douleurs doit être vérifié, quel que soit le moment."
+    },
+    "colour": {
+      "title": "Spotting marron, rose ou rouge : la couleur compte-t-elle ?",
+      "paragraphs": {
+        "first": "La Cleveland Clinic explique que le sang marron ou foncé est en général un sang plus ancien, resté plus longtemps dans le corps. C'est pour cela que les pertes juste avant ou après les règles sont souvent marron. Le rose correspond le plus souvent à un peu de sang mêlé aux sécrétions vaginales, le rouge vif à un saignement plus récent.",
+        "second": "La couleur ne dit pas la cause. Un spotting lié au stress, à la pilule ou à un polype peut avoir exactement le même aspect. Pour savoir s'il faut s'inquiéter, le moment, la fréquence et les symptômes associés en disent bien plus que la couleur."
+      }
+    },
+    "pregnancy": {
+      "title": "Un spotting peut-il être un signe de grossesse ?",
+      "paragraphs": {
+        "first": "Oui. Le NHS mentionne le saignement d'implantation, un petit saignement qui peut survenir au tout début d'une grossesse. Si vous avez eu un rapport depuis vos dernières règles et que le spotting arrive vers la date prévue, un test de grossesse est le moyen le plus rapide d'en avoir le cœur net. La plupart des tests fonctionnent dès le premier jour de retard, selon le NHS.",
+        "second": "Demandez un avis en urgence si vos règles sont en retard et que vous avez un saignement inhabituel avec des douleurs au ventre. Le NHS précise qu'il peut s'agir d'une grossesse extra-utérine, à vérifier au plus vite : en France, appelez le 15 ou le 112.",
+        "third": [
+          "Si le test est négatif et que les règles ne viennent toujours pas, notre article sur le ",
+          {
+            "postId": "latePeriod",
+            "label": "retard de règles sans grossesse"
+          },
+          " passe en revue les raisons les plus courantes."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quand s'inquiéter d'un spotting ?",
+      "paragraphs": {
+        "first": "Healthdirect conseille de consulter pour tout saignement entre les règles : beaucoup de causes sont sans gravité, mais certaines demandent un traitement. Prenez rendez-vous chez votre médecin, votre gynécologue, une sage-femme ou dans un centre de santé sexuelle si :"
+      },
+      "items": {
+        "any": "Vous saignez régulièrement entre les règles, même peu.",
+        "after-sex": "Vous saignez après un rapport sexuel.",
+        "contraception": "Le spotting sous une nouvelle contraception dure plus de trois mois ou vous inquiète.",
+        "over-40": "Vous avez plus de 40 ans et des saignements entre les règles sont apparus.",
+        "pain": "Le spotting s'accompagne de douleurs dans le bas du ventre ou pendant les rapports."
+      },
+      "after": "Appelez le 15 ou le 112 si le saignement est très abondant ou si vous vous sentez sur le point de vous évanouir, ou si vous avez un retard de règles avec saignement et douleurs au ventre."
+    },
+    "appointment": {
+      "title": "Comment se passe la consultation",
+      "paragraphs": {
+        "first": "D'après le NHS, le médecin ou l'infirmière vous interroge sur vos symptômes et vos antécédents. On peut vous proposer un test de grossesse, une prise de sang, un dépistage des infections sexuellement transmissibles, par analyse d'urine ou prélèvement, et un examen du vagin et du col.",
+        "second": "Si la cause reste floue, une échographie, une colposcopie pour examiner le col de près ou une hystéroscopie pour regarder l'intérieur de l'utérus peuvent être prescrites. Le traitement dépend ensuite de la cause."
+      }
+    },
+    "tracking": {
+      "title": "Comment noter le spotting",
+      "paragraphs": {
+        "first": "Un jour de spotting n'est pas un jour de règles. Dans Mochi, vous le notez comme spotting : il reste visible sur votre calendrier sans décaler le début de vos règles ni la prochaine prévision. Seul un flux léger, moyen ou abondant compte comme des règles.",
+        "second": [
+          "Noter le spotting pendant quelques cycles montre s'il coïncide avec l'ovulation, une nouvelle pilule ou un oubli, et donne des dates précises à votre médecin. Nos articles sur les ",
+          {
+            "postId": "irregular",
+            "label": "règles irrégulières"
+          },
+          " et les ",
+          {
+            "postId": "discharge",
+            "label": "pertes avant les règles"
+          },
+          " parlent de deux choses souvent confondues avec le spotting."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "serious": {
+      "question": "Est-ce grave de saigner en dehors des règles ?",
+      "answer": "Souvent non : le spotting est fréquent au début d'une contraception hormonale ou autour de l'ovulation. Mais un saignement qui se répète, ou après un rapport, doit être vérifié par un médecin."
+    },
+    "two-weeks": {
+      "question": "Pourquoi je saigne deux semaines après les règles ?",
+      "answer": "Deux semaines après les règles, on est souvent au milieu du cycle : l'ovulation est une cause fréquente. Un oubli de pilule, une nouvelle contraception ou une infection peuvent aussi l'expliquer. Si cela se répète, consultez."
+    },
+    "worry": {
+      "question": "Quand s'inquiéter d'un spotting ?",
+      "answer": "Consultez si le spotting se répète, survient après un rapport, dure plus de trois mois sous une nouvelle contraception ou apparaît après 40 ans. Appelez le 15 en cas de saignement abondant, de malaise ou de douleurs avec un retard de règles."
+    },
+    "ovulation": {
+      "question": "Comment reconnaître un saignement d'ovulation ?",
+      "answer": "Il est léger et survient vers le milieu du cycle, à peu près au même moment d'un mois à l'autre. Le noter plusieurs cycles de suite permet de le vérifier. S'il change ou devient plus abondant, consultez."
+    },
+    "one-week": {
+      "question": "Pourquoi je saigne une semaine après les règles ?",
+      "answer": "Ce peut être la fin des règles qui traîne, souvent en marron, une contraception récente ou un oubli de pilule. Si ce n'est pas lié à l'une de ces raisons ou que cela se répète, parlez-en à votre médecin."
+    },
+    "little-blood": {
+      "question": "Petite perte de sang mais pas de règles : que faire ?",
+      "answer": "Si une grossesse est possible, faites un test dès le jour prévu des règles. Sinon, notez la date et la quantité, et consultez si les pertes reviennent ou s'accompagnent de douleurs."
+    },
+    "over-40": {
+      "question": "Saignements entre les règles après 40 ans : faut-il consulter ?",
+      "answer": "Oui. Ils sont souvent liés à la périménopause, mais nidirect conseille de voir un médecin dès 40 ans en cas de saignements entre les règles, pour écarter une cause à traiter."
+    },
+    "period-day": {
+      "question": "Le spotting compte-t-il comme un jour de règles ?",
+      "answer": "Non. Le premier jour du cycle est le premier jour de vrai flux, pas de spotting. Dans Mochi, le spotting se note à part et ne change ni le début des règles ni les prévisions."
+    }
+  }
+}

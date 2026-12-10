@@ -1,0 +1,144 @@
+{
+  "title": "Tired before your period? Why it happens and what helps",
+  "description": "Why you feel so tired before your period, how hormones and sleep change, when heavy periods mean low iron, what helps and when tiredness needs a doctor.",
+  "imageAlt": "Mochi, a pink mascot, yawning on its cushion under a little lavender blanket with a sleep mask pushed up and a crescent moon above",
+  "intro": "Feeling worn out in the days before your period is common. The US Office on Women's Health and the NHS both list tiredness and sleep problems among the symptoms of premenstrual syndrome (PMS), and Australia's Sleep Health Foundation says up to 7 in 10 women notice their sleep changing just before a period. Here is why it happens, when it may point to low iron instead, and what tends to help.",
+  "sections": {
+    "why": {
+      "title": "Why am I so tired before my period?",
+      "paragraphs": {
+        "first": "In the second half of the cycle, after ovulation, progesterone rises and then falls sharply in the days before your period. The Sleep Health Foundation explains that this drop can upset the body's temperature control, which makes sleep lighter and less restful. It also notes that REM sleep, the stage linked to most dreaming, is reduced in this phase.",
+        "second": "So part of premenstrual tiredness is simply worse sleep. Add other PMS symptoms such as cramps, bloating, headaches or low mood, and the days before a period can feel heavy even when your hours in bed have not changed."
+      }
+    },
+    "timing": {
+      "title": "When in your cycle are you most tired?",
+      "paragraphs": {
+        "first": "For many people it is the last few days before bleeding starts. The Sleep Health Foundation says sleep changes are most common 3 to 6 days before a period, and the Office on Women's Health describes PMS symptoms as starting in the week or two before a period and easing once it begins."
+      },
+      "table": {
+        "caption": "When tiredness shows up and what it is often linked to, from the Sleep Health Foundation, the Office on Women's Health and the NHS",
+        "columns": ["When you feel tired", "Often linked to"],
+        "rows": [
+          ["The week or two before your period", "PMS: tiredness is one of its common symptoms."],
+          ["3 to 6 days before your period", "Sleep changes as progesterone falls."],
+          ["During a heavy period", "Blood loss, which over time can lower your iron."],
+          ["Most of the month, period or not", "Probably not your cycle: worth a check with a doctor."]
+        ]
+      },
+      "note": "Everyone's pattern is different. A few cycles of notes will show yours better than any table."
+    },
+    "sleep": {
+      "title": "Sleepy or sleepless: both are common",
+      "paragraphs": {
+        "first": "Premenstrual tiredness does not look the same for everyone. The Sleep Health Foundation describes women who find it hard to fall or stay asleep and sleep restlessly before their period, and others who simply feel much sleepier during the day. For some, sleep problems are their only PMS symptom.",
+        "second": "The Office on Women's Health lists sleep problems, either sleeping too much or too little, among the emotional and behavioural symptoms of PMS. If you need a nap in the afternoon the week before your period, you are not imagining it."
+      }
+    },
+    "iron": {
+      "title": "Heavy periods and low iron",
+      "paragraphs": {
+        "first": "If the tiredness is worst during or after your period, and your periods are heavy, low iron may be part of it. The NHS names heavy periods as one of the most common causes of iron deficiency anaemia, whose main symptoms are tiredness, low energy, breathlessness, a pounding heartbeat, paler skin and headaches.",
+        "second": "The NHS describes a period as heavy if you need to change a pad or tampon every 1 to 2 hours, bleed for more than 7 days or pass clots larger than about 2.5 cm. A GP can check your iron with a simple blood test, and treat both the anaemia and the heavy periods behind it.",
+        "third": [
+          "Our guide on ",
+          {
+            "postId": "bloodLoss",
+            "label": "how much blood you lose during a period"
+          },
+          " explains how to tell a heavy flow from a normal one."
+        ]
+      }
+    },
+    "pregnancy": {
+      "title": "Tired before your period or pregnant?",
+      "paragraphs": {
+        "first": "Tiredness is also one of the early signs of pregnancy listed by the NHS, alongside a missed period, sore breasts and feeling sick, so the two can be hard to tell apart in the days before a period is due.",
+        "second": [
+          "If you could be pregnant, a test is the only way to know. The NHS says most tests work from the first day of a missed period. Our article on ",
+          {
+            "postId": "pms",
+            "label": "PMS symptoms"
+          },
+          " compares premenstrual and early pregnancy signs in more detail."
+        ]
+      }
+    },
+    "what-helps": {
+      "title": "What helps with tiredness before your period",
+      "paragraphs": {
+        "first": "Small changes in the days before a period often make a difference. The Sleep Health Foundation and the NHS suggest:"
+      },
+      "items": {
+        "rest": "Give yourself more time to rest and sleep in the days before your period.",
+        "caffeine": "Cut back on caffeine and alcohol, especially later in the day.",
+        "light": "Get outside in daylight, and stay active with regular exercise.",
+        "food": "Eat regular, balanced meals with less sugar and salt.",
+        "iron": "If your periods are heavy, include iron-rich foods such as leafy greens, pulses, meat, fortified cereals and dried fruit."
+      },
+      "after": "The NHS notes that large amounts of tea, coffee and dairy can reduce how much iron you absorb, so it helps to keep them away from iron-rich meals or iron tablets."
+    },
+    "when-to-see-a-doctor": {
+      "title": "When tiredness needs a doctor",
+      "paragraphs": {
+        "first": "Premenstrual tiredness should ease within a few days of your period starting. See a GP if:"
+      },
+      "items": {
+        "all-month": "You feel exhausted most of the month, not only around your period.",
+        "anaemia": "You are breathless, have a pounding heartbeat or look paler than usual.",
+        "heavy": "Your periods are heavy, long or include large clots.",
+        "life": "Tiredness or poor sleep before your period is affecting work, study or relationships.",
+        "mood": "You feel very low, hopeless or anxious before your period."
+      },
+      "after": "Bringing a few months of notes helps: the Sleep Health Foundation suggests a daily diary of sleep and symptoms for about three months, with the days your period starts and ends."
+    },
+    "tracking": {
+      "title": "How to track tiredness and sleep",
+      "paragraphs": {
+        "first": "In Mochi you can log tiredness and trouble sleeping as symptoms, and add how many hours you slept. When you log less than six hours, Mochi turns sleepy too. After a few cycles you can see whether your tired days cluster before your period, during it or neither.",
+        "second": [
+          "That pattern is the most useful thing to show a doctor. If low mood comes with the tiredness, our guide on ",
+          {
+            "postId": "moods",
+            "label": "mood changes during your cycle"
+          },
+          " is a good next read."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "normal": {
+      "question": "Is it normal to be tired before your period?",
+      "answer": "Yes. Tiredness and sleep problems are common symptoms of PMS, and up to 7 in 10 women notice their sleep change just before a period. It should ease within a few days of bleeding starting."
+    },
+    "how-many-days": {
+      "question": "How many days before your period do you feel sleepy?",
+      "answer": "Sleep changes are most common 3 to 6 days before a period, according to the Sleep Health Foundation. PMS symptoms in general can start a week or two before."
+    },
+    "why": {
+      "question": "Why are you so tired the week before your period?",
+      "answer": "Progesterone falls before your period, which can disturb temperature control and make sleep less restful. Other PMS symptoms, like cramps or low mood, add to it."
+    },
+    "help": {
+      "question": "What helps period fatigue?",
+      "answer": "Extra rest in the days before your period, regular sleep times, less caffeine and alcohol, daylight and exercise. If your periods are heavy, ask a GP to check your iron."
+    },
+    "most-tired": {
+      "question": "At what point in your cycle are you most tired?",
+      "answer": "Many people feel most tired in the last few days before their period. If your periods are heavy, tiredness can also peak during or right after bleeding because of blood loss."
+    },
+    "pregnant": {
+      "question": "Am I tired before my period or pregnant?",
+      "answer": "Tiredness is common to both, so symptoms alone cannot tell you. If you could be pregnant, take a test from the first day your period is late."
+    },
+    "anaemia": {
+      "question": "Can heavy periods make you tired?",
+      "answer": "Yes. Heavy periods are one of the most common causes of iron deficiency anaemia, which causes tiredness, breathlessness and paler skin. A GP can check with a blood test."
+    },
+    "sleep-a-lot": {
+      "question": "Is it normal to sleep a lot before your period?",
+      "answer": "It can be. Sleeping more than usual is listed as a PMS symptom. If you are sleepy most of the month, or it affects daily life, see a doctor."
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "title": "Cansancio antes de la regla: por qué pasa y qué ayuda",
+  "description": "Por qué estás tan cansada antes de la regla, cómo cambian las hormonas y el sueño, cuándo una regla abundante baja el hierro, qué ayuda y cuándo ir al médico.",
+  "imageAlt": "Mochi, una mascota rosa, bosteza sobre su cojín bajo una mantita lavanda, con un antifaz subido y una luna creciente encima",
+  "intro": "Sentirte agotada en los días previos a la regla es muy habitual. El Office on Women's Health de Estados Unidos y el NHS británico incluyen el cansancio y los problemas de sueño entre los síntomas del síndrome premenstrual (SPM), y la Sleep Health Foundation australiana señala que hasta 7 de cada 10 mujeres notan cambios en el sueño justo antes de la regla. Aquí tienes por qué pasa, cuándo puede deberse a falta de hierro y qué suele ayudar.",
+  "sections": {
+    "why": {
+      "title": "¿Por qué tengo tanto cansancio antes de la regla?",
+      "paragraphs": {
+        "first": "En la segunda mitad del ciclo, después de la ovulación, la progesterona sube y luego cae de golpe en los días previos a la regla. La Sleep Health Foundation explica que esa caída puede alterar el control de la temperatura del cuerpo, lo que hace el sueño más ligero y menos reparador. También indica que en esta fase se reduce el sueño REM, la etapa en la que más se sueña.",
+        "second": "Así que parte del cansancio premenstrual es, sin más, dormir peor. Si a eso se suman otros síntomas del SPM como dolor, hinchazón, dolor de cabeza o bajón de ánimo, esos días pueden hacerse cuesta arriba aunque pases las mismas horas en la cama."
+      }
+    },
+    "timing": {
+      "title": "¿En qué momento del ciclo estás más cansada?",
+      "paragraphs": {
+        "first": "Para muchas, en los últimos días antes del sangrado. Según la Sleep Health Foundation, los cambios en el sueño son más frecuentes de 3 a 6 días antes de la regla, y el Office on Women's Health describe síntomas del SPM que empiezan una o dos semanas antes y desaparecen pocos días después de que baje la regla."
+      },
+      "table": {
+        "caption": "Cuándo aparece el cansancio y con qué suele estar relacionado, según la Sleep Health Foundation, el Office on Women's Health y el NHS",
+        "columns": ["Cuándo te sientes cansada", "Suele estar relacionado con"],
+        "rows": [
+          ["Una o dos semanas antes de la regla", "El SPM: el cansancio es uno de sus síntomas habituales."],
+          ["De 3 a 6 días antes de la regla", "Los cambios de sueño al bajar la progesterona."],
+          ["Durante una regla abundante", "La pérdida de sangre, que con el tiempo puede bajar el hierro."],
+          ["Casi todo el mes", "Probablemente no es el ciclo: conviene consultarlo."]
+        ]
+      },
+      "note": "Cada ciclo es distinto. Unos meses de notas mostrarán tu propio patrón mejor que cualquier tabla."
+    },
+    "sleep": {
+      "title": "Con sueño o sin poder dormir: las dos cosas son frecuentes",
+      "paragraphs": {
+        "first": "El cansancio premenstrual no es igual para todas. La Sleep Health Foundation describe a mujeres a las que les cuesta dormirse o seguir dormidas y duermen inquietas antes de la regla, y a otras que simplemente tienen mucho sueño durante el día. Para algunas, los problemas de sueño son su único síntoma del SPM.",
+        "second": "El Office on Women's Health incluye los problemas de sueño, dormir demasiado o demasiado poco, entre los síntomas del SPM. Si la semana antes de la regla necesitas una siesta por la tarde, no son imaginaciones tuyas."
+      }
+    },
+    "iron": {
+      "title": "Regla abundante y falta de hierro",
+      "paragraphs": {
+        "first": "Si el cansancio es peor durante o justo después de la regla y tus reglas son abundantes, la falta de hierro puede influir. El NHS señala la regla abundante como una de las causas más frecuentes de anemia ferropénica, cuyos síntomas principales son cansancio, falta de energía, falta de aire, palpitaciones, piel más pálida y dolor de cabeza.",
+        "second": "El NHS considera abundante la regla si necesitas cambiar la compresa o el tampón cada 1 o 2 horas, si dura más de 7 días o si expulsas coágulos de más de unos 2,5 cm. Con un simple análisis de sangre, tu médica puede comprobar el hierro y tratar tanto la anemia como la regla abundante.",
+        "third": [
+          "Nuestro artículo sobre ",
+          {
+            "postId": "bloodLoss",
+            "label": "cuánta sangre se pierde con la regla"
+          },
+          " explica cómo distinguir un flujo abundante de uno normal."
+        ]
+      }
+    },
+    "pregnancy": {
+      "title": "¿Cansancio de la regla o embarazo?",
+      "paragraphs": {
+        "first": "El cansancio también es una de las primeras señales de embarazo que recoge el NHS, junto con el retraso, el pecho sensible y las náuseas. Por eso es difícil distinguirlos en los días previos a la fecha de la regla.",
+        "second": [
+          "Si podrías estar embarazada, solo un test lo confirma. Según el NHS, la mayoría funcionan desde el primer día de retraso. Nuestro artículo sobre los ",
+          {
+            "postId": "pms",
+            "label": "síntomas premenstruales"
+          },
+          " compara con más detalle el SPM y las primeras señales de embarazo."
+        ]
+      }
+    },
+    "what-helps": {
+      "title": "Cansancio antes de la regla: cómo combatirlo",
+      "paragraphs": {
+        "first": "Pequeños cambios en los días previos a la regla suelen notarse. La Sleep Health Foundation y el NHS aconsejan:"
+      },
+      "items": {
+        "rest": "Reservar más tiempo para descansar y dormir los días antes de la regla.",
+        "caffeine": "Reducir la cafeína y el alcohol, sobre todo a última hora del día.",
+        "light": "Salir a la luz del día y mantener una actividad física regular.",
+        "food": "Comer de forma regular y equilibrada, con menos azúcar y sal.",
+        "iron": "Si tus reglas son abundantes, incluir alimentos ricos en hierro: verduras de hoja verde, legumbres, carne, cereales enriquecidos y fruta desecada."
+      },
+      "after": "El NHS recuerda que grandes cantidades de té, café y lácteos reducen la absorción del hierro, así que conviene separarlos de las comidas ricas en hierro o de los comprimidos de hierro."
+    },
+    "when-to-see-a-doctor": {
+      "title": "Cuándo consultar por el cansancio",
+      "paragraphs": {
+        "first": "El cansancio premenstrual debería aliviarse a los pocos días de empezar la regla. Pide cita con tu médica de cabecera o tu ginecóloga si:"
+      },
+      "items": {
+        "all-month": "Estás agotada casi todo el mes, no solo alrededor de la regla.",
+        "anaemia": "Te falta el aire, tienes palpitaciones o estás más pálida de lo normal.",
+        "heavy": "Tus reglas son abundantes, largas o con coágulos grandes.",
+        "life": "El cansancio o el mal sueño antes de la regla afectan a tu trabajo, tus estudios o tus relaciones.",
+        "mood": "Te sientes muy decaída, sin esperanza o ansiosa antes de la regla."
+      },
+      "after": "Llevar unos meses de notas ayuda mucho: la Sleep Health Foundation recomienda un diario de sueño y síntomas durante unos tres meses, con el inicio y el final de cada regla."
+    },
+    "tracking": {
+      "title": "Cómo seguir el cansancio y el sueño",
+      "paragraphs": {
+        "first": "En Mochi puedes anotar el cansancio y los problemas para dormir como síntomas, y añadir las horas que has dormido. Cuando anotas menos de seis horas, Mochi también se pone con sueño. Tras unos ciclos verás si tus días de cansancio se concentran antes de la regla, durante ella o en ninguno de los dos momentos.",
+        "second": [
+          "Ese patrón es lo más útil para enseñar a tu médica. Si el bajón de ánimo acompaña al cansancio, nuestro artículo sobre los ",
+          {
+            "postId": "moods",
+            "label": "cambios de humor en el ciclo"
+          },
+          " es una buena continuación."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "tired-when-due": {
+      "question": "¿Es normal estar muy cansada cuando me va a bajar la regla?",
+      "answer": "Sí. El cansancio y los problemas de sueño son síntomas frecuentes del SPM, y hasta 7 de cada 10 mujeres notan cambios en el sueño justo antes de la regla. Suele mejorar a los pocos días de empezar."
+    },
+    "sleepy": {
+      "question": "¿Por qué tengo mucho sueño antes de la regla?",
+      "answer": "La bajada de la progesterona puede alterar la temperatura del cuerpo y hacer el sueño menos reparador. Otros síntomas del SPM, como el dolor o el bajón de ánimo, se suman."
+    },
+    "symptoms": {
+      "question": "¿Qué síntomas da antes de venir la menstruación?",
+      "answer": "Son habituales el cansancio, los problemas de sueño, el pecho sensible, la hinchazón, el dolor, el dolor de cabeza y los cambios de humor. Suelen desaparecer pocos días después de empezar la regla."
+    },
+    "hormonal": {
+      "question": "¿Cómo es el cansancio hormonal?",
+      "answer": "Antes de la regla se nota como un sueño menos reparador, ganas de dormir durante el día o noches inquietas, a menudo con otros síntomas del SPM. Se alivia cuando empieza la regla."
+    },
+    "help": {
+      "question": "¿Cómo quitar el cansancio de la regla?",
+      "answer": "Descansa más los días previos, reduce cafeína y alcohol, sal a la luz del día y muévete. Si tus reglas son abundantes, pide a tu médica que te mire el hierro."
+    },
+    "pregnant": {
+      "question": "¿Cansancio antes de la regla o embarazo?",
+      "answer": "El cansancio aparece en los dos casos, así que los síntomas no bastan. Si podrías estar embarazada, haz un test desde el primer día de retraso."
+    },
+    "extreme": {
+      "question": "¿Una regla abundante puede dar cansancio extremo?",
+      "answer": "Sí. La regla abundante es una de las causas más frecuentes de anemia ferropénica, que produce cansancio, falta de aire y palidez. Un análisis de sangre lo aclara."
+    },
+    "how-many-days": {
+      "question": "¿Cuántos días antes de la regla aparece el cansancio?",
+      "answer": "Los cambios de sueño son más frecuentes de 3 a 6 días antes, según la Sleep Health Foundation. Los síntomas del SPM en general pueden empezar una o dos semanas antes."
+    }
+  }
+}
