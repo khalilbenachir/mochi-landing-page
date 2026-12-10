@@ -4,7 +4,7 @@ import { blogPath, isBlogLocale, parseBlogRoute } from "@/features/blog/locales"
 import { routing } from "@/i18n/routing";
 
 // No middleware emits an hreflang `Link` header: next-intl's would advertise every locale, while pages
-// declare only the indexed ones (see INDEXED_LOCALES) in their own <link rel="alternate"> tags.
+// declare their own <link rel="alternate"> tags (indexed site languages, every blog language).
 // Only the arrival homepage negotiates language. Content URLs remain explicit.
 const homepageMiddleware = createMiddleware({ ...routing, localeDetection: true, alternateLinks: false });
 const localizedMiddleware = createMiddleware({ ...routing, localeDetection: false, alternateLinks: false });

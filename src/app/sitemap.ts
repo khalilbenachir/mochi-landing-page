@@ -5,7 +5,7 @@ import { CALCULATOR_SLUG, OVULATION_CALCULATOR_SLUG } from "@/features/calculato
 import { BLOG_PAGE_SEGMENTS, BLOG_POSTS, postModifiedAt } from "@/features/blog/content/catalog";
 import { BLOG_LOCALES } from "@/features/blog/locales";
 import { blogAlternates } from "@/features/blog/metadata";
-import { indexedLanguages, INDEXED_LOCALES, isIndexedLocale, localePath, localeRoutePath, type AppLocale } from "@/i18n/routing";
+import { indexedLanguages, INDEXED_LOCALES, localePath, localeRoutePath, type AppLocale } from "@/i18n/routing";
 
 export const dynamic = "force-static";
 
@@ -23,12 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  // One entry per published, indexed translation, sharing the alternates the pages declare.
-  // Only indexable pages belong here: noindex languages and noindex posts are left out.
+  // One entry per published translation, sharing the alternates the pages declare. The blog is indexed in
+  // every published language; only noindex posts (product help) are left out.
   const blog: MetadataRoute.Sitemap = BLOG_PAGE_SEGMENTS.flatMap((segments) => {
     const post = BLOG_POSTS.find(({ slug }) => segments.length === 1 && segments[0] === slug);
     if (post?.noindex) return [];
-    return BLOG_LOCALES.filter(isIndexedLocale).map((locale) => {
+    return BLOG_LOCALES.map((locale) => {
       const { canonical, languages } = blogAlternates(locale, segments);
       return {
         url: canonical,

@@ -51,6 +51,7 @@ export function localeSwitchPath(locale: AppLocale, route = "") {
  * `noindex, follow`, absent from the sitemap and absent from every hreflang cluster. A young domain gets a
  * small crawl budget: concentrating it on fewer, stronger pages gets them indexed. Re-enable one language at a
  * time once these are indexed. Must include the default locale (it is every cluster's x-default).
+ * The blog is the exception: articles are indexed in every published language (see `blogAlternates`).
  */
 export const INDEXED_LOCALES = ["en", "fr"] as const satisfies readonly AppLocale[];
 
