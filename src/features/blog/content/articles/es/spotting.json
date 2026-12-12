@@ -1,0 +1,146 @@
+{
+  "title": "Sangrado entre reglas: causas y cuándo preocuparse",
+  "description": "Por qué puedes manchar entre reglas, qué indican el momento y el color, causas frecuentes, cuándo ir al médico y cómo anotar el manchado aparte de la regla.",
+  "imageAlt": "Mochi, una mascota rosa, mira con una lupa una pequeña gota rosa, junto a una cajita de salvaslips",
+  "intro": "El manchado, o spotting, es un sangrado leve fuera de la regla: unas gotas o una mancha marrón o rosa en la braga o el salvaslip. El NHS, el servicio de salud británico, aconseja consultar por cualquier sangrado entre reglas o después de las relaciones sexuales, y el portal australiano healthdirect dice lo mismo, aunque recuerda que muchas causas no son graves. Aquí tienes qué puede provocarlo, qué indica el momento del ciclo y cuándo conviene revisarlo.",
+  "sections": {
+    "what-is-spotting": {
+      "title": "¿Qué es el manchado entre reglas?",
+      "paragraphs": {
+        "first": "El sangrado intermenstrual es cualquier sangrado fuera de la regla habitual. Healthdirect lo describe como algo que va desde un manchado muy leve hasta un sangrado tan abundante como una regla, y que puede ocurrir una sola vez o repetirse.",
+        "second": "La diferencia con la regla está sobre todo en la cantidad. El manchado suele ser unas gotas que absorbe un salvaslip y no se convierte en un flujo constante en los días siguientes. El sangrado después de las relaciones sexuales es una categoría aparte y siempre merece una consulta médica."
+      }
+    },
+    "causes": {
+      "title": "¿Por qué se sangra entre reglas?",
+      "paragraphs": {
+        "first": "El NHS, healthdirect y nidirect, el portal de salud de Irlanda del Norte, citan muchas causas posibles. Las más frecuentes son:"
+      },
+      "items": {
+        "contraception": "Los anticonceptivos hormonales: píldora, parche, anillo, implante, inyección o DIU hormonal, sobre todo los tres primeros meses.",
+        "missed-pills": "Olvidar una píldora, un problema con el parche o el anillo, o vómitos o diarrea mientras tomas la píldora.",
+        "ovulation": "La ovulación: puede haber un manchado leve cuando se libera el óvulo.",
+        "hormones": "Los cambios hormonales de los primeros años de regla, la perimenopausia o el síndrome de ovario poliquístico (SOP).",
+        "pregnancy": "Un embarazo temprano, con el sangrado de implantación, o complicaciones como un embarazo ectópico.",
+        "infection": "Las infecciones, incluidas las de transmisión sexual como la clamidia.",
+        "growths": "Pequeños crecimientos dentro o alrededor del útero, como pólipos o miomas, y la endometriosis.",
+        "other": "El estrés, la píldora del día después, la sequedad vaginal o una lesión."
+      },
+      "after": "Con menos frecuencia, el sangrado entre reglas o tras las relaciones sexuales puede ser un signo de cáncer de cuello de útero o de útero. Por eso el NHS pide revisar cualquier sangrado poco habitual en lugar de ignorarlo."
+    },
+    "timing": {
+      "title": "Qué indica el momento del sangrado",
+      "paragraphs": {
+        "first": "Cuándo aparece el manchado suele ser la mejor pista sobre la causa. Anotar el día del ciclo y lo que cambió ese mes te ayudará a ti y a tu médica más que el color por sí solo."
+      },
+      "table": {
+        "caption": "Momento del manchado y causas que suelen asociarse, según el NHS, healthdirect y nidirect",
+        "columns": ["Cuándo aparece", "Suele estar relacionado con"],
+        "rows": [
+          ["Hacia la mitad del ciclo", "La ovulación, cuando se libera el óvulo."],
+          ["Los tres primeros meses de un anticonceptivo hormonal nuevo", "Sangrado intermenstrual, frecuente al principio."],
+          ["Tras olvidar una píldora o fallar el parche o el anillo", "La bajada de hormonas por la dosis olvidada."],
+          ["Hacia la fecha de la regla, si podrías estar embarazada", "Un embarazo temprano, con sangrado de implantación: haz un test."],
+          ["Después de las relaciones sexuales", "Cambios en el cuello del útero, pólipos, sequedad o una infección: consulta."]
+        ]
+      },
+      "note": "Esta tabla es una orientación, no un diagnóstico. Un manchado que se repite o viene con dolor debe revisarse, sea cuando sea."
+    },
+    "colour": {
+      "title": "Manchado marrón, rosa o rojo: ¿importa el color?",
+      "paragraphs": {
+        "first": "La Cleveland Clinic explica que la sangre marrón u oscura suele ser sangre más antigua, que tardó más en salir del cuerpo. Por eso el manchado justo antes o después de la regla suele ser marrón. El rosa suele indicar un poco de sangre mezclada con flujo vaginal, y el rojo vivo, un sangrado más reciente.",
+        "second": "El color no indica la causa. Un manchado por estrés, por la píldora o por un pólipo puede verse exactamente igual. Para saber si preocuparte, el momento, la frecuencia y los síntomas que lo acompañan dicen mucho más que el color."
+      }
+    },
+    "pregnancy": {
+      "title": "¿El manchado puede ser señal de embarazo?",
+      "paragraphs": {
+        "first": "Sí. El NHS menciona el sangrado de implantación, un pequeño sangrado que puede aparecer al inicio del embarazo. Si has tenido relaciones desde tu última regla y el manchado llega hacia la fecha prevista, un test de embarazo es la forma más rápida de salir de dudas. Según el NHS, la mayoría funcionan desde el primer día de retraso.",
+        "second": "Busca atención urgente si tienes un retraso, un sangrado poco habitual y dolor en el vientre. El NHS advierte que podría tratarse de un embarazo ectópico, que hay que revisar cuanto antes: en España, llama al 112.",
+        "third": [
+          "Si el test es negativo y la regla sigue sin llegar, nuestro artículo sobre el ",
+          {
+            "postId": "latePeriod",
+            "label": "retraso de la regla sin embarazo"
+          },
+          " repasa los motivos más habituales."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "¿Cuándo hay que preocuparse por el sangrado intermenstrual?",
+      "paragraphs": {
+        "first": "Healthdirect aconseja consultar por cualquier sangrado entre reglas: muchas causas son leves, pero algunas necesitan tratamiento. Pide cita con tu médica de cabecera, tu ginecóloga o en un centro de salud sexual si:"
+      },
+      "items": {
+        "any": "Sangras entre reglas de forma repetida, aunque sea poco.",
+        "after-sex": "Sangras después de las relaciones sexuales.",
+        "contraception": "El manchado con un anticonceptivo nuevo dura más de tres meses o te preocupa.",
+        "over-40": "Tienes más de 40 años y han empezado los sangrados entre reglas.",
+        "pain": "El manchado viene con dolor en la parte baja del vientre o durante las relaciones."
+      },
+      "after": "Llama al 112 si el sangrado es muy abundante o sientes que te vas a desmayar, o si tienes un retraso con sangrado y dolor de vientre."
+    },
+    "appointment": {
+      "title": "Qué pasa en la consulta",
+      "paragraphs": {
+        "first": "Según el NHS, el médico o la enfermera te preguntará por tus síntomas y tus antecedentes. Pueden ofrecerte un test de embarazo, un análisis de sangre, una prueba de infecciones de transmisión sexual, con muestra de orina o frotis, y una exploración de la vagina y el cuello del útero.",
+        "second": "Si la causa no está clara, pueden derivarte para una ecografía, una colposcopia para ver de cerca el cuello del útero o una histeroscopia para mirar dentro del útero. El tratamiento depende luego de la causa."
+      }
+    },
+    "tracking": {
+      "title": "Cómo anotar el manchado",
+      "paragraphs": {
+        "first": "Un día de manchado no es un día de regla. En Mochi lo anotas como manchado: queda en tu calendario sin mover el inicio de la regla ni la próxima previsión. Solo el flujo ligero, medio o abundante cuenta como regla.",
+        "second": [
+          "Anotar el manchado durante unos ciclos muestra si coincide con la ovulación, una píldora nueva o un olvido, y le da a tu médica fechas en lugar de suposiciones. Nuestros artículos sobre la ",
+          {
+            "postId": "irregular",
+            "label": "regla irregular"
+          },
+          " y el ",
+          {
+            "postId": "discharge",
+            "label": "flujo antes de la regla"
+          },
+          " tratan dos cosas que a menudo se confunden con el manchado."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "worry": {
+      "question": "¿Cuándo hay que preocuparse por el sangrado intermenstrual?",
+      "answer": "Consulta si se repite, aparece tras las relaciones, dura más de tres meses con un anticonceptivo nuevo o empieza después de los 40. Llama al 112 si es muy abundante, te mareas o tienes dolor con un retraso."
+    },
+    "why": {
+      "question": "¿Por qué se sangra entre las reglas?",
+      "answer": "Las causas más frecuentes son los anticonceptivos hormonales, olvidar la píldora, la ovulación, los cambios hormonales, el estrés, las infecciones y los pólipos o miomas. También un embarazo temprano."
+    },
+    "colour": {
+      "question": "¿Qué color tiene el sangrado intermenstrual?",
+      "answer": "Puede ser marrón, rosa o rojo. El marrón suele ser sangre más antigua y el rosa, sangre mezclada con flujo. El color no indica la causa, así que importan más el momento y los síntomas."
+    },
+    "period-or-not": {
+      "question": "¿Cómo saber si es la regla o un sangrado por otra cosa?",
+      "answer": "La regla llega hacia la fecha esperada y se convierte en un flujo constante durante varios días. El manchado suele ser unas gotas, fuera de esa fecha, que no aumentan."
+    },
+    "light": {
+      "question": "¿Es normal un sangrado leve fuera de la regla?",
+      "answer": "Puede serlo al empezar un anticonceptivo hormonal o en torno a la ovulación. Si se repite, aparece tras las relaciones o viene con dolor, consulta."
+    },
+    "pain": {
+      "question": "¿Sangrado entre reglas y dolor abdominal: es grave?",
+      "answer": "Puede tener causas leves, pero conviene consultar. Si además tienes un retraso, busca atención urgente: podría tratarse de un embarazo ectópico."
+    },
+    "perimenopause": {
+      "question": "¿Es normal sangrar entre reglas en la perimenopausia?",
+      "answer": "En los años previos a la menopausia los sangrados se vuelven más irregulares. Aun así, nidirect aconseja consultar cualquier sangrado entre reglas a partir de los 40."
+    },
+    "period-day": {
+      "question": "¿El manchado cuenta como día de regla?",
+      "answer": "No. El primer día del ciclo es el primer día de flujo real, no de manchado. En Mochi el manchado se anota aparte y no cambia el inicio de la regla ni las previsiones."
+    }
+  }
+}

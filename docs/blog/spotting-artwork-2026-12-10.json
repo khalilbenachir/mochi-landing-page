@@ -1,0 +1,16 @@
+{
+  "tool": "ChatGPT built-in image generation",
+  "generatedOn": "2026-12-10",
+  "file": "public/blog-art/spotting-mochi.webp",
+  "references": ["public/blog-art/pms-mochi.webp"],
+  "use": "Article hero, blog cards, related reading and generated social cards in all six languages",
+  "output": {
+    "format": "WebP",
+    "width": 1200,
+    "height": 800,
+    "quality": 82,
+    "transparent": true,
+    "note": "Trimmed to the alpha bounding box, fitted into 1120x740 and centred on a 1200x800 transparent canvas from 1536x1024."
+  },
+  "prompt": "Same character, same style and same cushion as the images you made in this chat. New scene for a blog article about spotting (light bleeding between periods). Mochi sits on the cushion with a calm, curious, attentive expression (soft eyes, small reassuring smile, pink cheeks), holding a small round cream magnifying glass and looking through it at one tiny pink droplet floating just in front of it. Beside Mochi on the right: a small pastel lavender box of panty liners (plain, no text, no symbols) with one folded pastel pink liner leaning against it. Floating around: a tiny pink heart and two little lavender sparkles. Gentle, reassuring, observant mood, not worried, not clinical. No numbers, no letters, no words, no logos anywhere. Landscape 3:2, Mochi left of centre, liner box right, generous margins, everything fully visible. Background: genuinely TRANSPARENT (alpha), no floor, no shadow panel, no backdrop. Clean antialiased cutout edges. Output only the illustration."
+}

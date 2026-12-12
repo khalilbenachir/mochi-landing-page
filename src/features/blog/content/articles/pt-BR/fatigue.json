@@ -1,0 +1,144 @@
+{
+  "title": "Cansaço antes da menstruação: por que acontece e o que ajuda",
+  "description": "Por que você fica tão cansada antes da menstruação, como hormônios e sono mudam, quando o fluxo intenso baixa o ferro e quando procurar um médico.",
+  "imageAlt": "Mochi, um mascote rosa, bocejando na sua almofada embaixo de uma mantinha lilás, com a máscara de dormir levantada e uma lua crescente acima",
+  "intro": "Ficar exausta nos dias antes da menstruação é muito comum. O Office on Women's Health, dos Estados Unidos, e o NHS, o serviço de saúde britânico, incluem o cansaço e os problemas de sono entre os sintomas da tensão pré-menstrual (TPM), e a Sleep Health Foundation, da Austrália, diz que até 7 em cada 10 mulheres percebem o sono mudar logo antes da menstruação. Veja por que isso acontece, quando pode ser falta de ferro e o que costuma ajudar.",
+  "sections": {
+    "why": {
+      "title": "Por que você se sente cansada antes da menstruação?",
+      "paragraphs": {
+        "first": "Na segunda metade do ciclo, depois da ovulação, a progesterona sobe e depois cai bastante nos dias antes da menstruação. A Sleep Health Foundation explica que essa queda pode atrapalhar o controle da temperatura do corpo, o que deixa o sono mais leve e menos reparador. Ela também aponta que o sono REM, a fase em que mais sonhamos, diminui nesse período.",
+        "second": "Então parte do cansaço pré-menstrual é simplesmente dormir pior. Some a isso outros sintomas da TPM, como cólica, inchaço, dor de cabeça ou desânimo, e esses dias pesam mesmo que você passe as mesmas horas na cama."
+      }
+    },
+    "timing": {
+      "title": "Em que momento do ciclo o cansaço é maior?",
+      "paragraphs": {
+        "first": "Para muitas, nos últimos dias antes de o sangramento começar. Segundo a Sleep Health Foundation, as mudanças no sono são mais comuns de 3 a 6 dias antes da menstruação, e o Office on Women's Health descreve sintomas da TPM que começam uma ou duas semanas antes e passam poucos dias depois que a menstruação desce."
+      },
+      "table": {
+        "caption": "Quando o cansaço aparece e com o que costuma estar ligado, segundo a Sleep Health Foundation, o Office on Women's Health e o NHS",
+        "columns": ["Quando você se sente cansada", "Costuma estar ligado a"],
+        "rows": [
+          ["Uma ou duas semanas antes da menstruação", "TPM: o cansaço é um dos sintomas comuns."],
+          ["De 3 a 6 dias antes da menstruação", "Mudanças no sono com a queda da progesterona."],
+          ["Durante uma menstruação intensa", "A perda de sangue, que com o tempo pode baixar o ferro."],
+          ["Quase o mês todo", "Provavelmente não é o ciclo: vale procurar um médico."]
+        ]
+      },
+      "note": "Cada ciclo é diferente. Alguns meses de anotações mostram o seu padrão melhor do que qualquer tabela."
+    },
+    "sleep": {
+      "title": "Com sono ou sem conseguir dormir: os dois são comuns",
+      "paragraphs": {
+        "first": "O cansaço pré-menstrual não é igual para todas. A Sleep Health Foundation descreve mulheres que têm dificuldade para pegar no sono ou continuar dormindo e dormem agitadas antes da menstruação, e outras que simplesmente sentem muito sono durante o dia. Para algumas, os problemas de sono são o único sintoma da TPM.",
+        "second": "O Office on Women's Health inclui os problemas de sono, dormir demais ou de menos, entre os sintomas da TPM. Se na semana antes da menstruação você precisa de um cochilo à tarde, não é impressão sua."
+      }
+    },
+    "iron": {
+      "title": "Menstruação intensa e falta de ferro",
+      "paragraphs": {
+        "first": "Se o cansaço é pior durante ou logo depois da menstruação e seu fluxo é intenso, a falta de ferro pode estar envolvida. O NHS aponta a menstruação intensa como uma das causas mais comuns de anemia por deficiência de ferro, cujos principais sintomas são cansaço, falta de energia, falta de ar, palpitações, pele mais pálida e dor de cabeça.",
+        "second": "O NHS considera a menstruação intensa quando você precisa trocar o absorvente ou o tampão a cada 1 ou 2 horas, quando ela dura mais de 7 dias ou quando saem coágulos maiores que cerca de 2,5 cm. Com um exame de sangue simples, sua médica pode checar o ferro e tratar tanto a anemia quanto o fluxo intenso.",
+        "third": [
+          "Nosso guia sobre ",
+          {
+            "postId": "bloodLoss",
+            "label": "quanto sangue se perde na menstruação"
+          },
+          " explica como diferenciar um fluxo intenso de um normal."
+        ]
+      }
+    },
+    "pregnancy": {
+      "title": "Cansaço da TPM ou gravidez?",
+      "paragraphs": {
+        "first": "O cansaço também é um dos primeiros sinais de gravidez listados pelo NHS, junto com o atraso, os seios sensíveis e o enjoo. Por isso é difícil diferenciar os dois nos dias antes da data esperada.",
+        "second": [
+          "Se houver chance de gravidez, só um teste confirma. Segundo o NHS, a maioria funciona a partir do primeiro dia de atraso. Nosso guia sobre ",
+          {
+            "postId": "pms",
+            "label": "sintomas de TPM"
+          },
+          " compara com mais detalhes a TPM e os primeiros sinais de gravidez."
+        ]
+      }
+    },
+    "what-helps": {
+      "title": "Como aliviar o cansaço da TPM?",
+      "paragraphs": {
+        "first": "Pequenos ajustes nos dias antes da menstruação costumam fazer diferença. A Sleep Health Foundation e o NHS sugerem:"
+      },
+      "items": {
+        "rest": "Reservar mais tempo para descansar e dormir nos dias antes da menstruação.",
+        "caffeine": "Diminuir a cafeína e o álcool, principalmente no fim do dia.",
+        "light": "Pegar luz do dia e manter uma atividade física regular.",
+        "food": "Comer em horários regulares e de forma equilibrada, com menos açúcar e sal.",
+        "iron": "Se seu fluxo é intenso, incluir alimentos ricos em ferro, como verduras verde-escuras, feijão e lentilha, carne, cereais enriquecidos e frutas secas."
+      },
+      "after": "O NHS lembra que grandes quantidades de chá, café e laticínios reduzem a absorção de ferro, então é melhor afastá-los das refeições ricas em ferro ou dos comprimidos de ferro."
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando procurar um médico pelo cansaço",
+      "paragraphs": {
+        "first": "O cansaço pré-menstrual deve melhorar poucos dias depois que a menstruação começa. Marque uma consulta com sua ginecologista ou clínica geral se:"
+      },
+      "items": {
+        "all-month": "Você se sente exausta quase o mês todo, não só perto da menstruação.",
+        "anaemia": "Você tem falta de ar, palpitações ou está mais pálida que o normal.",
+        "heavy": "Sua menstruação é intensa, longa ou tem coágulos grandes.",
+        "life": "O cansaço ou o sono ruim antes da menstruação atrapalham seu trabalho, seus estudos ou seus relacionamentos.",
+        "mood": "Você se sente muito para baixo, sem esperança ou ansiosa antes da menstruação."
+      },
+      "after": "Levar alguns meses de anotações ajuda muito: a Sleep Health Foundation sugere um diário de sono e sintomas por cerca de três meses, com o início e o fim de cada menstruação."
+    },
+    "tracking": {
+      "title": "Como acompanhar o cansaço e o sono",
+      "paragraphs": {
+        "first": "No Mochi você pode registrar cansaço e dificuldade para dormir como sintomas e anotar quantas horas dormiu. Quando você registra menos de seis horas, o Mochi também fica com sono. Depois de alguns ciclos, dá para ver se os dias de cansaço se concentram antes da menstruação, durante ou em nenhum dos dois.",
+        "second": [
+          "Esse padrão é o que mais ajuda a médica. Se o desânimo vem junto com o cansaço, nosso guia sobre ",
+          {
+            "postId": "moods",
+            "label": "mudanças de humor no ciclo"
+          },
+          " é uma boa próxima leitura."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "common": {
+      "question": "A fadiga menstrual é comum?",
+      "answer": "É, sim. Cansaço e problemas de sono são sintomas frequentes da TPM, e até 7 em cada 10 mulheres percebem o sono mudar logo antes da menstruação. Costuma melhorar poucos dias depois que ela desce."
+    },
+    "three-days": {
+      "question": "Quais os sintomas 3 dias antes da menstruação?",
+      "answer": "É comum sentir mais cansaço e dormir pior, já que o sono muda mais de 3 a 6 dias antes. Inchaço, seios sensíveis, cólica e irritabilidade também aparecem bastante."
+    },
+    "relief": {
+      "question": "Como aliviar o cansaço da TPM?",
+      "answer": "Descanse mais nos dias antes, diminua cafeína e álcool, pegue luz do dia e se movimente. Se seu fluxo é intenso, peça à sua médica para checar o ferro."
+    },
+    "week": {
+      "question": "Como o corpo fica 1 semana antes de menstruar?",
+      "answer": "Muitas sentem cansaço, sono diferente, inchaço, seios sensíveis e mudanças de humor, já que os sintomas da TPM podem começar uma ou duas semanas antes."
+    },
+    "weakness": {
+      "question": "É normal sentir fraqueza antes da menstruação?",
+      "answer": "Um pouco de cansaço é comum. Fraqueza forte, falta de ar ou palidez, principalmente com fluxo intenso, podem indicar anemia: procure um médico para um exame de sangue."
+    },
+    "sleepy": {
+      "question": "Por que dá muito sono antes da menstruação?",
+      "answer": "A queda da progesterona pode atrapalhar a temperatura do corpo e deixar o sono menos reparador. Dormir mais que o normal é um dos sintomas listados da TPM."
+    },
+    "pregnant": {
+      "question": "Cansaço antes da menstruação pode ser gravidez?",
+      "answer": "O cansaço aparece nos dois casos, então os sintomas não bastam. Se houver chance de gravidez, faça um teste a partir do primeiro dia de atraso."
+    },
+    "what-to-do": {
+      "question": "Fadiga menstrual: o que fazer?",
+      "answer": "Anote quando ela aparece por alguns ciclos e ajuste descanso, cafeína e atividade física nesses dias. Se durar o mês todo ou vier com fluxo intenso, procure um médico."
+    }
+  }
+}

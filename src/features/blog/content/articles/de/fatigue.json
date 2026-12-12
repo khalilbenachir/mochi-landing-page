@@ -1,0 +1,144 @@
+{
+  "title": "Müde vor der Periode: Warum und was hilft",
+  "description": "Warum du vor der Periode so müde bist, wie Hormone den Schlaf verändern, wann eine starke Periode zu Eisenmangel führt und wann du zur Ärztin solltest.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, gähnt auf seinem Kissen unter einer kleinen lavendelfarbenen Decke, mit hochgeschobener Schlafmaske und einer Mondsichel darüber",
+  "intro": "In den Tagen vor der Periode völlig erschöpft zu sein, ist sehr verbreitet. Das US-amerikanische Office on Women's Health und der britische NHS zählen Müdigkeit und Schlafprobleme zu den Beschwerden des prämenstruellen Syndroms (PMS), und die australische Sleep Health Foundation berichtet, dass bis zu 7 von 10 Frauen kurz vor der Periode einen veränderten Schlaf bemerken. Hier erfährst du, woher das kommt, wann eher Eisenmangel dahintersteckt und was hilft.",
+  "sections": {
+    "why": {
+      "title": "Warum bin ich vor der Periode so schlapp?",
+      "paragraphs": {
+        "first": "In der zweiten Zyklushälfte, nach dem Eisprung, steigt das Progesteron und fällt in den Tagen vor der Periode deutlich ab. Die Sleep Health Foundation erklärt, dass dieser Abfall die Temperaturregulierung des Körpers stören kann, wodurch der Schlaf leichter und weniger erholsam wird. Außerdem nimmt in dieser Phase der REM-Schlaf ab, die Schlafphase, in der wir am meisten träumen.",
+        "second": "Ein Teil der Müdigkeit vor der Periode ist also schlicht schlechterer Schlaf. Kommen weitere PMS-Beschwerden wie Krämpfe, Blähungen, Kopfschmerzen oder gedrückte Stimmung dazu, fühlen sich diese Tage schwer an, auch wenn du genauso lange im Bett liegst wie sonst."
+      }
+    },
+    "timing": {
+      "title": "Wann im Zyklus ist man besonders müde?",
+      "paragraphs": {
+        "first": "Bei vielen sind es die letzten Tage vor der Blutung. Laut Sleep Health Foundation verändert sich der Schlaf am häufigsten 3 bis 6 Tage vor der Periode, und das Office on Women's Health beschreibt PMS-Beschwerden, die ein bis zwei Wochen vorher beginnen und wenige Tage nach Einsetzen der Periode abklingen."
+      },
+      "table": {
+        "caption": "Wann die Müdigkeit auftritt und womit sie oft zusammenhängt, nach Sleep Health Foundation, Office on Women's Health und NHS",
+        "columns": ["Wann du müde bist", "Häufig verbunden mit"],
+        "rows": [
+          ["Ein bis zwei Wochen vor der Periode", "PMS: Müdigkeit ist eine typische Beschwerde."],
+          ["3 bis 6 Tage vor der Periode", "Schlafveränderungen, wenn das Progesteron sinkt."],
+          ["Während einer starken Periode", "Dem Blutverlust, der auf Dauer den Eisenspiegel senken kann."],
+          ["Fast den ganzen Monat", "Wohl nicht dem Zyklus: besser ärztlich abklären lassen."]
+        ]
+      },
+      "note": "Jeder Zyklus ist anders. Ein paar Monate Notizen zeigen dein eigenes Muster besser als jede Tabelle."
+    },
+    "sleep": {
+      "title": "Schläfrig oder schlaflos: beides ist häufig",
+      "paragraphs": {
+        "first": "Müdigkeit vor der Periode sieht nicht bei allen gleich aus. Die Sleep Health Foundation beschreibt Frauen, die vor der Periode schwer einschlafen oder durchschlafen und unruhig schlafen, und andere, die tagsüber einfach sehr schläfrig sind. Bei manchen sind Schlafprobleme sogar das einzige PMS-Symptom.",
+        "second": "Das Office on Women's Health zählt Schlafprobleme, also zu viel oder zu wenig Schlaf, zu den Beschwerden des PMS. Wenn du in der Woche vor deiner Periode nachmittags einen Mittagsschlaf brauchst, bildest du dir das nicht ein."
+      }
+    },
+    "iron": {
+      "title": "Starke Periode und Eisenmangel",
+      "paragraphs": {
+        "first": "Ist die Müdigkeit während oder direkt nach der Periode am schlimmsten und deine Blutung stark, kann Eisenmangel mitspielen. Der NHS nennt eine starke Periode als eine der häufigsten Ursachen für Eisenmangelanämie. Typische Anzeichen sind Müdigkeit, Energiemangel, Kurzatmigkeit, Herzklopfen, blassere Haut und Kopfschmerzen.",
+        "second": "Als stark gilt die Periode laut NHS, wenn du Binde oder Tampon alle 1 bis 2 Stunden wechseln musst, die Blutung länger als 7 Tage dauert oder Blutklumpen größer als etwa 2,5 cm abgehen. Mit einem einfachen Bluttest kann deine Ärztin den Eisenwert prüfen und sowohl die Anämie als auch die starke Periode behandeln.",
+        "third": [
+          "In unserem Artikel darüber, ",
+          {
+            "postId": "bloodLoss",
+            "label": "wie viel Blut du bei der Periode verlierst"
+          },
+          ", erfährst du, wie du eine starke von einer normalen Blutung unterscheidest."
+        ]
+      }
+    },
+    "pregnancy": {
+      "title": "Müde vor der Periode oder schwanger?",
+      "paragraphs": {
+        "first": "Müdigkeit gehört laut NHS auch zu den frühen Anzeichen einer Schwangerschaft, neben dem Ausbleiben der Periode, empfindlichen Brüsten und Übelkeit. In den Tagen vor dem erwarteten Periodenbeginn lässt sich beides deshalb kaum unterscheiden.",
+        "second": [
+          "Wenn du schwanger sein könntest, bringt nur ein Test Gewissheit. Laut NHS funktionieren die meisten Tests ab dem ersten Tag der ausbleibenden Periode. Unser Artikel über ",
+          {
+            "postId": "pms",
+            "label": "PMS-Symptome"
+          },
+          " vergleicht PMS und frühe Schwangerschaftsanzeichen genauer."
+        ]
+      }
+    },
+    "what-helps": {
+      "title": "Was kann man gegen Müdigkeit vor der Periode tun?",
+      "paragraphs": {
+        "first": "Kleine Anpassungen in den Tagen vor der Periode machen oft einen Unterschied. Die Sleep Health Foundation und der NHS empfehlen:"
+      },
+      "items": {
+        "rest": "Plane in den Tagen vor der Periode mehr Zeit für Ruhe und Schlaf ein.",
+        "caffeine": "Trink weniger Koffein und Alkohol, besonders am späteren Tag.",
+        "light": "Geh bei Tageslicht nach draußen und bleib regelmäßig in Bewegung.",
+        "food": "Iss regelmäßig und ausgewogen, mit weniger Zucker und Salz.",
+        "iron": "Bei starker Periode: Setz auf eisenreiche Lebensmittel wie grünes Blattgemüse, Hülsenfrüchte, Fleisch, angereicherte Getreideprodukte und Trockenobst."
+      },
+      "after": "Der NHS weist darauf hin, dass große Mengen Tee, Kaffee und Milchprodukte die Eisenaufnahme verringern. Am besten trennst du sie zeitlich von eisenreichen Mahlzeiten oder Eisentabletten."
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann solltest du wegen Müdigkeit zur Ärztin?",
+      "paragraphs": {
+        "first": "Die Müdigkeit vor der Periode sollte wenige Tage nach Beginn der Blutung nachlassen. Geh zu deiner Hausärztin oder Frauenärztin, wenn:"
+      },
+      "items": {
+        "all-month": "Du fast den ganzen Monat erschöpft bist, nicht nur rund um die Periode.",
+        "anaemia": "Du kurzatmig bist, Herzklopfen hast oder blasser aussiehst als sonst.",
+        "heavy": "Deine Periode stark ist, lange dauert oder große Blutklumpen enthält.",
+        "life": "Müdigkeit oder schlechter Schlaf vor der Periode deine Arbeit, Ausbildung oder Beziehungen beeinträchtigen.",
+        "mood": "Du dich vor der Periode sehr niedergeschlagen, hoffnungslos oder ängstlich fühlst."
+      },
+      "after": "Notizen aus ein paar Monaten helfen sehr: Die Sleep Health Foundation empfiehlt ein tägliches Schlaf- und Symptomtagebuch über etwa drei Monate, mit Beginn und Ende der Periode."
+    },
+    "tracking": {
+      "title": "Müdigkeit und Schlaf im Blick behalten",
+      "paragraphs": {
+        "first": "In Mochi kannst du Müdigkeit und Schlafprobleme als Symptome eintragen und deine Schlafstunden ergänzen. Wenn du weniger als sechs Stunden einträgst, wird auch Mochi müde. Nach ein paar Zyklen siehst du, ob sich deine müden Tage vor der Periode häufen, währenddessen oder gar nicht.",
+        "second": [
+          "Genau dieses Muster ist für die Ärztin am hilfreichsten. Kommt gedrückte Stimmung dazu, lies als Nächstes unseren Artikel über ",
+          {
+            "postId": "moods",
+            "label": "Stimmungsschwankungen im Zyklus"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "sleep-a-lot": {
+      "question": "Ist es normal, vor der Periode viel zu schlafen?",
+      "answer": "Ja, mehr Schlaf als sonst zählt zu den PMS-Beschwerden. Bist du fast den ganzen Monat schläfrig oder schränkt es deinen Alltag ein, lass es ärztlich abklären."
+    },
+    "when": {
+      "question": "Wann im Zyklus ist man besonders müde?",
+      "answer": "Viele sind in den letzten Tagen vor der Periode am müdesten, laut Sleep Health Foundation besonders 3 bis 6 Tage vorher. Bei starker Blutung kann die Müdigkeit auch während der Periode ihren Höhepunkt haben."
+    },
+    "why": {
+      "question": "Warum bin ich vor der Periode so schlapp?",
+      "answer": "Das sinkende Progesteron kann die Temperaturregulierung stören und den Schlaf weniger erholsam machen. Andere PMS-Beschwerden wie Krämpfe oder gedrückte Stimmung kommen dazu."
+    },
+    "three-days": {
+      "question": "Wie fühlt man sich 3 Tage vor der Periode?",
+      "answer": "Oft müder als sonst, mit unruhigerem Schlaf. Dazu kommen häufig Blähungen, empfindliche Brüste, Krämpfe oder Reizbarkeit. Das legt sich meist, wenn die Periode beginnt."
+    },
+    "help": {
+      "question": "Was kann man gegen Müdigkeit vor der Periode tun?",
+      "answer": "Mehr Ruhe in den Tagen davor, weniger Koffein und Alkohol, Tageslicht und Bewegung. Bei starker Periode solltest du deinen Eisenwert ärztlich prüfen lassen."
+    },
+    "pregnant": {
+      "question": "Extreme Müdigkeit vor der Periode: Kann ich schwanger sein?",
+      "answer": "Müdigkeit kommt bei beidem vor, die Beschwerden allein verraten es nicht. Wenn du schwanger sein könntest, mach ab dem ersten Tag der ausbleibenden Periode einen Test."
+    },
+    "anaemia": {
+      "question": "Kann eine starke Periode müde machen?",
+      "answer": "Ja. Eine starke Periode ist eine der häufigsten Ursachen für Eisenmangelanämie, die zu Müdigkeit, Kurzatmigkeit und blasser Haut führt. Ein Bluttest bringt Klarheit."
+    },
+    "menopause": {
+      "question": "Extreme Müdigkeit vor der Periode in den Wechseljahren: normal?",
+      "answer": "PMS kann laut Office on Women's Health Ende 30 und in den 40ern stärker werden. Hält die Müdigkeit den ganzen Monat an, sprich mit deiner Ärztin."
+    }
+  }
+}

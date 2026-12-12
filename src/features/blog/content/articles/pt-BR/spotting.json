@@ -1,0 +1,146 @@
+{
+  "title": "Sangramento entre menstruações: causas e quando se preocupar",
+  "description": "Por que acontece o escape entre menstruações, o que o momento e a cor indicam, causas comuns, quando procurar um médico e como anotar o escape no app.",
+  "imageAlt": "Mochi, um mascote rosa, olhando com uma lupa para uma pequena gota rosa, ao lado de uma caixinha de protetores diários",
+  "intro": "O escape é um sangramento leve fora da menstruação: algumas gotas ou uma mancha marrom ou rosa na calcinha ou no protetor diário. O NHS, o serviço de saúde britânico, recomenda procurar atendimento para qualquer sangramento entre menstruações ou depois da relação sexual, e o portal australiano healthdirect diz o mesmo, lembrando que muitas causas não são graves. Veja o que pode provocar, o que o momento do ciclo indica e quando vale investigar.",
+  "sections": {
+    "what-is-spotting": {
+      "title": "O que é escape?",
+      "paragraphs": {
+        "first": "Sangramento intermenstrual é qualquer sangramento fora da menstruação normal. O healthdirect descreve desde um escape bem leve até um sangramento tão forte quanto uma menstruação, que pode acontecer uma vez só ou se repetir.",
+        "second": "A diferença para a menstruação está principalmente na quantidade. O escape costuma ser algumas gotas que um protetor diário resolve, e não vira um fluxo contínuo nos dias seguintes. Sangramento depois da relação sexual é uma categoria à parte e sempre merece uma avaliação médica."
+      }
+    },
+    "causes": {
+      "title": "Sangramento fora do período menstrual: o que pode ser?",
+      "paragraphs": {
+        "first": "O NHS, o healthdirect e o nidirect, portal de saúde da Irlanda do Norte, listam muitas causas possíveis. As mais comuns são:"
+      },
+      "items": {
+        "contraception": "Anticoncepcionais hormonais: pílula, adesivo, anel, implante, injeção ou DIU hormonal, principalmente nos três primeiros meses.",
+        "missed-pills": "Esquecer a pílula, um problema com o adesivo ou o anel, ou vômito ou diarreia enquanto toma a pílula.",
+        "ovulation": "A ovulação: pode haver um escape leve quando o óvulo é liberado.",
+        "hormones": "Mudanças hormonais nos primeiros anos de menstruação, na perimenopausa ou na síndrome dos ovários policísticos (SOP).",
+        "pregnancy": "Gravidez no início, com o sangramento de implantação, ou complicações como uma gravidez ectópica.",
+        "infection": "Infecções, incluindo as sexualmente transmissíveis, como a clamídia.",
+        "growths": "Pequenos crescimentos dentro ou ao redor do útero, como pólipos ou miomas, e a endometriose.",
+        "other": "Estresse, a pílula do dia seguinte, ressecamento vaginal ou uma lesão."
+      },
+      "after": "Com menos frequência, o sangramento entre menstruações ou depois da relação pode ser sinal de câncer de colo do útero ou de útero. Por isso o NHS pede que qualquer sangramento fora do comum seja investigado, em vez de ignorado."
+    },
+    "timing": {
+      "title": "O que o momento do sangramento indica",
+      "paragraphs": {
+        "first": "Quando o escape aparece costuma ser a melhor pista da causa. Anotar o dia do ciclo e o que mudou naquele mês ajuda você e sua médica mais do que a cor sozinha."
+      },
+      "table": {
+        "caption": "Momento do escape e causas que costumam estar ligadas, segundo o NHS, o healthdirect e o nidirect",
+        "columns": ["Quando acontece", "Costuma estar ligado a"],
+        "rows": [
+          ["Por volta do meio do ciclo", "Ovulação, quando o óvulo é liberado."],
+          ["Nos três primeiros meses de um anticoncepcional hormonal novo", "Sangramento de escape, comum no começo."],
+          ["Depois de esquecer a pílula ou errar com o adesivo ou o anel", "A queda de hormônios pela dose esquecida."],
+          ["Perto da data da menstruação, se houver chance de gravidez", "Gravidez no início, com sangramento de implantação: faça um teste."],
+          ["Depois da relação sexual", "Alterações no colo do útero, pólipos, ressecamento ou infecção: procure um médico."]
+        ]
+      },
+      "note": "Esta tabela é uma orientação, não um diagnóstico. Um escape que se repete ou vem com dor precisa ser avaliado, seja quando for."
+    },
+    "colour": {
+      "title": "Escape marrom, rosa ou vermelho: a cor importa?",
+      "paragraphs": {
+        "first": "A Cleveland Clinic explica que o sangue marrom ou escuro costuma ser sangue mais antigo, que demorou mais para sair do corpo. Por isso o escape logo antes ou depois da menstruação muitas vezes é marrom. O rosa costuma ser um pouco de sangue misturado com a secreção vaginal, e o vermelho vivo, um sangramento mais recente.",
+        "second": "A cor não mostra a causa. Um escape por estresse, pela pílula ou por um pólipo pode ter exatamente a mesma aparência. Para saber se é preciso se preocupar, o momento, a frequência e os sintomas que vêm junto dizem muito mais do que a cor."
+      }
+    },
+    "pregnancy": {
+      "title": "Sangramento fora do período menstrual pode ser gravidez?",
+      "paragraphs": {
+        "first": "Pode. O NHS cita o sangramento de implantação, um pequeno sangramento que pode acontecer bem no começo da gravidez. Se você teve relação desde a última menstruação e o escape veio perto da data esperada, um teste de gravidez é o jeito mais rápido de saber. Segundo o NHS, a maioria dos testes funciona a partir do primeiro dia de atraso.",
+        "second": "Procure atendimento urgente se a menstruação atrasou e você tem um sangramento fora do comum com dor na barriga. O NHS alerta que pode ser uma gravidez ectópica, que precisa ser avaliada o quanto antes: vá a um pronto-socorro ou ligue para o SAMU, 192.",
+        "third": [
+          "Se o teste deu negativo e a menstruação continua sem descer, nosso guia sobre ",
+          {
+            "postId": "latePeriod",
+            "label": "menstruação atrasada sem gravidez"
+          },
+          " traz os motivos mais comuns."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando o sangramento de escape é preocupante?",
+      "paragraphs": {
+        "first": "O healthdirect recomenda procurar um médico por qualquer sangramento entre menstruações: muitas causas são simples, mas algumas precisam de tratamento. Marque uma consulta com sua ginecologista ou na unidade de saúde se:"
+      },
+      "items": {
+        "any": "Você sangra entre as menstruações com frequência, mesmo que pouco.",
+        "after-sex": "Você sangra depois da relação sexual.",
+        "contraception": "O escape com um anticoncepcional novo dura mais de três meses ou preocupa você.",
+        "over-40": "Você tem mais de 40 anos e começou a ter sangramento entre menstruações.",
+        "pain": "O escape vem com dor no pé da barriga ou durante a relação."
+      },
+      "after": "Procure um pronto-socorro ou ligue 192 se o sangramento for muito forte ou você sentir que vai desmaiar, ou se a menstruação atrasou e você tem sangramento com dor na barriga."
+    },
+    "appointment": {
+      "title": "Como é a consulta",
+      "paragraphs": {
+        "first": "Segundo o NHS, o médico ou a enfermeira vai perguntar sobre seus sintomas e seu histórico. Podem pedir um teste de gravidez, um exame de sangue, um teste para infecções sexualmente transmissíveis, com amostra de urina ou coleta de secreção, e um exame da vagina e do colo do útero.",
+        "second": "Se a causa não ficar clara, você pode ser encaminhada para um ultrassom, uma colposcopia para olhar o colo do útero de perto ou uma histeroscopia para ver o interior do útero. O tratamento depende da causa."
+      }
+    },
+    "tracking": {
+      "title": "Como anotar o escape",
+      "paragraphs": {
+        "first": "Dia de escape não é dia de menstruação. No Mochi você registra como escape: ele fica no seu calendário sem mudar o início da menstruação nem a próxima previsão. Só o fluxo leve, médio ou intenso conta como menstruação.",
+        "second": [
+          "Anotar o escape por alguns ciclos mostra se ele coincide com a ovulação, uma pílula nova ou um esquecimento, e dá à sua médica datas em vez de palpites. Nossos guias sobre ",
+          {
+            "postId": "irregular",
+            "label": "menstruação irregular"
+          },
+          " e ",
+          {
+            "postId": "discharge",
+            "label": "corrimento antes da menstruação"
+          },
+          " falam de duas coisas que muitas vezes são confundidas com escape."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "worrying": {
+      "question": "Quando o sangramento é preocupante?",
+      "answer": "Procure um médico se o sangramento entre menstruações se repete, vem depois da relação, dura mais de três meses com um anticoncepcional novo ou começa depois dos 40. Sangramento forte, desmaio ou dor com atraso pedem atendimento urgente."
+    },
+    "not-menstruating": {
+      "question": "Estou sangrando e não estou menstruada. O que pode ser?",
+      "answer": "As causas mais comuns são anticoncepcional hormonal, esquecer a pílula, ovulação, mudanças hormonais, estresse, infecções e pólipos ou miomas. Se houver chance de gravidez, faça um teste."
+    },
+    "cramps": {
+      "question": "Sangramento fora do período menstrual com cólica é normal?",
+      "answer": "Pode acontecer na ovulação, mas vale procurar um médico. Se a menstruação estiver atrasada, procure atendimento urgente: pode ser uma gravidez ectópica."
+    },
+    "pregnancy": {
+      "question": "Sangramento fora do período menstrual pode ser gravidez?",
+      "answer": "Pode. O sangramento de implantação acontece no começo da gravidez. Faça um teste a partir do dia em que a menstruação deveria descer, e procure atendimento se tiver dor."
+    },
+    "pill": {
+      "question": "Sangramento fora do período tomando anticoncepcional é normal?",
+      "answer": "É comum nos três primeiros meses de um anticoncepcional novo e depois de esquecer comprimidos. Se durar mais que isso ou preocupar você, converse com sua ginecologista."
+    },
+    "brown": {
+      "question": "O que significa sangramento marrom fora da menstruação?",
+      "answer": "Marrom costuma ser sangue mais antigo, muitas vezes logo antes ou depois da menstruação. A cor não mostra a causa, então o momento e a frequência importam mais."
+    },
+    "bright-red": {
+      "question": "Sangramento vermelho vivo fora do período menstrual é grave?",
+      "answer": "Vermelho vivo indica sangramento mais recente, mas não diz a causa. Se for forte, vier com dor ou se repetir, procure um médico."
+    },
+    "period-day": {
+      "question": "Escape conta como dia de menstruação?",
+      "answer": "Não. O primeiro dia do ciclo é o primeiro dia de fluxo de verdade, não de escape. No Mochi o escape é registrado à parte e não muda o início da menstruação nem as previsões."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tool": "ChatGPT built-in image generation",
+  "generatedOn": "2026-12-10",
+  "file": "public/blog-art/tired-before-period-mochi.webp",
+  "references": ["public/blog-art/pms-mochi.webp"],
+  "use": "Article hero, blog cards, related reading and generated social cards in all six languages",
+  "output": {
+    "format": "WebP",
+    "width": 1200,
+    "height": 800,
+    "quality": 82,
+    "transparent": true,
+    "note": "Trimmed to the alpha bounding box, fitted into 1120x740 and centred on a 1200x800 transparent canvas from 1536x1024."
+  },
+  "prompt": "Same character, same style and same cushion as the images you made in this chat. New scene for a blog article about feeling tired before your period. Mochi sits on the cushion under a small soft lavender blanket draped over its shoulders, mid-yawn with eyes closed and a tiny open mouth, pink cheeks, one tiny hand near its mouth, and a pastel pink sleep mask pushed up on top of its head. Beside Mochi on the right: a small round cream pillow and a little pastel lavender alarm-free bedside lamp glowing softly (no clock, no numbers). Above: a tiny lavender crescent moon and three small floating 'z'-free sleepy bubbles (simple round pastel circles, no letters). Cozy, gentle, restful mood, not sad, not clinical. No numbers, no letters, no words, no logos anywhere. Landscape 3:2, Mochi left of centre, pillow and lamp right, generous margins, everything fully visible. Background: genuinely TRANSPARENT (alpha), no floor, no shadow panel, no backdrop. Clean antialiased cutout edges. Output only the illustration."
+}

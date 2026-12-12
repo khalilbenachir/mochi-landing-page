@@ -1,0 +1,144 @@
+{
+  "title": "Fatigue avant les règles : pourquoi et que faire",
+  "description": "Pourquoi on est si fatiguée avant les règles, le rôle des hormones et du sommeil, quand des règles abondantes font baisser le fer et quand consulter.",
+  "imageAlt": "Mochi, une mascotte rose, qui bâille sur son coussin sous une petite couverture lavande, un masque de nuit relevé et un croissant de lune au-dessus",
+  "intro": "Se sentir épuisée dans les jours qui précèdent les règles est très courant. L'Office on Women's Health américain et le NHS britannique citent la fatigue et les troubles du sommeil parmi les symptômes du syndrome prémenstruel (SPM), et la Sleep Health Foundation australienne indique que jusqu'à 7 femmes sur 10 voient leur sommeil changer juste avant les règles. Voici pourquoi, quand la fatigue peut plutôt venir d'un manque de fer, et ce qui aide.",
+  "sections": {
+    "why": {
+      "title": "Pourquoi est-on si fatiguée avant les règles ?",
+      "paragraphs": {
+        "first": "Dans la deuxième moitié du cycle, après l'ovulation, la progestérone augmente puis chute nettement dans les jours qui précèdent les règles. La Sleep Health Foundation explique que cette baisse perturbe la régulation de la température du corps, ce qui rend le sommeil plus léger et moins réparateur. Elle note aussi que le sommeil paradoxal, la phase des rêves, diminue pendant cette période.",
+        "second": "Une partie de la fatigue prémenstruelle vient donc simplement d'un sommeil de moins bonne qualité. Si l'on ajoute d'autres symptômes du SPM comme les crampes, les ballonnements, les maux de tête ou le moral en baisse, ces jours-là peuvent peser lourd même sans dormir moins longtemps."
+      }
+    },
+    "timing": {
+      "title": "À quel moment du cycle est-on le plus fatiguée ?",
+      "paragraphs": {
+        "first": "Pour beaucoup, ce sont les derniers jours avant les règles. Selon la Sleep Health Foundation, les changements de sommeil sont les plus fréquents 3 à 6 jours avant les règles, et l'Office on Women's Health décrit des symptômes du SPM qui apparaissent une à deux semaines avant et disparaissent dans les jours qui suivent le début des règles."
+      },
+      "table": {
+        "caption": "Moment de la fatigue et causes souvent associées, d'après la Sleep Health Foundation, l'Office on Women's Health et le NHS",
+        "columns": ["Quand la fatigue apparaît", "Souvent liée à"],
+        "rows": [
+          ["Une à deux semaines avant les règles", "Le SPM : la fatigue en est un symptôme fréquent."],
+          ["3 à 6 jours avant les règles", "Les changements de sommeil quand la progestérone baisse."],
+          ["Pendant des règles abondantes", "La perte de sang, qui peut faire baisser le fer avec le temps."],
+          ["La majeure partie du mois", "Sans doute pas le cycle : mieux vaut en parler à un médecin."]
+        ]
+      },
+      "note": "Chaque cycle est différent. Quelques mois de notes montreront votre propre schéma mieux qu'un tableau."
+    },
+    "sleep": {
+      "title": "Somnolente ou insomniaque : les deux sont fréquents",
+      "paragraphs": {
+        "first": "La fatigue prémenstruelle ne se ressemble pas chez tout le monde. La Sleep Health Foundation décrit des femmes qui ont du mal à s'endormir ou à rester endormies et dorment mal avant les règles, et d'autres qui ont surtout très envie de dormir dans la journée. Pour certaines, les troubles du sommeil sont le seul symptôme du SPM.",
+        "second": "L'Office on Women's Health range les troubles du sommeil, dormir trop comme trop peu, parmi les symptômes du SPM. Si vous avez besoin d'une sieste l'après-midi la semaine avant vos règles, ce n'est pas dans votre tête."
+      }
+    },
+    "iron": {
+      "title": "Règles abondantes et manque de fer",
+      "paragraphs": {
+        "first": "Si la fatigue est surtout forte pendant ou juste après les règles, et que vos règles sont abondantes, un manque de fer peut y contribuer. Le NHS cite les règles abondantes parmi les causes les plus fréquentes d'anémie par carence en fer, dont les principaux signes sont la fatigue, le manque d'énergie, l'essoufflement, des palpitations, une peau plus pâle et des maux de tête.",
+        "second": "Le NHS parle de règles abondantes quand il faut changer de serviette ou de tampon toutes les 1 à 2 heures, quand elles durent plus de 7 jours ou quand on perd des caillots de plus de 2,5 cm environ. Une simple prise de sang permet à votre médecin de vérifier votre taux de fer et de traiter à la fois l'anémie et les règles abondantes.",
+        "third": [
+          "Notre article sur la ",
+          {
+            "postId": "bloodLoss",
+            "label": "quantité de sang perdue pendant les règles"
+          },
+          " explique comment distinguer un flux abondant d'un flux normal."
+        ]
+      }
+    },
+    "pregnancy": {
+      "title": "Fatigue avant les règles ou grossesse ?",
+      "paragraphs": {
+        "first": "La fatigue fait aussi partie des premiers signes de grossesse listés par le NHS, avec le retard de règles, les seins sensibles et les nausées. Les deux sont donc difficiles à distinguer dans les jours qui précèdent la date prévue.",
+        "second": [
+          "Si une grossesse est possible, seul un test permet de le savoir. La plupart fonctionnent dès le premier jour de retard, selon le NHS. Notre article sur les ",
+          {
+            "postId": "pms",
+            "label": "symptômes prémenstruels"
+          },
+          " compare plus en détail les signes du SPM et ceux d'un début de grossesse."
+        ]
+      }
+    },
+    "what-helps": {
+      "title": "Que faire contre la fatigue avant les règles ?",
+      "paragraphs": {
+        "first": "De petits ajustements dans les jours qui précèdent les règles font souvent la différence. La Sleep Health Foundation et le NHS conseillent de :"
+      },
+      "items": {
+        "rest": "Prévoir plus de temps pour vous reposer et dormir avant les règles.",
+        "caffeine": "Réduire la caféine et l'alcool, surtout en fin de journée.",
+        "light": "Sortir à la lumière du jour et garder une activité physique régulière.",
+        "food": "Manger des repas réguliers et équilibrés, avec moins de sucre et de sel.",
+        "iron": "En cas de règles abondantes, privilégier les aliments riches en fer : légumes verts à feuilles, légumineuses, viande, céréales enrichies et fruits secs."
+      },
+      "after": "Le NHS précise que de grandes quantités de thé, de café et de produits laitiers réduisent l'absorption du fer : mieux vaut les éloigner des repas riches en fer ou des comprimés de fer."
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quand consulter pour la fatigue ?",
+      "paragraphs": {
+        "first": "La fatigue prémenstruelle devrait s'atténuer quelques jours après le début des règles. Consultez votre médecin si :"
+      },
+      "items": {
+        "all-month": "Vous êtes épuisée la plus grande partie du mois, pas seulement autour des règles.",
+        "anaemia": "Vous êtes essoufflée, avez des palpitations ou êtes plus pâle que d'habitude.",
+        "heavy": "Vos règles sont abondantes, longues ou contiennent de gros caillots.",
+        "life": "La fatigue ou le mauvais sommeil avant les règles gênent votre travail, vos études ou vos relations.",
+        "mood": "Vous vous sentez très déprimée, sans espoir ou anxieuse avant les règles."
+      },
+      "after": "Venir avec quelques mois de notes aide beaucoup : la Sleep Health Foundation conseille de tenir un journal quotidien du sommeil et des symptômes pendant environ trois mois, avec le début et la fin des règles."
+    },
+    "tracking": {
+      "title": "Comment suivre la fatigue et le sommeil",
+      "paragraphs": {
+        "first": "Dans Mochi, vous pouvez noter la fatigue et les troubles du sommeil comme symptômes, et ajouter votre nombre d'heures de sommeil. Quand vous notez moins de six heures, Mochi a sommeil lui aussi. Après quelques cycles, vous voyez si vos jours de fatigue se regroupent avant les règles, pendant, ou ni l'un ni l'autre.",
+        "second": [
+          "Ce schéma est ce qu'il y a de plus utile à montrer à un médecin. Si le moral baisse en même temps, notre article sur les ",
+          {
+            "postId": "moods",
+            "label": "changements d'humeur pendant le cycle"
+          },
+          " est une bonne suite."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "signs": {
+      "question": "Quels sont les signes juste avant les règles ?",
+      "answer": "Fatigue, troubles du sommeil, seins sensibles, ballonnements, crampes, maux de tête et sautes d'humeur sont fréquents. Ils disparaissent en général dans les jours qui suivent le début des règles."
+    },
+    "three-days": {
+      "question": "Comment se sent-on 3 jours avant les règles ?",
+      "answer": "Souvent plus fatiguée : c'est la période où le sommeil change le plus, 3 à 6 jours avant les règles selon la Sleep Health Foundation. Ballonnements, crampes et irritabilité sont aussi courants."
+    },
+    "one-week": {
+      "question": "Pourquoi suis-je fatiguée une semaine avant les règles ?",
+      "answer": "La baisse de la progestérone peut perturber la température du corps et rendre le sommeil moins réparateur. Les autres symptômes du SPM, comme les crampes ou le moral en baisse, s'y ajoutent."
+    },
+    "remedy": {
+      "question": "Que faire contre la fatigue avant les règles ?",
+      "answer": "Se reposer davantage les jours précédents, réduire caféine et alcool, prendre la lumière du jour et bouger. En cas de règles abondantes, demandez à votre médecin de vérifier votre taux de fer."
+    },
+    "hormonal": {
+      "question": "Quels sont les symptômes de la fatigue hormonale ?",
+      "answer": "Avant les règles, elle se traduit par un sommeil moins réparateur, une envie de dormir dans la journée ou au contraire des nuits agitées, souvent avec d'autres signes du SPM. Elle s'estompe quand les règles commencent."
+    },
+    "pregnant": {
+      "question": "Grosse fatigue avant les règles : est-ce une grossesse ?",
+      "answer": "La fatigue est commune aux deux, les symptômes seuls ne permettent pas de trancher. Si une grossesse est possible, faites un test dès le premier jour de retard."
+    },
+    "sleep-during": {
+      "question": "Pourquoi ai-je envie de dormir pendant mes règles ?",
+      "answer": "La fatigue prémenstruelle peut durer les premiers jours, et des règles abondantes peuvent faire baisser le fer. Si vous êtes essoufflée ou pâle, demandez une prise de sang à votre médecin."
+    },
+    "premenopause": {
+      "question": "Fatigue avant les règles et préménopause : y a-t-il un lien ?",
+      "answer": "Le SPM peut s'accentuer vers la fin de la trentaine et la quarantaine, selon l'Office on Women's Health. Si la fatigue s'installe tout le mois, parlez-en à votre médecin."
+    }
+  }
+}

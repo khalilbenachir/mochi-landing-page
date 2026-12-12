@@ -614,7 +614,12 @@
       "padGuide": "Cleveland Clinic : bien choisir ses serviettes",
       "padTypesGuide": "Département de la Santé du New Jersey : serviettes",
       "teenPeriodSupplies": "KidsHealth : tampons, serviettes et autres protections",
-      "pmsNhs": "NHS : syndrome prémenstruel"
+      "pmsNhs": "NHS : syndrome prémenstruel",
+      "bleedingBetweenPeriods": "NHS : saignements entre les règles ou après un rapport",
+      "bleedingBetweenHealthdirect": "healthdirect : saignements entre les règles",
+      "bleedingBetweenNidirect": "nidirect : saignements entre les règles",
+      "ironDeficiency": "NHS : anémie par carence en fer",
+      "cycleSleep": "Sleep Health Foundation : cycle menstruel et sommeil"
     },
     "editorial": {
       "title": "Notre démarche éditoriale",

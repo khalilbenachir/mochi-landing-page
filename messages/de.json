@@ -614,7 +614,12 @@
       "padGuide": "Cleveland Clinic: Binden richtig auswählen",
       "padTypesGuide": "Gesundheitsministerium New Jersey: Binden",
       "teenPeriodSupplies": "KidsHealth: Tampons, Binden und andere Periodenprodukte",
-      "pmsNhs": "NHS: Prämenstruelles Syndrom (PMS)"
+      "pmsNhs": "NHS: Prämenstruelles Syndrom (PMS)",
+      "bleedingBetweenPeriods": "NHS: Blutungen zwischen den Perioden oder nach dem Sex",
+      "bleedingBetweenHealthdirect": "healthdirect: Zwischenblutungen",
+      "bleedingBetweenNidirect": "nidirect: Zwischenblutungen",
+      "ironDeficiency": "NHS: Eisenmangelanämie",
+      "cycleSleep": "Sleep Health Foundation: Menstruationszyklus und Schlaf"
     },
     "editorial": {
       "title": "Unsere redaktionellen Grundsätze",
