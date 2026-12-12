@@ -5,8 +5,17 @@
 //   node scripts/indexnow.mjs --all    → every URL in the sitemap (first run, big refreshes)
 //   node scripts/indexnow.mjs --dry-run
 //
+// INDEXNOW_SITEMAP_FILE points at the sitemap the deploy job just built
+// (.next/server/app/sitemap.xml.body). Right after `vercel deploy`, the live
+// domain can still serve the previous deployment, so reading the local build
+// is the only way to be sure the new pages are in the list. Without the file,
+// the live sitemap is fetched instead.
+//
 // The key below is public by design: IndexNow verifies it at
 // https://<host>/<key>.txt, which is served from public/.
+
+import { existsSync } from "node:fs";
+import { readFile } from "node:fs/promises";
 
 const KEY = "00ec18f6a6adcf5b911b01d93aeac1a1";
 const SITE_URL = (process.env.INDEXNOW_SITE_URL ?? "https://mochiii.app").replace(/\/$/, "");
@@ -36,17 +45,24 @@ export function selectUrls(entries, { all, days, now = new Date() }) {
     .slice(0, MAX_URLS);
 }
 
-async function main() {
-  // The query string bypasses the CDN copy: right after a deploy, the plain URL
-  // can still serve the previous deployment's sitemap, which would ping the
-  // pages of the previous release instead of this one.
-  const sitemapResponse = await fetch(`${SITE_URL}/sitemap.xml?fresh=${Date.now()}`, {
+/** The sitemap XML: from the local build when that file exists, otherwise from the live site. */
+export async function loadSitemap({ file, siteUrl }) {
+  if (file && existsSync(file)) {
+    console.log(`IndexNow: reading the built sitemap at ${file}`);
+    return readFile(file, "utf8");
+  }
+  if (file) console.log(`IndexNow: ${file} not found, fetching the live sitemap instead.`);
+  const response = await fetch(`${siteUrl}/sitemap.xml?fresh=${Date.now()}`, {
     cache: "no-store",
     headers: { "Cache-Control": "no-cache" },
   });
-  if (!sitemapResponse.ok) throw new Error(`Sitemap request failed: ${sitemapResponse.status}`);
+  if (!response.ok) throw new Error(`Sitemap request failed: ${response.status}`);
+  return response.text();
+}
 
-  const urls = selectUrls(parseSitemap(await sitemapResponse.text()), { all: submitAll, days: RECENT_DAYS });
+async function main() {
+  const xml = await loadSitemap({ file: process.env.INDEXNOW_SITEMAP_FILE, siteUrl: SITE_URL });
+  const urls = selectUrls(parseSitemap(xml), { all: submitAll, days: RECENT_DAYS });
   if (urls.length === 0) {
     console.log(`IndexNow: no URL modified in the last ${RECENT_DAYS} days, nothing to submit.`);
     return;

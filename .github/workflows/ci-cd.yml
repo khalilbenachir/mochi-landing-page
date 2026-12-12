@@ -160,4 +160,6 @@ jobs:
         continue-on-error: true
         env:
           INDEXNOW_ALL: ${{ github.event.inputs.indexnow_all == 'true' && '--all' || '' }}
+          # The sitemap from this job's own build: the live domain may still serve the previous deploy.
+          INDEXNOW_SITEMAP_FILE: .next/server/app/sitemap.xml.body
         run: node scripts/indexnow.mjs $INDEXNOW_ALL
