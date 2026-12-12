@@ -37,7 +37,13 @@ export function selectUrls(entries, { all, days, now = new Date() }) {
 }
 
 async function main() {
-  const sitemapResponse = await fetch(`${SITE_URL}/sitemap.xml`);
+  // The query string bypasses the CDN copy: right after a deploy, the plain URL
+  // can still serve the previous deployment's sitemap, which would ping the
+  // pages of the previous release instead of this one.
+  const sitemapResponse = await fetch(`${SITE_URL}/sitemap.xml?fresh=${Date.now()}`, {
+    cache: "no-store",
+    headers: { "Cache-Control": "no-cache" },
+  });
   if (!sitemapResponse.ok) throw new Error(`Sitemap request failed: ${sitemapResponse.status}`);
 
   const urls = selectUrls(parseSitemap(await sitemapResponse.text()), { all: submitAll, days: RECENT_DAYS });
