@@ -1,0 +1,142 @@
+{
+  "title": "Exercising on your period: what helps and what to skip",
+  "description": "Can you work out on your period? What the evidence says about exercise and cramps, performance on period days, the best activities, products and when to rest.",
+  "imageAlt": "Mochi, a pink mascot, sitting on a little yoga mat in a pink headband, next to a water bottle and a folded towel",
+  "intro": "You can exercise on your period, and for many people it helps. The NHS suggests gentle exercise such as yoga, swimming, walking or cycling to ease period pain, and a Cochrane review found that regular exercise may substantially reduce how painful periods feel. Here is what the research says about cramps and performance, which activities suit period days, and when it is better to rest.",
+  "sections": {
+    "should-you": {
+      "title": "Is it good to exercise during your period?",
+      "paragraphs": {
+        "first": "For most people, yes. Nothing about a normal period makes exercise unsafe, and the NHS lists gentle exercise among the self-help steps for period pain, next to heat and painkillers such as ibuprofen.",
+        "second": "A 2019 Cochrane review of 12 studies and 854 women found that exercising around three times a week for 45 to 60 minutes may reduce period pain by a large amount compared with not exercising. Both gentle activities, such as stretching and yoga, and more intense ones, such as aerobics, were included. The authors rate the evidence as low certainty, so think of exercise as worth trying rather than a guaranteed fix."
+      }
+    },
+    "performance": {
+      "title": "Are you stronger or weaker on your period?",
+      "paragraphs": {
+        "first": "Barely different, on average. A 2020 review in Sports Medicine pooled 78 studies and found that performance might be reduced by only a trivial amount during the early follicular phase, which starts with your period, compared with the rest of the cycle. The quality of the evidence was low.",
+        "second": "The authors' advice is to go by how you respond rather than a general rule. Some people set personal bests on period days, others feel flat for a day or two. Cramps, a heavy flow or poor sleep usually explain a bad session better than the phase itself."
+      }
+    },
+    "activities": {
+      "title": "What is the best exercise during your period?",
+      "paragraphs": {
+        "first": "The best one is the one you feel like doing that day. These are some practical points for common activities."
+      },
+      "table": {
+        "caption": "Common activities on period days, with tips from the NHS, the Cochrane review, the FDA and Cleveland Clinic",
+        "columns": ["Activity", "On your period"],
+        "rows": [
+          ["Walking or cycling", "Gentle options the NHS suggests for period pain."],
+          ["Yoga and stretching", "Low-intensity exercise like this was part of the Cochrane review."],
+          ["Swimming", "Use a tampon, a menstrual cup or period swimwear: pads are not made for water."],
+          ["Running, HIIT or team sports", "Fine if you feel up to it; plan your product for a longer session."],
+          ["Strength training", "The 2020 review found only trivial changes in strength across the cycle."]
+        ]
+      },
+      "note": "If an activity makes cramps or bleeding noticeably worse, scale it down that day and try again later in your period."
+    },
+    "products": {
+      "title": "Which period products work best for sport?",
+      "paragraphs": {
+        "first": "Cleveland Clinic points out that pads are not suitable for swimming and can shift during intense exercise. A tampon or a menstrual cup stays in place for most sports, and the FDA notes that you can swim with a tampon in.",
+        "second": [
+          "Change your product before a long session, and remember the FDA's limit of no more than 8 hours for a tampon. Our guides on ",
+          {
+            "postId": "tampons",
+            "label": "how long you can leave a tampon in"
+          },
+          " and ",
+          {
+            "postId": "cups",
+            "label": "menstrual cups"
+          },
+          " cover the details."
+        ]
+      }
+    },
+    "rest": {
+      "title": "Which exercises should you avoid on your period?",
+      "paragraphs": {
+        "first": "No exercise is off limits because of a period itself. What matters is how you feel. Ease off or rest if you have strong cramps, feel dizzy or faint, or bleed so heavily that you need to change protection every hour or two.",
+        "second": [
+          "If you often feel breathless or exhausted on period days, heavy bleeding may be lowering your iron: the NHS lists tiredness and breathlessness as signs of iron deficiency anaemia, and heavy periods as a common cause. Our guide to ",
+          {
+            "postId": "clots",
+            "label": "blood clots during your period"
+          },
+          " explains how to tell if your flow is heavy."
+        ]
+      }
+    },
+    "too-much": {
+      "title": "Can exercise stop or change your period?",
+      "paragraphs": {
+        "first": "Yes, when it is a lot. The NHS lists doing too much exercise among the common causes of missed or late periods, along with stress and weight changes.",
+        "second": "See a GP if you miss three periods in a row and you are not pregnant, or if your periods become irregular after you start training harder. A missed period is a signal to look at your training load and rest, not something to push through."
+      }
+    },
+    "cramps": {
+      "title": "Exercise for period cramps",
+      "paragraphs": {
+        "first": "If cramps are what keeps you on the sofa, start small. A short walk, a few minutes of stretching or an easy swim is enough to find out whether movement helps you. The Cochrane review looked at regular exercise across the month, so the biggest benefit may come from staying active between periods too.",
+        "second": [
+          "Heat, painkillers and rest still have their place. Our guide to ",
+          {
+            "postId": "cramps",
+            "label": "period cramps and what helps"
+          },
+          " covers them, and when pain is severe enough to see a doctor."
+        ]
+      }
+    },
+    "tracking": {
+      "title": "How to find your own pattern",
+      "paragraphs": {
+        "first": "Because people respond differently, your own notes are more useful than any rule. In Mochi you can log moods such as energetic, symptoms such as cramps and tiredness, and your flow each day. After a few cycles you will see which days usually feel strong and which need a lighter plan.",
+        "second": [
+          "If you want to plan around the whole cycle, our guide to the ",
+          {
+            "postId": "phases",
+            "label": "four phases of the menstrual cycle"
+          },
+          " explains what changes from week to week."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "good": {
+      "question": "Is it good to exercise during your period?",
+      "answer": "For most people, yes. The NHS suggests gentle exercise to ease period pain, and a Cochrane review found regular exercise may reduce period pain. Go by how you feel each day."
+    },
+    "avoid": {
+      "question": "Which exercises should I avoid during periods?",
+      "answer": "None are off limits because of the period itself. Scale down or rest if you have strong cramps, feel dizzy or are bleeding very heavily that day."
+    },
+    "stronger": {
+      "question": "Are you stronger or weaker on your period?",
+      "answer": "On average, the difference is trivial. A 2020 review of 78 studies found only a very small drop in performance around period days, and individual responses vary."
+    },
+    "first-day": {
+      "question": "Should I work out on the first day of my period?",
+      "answer": "If you feel up to it, yes. If cramps or a heavy flow make day one hard, try something gentle like walking or stretching and save harder sessions for later."
+    },
+    "best": {
+      "question": "What is the best exercise during menstruation?",
+      "answer": "Walking, cycling, swimming and yoga are gentle options the NHS suggests for period pain. Any exercise you enjoy and feel up to is fine."
+    },
+    "swim": {
+      "question": "Can you swim on your period?",
+      "answer": "Yes. Use a tampon, a menstrual cup or period swimwear. Pads are not suitable for swimming."
+    },
+    "cramps": {
+      "question": "Does exercise help period cramps?",
+      "answer": "It may. A Cochrane review found that exercising about three times a week reduced period pain compared with not exercising, though the evidence is low certainty."
+    },
+    "stop-period": {
+      "question": "Can too much exercise stop your period?",
+      "answer": "Yes. The NHS lists too much exercise as a common cause of missed periods. See a GP if you miss three periods in a row and are not pregnant."
+    }
+  }
+}

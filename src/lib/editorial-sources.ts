@@ -64,6 +64,9 @@ export const EDITORIAL_SOURCE_URLS = {
   bleedingBetweenNidirect: "https://www.nidirect.gov.uk/conditions/bleeding-between-periods",
   ironDeficiency: "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
   cycleSleep: "https://www.sleephealthfoundation.org.au/menstral-cycle-and-sleep.html",
+  clotsGuide: "https://health.clevelandclinic.org/period-blood-clots-are-they-normal",
+  exercisePeriodPain: "https://www.cochrane.org/CD004142/MENSTR_exercise-period-pain",
+  cyclePerformance: "https://pubmed.ncbi.nlm.nih.gov/32661839/",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;

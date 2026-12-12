@@ -1,0 +1,145 @@
+{
+  "title": "Coágulos na menstruação: o que é normal e quando consultar",
+  "description": "Por que saem coágulos na menstruação, que tamanho é normal, o que coágulos grandes podem indicar, as causas mais comuns e quando procurar a ginecologista.",
+  "imageAlt": "Mochi, um mascote rosa, segurando uma moedinha ao lado de uma pequena gota rosa para comparar o tamanho",
+  "intro": "A maioria das pessoas elimina pequenos coágulos na menstruação, principalmente nos dias de fluxo mais intenso, e sozinhos eles não indicam que algo esteja errado. O NHS, o serviço de saúde britânico, e o American College of Obstetricians and Gynecologists (ACOG) consideram coágulos de cerca de 2,5 cm ou mais um dos sinais de menstruação intensa, e a Cleveland Clinic recomenda falar com o médico se o tamanho ou a quantidade dos seus coágulos mudar. Veja o que são, quais são normais e quando vale investigar.",
+  "sections": {
+    "what-are-clots": {
+      "title": "Por que a menstruação desce com coágulos?",
+      "paragraphs": {
+        "first": "Na menstruação, os hormônios fazem o útero eliminar seu revestimento e pequenos vasos sangram. A Cleveland Clinic explica que o plasma e as plaquetas desse sangue formam coágulos, do mesmo jeito que acontece num corte. Quando o fluxo é intenso, o sangue fica mais tempo dentro do útero antes de sair e tem mais tempo para coagular.",
+        "second": "Por isso os coágulos costumam aparecer nos dias de mais fluxo, muitas vezes os dois ou três primeiros, e parecem bolinhas moles, como gelatina. Na primeira vez assustam, mas coágulos pequenos nos dias intensos fazem parte de muitas menstruações normais."
+      }
+    },
+    "size": {
+      "title": "Qual o tamanho normal do coágulo na menstruação?",
+      "paragraphs": {
+        "first": "O tamanho e a frequência importam mais do que o simples fato de ter coágulos. A Cleveland Clinic descreve como normais, para algumas pessoas, coágulos do tamanho de uma moeda pequena, enquanto o NHS e o ACOG apontam os de cerca de 2,5 cm ou mais como sinal de menstruação intensa."
+      },
+      "table": {
+        "caption": "Tamanho dos coágulos e o que costuma significar, segundo a Cleveland Clinic, o NHS e o ACOG",
+        "columns": ["O que você percebe", "O que costuma significar"],
+        "rows": [
+          ["Coágulos pequenos, menores que 2,5 cm, nos dias de mais fluxo", "Costuma ser normal."],
+          ["Coágulos de cerca de 2,5 cm ou mais", "Um sinal de menstruação intensa: vale comentar com a médica."],
+          ["Coágulos grandes a cada poucas horas, com absorventes encharcados", "Sangramento muito intenso: procure um médico logo."],
+          ["Coágulos que são novidade para você, ou maiores e mais frequentes que antes", "Uma mudança na sua menstruação: vale investigar."]
+        ]
+      },
+      "note": "2,5 cm é mais ou menos o tamanho de uma moeda de 1 real."
+    },
+    "colour": {
+      "title": "Escuros, vermelho vivo ou como pedaços de carne: como são os coágulos",
+      "paragraphs": {
+        "first": "A Cleveland Clinic explica que os coágulos costumam ser vermelho vivo no começo e no fim da menstruação, quando o sangue sai rápido, e vermelho escuro ou vinho nos primeiros dias de mais fluxo. Os mais escuros só ficaram mais tempo lá dentro antes de sair.",
+        "second": "Alguns coágulos parecem pedacinhos de fígado ou de carne, porque misturam sangue com o revestimento que o útero elimina. Sozinho, isso costuma não ser preocupante. Se houver chance de gravidez e você eliminar coágulos ou tecido, procure um médico na hora: pode ser sinal de aborto espontâneo."
+      }
+    },
+    "causes": {
+      "title": "Menstruação com coágulos: principais causas",
+      "paragraphs": {
+        "first": "Coágulos grandes costumam vir junto com um fluxo intenso, então as causas são as da menstruação intensa. O NHS lembra que a menstruação pode ser mais forte nos primeiros anos, depois de uma gravidez e perto da menopausa. O NHS, o ACOG e a Cleveland Clinic também citam:"
+      },
+      "items": {
+        "growths": "Miomas ou pólipos no útero.",
+        "lining": "Endometriose ou adenomiose, quando um tecido parecido com o revestimento do útero cresce fora dele ou dentro da parede muscular.",
+        "ovulation": "Ovulação irregular, por exemplo na síndrome dos ovários policísticos ou no hipotireoidismo.",
+        "bleeding": "Um distúrbio de coagulação, como a doença de von Willebrand.",
+        "medicines": "Alguns remédios, como os anticoagulantes, e o DIU de cobre, principalmente no primeiro ano.",
+        "infection": "Doença inflamatória pélvica.",
+        "pregnancy": "Problemas na gravidez, como aborto espontâneo ou gravidez ectópica."
+      },
+      "after": "Raramente, um sangramento intenso pode ser sinal de câncer de útero. Muitas vezes não se acha uma causa específica, e uma menstruação intensa pode ser simplesmente o normal para você, mas ela pode ser tratada se atrapalha seu dia a dia."
+    },
+    "pregnancy": {
+      "title": "Menstruação com coágulos pode ser gravidez?",
+      "paragraphs": {
+        "first": "Coágulos numa menstruação que veio na data de sempre não são sinal de gravidez. Mas se houver chance de gravidez, ou se você estiver grávida, e eliminar coágulos ou tecido, a Cleveland Clinic recomenda procurar seu médico ou um pronto-socorro, porque pode indicar aborto espontâneo ou gravidez ectópica. No Brasil, ligue para o SAMU, 192.",
+        "second": [
+          "Faça o mesmo se a menstruação atrasou e você tem sangramento com dor na barriga. Se a menstruação só atrasou, nosso guia sobre ",
+          {
+            "postId": "latePeriod",
+            "label": "menstruação atrasada sem gravidez"
+          },
+          " traz os motivos mais comuns."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Qual tipo de menstruação é preocupante?",
+      "paragraphs": {
+        "first": "Procure um médico se algum destes pontos descreve sua menstruação. O NHS, o ACOG e a Cleveland Clinic apontam todos como sinais de sangramento intenso:"
+      },
+      "items": {
+        "size": "Você elimina com frequência coágulos de cerca de 2,5 cm ou mais.",
+        "change": "Seus coágulos são novidade, maiores ou mais frequentes que antes.",
+        "products": "Você troca o absorvente ou o tampão a cada 1 ou 2 horas, ou precisa usar os dois juntos.",
+        "length": "A menstruação dura mais de 7 dias.",
+        "clothes": "Você vaza na roupa ou na cama, ou precisa trocar de proteção de madrugada.",
+        "tired": "Você vive cansada ou com falta de ar.",
+        "pain": "Também tem cólicas muito fortes, ou sangramento entre menstruações ou depois da relação."
+      },
+      "after": "Procure um pronto-socorro ou ligue 192 se encharcar um absorvente ou tampão por hora durante várias horas seguidas, sentir que vai desmaiar, ou se houver chance de gravidez e você eliminar coágulos."
+    },
+    "treatment": {
+      "title": "Como tratar a menstruação intensa com coágulos",
+      "paragraphs": {
+        "first": "O NHS lista tratamentos que o médico pode oferecer: DIU hormonal ou pílula combinada, ácido tranexâmico para diminuir o sangramento e anti-inflamatórios como o ácido mefenâmico ou o naproxeno. Um exame de sangue mostra se há anemia por falta de ferro, comum com menstruação intensa.",
+        "second": "Se isso não resolver, ou se houver suspeita de uma causa como miomas, você pode ser encaminhada para exames ou para um especialista. As opções incluem retirar os miomas, destruir o revestimento do útero (ablação endometrial) ou, mais raramente, uma histerectomia."
+      }
+    },
+    "tracking": {
+      "title": "Como acompanhar os coágulos e os dias de fluxo intenso",
+      "paragraphs": {
+        "first": "Alguns ciclos de anotações ajudam muito a diferenciar um dia intenso normal de um padrão que vale investigar. No Mochi você registra cada dia um fluxo leve, médio ou intenso e pode adicionar uma nota curta, como o tamanho de um coágulo. O lembrete de troca também mostra de quanto em quanto tempo você realmente troca o absorvente ou o tampão.",
+        "second": [
+          "Se não tem certeza se seu fluxo conta como intenso, nosso guia sobre ",
+          {
+            "postId": "bloodLoss",
+            "label": "quanto sangue se perde na menstruação"
+          },
+          " dá referências, e uma menstruação intensa também pode explicar o ",
+          {
+            "postId": "fatigue",
+            "label": "cansaço antes e durante a menstruação"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "meat": {
+      "question": "Por que minha menstruação sai com pedaços de carne?",
+      "answer": "Os coágulos misturam sangue com o revestimento do útero, então podem parecer pedaços de carne. Costuma não ser grave, a não ser que haja chance de gravidez: nesse caso, procure um médico na hora."
+    },
+    "size": {
+      "question": "Qual o tamanho normal do coágulo na menstruação?",
+      "answer": "Coágulos pequenos, menores que cerca de 2,5 cm, nos dias de mais fluxo costumam ser normais. Os maiores são sinal de menstruação intensa."
+    },
+    "why": {
+      "question": "Por que a menstruação desce coágulo?",
+      "answer": "O sangue que fica um tempo parado no útero durante um fluxo intenso coagula. Por isso os coágulos aparecem mais nos dias de sangramento forte."
+    },
+    "worrying": {
+      "question": "Qual tipo de menstruação é preocupante?",
+      "answer": "Procure um médico se os coágulos costumam ter 2,5 cm ou mais, a menstruação dura mais de 7 dias ou você troca de proteção a cada 1 ou 2 horas. Ligue 192 se encharcar um absorvente por hora ou se sentir mal."
+    },
+    "always-problem": {
+      "question": "Coágulos na menstruação sempre indicam um problema?",
+      "answer": "Não. Coágulos pequenos nos dias de mais fluxo são normais para muita gente. O que merece atenção é o tamanho, a frequência e qualquer mudança no seu padrão."
+    },
+    "cramps": {
+      "question": "Menstruação com coágulos e cólicas fortes: é normal?",
+      "answer": "Cólicas fortes com fluxo intenso e coágulos merecem uma consulta, porque podem estar ligadas a endometriose, adenomiose ou miomas. Essas causas têm diagnóstico e tratamento."
+    },
+    "liver": {
+      "question": "Menstruação com pedaços de sangue igual fígado: o que é?",
+      "answer": "São coágulos de sangue misturados com o revestimento do útero. Costumam aparecer nos dias de fluxo intenso. Se forem grandes e frequentes, converse com sua ginecologista."
+    },
+    "miscarriage": {
+      "question": "Coágulo na menstruação pode ser aborto?",
+      "answer": "Se houver chance de gravidez e você eliminar coágulos ou tecido, procure um médico ou pronto-socorro na hora. Numa menstruação que veio na data, coágulos não são sinal de gravidez."
+    }
+  }
+}

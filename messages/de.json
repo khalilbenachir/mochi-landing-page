@@ -619,7 +619,10 @@
       "bleedingBetweenHealthdirect": "healthdirect: Zwischenblutungen",
       "bleedingBetweenNidirect": "nidirect: Zwischenblutungen",
       "ironDeficiency": "NHS: Eisenmangelanämie",
-      "cycleSleep": "Sleep Health Foundation: Menstruationszyklus und Schlaf"
+      "cycleSleep": "Sleep Health Foundation: Menstruationszyklus und Schlaf",
+      "clotsGuide": "Cleveland Clinic: Blutklumpen bei der Periode",
+      "exercisePeriodPain": "Cochrane: Sport gegen Regelschmerzen",
+      "cyclePerformance": "Sports Medicine: Zyklusphase und sportliche Leistung (2020)"
     },
     "editorial": {
       "title": "Unsere redaktionellen Grundsätze",

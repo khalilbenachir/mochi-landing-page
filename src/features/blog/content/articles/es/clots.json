@@ -1,0 +1,145 @@
+{
+  "title": "Coágulos en la regla: qué es normal y cuándo consultar",
+  "description": "Por qué salen coágulos en la regla, qué tamaño es normal, qué pueden indicar los coágulos grandes, sus causas frecuentes y cuándo conviene ir al médico.",
+  "imageAlt": "Mochi, una mascota rosa, sostiene una pequeña moneda junto a una gotita rosa para comparar su tamaño",
+  "intro": "La mayoría expulsa pequeños coágulos durante la regla, sobre todo los días de más flujo, y por sí solos no indican que algo vaya mal. El NHS británico y el American College of Obstetricians and Gynecologists (ACOG) consideran los coágulos de unos 2,5 cm o más una de las señales de una regla abundante, y la Cleveland Clinic aconseja consultar si cambia el tamaño o la cantidad de tus coágulos. Aquí tienes qué son, cuáles son normales y cuándo conviene revisarlos.",
+  "sections": {
+    "what-are-clots": {
+      "title": "¿Por qué salen coágulos de sangre en la menstruación?",
+      "paragraphs": {
+        "first": "Durante la regla, las hormonas hacen que el útero desprenda su revestimiento y sangran pequeños vasos. La Cleveland Clinic explica que el plasma y las plaquetas de esa sangre forman coágulos, igual que en una herida. Cuando el flujo es abundante, la sangre se queda más tiempo en el útero antes de salir y tiene más tiempo para coagularse.",
+        "second": "Por eso los coágulos suelen aparecer los días de más flujo, a menudo los dos o tres primeros, y parecen grumos blandos, como gelatina. La primera vez asustan, pero los coágulos pequeños en los días abundantes forman parte de muchas reglas normales."
+      }
+    },
+    "size": {
+      "title": "¿Cuál es el tamaño normal de un coágulo en la menstruación?",
+      "paragraphs": {
+        "first": "Importan más el tamaño y la frecuencia que el simple hecho de tener coágulos. La Cleveland Clinic describe como normales para algunas personas los coágulos del tamaño de una moneda pequeña, mientras que el NHS y el ACOG señalan los de unos 2,5 cm o más como signo de regla abundante."
+      },
+      "table": {
+        "caption": "Tamaño de los coágulos y lo que suele significar, según la Cleveland Clinic, el NHS y el ACOG",
+        "columns": ["Lo que notas", "Lo que suele significar"],
+        "rows": [
+          ["Coágulos pequeños, de menos de 2,5 cm, en los días de más flujo", "Suele ser normal."],
+          ["Coágulos de unos 2,5 cm o más", "Una señal de regla abundante: coméntalo con tu médica."],
+          ["Coágulos grandes cada pocas horas, con compresas empapadas", "Un sangrado muy abundante: consulta pronto."],
+          ["Coágulos nuevos para ti, o más grandes o frecuentes que antes", "Un cambio en tu regla: conviene revisarlo."]
+        ]
+      },
+      "note": "2,5 cm es más o menos el tamaño de una moneda de 2 euros."
+    },
+    "colour": {
+      "title": "Oscuros, rojo vivo o como trozos de carne: cómo son los coágulos",
+      "paragraphs": {
+        "first": "La Cleveland Clinic explica que los coágulos suelen ser rojo vivo al principio y al final de la regla, cuando la sangre sale rápido, y rojo oscuro o granate los primeros días de más flujo. Los más oscuros simplemente han pasado más tiempo dentro antes de salir.",
+        "second": "Algunos coágulos parecen trocitos de hígado o de carne, porque mezclan sangre con el revestimiento que el útero desprende. Por sí solo no suele ser preocupante. Si podrías estar embarazada y expulsas coágulos o tejido, contacta con un médico enseguida: puede ser señal de un aborto espontáneo."
+      }
+    },
+    "causes": {
+      "title": "¿Qué significa que me bajen coágulos grandes?",
+      "paragraphs": {
+        "first": "Los coágulos grandes suelen ir con un flujo abundante, así que sus causas son las de la regla abundante. El NHS recuerda que la regla puede ser más abundante en los primeros años, después de un embarazo y cerca de la menopausia. El NHS, el ACOG y la Cleveland Clinic también citan:"
+      },
+      "items": {
+        "growths": "Miomas o pólipos en el útero.",
+        "lining": "Endometriosis o adenomiosis, cuando un tejido parecido al revestimiento del útero crece fuera de él o dentro de su pared muscular.",
+        "ovulation": "Una ovulación irregular, por ejemplo con síndrome de ovario poliquístico o hipotiroidismo.",
+        "bleeding": "Un trastorno de la coagulación como la enfermedad de von Willebrand.",
+        "medicines": "Algunos medicamentos, como los anticoagulantes, y el DIU de cobre, sobre todo el primer año.",
+        "infection": "La enfermedad inflamatoria pélvica.",
+        "pregnancy": "Problemas en el embarazo, como un aborto espontáneo o un embarazo ectópico."
+      },
+      "after": "Rara vez, un sangrado abundante puede ser señal de cáncer de útero. A menudo no se encuentra una causa concreta y una regla abundante puede ser simplemente lo normal para ti, pero aun así se puede tratar si afecta a tu día a día."
+    },
+    "pregnancy": {
+      "title": "Coágulos y embarazo",
+      "paragraphs": {
+        "first": "Los coágulos en una regla que llega en su fecha no son señal de embarazo. Pero si podrías estar embarazada, o lo estás, y expulsas coágulos o tejido, la Cleveland Clinic aconseja contactar con tu médico o ir a urgencias, porque puede indicar un aborto espontáneo o un embarazo ectópico. En España, llama al 112.",
+        "second": [
+          "Haz lo mismo si tienes un retraso y sangrado con dolor de vientre. Si la regla solo se retrasa, nuestro artículo sobre el ",
+          {
+            "postId": "latePeriod",
+            "label": "retraso de la regla sin embarazo"
+          },
+          " repasa los motivos habituales."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "¿Qué pasa si menstruo mucho y con coágulos?",
+      "paragraphs": {
+        "first": "Consulta si alguno de estos puntos describe tu regla: el NHS, el ACOG y la Cleveland Clinic los señalan como signos de sangrado abundante."
+      },
+      "items": {
+        "size": "Expulsas a menudo coágulos de unos 2,5 cm o más.",
+        "change": "Tus coágulos son nuevos, más grandes o más frecuentes que antes.",
+        "products": "Cambias de compresa o tampón cada 1 o 2 horas, o necesitas compresa y tampón a la vez.",
+        "length": "La regla te dura más de 7 días.",
+        "clothes": "Manchas la ropa o la cama, o tienes que cambiarte por la noche.",
+        "tired": "A menudo te sientes cansada o te falta el aire.",
+        "pain": "Además tienes reglas muy dolorosas, o sangrado entre reglas o tras las relaciones."
+      },
+      "after": "Llama al 112 si empapas una compresa o un tampón cada hora durante varias horas seguidas, te mareas o podrías estar embarazada y expulsas coágulos."
+    },
+    "treatment": {
+      "title": "Cómo se trata una regla abundante con coágulos",
+      "paragraphs": {
+        "first": "El NHS enumera tratamientos que puede ofrecer el médico: un DIU hormonal o la píldora combinada, ácido tranexámico para reducir el sangrado y antiinflamatorios como el ácido mefenámico o el naproxeno. Un análisis de sangre permite comprobar si hay anemia por falta de hierro, frecuente con reglas abundantes.",
+        "second": "Si no funcionan, o se sospecha una causa como los miomas, te pueden derivar para hacer pruebas o al especialista. Las opciones entonces incluyen quitar los miomas, eliminar el revestimiento del útero (ablación endometrial) o, con menos frecuencia, una histerectomía."
+      }
+    },
+    "tracking": {
+      "title": "Cómo seguir los coágulos y los días de más flujo",
+      "paragraphs": {
+        "first": "Unos ciclos de notas ayudan mucho a distinguir un día abundante normal de un patrón que conviene revisar. En Mochi anotas cada día un flujo ligero, medio o abundante y puedes añadir una nota breve, como el tamaño de un coágulo. El recordatorio de cambio también te muestra cada cuánto cambias de verdad la compresa o el tampón.",
+        "second": [
+          "Si no sabes si tu flujo cuenta como abundante, nuestro artículo sobre ",
+          {
+            "postId": "bloodLoss",
+            "label": "cuánta sangre se pierde con la regla"
+          },
+          " da referencias, y una regla abundante también puede explicar el ",
+          {
+            "postId": "fatigue",
+            "label": "cansancio antes y durante la regla"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "meat": {
+      "question": "¿Por qué me bajan trozos de carne en la menstruación?",
+      "answer": "Los coágulos mezclan sangre con el revestimiento del útero, así que pueden parecer trocitos de carne. No suele ser grave, salvo que podrías estar embarazada: en ese caso, contacta con un médico enseguida."
+    },
+    "size": {
+      "question": "¿Cuál es el tamaño normal de un coágulo en la menstruación?",
+      "answer": "Los coágulos pequeños, de menos de unos 2,5 cm, en los días de más flujo suelen ser normales. Los más grandes son una señal de regla abundante."
+    },
+    "large": {
+      "question": "¿Qué significa que me bajen coágulos grandes?",
+      "answer": "Suele significar que tu regla es abundante. Puede ser lo normal para ti, pero también deberse a miomas, endometriosis u otra causa tratable, así que conviene consultar."
+    },
+    "heavy": {
+      "question": "¿Qué pasa si menstruo mucho y con coágulos?",
+      "answer": "Puede bajar tu hierro y causar cansancio o falta de aire. Consulta si cambias de protección cada 1 o 2 horas, la regla dura más de 7 días o los coágulos son de 2,5 cm o más."
+    },
+    "why": {
+      "question": "¿Por qué hay coágulos en la regla?",
+      "answer": "La sangre que se queda un rato en el útero durante un flujo abundante se coagula. Por eso aparecen sobre todo los días de más sangrado."
+    },
+    "pain": {
+      "question": "¿Coágulos en la regla y mucho dolor: es normal?",
+      "answer": "Un dolor fuerte con reglas abundantes y coágulos merece consulta, porque puede deberse a endometriosis, adenomiosis o miomas. Son causas que se pueden diagnosticar y tratar."
+    },
+    "pregnancy": {
+      "question": "¿Los coágulos en la regla pueden ser un aborto?",
+      "answer": "Si podrías estar embarazada y expulsas coágulos o tejido, contacta con un médico o ve a urgencias enseguida. En una regla que llega en su fecha, los coágulos no son señal de embarazo."
+    },
+    "perimenopause": {
+      "question": "¿Es normal tener coágulos en la premenopausia?",
+      "answer": "Cerca de la menopausia la regla puede volverse más abundante y con más coágulos. Aun así, consulta si el sangrado es muy abundante o ha cambiado."
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "title": "Exercício durante o período: o que ajuda e o que evitar",
+  "description": "Podes treinar durante o período? O que a investigação diz sobre cólicas e desempenho, os melhores exercícios, que proteção usar e quando é melhor descansar.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, sentada num pequeno tapete de ioga com uma fita cor-de-rosa, ao lado de uma garrafa de água e de uma toalha dobrada",
+  "intro": "Podes fazer exercício durante o período, e muitas pessoas sentem-se melhor assim. O NHS britânico recomenda exercício suave como ioga, natação, caminhada ou bicicleta para aliviar as dores menstruais, e uma revisão Cochrane concluiu que o exercício regular pode reduzir bastante a intensidade dessas dores. Vê o que a investigação diz sobre cólicas e desempenho, que atividades combinam com o período e quando é melhor descansar.",
+  "sections": {
+    "should-you": {
+      "title": "É bom fazer exercício durante o período?",
+      "paragraphs": {
+        "first": "Para a maioria, sim. Um período normal não torna o exercício perigoso, e o NHS inclui a atividade suave entre os cuidados para as dores menstruais, a par do calor e de analgésicos como o ibuprofeno.",
+        "second": "Uma revisão Cochrane de 2019, com 12 estudos e 854 mulheres, concluiu que treinar cerca de três vezes por semana, durante 45 a 60 minutos, pode reduzir muito as dores menstruais em comparação com não fazer exercício. Incluía atividades suaves, como alongamentos e ioga, e mais intensas, como aeróbica. Os autores classificam a evidência como de baixa certeza: vale a pena experimentar, mas não é uma solução garantida."
+      }
+    },
+    "performance": {
+      "title": "Ficas mais fraca durante o período?",
+      "paragraphs": {
+        "first": "Muito pouco, em média. Uma revisão publicada em 2020 na revista Sports Medicine juntou 78 estudos e concluiu que o desempenho pode baixar de forma mínima no início da fase folicular, que começa com o período, em comparação com o resto do ciclo. A qualidade da evidência era baixa.",
+        "second": "Os autores aconselham cada pessoa a guiar-se pela sua própria resposta e não por uma regra geral. Há quem bata recordes durante o período e quem se sinta sem energia um ou dois dias. As cólicas, um fluxo abundante ou uma noite mal dormida explicam um mau treino melhor do que a fase do ciclo."
+      }
+    },
+    "activities": {
+      "title": "Quais são os melhores exercícios durante o período?",
+      "paragraphs": {
+        "first": "O melhor é o que te apetece fazer nesse dia. Ficam aqui algumas indicações práticas para as atividades mais comuns."
+      },
+      "table": {
+        "caption": "Atividades comuns durante o período, com conselhos do NHS, da revisão Cochrane, da FDA e da Cleveland Clinic",
+        "columns": ["Atividade", "Durante o período"],
+        "rows": [
+          ["Caminhada ou bicicleta", "Opções suaves que o NHS recomenda para as dores menstruais."],
+          ["Ioga e alongamentos", "Este tipo de exercício suave fez parte da revisão Cochrane."],
+          ["Natação", "Usa tampão, copo menstrual ou fato de banho menstrual: os pensos não servem para a água."],
+          ["Corrida, HIIT ou desportos coletivos", "Sem problema se te sentires bem; planeia a proteção para treinos longos."],
+          ["Treino de força", "A revisão de 2020 só encontrou variações mínimas de força ao longo do ciclo."]
+        ]
+      },
+      "note": "Se uma atividade piorar claramente as cólicas ou a hemorragia, reduz a intensidade nesse dia e volta a tentar mais para o fim do período."
+    },
+    "products": {
+      "title": "Que proteção usar para treinar?",
+      "paragraphs": {
+        "first": "A Cleveland Clinic lembra que os pensos não servem para nadar e podem sair do sítio em exercícios intensos. O tampão ou o copo menstrual ficam no lugar na maioria dos desportos, e a FDA indica que se pode nadar com tampão.",
+        "second": [
+          "Muda de proteção antes de um treino longo e lembra-te do limite da FDA de 8 horas no máximo para um tampão. Os nossos guias sobre ",
+          {
+            "postId": "tampons",
+            "label": "quanto tempo se pode usar um tampão"
+          },
+          " e sobre o ",
+          {
+            "postId": "cups",
+            "label": "copo menstrual"
+          },
+          " explicam os pormenores."
+        ]
+      }
+    },
+    "rest": {
+      "title": "Que exercícios evitar durante o período?",
+      "paragraphs": {
+        "first": "Nenhum exercício está proibido por causa do período em si. O que conta é como te sentes. Abranda ou descansa se tiveres cólicas fortes, tonturas ou se sangrares tanto que precises de mudar de proteção a cada uma ou duas horas.",
+        "second": [
+          "Se ficas muitas vezes sem fôlego ou esgotada nos dias de período, um fluxo abundante pode estar a baixar o teu ferro: o NHS refere o cansaço e a falta de ar entre os sintomas da anemia por falta de ferro, e o período abundante entre as causas mais frequentes. O nosso guia sobre os ",
+          {
+            "postId": "clots",
+            "label": "coágulos no período"
+          },
+          " ajuda-te a perceber se o teu fluxo é abundante."
+        ]
+      }
+    },
+    "too-much": {
+      "title": "O exercício pode atrasar ou parar o período?",
+      "paragraphs": {
+        "first": "Pode, quando é muito. O NHS refere o excesso de exercício entre as causas frequentes de um período em falta ou atrasado, a par do stress e das alterações de peso.",
+        "second": "Vai ao médico se o período faltar três vezes seguidas sem estares grávida, ou se ficar irregular depois de aumentares o treino. Um período que desaparece é um sinal para rever a carga de treino e o descanso, não algo para ignorar."
+      }
+    },
+    "cramps": {
+      "title": "Exercício para as cólicas menstruais",
+      "paragraphs": {
+        "first": "Se são as cólicas que te prendem ao sofá, começa devagar. Uma caminhada curta, uns minutos de alongamentos ou uma natação tranquila chegam para perceber se mexer-te te alivia. A revisão Cochrane estudou exercício regular ao longo do mês, por isso o maior benefício pode vir de te manteres ativa também entre períodos.",
+        "second": [
+          "O calor, os analgésicos e o descanso continuam a ter o seu lugar. O nosso guia sobre as ",
+          {
+            "postId": "cramps",
+            "label": "cólicas menstruais e o que ajuda"
+          },
+          " explica-os, e diz quando a dor merece uma consulta."
+        ]
+      }
+    },
+    "tracking": {
+      "title": "Como descobrir o teu próprio ritmo",
+      "paragraphs": {
+        "first": "Como cada pessoa reage de forma diferente, os teus próprios registos valem mais do que qualquer regra. No Mochi podes registar o humor, por exemplo com energia, sintomas como cólicas e cansaço, e o fluxo de cada dia. Ao fim de alguns ciclos vês em que dias te costumas sentir forte e quais pedem um plano mais leve.",
+        "second": [
+          "Se quiseres planear o treino ao longo de todo o ciclo, o nosso guia sobre as ",
+          {
+            "postId": "phases",
+            "label": "quatro fases do ciclo menstrual"
+          },
+          " explica o que muda de semana para semana."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "gym": {
+      "question": "Pode ir-se ao ginásio menstruada?",
+      "answer": "Pode. Para a maioria, o exercício durante o período não tem problema e até pode aliviar as dores. Adapta a intensidade ao que sentes em cada dia."
+    },
+    "best": {
+      "question": "Quais são os melhores exercícios durante o período?",
+      "answer": "Caminhada, bicicleta, natação e ioga são opções suaves que o NHS recomenda para as dores menstruais. Qualquer exercício de que gostes e te apeteça serve."
+    },
+    "adapt": {
+      "question": "Ciclo menstrual: como adaptar o treino?",
+      "answer": "Em média o desempenho muda muito pouco ao longo do ciclo, por isso guia-te pelo que sentes. Treino mais leve nos dias de cólicas ou de fluxo abundante, treino normal nos outros."
+    },
+    "avoid": {
+      "question": "Que exercícios devo evitar durante o período?",
+      "answer": "Nenhum está proibido por causa do período. Reduz a intensidade ou descansa se tiveres cólicas fortes, tonturas ou um fluxo muito abundante nesse dia."
+    },
+    "first-day": {
+      "question": "Devo treinar no primeiro dia do período?",
+      "answer": "Se te sentires bem, sim. Se as cólicas ou o fluxo abundante tornarem o primeiro dia difícil, faz algo suave como caminhar ou alongar e deixa o treino intenso para depois."
+    },
+    "swim": {
+      "question": "Pode-se nadar durante o período?",
+      "answer": "Pode, com tampão, copo menstrual ou fato de banho menstrual. Os pensos não servem para nadar."
+    },
+    "cramps": {
+      "question": "O exercício alivia as cólicas menstruais?",
+      "answer": "Pode ajudar. Uma revisão Cochrane concluiu que cerca de três treinos por semana reduziam as dores menstruais em comparação com não fazer exercício, com evidência de baixa certeza."
+    },
+    "missed": {
+      "question": "Exercício a mais pode fazer faltar o período?",
+      "answer": "Pode. O NHS refere o excesso de exercício como causa frequente de período em falta. Vai ao médico se faltar três vezes seguidas sem gravidez."
+    }
+  }
+}

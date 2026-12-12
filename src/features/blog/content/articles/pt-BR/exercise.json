@@ -1,0 +1,142 @@
+{
+  "title": "Treinar menstruada: o que ajuda e o que evitar",
+  "description": "Pode fazer exercício menstruada? O que a pesquisa diz sobre cólica e desempenho, os melhores exercícios, qual absorvente usar e quando é melhor descansar.",
+  "imageAlt": "Mochi, um mascote rosa, sentado num tapetinho de ioga com uma faixa rosa, ao lado de uma garrafa de água e uma toalha dobrada",
+  "intro": "Dá para treinar menstruada, e muita gente se sente melhor assim. O NHS, o serviço de saúde britânico, recomenda exercícios leves como ioga, natação, caminhada ou bicicleta para aliviar a cólica, e uma revisão Cochrane concluiu que o exercício regular pode reduzir bastante a intensidade da dor menstrual. Veja o que a pesquisa diz sobre cólica e desempenho, que atividades combinam com a menstruação e quando é melhor descansar.",
+  "sections": {
+    "should-you": {
+      "title": "É possível fazer exercício durante a menstruação?",
+      "paragraphs": {
+        "first": "Para a maioria, sim. Uma menstruação normal não torna o exercício perigoso, e o NHS inclui a atividade leve entre as dicas para aliviar a cólica, junto com calor e analgésicos como o ibuprofeno.",
+        "second": "Uma revisão Cochrane de 2019, com 12 estudos e 854 mulheres, viu que se exercitar cerca de três vezes por semana, de 45 a 60 minutos, pode reduzir muito a dor menstrual em comparação com não fazer nada. Entraram atividades leves, como alongamento e ioga, e mais intensas, como aeróbica. Os autores classificam a evidência como de baixa certeza: vale a pena tentar, mas não é solução garantida."
+      }
+    },
+    "performance": {
+      "title": "Menstruada a gente fica mais fraca?",
+      "paragraphs": {
+        "first": "Muito pouco, em média. Uma revisão publicada em 2020 na revista Sports Medicine reuniu 78 estudos e viu que o desempenho pode cair de forma mínima no início da fase folicular, que começa com a menstruação, em comparação com o resto do ciclo. A qualidade das evidências era baixa.",
+        "second": "Os autores recomendam se guiar pela própria resposta, e não por uma regra geral. Tem gente que bate recorde menstruada e gente que fica sem energia por um ou dois dias. Cólica, fluxo intenso ou uma noite mal dormida costumam explicar um treino ruim melhor do que a fase do ciclo."
+      }
+    },
+    "activities": {
+      "title": "Quais os melhores exercícios para fazer menstruada?",
+      "paragraphs": {
+        "first": "O melhor é aquele que você está a fim de fazer naquele dia. Aqui vão algumas dicas práticas para as atividades mais comuns."
+      },
+      "table": {
+        "caption": "Atividades comuns durante a menstruação, com dicas do NHS, da revisão Cochrane, da FDA e da Cleveland Clinic",
+        "columns": ["Atividade", "Menstruada"],
+        "rows": [
+          ["Caminhada ou bicicleta", "Opções leves que o NHS recomenda para a cólica."],
+          ["Ioga e alongamento", "Esse tipo de exercício leve fez parte da revisão Cochrane."],
+          ["Natação", "Use absorvente interno, coletor menstrual ou biquíni menstrual: o absorvente externo não funciona na água."],
+          ["Corrida, HIIT ou esportes coletivos", "Tudo bem se você se sentir disposta; planeje a proteção para treinos longos."],
+          ["Musculação", "A revisão de 2020 viu só mudanças mínimas de força ao longo do ciclo."]
+        ]
+      },
+      "note": "Se uma atividade piorar bem a cólica ou o sangramento, diminua a intensidade naquele dia e tente de novo mais para o fim da menstruação."
+    },
+    "products": {
+      "title": "Qual absorvente usar para treinar?",
+      "paragraphs": {
+        "first": "A Cleveland Clinic lembra que o absorvente externo não serve para nadar e pode sair do lugar em exercícios intensos. O absorvente interno ou o coletor menstrual ficam no lugar na maioria dos esportes, e a FDA diz que dá para nadar com absorvente interno.",
+        "second": [
+          "Troque antes de um treino longo e lembre do limite da FDA de no máximo 8 horas para o absorvente interno. Nossos guias sobre ",
+          {
+            "postId": "tampons",
+            "label": "quanto tempo pode ficar com absorvente interno"
+          },
+          " e sobre o ",
+          {
+            "postId": "cups",
+            "label": "coletor menstrual"
+          },
+          " explicam os detalhes."
+        ]
+      }
+    },
+    "rest": {
+      "title": "O que não devo fazer quando estou menstruada?",
+      "paragraphs": {
+        "first": "Nenhum exercício é proibido por causa da menstruação em si. O que importa é como você se sente. Diminua o ritmo ou descanse se tiver cólica forte, tontura ou sangrar tanto que precise trocar a proteção a cada uma ou duas horas.",
+        "second": [
+          "Se você costuma ficar sem fôlego ou exausta nos dias de menstruação, um fluxo intenso pode estar baixando seu ferro: o NHS cita cansaço e falta de ar entre os sintomas da anemia por falta de ferro, e a menstruação intensa entre as causas mais comuns. Nosso guia sobre ",
+          {
+            "postId": "clots",
+            "label": "coágulos na menstruação"
+          },
+          " ajuda a saber se seu fluxo é intenso."
+        ]
+      }
+    },
+    "too-much": {
+      "title": "Exercício pode atrasar ou cortar a menstruação?",
+      "paragraphs": {
+        "first": "Pode, quando é muito. O NHS cita o excesso de exercício entre as causas comuns de menstruação atrasada ou ausente, junto com estresse e mudanças de peso.",
+        "second": "Procure um médico se a menstruação faltar três vezes seguidas sem gravidez, ou se ficar irregular depois que você aumentou o treino. Menstruação que some é um sinal para rever a carga de treino e o descanso, não algo para ignorar."
+      }
+    },
+    "cramps": {
+      "title": "Exercício para cólica menstrual",
+      "paragraphs": {
+        "first": "Se a cólica é o que te prende no sofá, comece devagar. Uma caminhada curta, alguns minutos de alongamento ou uma natação leve bastam para ver se se mexer alivia. A revisão Cochrane estudou exercício regular ao longo do mês, então talvez o maior benefício venha de se manter ativa também entre uma menstruação e outra.",
+        "second": [
+          "Calor, analgésicos e descanso continuam valendo. Nosso guia sobre ",
+          {
+            "postId": "cramps",
+            "label": "cólica menstrual e o que ajuda"
+          },
+          " explica cada um, e quando a dor merece uma consulta."
+        ]
+      }
+    },
+    "tracking": {
+      "title": "Como descobrir o seu próprio ritmo",
+      "paragraphs": {
+        "first": "Como cada uma reage de um jeito, suas próprias anotações valem mais que qualquer regra. No Mochi você pode registrar o humor, por exemplo com energia, sintomas como cólica e cansaço, e o fluxo de cada dia. Depois de alguns ciclos, dá para ver em que dias você costuma se sentir forte e quais pedem um treino mais leve.",
+        "second": [
+          "Se quiser planejar o treino no ciclo inteiro, nosso guia sobre as ",
+          {
+            "postId": "phases",
+            "label": "quatro fases do ciclo menstrual"
+          },
+          " explica o que muda de uma semana para outra."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "avoid": {
+      "question": "O que não devo fazer quando estou menstruada?",
+      "answer": "Nenhum exercício é proibido por causa da menstruação. Diminua a intensidade ou descanse se tiver cólica forte, tontura ou fluxo muito intenso naquele dia."
+    },
+    "first-day": {
+      "question": "Pode treinar menstruada no primeiro dia?",
+      "answer": "Pode, se estiver se sentindo bem. Se a cólica ou o fluxo intenso pesarem no primeiro dia, faça algo leve como caminhar ou alongar e deixe o treino pesado para depois."
+    },
+    "squat": {
+      "question": "Estou menstruada, posso fazer agachamento?",
+      "answer": "Pode. A revisão de 2020 viu só mudanças mínimas de força durante o ciclo. Se a cólica estiver forte, reduza a carga naquele dia."
+    },
+    "flow": {
+      "question": "Treinar menstruada aumenta o fluxo?",
+      "answer": "Os estudos citados aqui não mostram que o exercício aumente o sangramento. Se um treino piorar visivelmente o fluxo ou a cólica, pegue mais leve naquele dia."
+    },
+    "athletes": {
+      "question": "O que as atletas fazem quando estão menstruadas?",
+      "answer": "Em média o desempenho muda muito pouco nos dias de menstruação, então a pesquisa recomenda que cada atleta se guie pela própria resposta. Na prática, o mais importante é escolher bem a proteção."
+    },
+    "walking": {
+      "question": "Quais são os benefícios de caminhar menstruada?",
+      "answer": "A caminhada é uma das atividades leves que o NHS recomenda para aliviar a cólica. É fácil de adaptar ao seu ritmo nos dias mais difíceis."
+    },
+    "weight": {
+      "question": "Treinar menstruada emagrece mais?",
+      "answer": "Os estudos sobre exercício e menstruação medem dor e desempenho, não perda de peso. O que conta é se exercitar com regularidade o mês todo."
+    },
+    "missed": {
+      "question": "Exercício em excesso pode cortar a menstruação?",
+      "answer": "Pode. O NHS cita excesso de exercício como causa comum de menstruação ausente. Procure um médico se ela faltar três vezes seguidas sem gravidez."
+    }
+  }
+}
