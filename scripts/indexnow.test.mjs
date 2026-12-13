@@ -1,5 +1,8 @@
+import { mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { parseSitemap, selectUrls } from "./indexnow.mjs";
+import { loadSitemap, parseSitemap, selectUrls } from "./indexnow.mjs";
 
 const SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -31,12 +34,16 @@ describe("indexnow", () => {
   });
 
   it("keeps only recently modified URLs by default", () => {
-    expect(selectUrls(entries, { all: false, days: 3, now })).toEqual([
-      "https://mochiii.app/blog/how-often-to-change-your-pad",
-    ]);
+    expect(selectUrls(entries, { all: false, days: 3, now })).toEqual(["https://mochiii.app/blog/how-often-to-change-your-pad"]);
   });
 
   it("keeps every URL with --all", () => {
     expect(selectUrls(entries, { all: true, days: 3, now })).toHaveLength(3);
+  });
+
+  it("reads the built sitemap file when it exists, without fetching", async () => {
+    const file = join(mkdtempSync(join(tmpdir(), "indexnow-")), "sitemap.xml.body");
+    writeFileSync(file, SITEMAP);
+    expect(await loadSitemap({ file, siteUrl: "https://invalid.example" })).toBe(SITEMAP);
   });
 });
