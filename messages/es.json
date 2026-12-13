@@ -619,7 +619,10 @@
       "bleedingBetweenHealthdirect": "healthdirect: sangrado entre reglas",
       "bleedingBetweenNidirect": "nidirect: sangrado entre reglas",
       "ironDeficiency": "NHS: anemia ferropénica",
-      "cycleSleep": "Sleep Health Foundation: ciclo menstrual y sueño"
+      "cycleSleep": "Sleep Health Foundation: ciclo menstrual y sueño",
+      "clotsGuide": "Cleveland Clinic: coágulos en la regla",
+      "exercisePeriodPain": "Cochrane: ejercicio para el dolor menstrual",
+      "cyclePerformance": "Sports Medicine: fase del ciclo y rendimiento deportivo (2020)"
     },
     "editorial": {
       "title": "Nuestro criterio editorial",

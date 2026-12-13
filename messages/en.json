@@ -619,7 +619,10 @@
       "bleedingBetweenHealthdirect": "healthdirect: Bleeding between periods",
       "bleedingBetweenNidirect": "nidirect: Bleeding between periods",
       "ironDeficiency": "NHS: Iron deficiency anaemia",
-      "cycleSleep": "Sleep Health Foundation: Menstrual cycle and sleep"
+      "cycleSleep": "Sleep Health Foundation: Menstrual cycle and sleep",
+      "clotsGuide": "Cleveland Clinic: Period blood clots, are they normal?",
+      "exercisePeriodPain": "Cochrane: Exercise for period pain",
+      "cyclePerformance": "Sports Medicine: Menstrual cycle phase and exercise performance (2020)"
     },
     "editorial": {
       "title": "Our editorial approach",

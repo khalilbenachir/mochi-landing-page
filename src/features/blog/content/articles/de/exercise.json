@@ -1,0 +1,142 @@
+{
+  "title": "Sport während der Periode: Was hilft, was du lassen kannst",
+  "description": "Sport während der Periode: Was die Forschung zu Krämpfen und Leistung sagt, welche Sportarten passen, welche Produkte sich eignen und wann Pause angesagt ist.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, sitzt mit rosa Stirnband auf einer kleinen Yogamatte, neben einer Trinkflasche und einem gefalteten Handtuch",
+  "intro": "Du kannst während der Periode Sport machen, und vielen tut es sogar gut. Der britische Gesundheitsdienst NHS empfiehlt sanfte Bewegung wie Yoga, Schwimmen, Gehen oder Radfahren gegen Regelschmerzen, und eine Cochrane-Übersichtsarbeit kam zu dem Ergebnis, dass regelmäßiger Sport Regelschmerzen deutlich lindern könnte. Hier erfährst du, was die Forschung zu Krämpfen und Leistung sagt, welche Sportarten an Periodentagen passen und wann eine Pause besser ist.",
+  "sections": {
+    "should-you": {
+      "title": "Soll man Sport während der Periode machen?",
+      "paragraphs": {
+        "first": "Für die meisten: ja. Eine normale Periode macht Sport nicht gefährlich, und der NHS zählt sanfte Bewegung zu den Selbsthilfe-Tipps gegen Regelschmerzen, neben Wärme und Schmerzmitteln wie Ibuprofen.",
+        "second": "Eine Cochrane-Übersichtsarbeit von 2019 mit 12 Studien und 854 Frauen fand, dass etwa dreimal pro Woche 45 bis 60 Minuten Sport die Regelschmerzen im Vergleich zu keinem Sport deutlich verringern könnten. Untersucht wurden sanfte Formen wie Dehnen und Yoga ebenso wie intensivere wie Aerobic. Die Autorinnen und Autoren stufen die Beweislage als schwach ein: Sport ist einen Versuch wert, aber keine garantierte Lösung."
+      }
+    },
+    "performance": {
+      "title": "Ist man während der Periode schwächer?",
+      "paragraphs": {
+        "first": "Im Schnitt kaum. Eine Übersichtsarbeit in der Fachzeitschrift Sports Medicine von 2020 fasste 78 Studien zusammen: In der frühen Follikelphase, die mit der Periode beginnt, war die Leistung im Vergleich zum Rest des Zyklus höchstens minimal geringer. Die Qualität der Belege war niedrig.",
+        "second": "Die Forschenden raten, sich nach der eigenen Reaktion zu richten statt nach einer allgemeinen Regel. Manche laufen an Periodentagen Bestzeiten, andere fühlen sich ein, zwei Tage schlapp. Krämpfe, eine starke Blutung oder schlechter Schlaf erklären ein mieses Training meist besser als die Zyklusphase."
+      }
+    },
+    "activities": {
+      "title": "Welcher Sport passt während der Periode?",
+      "paragraphs": {
+        "first": "Am besten der, auf den du an dem Tag Lust hast. Hier ein paar praktische Hinweise zu gängigen Sportarten."
+      },
+      "table": {
+        "caption": "Gängige Sportarten an Periodentagen, mit Hinweisen von NHS, Cochrane-Übersichtsarbeit, FDA und Cleveland Clinic",
+        "columns": ["Sportart", "Während der Periode"],
+        "rows": [
+          ["Gehen oder Radfahren", "Sanfte Bewegung, die der NHS gegen Regelschmerzen empfiehlt."],
+          ["Yoga und Dehnen", "Sanfte Übungen dieser Art waren Teil der Cochrane-Übersichtsarbeit."],
+          ["Schwimmen", "Mit Tampon, Menstruationstasse oder Periodenbadeanzug: Binden sind nicht fürs Wasser gemacht."],
+          ["Laufen, HIIT oder Teamsport", "Kein Problem, wenn du dich fit fühlst; plane dein Produkt für lange Einheiten."],
+          ["Krafttraining", "Die Übersichtsarbeit von 2020 fand nur minimale Kraftunterschiede im Zyklus."]
+        ]
+      },
+      "note": "Wenn eine Sportart Krämpfe oder Blutung deutlich verstärkt, fahr sie an dem Tag zurück und probier es später in der Periode wieder."
+    },
+    "products": {
+      "title": "Welche Periodenprodukte eignen sich für Sport?",
+      "paragraphs": {
+        "first": "Die Cleveland Clinic weist darauf hin, dass Binden zum Schwimmen nicht geeignet sind und bei intensiver Bewegung verrutschen können. Tampon oder Menstruationstasse bleiben bei den meisten Sportarten an Ort und Stelle, und laut FDA kannst du mit Tampon schwimmen.",
+        "second": [
+          "Wechsle dein Produkt vor einer langen Einheit und denk an die Grenze der FDA von höchstens 8 Stunden für einen Tampon. Unsere Artikel darüber, ",
+          {
+            "postId": "tampons",
+            "label": "wie lange ein Tampon drin bleiben darf"
+          },
+          ", und über ",
+          {
+            "postId": "cups",
+            "label": "Menstruationstassen"
+          },
+          " gehen ins Detail."
+        ]
+      }
+    },
+    "rest": {
+      "title": "Welchen Sport sollte man während der Periode lassen?",
+      "paragraphs": {
+        "first": "Keine Sportart ist wegen der Periode selbst tabu. Entscheidend ist, wie du dich fühlst. Mach langsamer oder leg eine Pause ein, wenn du starke Krämpfe hast, dir schwindelig wird oder du so stark blutest, dass du alle ein bis zwei Stunden wechseln musst.",
+        "second": [
+          "Bist du an Periodentagen oft kurzatmig oder erschöpft, senkt eine starke Blutung vielleicht deinen Eisenwert: Der NHS nennt Müdigkeit und Kurzatmigkeit als Anzeichen einer Eisenmangelanämie und eine starke Periode als häufige Ursache. Unser Artikel über ",
+          {
+            "postId": "clots",
+            "label": "Blutklumpen bei der Periode"
+          },
+          " hilft dir einzuschätzen, ob deine Blutung stark ist."
+        ]
+      }
+    },
+    "too-much": {
+      "title": "Kann Sport die Periode ausbleiben lassen?",
+      "paragraphs": {
+        "first": "Ja, wenn es sehr viel ist. Der NHS nennt zu viel Sport neben Stress und Gewichtsveränderungen als häufige Ursache für eine ausbleibende oder verspätete Periode.",
+        "second": "Geh zur Ärztin, wenn deine Periode dreimal hintereinander ausbleibt und du nicht schwanger bist, oder wenn sie unregelmäßig wird, nachdem du das Training gesteigert hast. Eine ausbleibende Periode ist ein Signal, Trainingsumfang und Erholung zu überdenken, nicht etwas, über das man hinweggeht."
+      }
+    },
+    "cramps": {
+      "title": "Sport gegen Regelschmerzen",
+      "paragraphs": {
+        "first": "Wenn dich Krämpfe aufs Sofa zwingen, fang klein an. Ein kurzer Spaziergang, ein paar Minuten Dehnen oder lockeres Schwimmen reichen, um herauszufinden, ob dir Bewegung hilft. Die Cochrane-Übersichtsarbeit untersuchte regelmäßigen Sport über den ganzen Monat, der größte Nutzen kommt also vielleicht davon, auch zwischen den Perioden aktiv zu bleiben.",
+        "second": [
+          "Wärme, Schmerzmittel und Ruhe haben weiterhin ihren Platz. Unser Artikel über ",
+          {
+            "postId": "cramps",
+            "label": "Regelschmerzen und was hilft"
+          },
+          " erklärt sie, und auch, wann Schmerzen ärztlich abgeklärt werden sollten."
+        ]
+      }
+    },
+    "tracking": {
+      "title": "Wie du deinen eigenen Rhythmus findest",
+      "paragraphs": {
+        "first": "Weil jede anders reagiert, sind deine eigenen Notizen hilfreicher als jede Regel. In Mochi kannst du deine Stimmung eintragen, etwa voller Energie, Beschwerden wie Krämpfe und Müdigkeit und jeden Tag deine Blutung. Nach ein paar Zyklen siehst du, an welchen Tagen du dich meist stark fühlst und wann ein leichteres Programm besser passt.",
+        "second": [
+          "Wenn du dein Training über den ganzen Zyklus planen willst, erklärt unser Artikel über die ",
+          {
+            "postId": "phases",
+            "label": "vier Zyklusphasen"
+          },
+          ", was sich von Woche zu Woche verändert."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "should": {
+      "question": "Soll man Sport während der Periode machen?",
+      "answer": "Für die meisten ist das gut. Der NHS empfiehlt sanfte Bewegung gegen Regelschmerzen, und eine Cochrane-Übersichtsarbeit fand, dass regelmäßiger Sport Regelschmerzen lindern könnte. Richte dich nach deinem Befinden."
+    },
+    "exhausting": {
+      "question": "Ist die Periode anstrengend für den Körper?",
+      "answer": "Für manche ja: Krämpfe, schlechter Schlaf oder eine starke Blutung können schlauchen. Im Schnitt sinkt die sportliche Leistung an Periodentagen aber nur minimal."
+    },
+    "heavier": {
+      "question": "Ist die Periode stärker, wenn man Sport macht?",
+      "answer": "Die hier zitierten Studien zeigen nicht, dass Sport die Blutung verstärkt. Wenn eine Einheit deine Blutung oder Krämpfe spürbar verschlimmert, fahr an dem Tag zurück."
+    },
+    "pros": {
+      "question": "Was machen Profisportlerinnen, wenn sie ihre Tage haben?",
+      "answer": "Im Schnitt ändert sich die Leistung an Periodentagen kaum, deshalb rät die Forschung auch Sportlerinnen, sich nach der eigenen Reaktion zu richten. Praktisch geht es vor allem um das passende Periodenprodukt."
+    },
+    "strength": {
+      "question": "Ist Krafttraining während der Periode sinnvoll?",
+      "answer": "Ja, wenn du dich gut fühlst. Eine Übersichtsarbeit von 2020 fand nur minimale Kraftunterschiede im Lauf des Zyklus."
+    },
+    "swim": {
+      "question": "Kann man während der Periode schwimmen?",
+      "answer": "Ja, mit Tampon, Menstruationstasse oder Periodenbadeanzug. Binden sind zum Schwimmen nicht geeignet."
+    },
+    "cramps": {
+      "question": "Hilft Sport gegen Regelschmerzen?",
+      "answer": "Möglicherweise. Laut einer Cochrane-Übersichtsarbeit verringerte Sport etwa dreimal pro Woche die Regelschmerzen im Vergleich zu keinem Sport, die Beweislage ist aber schwach."
+    },
+    "missed": {
+      "question": "Kann zu viel Sport die Periode ausbleiben lassen?",
+      "answer": "Ja. Der NHS nennt zu viel Sport als häufige Ursache für eine ausbleibende Periode. Geh zur Ärztin, wenn sie dreimal hintereinander ausbleibt und du nicht schwanger bist."
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Coágulos no período: o que é normal e quando ir ao médico",
+  "description": "Porque surgem coágulos no período, que tamanho é normal, o que os coágulos grandes podem indicar, as causas mais frequentes e quando falar com o médico.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, a segurar uma moedinha ao lado de uma pequena gota cor-de-rosa para comparar o tamanho",
+  "intro": "A maioria das pessoas perde pequenos coágulos durante o período, sobretudo nos dias de fluxo mais abundante, e por si só isso não indica que algo esteja mal. O NHS britânico e o American College of Obstetricians and Gynecologists (ACOG) consideram os coágulos de cerca de 2,5 cm ou mais um dos sinais de período abundante, e a Cleveland Clinic aconselha falar com o médico se o tamanho ou a quantidade dos teus coágulos mudar. Vê o que são, quais são normais e quando os deves avaliar.",
+  "sections": {
+    "what-are-clots": {
+      "title": "Coágulos de sangue durante a menstruação: o que são?",
+      "paragraphs": {
+        "first": "Durante o período, as hormonas fazem o útero libertar o seu revestimento e pequenos vasos sangram. A Cleveland Clinic explica que o plasma e as plaquetas desse sangue formam coágulos, tal como acontece num corte. Quando o fluxo é abundante, o sangue fica mais tempo no útero antes de sair e tem mais tempo para coagular.",
+        "second": "É por isso que os coágulos aparecem sobretudo nos dias de maior fluxo, muitas vezes os dois ou três primeiros, e parecem pequenas bolas moles, como gelatina. Da primeira vez assustam, mas coágulos pequenos nos dias abundantes fazem parte de muitos períodos normais."
+      }
+    },
+    "size": {
+      "title": "Que tamanho de coágulo é normal?",
+      "paragraphs": {
+        "first": "O tamanho e a frequência contam mais do que o simples facto de haver coágulos. A Cleveland Clinic descreve como normais, para algumas pessoas, coágulos do tamanho de uma moeda pequena, enquanto o NHS e o ACOG apontam os de cerca de 2,5 cm ou mais como sinal de período abundante."
+      },
+      "table": {
+        "caption": "Tamanho dos coágulos e o que costuma significar, segundo a Cleveland Clinic, o NHS e o ACOG",
+        "columns": ["O que notas", "O que costuma significar"],
+        "rows": [
+          ["Coágulos pequenos, com menos de 2,5 cm, nos dias de maior fluxo", "Costuma ser normal."],
+          ["Coágulos de cerca de 2,5 cm ou mais", "Um sinal de período abundante: fala com o teu médico."],
+          ["Coágulos grandes de poucas em poucas horas, com pensos encharcados", "Hemorragia muito abundante: vai ao médico em breve."],
+          ["Coágulos novos para ti, ou maiores e mais frequentes do que antes", "Uma mudança no teu período: convém avaliar."]
+        ]
+      },
+      "note": "2,5 cm é mais ou menos o tamanho de uma moeda de 2 euros."
+    },
+    "colour": {
+      "title": "Escuros, vermelho vivo ou em pedaços: como são os coágulos",
+      "paragraphs": {
+        "first": "A Cleveland Clinic explica que os coágulos costumam ser vermelho vivo no início e no fim do período, quando o sangue sai depressa, e vermelho escuro ou cor de vinho nos primeiros dias de maior fluxo. Os mais escuros apenas ficaram mais tempo lá dentro antes de sair.",
+        "second": "Alguns coágulos parecem pedacinhos de fígado ou de tecido, porque misturam sangue com o revestimento que o útero liberta. Por si só, isso costuma não ser preocupante. Se puderes estar grávida e perderes coágulos ou tecido, contacta um médico de imediato: pode ser sinal de aborto espontâneo."
+      }
+    },
+    "causes": {
+      "title": "O que provoca coágulos na menstruação?",
+      "paragraphs": {
+        "first": "Os coágulos grandes costumam acompanhar um fluxo abundante, por isso as causas são as do período abundante. O NHS lembra que o período pode ser mais abundante nos primeiros anos, depois de uma gravidez e perto da menopausa. O NHS, o ACOG e a Cleveland Clinic referem ainda:"
+      },
+      "items": {
+        "growths": "Miomas ou pólipos no útero.",
+        "lining": "Endometriose ou adenomiose, quando um tecido semelhante ao revestimento do útero cresce fora dele ou dentro da sua parede muscular.",
+        "ovulation": "Ovulação irregular, por exemplo na síndrome do ovário poliquístico ou no hipotiroidismo.",
+        "bleeding": "Uma alteração da coagulação, como a doença de von Willebrand.",
+        "medicines": "Alguns medicamentos, como os anticoagulantes, e o DIU de cobre, sobretudo no primeiro ano.",
+        "infection": "Doença inflamatória pélvica.",
+        "pregnancy": "Problemas na gravidez, como aborto espontâneo ou gravidez ectópica."
+      },
+      "after": "Raramente, uma hemorragia abundante pode ser sinal de cancro do útero. Muitas vezes não se encontra uma causa concreta e um período abundante pode ser simplesmente o teu normal, mas pode ser tratado se afetar o teu dia a dia."
+    },
+    "pregnancy": {
+      "title": "Menstruação com coágulos pode ser gravidez?",
+      "paragraphs": {
+        "first": "Coágulos num período que chegou na data habitual não são sinal de gravidez. Mas se puderes estar grávida, ou se estiveres, e perderes coágulos ou tecido, a Cleveland Clinic aconselha contactar o teu médico ou ir às urgências, porque pode indicar um aborto espontâneo ou uma gravidez ectópica. Liga para o SNS 24, 808 24 24 24, ou para o 112.",
+        "second": [
+          "Faz o mesmo se o período está atrasado e tens hemorragia com dor na barriga. Se o período está apenas atrasado, o nosso guia sobre o ",
+          {
+            "postId": "latePeriod",
+            "label": "período atrasado sem gravidez"
+          },
+          " reúne os motivos habituais."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Coágulos na menstruação: quando te deves preocupar?",
+      "paragraphs": {
+        "first": "Vai ao médico se algum destes pontos descreve o teu período. O NHS, o ACOG e a Cleveland Clinic apontam-nos como sinais de hemorragia abundante:"
+      },
+      "items": {
+        "size": "Perdes com frequência coágulos de cerca de 2,5 cm ou mais.",
+        "change": "Os teus coágulos são novos, maiores ou mais frequentes do que antes.",
+        "products": "Mudas de penso ou tampão a cada 1 ou 2 horas, ou precisas de usar os dois ao mesmo tempo.",
+        "length": "O período dura mais de 7 dias.",
+        "clothes": "Sujas a roupa ou a cama, ou tens de mudar de proteção durante a noite.",
+        "tired": "Andas muitas vezes cansada ou com falta de ar.",
+        "pain": "Tens também cólicas muito fortes, ou hemorragia entre períodos ou depois de relações."
+      },
+      "after": "Liga para o 112 se encharcares um penso ou tampão a cada hora durante várias horas seguidas, sentires que vais desmaiar, ou se puderes estar grávida e perderes coágulos."
+    },
+    "treatment": {
+      "title": "Como se trata um período abundante com coágulos",
+      "paragraphs": {
+        "first": "O NHS refere os tratamentos que o médico pode propor: um DIU hormonal ou a pílula combinada, ácido tranexâmico para reduzir a hemorragia e anti-inflamatórios como o ácido mefenâmico ou o naproxeno. Umas análises ao sangue mostram se há anemia por falta de ferro, frequente com períodos abundantes.",
+        "second": "Se isto não resultar, ou se houver suspeita de uma causa como miomas, podes ser encaminhada para exames ou para um especialista. As opções incluem retirar os miomas, destruir o revestimento do útero (ablação do endométrio) ou, mais raramente, uma histerectomia."
+      }
+    },
+    "tracking": {
+      "title": "Como acompanhar os coágulos e os dias de maior fluxo",
+      "paragraphs": {
+        "first": "Alguns ciclos de registos ajudam muito a distinguir um dia abundante normal de um padrão que convém avaliar. No Mochi registas cada dia um fluxo ligeiro, médio ou abundante e podes juntar uma nota curta, como o tamanho de um coágulo. O lembrete de troca mostra também de quanto em quanto tempo mudas de facto o penso ou o tampão.",
+        "second": [
+          "Se não sabes se o teu fluxo conta como abundante, o nosso guia sobre ",
+          {
+            "postId": "bloodLoss",
+            "label": "quanto sangue se perde no período"
+          },
+          " dá referências, e um período abundante também pode explicar o ",
+          {
+            "postId": "fatigue",
+            "label": "cansaço antes e durante o período"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "what": {
+      "question": "Coágulos de sangue durante a menstruação: o que são?",
+      "answer": "São pequenas massas de sangue coagulado, misturado com o revestimento que o útero liberta. Formam-se quando o sangue fica algum tempo no útero, sobretudo nos dias de fluxo abundante."
+    },
+    "cause": {
+      "question": "O que provoca coágulos na menstruação?",
+      "answer": "Um fluxo abundante, que pode ter causas como miomas, pólipos, endometriose, adenomiose, alterações hormonais ou uma alteração da coagulação. Muitas vezes é tratável."
+    },
+    "types": {
+      "question": "Quais são os tipos de coágulos que podem aparecer durante a menstruação?",
+      "answer": "Podem ser vermelho vivo, escuros ou parecer pedacinhos de tecido. O que importa não é o tipo, mas o tamanho, a frequência e qualquer mudança em relação ao habitual."
+    },
+    "brown": {
+      "question": "É normal ter menstruação castanha com coágulos?",
+      "answer": "Sangue e coágulos mais escuros ficaram mais tempo no útero antes de sair, o que é comum no início e no fim do período. Se os coágulos forem grandes ou frequentes, fala com o teu médico."
+    },
+    "normal": {
+      "question": "Coágulos na menstruação: isso é normal?",
+      "answer": "Coágulos pequenos nos dias de maior fluxo são normais para muitas pessoas. Coágulos de cerca de 2,5 cm ou mais, ou uma mudança no teu padrão, merecem avaliação."
+    },
+    "liver": {
+      "question": "Menstruação com pedaços tipo fígado: o que é?",
+      "answer": "São coágulos de sangue misturados com o revestimento do útero. Se forem grandes e frequentes, ou se puderes estar grávida, procura um médico."
+    },
+    "pregnancy": {
+      "question": "Menstruação com coágulos pode ser gravidez?",
+      "answer": "Coágulos num período que chegou na data não são sinal de gravidez. Se puderes estar grávida e perderes coágulos, procura ajuda médica de imediato."
+    },
+    "cramps": {
+      "question": "Menstruação com coágulos e cólicas fortes: devo preocupar-me?",
+      "answer": "Vale a pena ir ao médico, porque a combinação pode estar ligada a endometriose, adenomiose ou miomas. São causas que se diagnosticam e tratam."
+    }
+  }
+}

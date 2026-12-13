@@ -1,0 +1,142 @@
+{
+  "title": "Sport pendant les règles : ce qui aide, ce qu'on évite",
+  "description": "Peut-on faire du sport pendant les règles ? Ce que dit la recherche sur les douleurs et la performance, les activités adaptées, les protections et le repos.",
+  "imageAlt": "Mochi, une mascotte rose, assise sur un petit tapis de yoga avec un bandeau rose, à côté d'une gourde et d'une serviette pliée",
+  "intro": "On peut faire du sport pendant les règles, et beaucoup de personnes s'en trouvent mieux. Le NHS britannique conseille une activité douce comme le yoga, la natation, la marche ou le vélo pour soulager les douleurs de règles, et une revue Cochrane a montré qu'une activité physique régulière pourrait nettement réduire l'intensité de ces douleurs. Voici ce que dit la recherche sur les crampes et la performance, quelles activités conviennent et quand mieux vaut se reposer.",
+  "sections": {
+    "should-you": {
+      "title": "Est-ce bon de faire du sport pendant les règles ?",
+      "paragraphs": {
+        "first": "Pour la plupart des personnes, oui. Des règles normales ne rendent pas le sport dangereux, et le NHS range l'activité douce parmi les gestes qui soulagent les douleurs de règles, à côté de la chaleur et des antidouleurs comme l'ibuprofène.",
+        "second": "Une revue Cochrane de 2019, portant sur 12 études et 854 femmes, a montré que faire du sport environ trois fois par semaine pendant 45 à 60 minutes pourrait fortement réduire les douleurs de règles par rapport à l'absence d'exercice. Elle incluait des activités douces, comme les étirements et le yoga, et plus intenses, comme l'aérobic. Les auteurs jugent le niveau de preuve faible : le sport vaut la peine d'être essayé, sans être une solution garantie."
+      }
+    },
+    "performance": {
+      "title": "Est-on plus forte ou plus faible pendant les règles ?",
+      "paragraphs": {
+        "first": "À peine, en moyenne. Une revue publiée en 2020 dans Sports Medicine a regroupé 78 études : la performance pourrait baisser de façon négligeable en début de phase folliculaire, qui commence avec les règles, par rapport au reste du cycle. La qualité des preuves était faible.",
+        "second": "Les auteurs conseillent de se fier à sa propre réaction plutôt qu'à une règle générale. Certaines battent leur record pendant leurs règles, d'autres se sentent à plat un jour ou deux. Les crampes, un flux abondant ou une mauvaise nuit expliquent souvent mieux une séance difficile que la phase du cycle elle-même."
+      }
+    },
+    "activities": {
+      "title": "Quel sport faire pendant les règles ?",
+      "paragraphs": {
+        "first": "Le meilleur est celui dont vous avez envie ce jour-là. Voici quelques repères pratiques pour les activités courantes."
+      },
+      "table": {
+        "caption": "Activités courantes pendant les règles, avec les conseils du NHS, de la revue Cochrane, de la FDA et de la Cleveland Clinic",
+        "columns": ["Activité", "Pendant les règles"],
+        "rows": [
+          ["Marche ou vélo", "Des activités douces conseillées par le NHS contre les douleurs de règles."],
+          ["Yoga et étirements", "Ce type d'exercice doux faisait partie de la revue Cochrane."],
+          ["Natation", "Utilisez un tampon, une cup ou un maillot menstruel : les serviettes ne sont pas faites pour l'eau."],
+          ["Course, HIIT ou sports collectifs", "Aucun problème si vous vous sentez en forme ; prévoyez votre protection pour une longue séance."],
+          ["Musculation", "La revue de 2020 n'a trouvé que des variations de force négligeables au fil du cycle."]
+        ]
+      },
+      "note": "Si une activité aggrave nettement les crampes ou les saignements, réduisez l'intensité ce jour-là et réessayez plus tard dans vos règles."
+    },
+    "products": {
+      "title": "Quelle protection choisir pour le sport ?",
+      "paragraphs": {
+        "first": "La Cleveland Clinic rappelle que les serviettes ne conviennent pas à la natation et peuvent bouger pendant un effort intense. Un tampon ou une cup reste en place pour la plupart des sports, et la FDA précise qu'on peut nager avec un tampon.",
+        "second": [
+          "Changez de protection avant une longue séance et gardez en tête la limite de 8 heures maximum pour un tampon, fixée par la FDA. Nos articles sur la ",
+          {
+            "postId": "tampons",
+            "label": "durée maximale d'un tampon"
+          },
+          " et sur la ",
+          {
+            "postId": "cups",
+            "label": "cup menstruelle"
+          },
+          " entrent dans le détail."
+        ]
+      }
+    },
+    "rest": {
+      "title": "Quelles sont les choses à éviter pendant les règles ?",
+      "paragraphs": {
+        "first": "Aucun sport n'est interdit à cause des règles elles-mêmes. Ce qui compte, c'est votre état. Levez le pied ou reposez-vous si vous avez de fortes crampes, si vous avez la tête qui tourne ou si vous saignez au point de changer de protection toutes les une à deux heures.",
+        "second": [
+          "Si vous êtes souvent essoufflée ou épuisée pendant vos règles, un flux abondant fait peut-être baisser votre fer : le NHS cite la fatigue et l'essoufflement parmi les signes d'anémie par manque de fer, et les règles abondantes parmi ses causes fréquentes. Notre article sur les ",
+          {
+            "postId": "clots",
+            "label": "caillots de sang pendant les règles"
+          },
+          " aide à savoir si votre flux est abondant."
+        ]
+      }
+    },
+    "too-much": {
+      "title": "Le sport peut-il arrêter ou dérégler les règles ?",
+      "paragraphs": {
+        "first": "Oui, quand il y en a beaucoup. Le NHS cite l'excès d'exercice parmi les causes fréquentes de règles absentes ou en retard, avec le stress et les variations de poids.",
+        "second": "Consultez si vous n'avez pas eu vos règles trois mois de suite sans être enceinte, ou si elles deviennent irrégulières après avoir intensifié l'entraînement. Des règles qui disparaissent sont un signal pour revoir la charge d'entraînement et le repos, pas un cap à franchir en serrant les dents."
+      }
+    },
+    "cramps": {
+      "title": "Le sport contre les douleurs de règles",
+      "paragraphs": {
+        "first": "Si ce sont les crampes qui vous clouent sur le canapé, commencez petit. Une courte marche, quelques minutes d'étirements ou une nage tranquille suffisent pour voir si bouger vous soulage. La revue Cochrane portait sur une activité régulière tout au long du mois : le bénéfice le plus net vient peut-être de rester active entre les règles aussi.",
+        "second": [
+          "La chaleur, les antidouleurs et le repos gardent toute leur place. Notre article sur les ",
+          {
+            "postId": "cramps",
+            "label": "douleurs de règles et ce qui soulage"
+          },
+          " les détaille, avec les signes qui doivent faire consulter."
+        ]
+      }
+    },
+    "tracking": {
+      "title": "Comment trouver votre propre rythme",
+      "paragraphs": {
+        "first": "Comme chacune réagit différemment, vos propres notes valent mieux qu'une règle générale. Dans Mochi, vous pouvez noter votre humeur, par exemple pleine d'énergie, des symptômes comme les crampes ou la fatigue, et votre flux chaque jour. Après quelques cycles, vous verrez quels jours sont en général les plus faciles et lesquels demandent un programme plus léger.",
+        "second": [
+          "Pour organiser votre entraînement sur tout le cycle, notre article sur les ",
+          {
+            "postId": "phases",
+            "label": "quatre phases du cycle menstruel"
+          },
+          " explique ce qui change d'une semaine à l'autre."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "which-sport": {
+      "question": "Quel sport pour les règles ?",
+      "answer": "La marche, le vélo, la natation et le yoga sont des activités douces conseillées par le NHS contre les douleurs de règles. Tout sport que vous aimez et dont vous avez envie convient."
+    },
+    "avoid": {
+      "question": "Quelles sont les choses à éviter pendant les règles ?",
+      "answer": "Aucun sport n'est interdit à cause des règles. Réduisez l'intensité ou reposez-vous si vous avez de fortes crampes, la tête qui tourne ou un flux très abondant ce jour-là."
+    },
+    "adapt": {
+      "question": "Comment adapter son sport pendant les règles ?",
+      "answer": "Écoutez vos sensations : séance douce les jours de crampes ou de flux abondant, entraînement normal les autres jours. Choisissez un tampon, une cup ou une culotte menstruelle adaptée à l'activité."
+    },
+    "calories": {
+      "question": "Le sport pendant les règles fait-il maigrir davantage ?",
+      "answer": "Les études sur le sport et les règles portent sur la douleur et la performance, pas sur la perte de poids. Ce qui compte, c'est de bouger régulièrement tout au long du mois."
+    },
+    "abs": {
+      "question": "Peut-on faire des abdos pendant les règles ?",
+      "answer": "Oui, si vous vous sentez bien. Si les crampes sont fortes, remplacez-les par des étirements ou une marche et reprenez quand la douleur diminue."
+    },
+    "swim": {
+      "question": "Peut-on nager pendant les règles ?",
+      "answer": "Oui, avec un tampon, une cup ou un maillot menstruel. Les serviettes ne conviennent pas à la natation."
+    },
+    "cramps": {
+      "question": "Le sport soulage-t-il les douleurs de règles ?",
+      "answer": "Il peut aider. Une revue Cochrane a montré qu'environ trois séances par semaine réduisaient les douleurs de règles par rapport à l'absence d'exercice, avec un niveau de preuve faible."
+    },
+    "stop": {
+      "question": "Trop de sport peut-il arrêter les règles ?",
+      "answer": "Oui, le NHS cite l'excès d'exercice parmi les causes fréquentes de règles absentes. Consultez si elles manquent trois mois de suite sans grossesse."
+    }
+  }
+}

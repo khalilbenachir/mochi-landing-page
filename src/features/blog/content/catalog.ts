@@ -23,7 +23,9 @@ export type BlogPostId =
   | "pms"
   | "irregular"
   | "spotting"
-  | "fatigue";
+  | "fatigue"
+  | "clots"
+  | "exercise";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -53,6 +55,42 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "clots",
+    category: "period-care",
+    slug: "blood-clots-during-period",
+    image: "/blog-art/blood-clots-mochi.webp",
+    tone: "bg-blog-pink",
+    publishedAt: "2026-12-12",
+    sections: [
+      { id: "what-are-clots", sources: ["clotsGuide"] },
+      { id: "size", sources: ["clotsGuide", "heavyPeriods", "heavyMenstrualBleeding"] },
+      { id: "colour", sources: ["clotsGuide"] },
+      { id: "causes", sources: ["heavyPeriods", "heavyMenstrualBleeding", "clotsGuide"] },
+      { id: "pregnancy", sources: ["clotsGuide"] },
+      { id: "when-to-see-a-doctor", sources: ["heavyPeriods", "heavyMenstrualBleeding", "clotsGuide"] },
+      { id: "treatment", sources: ["heavyPeriods"] },
+      { id: "tracking", sources: ["mochiFeatures"] },
+    ],
+  },
+  {
+    id: "exercise",
+    category: "period-care",
+    slug: "exercise-on-your-period",
+    image: "/blog-art/exercise-period-mochi.webp",
+    tone: "bg-blog-mint",
+    publishedAt: "2026-12-12",
+    sections: [
+      { id: "should-you", sources: ["periodPain", "exercisePeriodPain"] },
+      { id: "performance", sources: ["cyclePerformance"] },
+      { id: "activities", sources: ["periodPain", "exercisePeriodPain", "tamponSafety", "padGuide", "cyclePerformance"] },
+      { id: "products", sources: ["padGuide", "tamponSafety"] },
+      { id: "rest", sources: ["ironDeficiency", "heavyPeriods"] },
+      { id: "too-much", sources: ["missedPeriods"] },
+      { id: "cramps", sources: ["exercisePeriodPain", "periodPain"] },
+      { id: "tracking", sources: ["cyclePerformance", "mochiFeatures"] },
+    ],
+  },
   {
     id: "spotting",
     category: "symptoms-moods",

@@ -10,6 +10,8 @@ import enPms from "./articles/en/pms.json";
 import enIrregular from "./articles/en/irregular.json";
 import enSpotting from "./articles/en/spotting.json";
 import enFatigue from "./articles/en/fatigue.json";
+import enClots from "./articles/en/clots.json";
+import enExercise from "./articles/en/exercise.json";
 import enBloodLoss from "./articles/en/bloodLoss.json";
 import enCramps from "./articles/en/cramps.json";
 import enFloAlternatives from "./articles/en/floAlternatives.json";
@@ -31,6 +33,8 @@ import frPms from "./articles/fr/pms.json";
 import frIrregular from "./articles/fr/irregular.json";
 import frSpotting from "./articles/fr/spotting.json";
 import frFatigue from "./articles/fr/fatigue.json";
+import frClots from "./articles/fr/clots.json";
+import frExercise from "./articles/fr/exercise.json";
 import frBloodLoss from "./articles/fr/bloodLoss.json";
 import frCramps from "./articles/fr/cramps.json";
 import frFloAlternatives from "./articles/fr/floAlternatives.json";
@@ -52,6 +56,8 @@ import dePms from "./articles/de/pms.json";
 import deIrregular from "./articles/de/irregular.json";
 import deSpotting from "./articles/de/spotting.json";
 import deFatigue from "./articles/de/fatigue.json";
+import deClots from "./articles/de/clots.json";
+import deExercise from "./articles/de/exercise.json";
 import deBloodLoss from "./articles/de/bloodLoss.json";
 import deCramps from "./articles/de/cramps.json";
 import deFloAlternatives from "./articles/de/floAlternatives.json";
@@ -73,6 +79,8 @@ import esPms from "./articles/es/pms.json";
 import esIrregular from "./articles/es/irregular.json";
 import esSpotting from "./articles/es/spotting.json";
 import esFatigue from "./articles/es/fatigue.json";
+import esClots from "./articles/es/clots.json";
+import esExercise from "./articles/es/exercise.json";
 import esBloodLoss from "./articles/es/bloodLoss.json";
 import esCramps from "./articles/es/cramps.json";
 import esFloAlternatives from "./articles/es/floAlternatives.json";
@@ -94,6 +102,8 @@ import ptBRPms from "./articles/pt-BR/pms.json";
 import ptBRIrregular from "./articles/pt-BR/irregular.json";
 import ptBRSpotting from "./articles/pt-BR/spotting.json";
 import ptBRFatigue from "./articles/pt-BR/fatigue.json";
+import ptBRClots from "./articles/pt-BR/clots.json";
+import ptBRExercise from "./articles/pt-BR/exercise.json";
 import ptBRBloodLoss from "./articles/pt-BR/bloodLoss.json";
 import ptBRCramps from "./articles/pt-BR/cramps.json";
 import ptBRFloAlternatives from "./articles/pt-BR/floAlternatives.json";
@@ -115,6 +125,8 @@ import ptPTPms from "./articles/pt-PT/pms.json";
 import ptPTIrregular from "./articles/pt-PT/irregular.json";
 import ptPTSpotting from "./articles/pt-PT/spotting.json";
 import ptPTFatigue from "./articles/pt-PT/fatigue.json";
+import ptPTClots from "./articles/pt-PT/clots.json";
+import ptPTExercise from "./articles/pt-PT/exercise.json";
 import ptPTBloodLoss from "./articles/pt-PT/bloodLoss.json";
 import ptPTCramps from "./articles/pt-PT/cramps.json";
 import ptPTFloAlternatives from "./articles/pt-PT/floAlternatives.json";
@@ -177,6 +189,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     irregular: enIrregular,
     spotting: enSpotting,
     fatigue: enFatigue,
+    clots: enClots,
+    exercise: enExercise,
     bloodLoss: enBloodLoss,
     floAlternatives: enFloAlternatives,
     cramps: enCramps,
@@ -200,6 +214,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     irregular: frIrregular,
     spotting: frSpotting,
     fatigue: frFatigue,
+    clots: frClots,
+    exercise: frExercise,
     bloodLoss: frBloodLoss,
     floAlternatives: frFloAlternatives,
     cramps: frCramps,
@@ -223,6 +239,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     irregular: deIrregular,
     spotting: deSpotting,
     fatigue: deFatigue,
+    clots: deClots,
+    exercise: deExercise,
     bloodLoss: deBloodLoss,
     floAlternatives: deFloAlternatives,
     cramps: deCramps,
@@ -246,6 +264,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     irregular: esIrregular,
     spotting: esSpotting,
     fatigue: esFatigue,
+    clots: esClots,
+    exercise: esExercise,
     bloodLoss: esBloodLoss,
     floAlternatives: esFloAlternatives,
     cramps: esCramps,
@@ -269,6 +289,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     irregular: ptBRIrregular,
     spotting: ptBRSpotting,
     fatigue: ptBRFatigue,
+    clots: ptBRClots,
+    exercise: ptBRExercise,
     bloodLoss: ptBRBloodLoss,
     floAlternatives: ptBRFloAlternatives,
     cramps: ptBRCramps,
@@ -292,6 +314,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     irregular: ptPTIrregular,
     spotting: ptPTSpotting,
     fatigue: ptPTFatigue,
+    clots: ptPTClots,
+    exercise: ptPTExercise,
     bloodLoss: ptPTBloodLoss,
     floAlternatives: ptPTFloAlternatives,
     cramps: ptPTCramps,

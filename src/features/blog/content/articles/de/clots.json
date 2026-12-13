@@ -1,0 +1,145 @@
+{
+  "title": "Blutklumpen bei der Periode: Was ist normal?",
+  "description": "Warum sich bei der Periode Blutklumpen bilden, welche Größe normal ist, was große Koagel bedeuten können, häufige Ursachen und wann du zur Ärztin solltest.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, hält eine kleine Münze neben einen kleinen rosa Tropfen, um die Größe zu vergleichen",
+  "intro": "Die meisten haben während der Periode kleine Blutklumpen, vor allem an den stärksten Tagen, und für sich genommen sind sie kein Zeichen, dass etwas nicht stimmt. Der britische Gesundheitsdienst NHS und das American College of Obstetricians and Gynecologists (ACOG) zählen Klumpen ab etwa 2,5 cm zu den Anzeichen einer starken Periode, und die Cleveland Clinic rät zu einem Arzttermin, wenn sich Größe oder Menge deiner Klumpen verändert. Hier erfährst du, was Blutklumpen sind, welche normal sind und wann du sie abklären lassen solltest.",
+  "sections": {
+    "what-are-clots": {
+      "title": "Warum gibt es Blutklumpen bei der Periode?",
+      "paragraphs": {
+        "first": "Während der Periode sorgen Hormone dafür, dass sich die Gebärmutterschleimhaut ablöst, und kleine Blutgefäße bluten. Die Cleveland Clinic erklärt, dass Plasma und Blutplättchen in diesem Blut Klumpen bilden, so wie Blut an einer Schnittwunde gerinnt. Bei starker Blutung bleibt das Blut länger in der Gebärmutter, bevor es abfließt, und hat dadurch mehr Zeit zu gerinnen.",
+        "second": "Deshalb tauchen Blutklumpen meist an den stärksten Tagen auf, oft an den ersten zwei oder drei, und sehen aus wie weiche, geleeartige Klümpchen. Beim ersten Mal erschrecken sie viele, aber kleine Koagel an starken Tagen gehören bei vielen zu einer normalen Periode."
+      }
+    },
+    "size": {
+      "title": "Wie große Blutklumpen sind bei der Periode normal?",
+      "paragraphs": {
+        "first": "Größe und Häufigkeit zählen mehr als die Frage, ob überhaupt Klumpen kommen. Die Cleveland Clinic beschreibt Klumpen bis zur Größe einer kleinen Münze bei manchen als normal, während NHS und ACOG Klumpen ab etwa 2,5 cm als Zeichen einer starken Periode nennen."
+      },
+      "table": {
+        "caption": "Größe der Blutklumpen und was sie meist bedeutet, nach Cleveland Clinic, NHS und ACOG",
+        "columns": ["Was du bemerkst", "Was es meist bedeutet"],
+        "rows": [
+          ["Kleine Klumpen unter 2,5 cm an den stärksten Tagen", "Meist normal."],
+          ["Klumpen ab etwa 2,5 cm", "Ein Zeichen für eine starke Periode: bei der Ärztin ansprechen."],
+          ["Große Klumpen alle paar Stunden, mit durchgeweichten Binden", "Sehr starke Blutung: bald ärztlich abklären lassen."],
+          ["Klumpen, die neu für dich sind oder größer und häufiger als früher", "Eine Veränderung deiner Periode: abklären lassen."]
+        ]
+      },
+      "note": "2,5 cm entsprechen ungefähr der Größe einer 2-Euro-Münze."
+    },
+    "colour": {
+      "title": "Dunkelrot, hellrot oder wie Gewebe: So sehen Blutklumpen aus",
+      "paragraphs": {
+        "first": "Laut Cleveland Clinic sind Klumpen am Anfang und Ende der Periode oft hellrot, weil das Blut schnell abfließt, und an den ersten starken Tagen dunkelrot oder bräunlich-rot. Dunklere Klumpen waren einfach länger im Körper, bevor sie herauskamen.",
+        "second": "Manche Klumpen sehen aus wie kleine Stücke Leber oder Gewebe, weil sich darin Blut mit der abgestoßenen Gebärmutterschleimhaut vermischt. Für sich genommen ist das meist kein Grund zur Sorge. Wenn du schwanger sein könntest und Klumpen oder Gewebe verlierst, wende dich sofort an eine Ärztin: Das kann ein Zeichen für eine Fehlgeburt sein."
+      }
+    },
+    "causes": {
+      "title": "Was sind die Ursachen für große Blutklumpen?",
+      "paragraphs": {
+        "first": "Große Blutklumpen gehen meist mit einer starken Blutung einher, ihre Ursachen sind also die einer starken Periode. Der NHS weist darauf hin, dass die Periode in den ersten Jahren, nach einer Schwangerschaft und vor den Wechseljahren stärker sein kann. NHS, ACOG und Cleveland Clinic nennen außerdem:"
+      },
+      "items": {
+        "growths": "Myome oder Polypen in der Gebärmutter.",
+        "lining": "Endometriose oder Adenomyose, bei denen gebärmutterschleimhautähnliches Gewebe außerhalb der Gebärmutter oder in ihrer Muskelwand wächst.",
+        "ovulation": "Einen unregelmäßigen Eisprung, zum Beispiel bei PCOS oder einer Schilddrüsenunterfunktion.",
+        "bleeding": "Eine Gerinnungsstörung wie das Von-Willebrand-Syndrom.",
+        "medicines": "Manche Medikamente, darunter Blutverdünner, und die Kupferspirale, vor allem im ersten Jahr.",
+        "infection": "Eine Entzündung im kleinen Becken.",
+        "pregnancy": "Probleme in der Schwangerschaft, etwa eine Fehlgeburt oder Eileiterschwangerschaft."
+      },
+      "after": "Selten kann eine starke Blutung auf Gebärmutterkrebs hinweisen. Oft findet sich keine eindeutige Ursache, und eine starke Periode kann für dich einfach normal sein. Behandeln lässt sie sich trotzdem, wenn sie deinen Alltag einschränkt."
+    },
+    "pregnancy": {
+      "title": "Blutklumpen und Schwangerschaft",
+      "paragraphs": {
+        "first": "Blutklumpen in einer Periode, die pünktlich kommt, sind kein Zeichen für eine Schwangerschaft. Wenn du aber schwanger sein könntest oder es bist und Klumpen oder Gewebe verlierst, rät die Cleveland Clinic, dich an deine Ärztin oder die Notaufnahme zu wenden, weil das auf eine Fehlgeburt oder Eileiterschwangerschaft hindeuten kann. Ruf den ärztlichen Bereitschaftsdienst unter 116 117 oder im Notfall die 112 an.",
+        "second": [
+          "Das Gleiche gilt, wenn deine Periode ausgeblieben ist und du Blutungen mit Bauchschmerzen hast. Ist deine Periode nur verspätet, findest du in unserem Artikel über eine ",
+          {
+            "postId": "latePeriod",
+            "label": "ausbleibende Periode ohne Schwangerschaft"
+          },
+          " die häufigsten Gründe."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann solltest du wegen Blutklumpen zur Ärztin?",
+      "paragraphs": {
+        "first": "Lass dich untersuchen, wenn einer dieser Punkte auf deine Periode zutrifft. NHS, ACOG und Cleveland Clinic beschreiben sie als Zeichen einer starken Blutung:"
+      },
+      "items": {
+        "size": "Du verlierst oft Klumpen ab etwa 2,5 cm.",
+        "change": "Deine Klumpen sind neu, größer oder häufiger als früher.",
+        "products": "Du wechselst Binde oder Tampon alle 1 bis 2 Stunden oder brauchst Binde und Tampon gleichzeitig.",
+        "length": "Deine Periode dauert länger als 7 Tage.",
+        "clothes": "Du blutest durch Kleidung oder Bettwäsche oder musst nachts wechseln.",
+        "tired": "Du bist oft müde oder kurzatmig.",
+        "pain": "Du hast außerdem starke Regelschmerzen oder Blutungen zwischen den Perioden oder nach dem Sex."
+      },
+      "after": "Ruf sofort die 112 an, wenn du mehrere Stunden hintereinander jede Stunde eine Binde oder einen Tampon durchweichst, dir schwindelig wird oder du schwanger sein könntest und Klumpen verlierst."
+    },
+    "treatment": {
+      "title": "Was man gegen Blutklumpen während der Periode machen kann",
+      "paragraphs": {
+        "first": "Der NHS nennt Behandlungen, die eine Ärztin anbieten kann: eine Hormonspirale oder die kombinierte Pille, Tranexamsäure gegen die Blutung und entzündungshemmende Schmerzmittel wie Mefenaminsäure oder Naproxen. Ein Bluttest zeigt, ob ein Eisenmangel vorliegt, der bei starker Periode häufig ist.",
+        "second": "Hilft das nicht oder wird eine Ursache wie Myome vermutet, folgen weitere Untersuchungen oder eine Überweisung an Fachleute. Möglich sind dann die Entfernung von Myomen, eine Verödung der Gebärmutterschleimhaut (Endometriumablation) oder, seltener, eine Gebärmutterentfernung."
+      }
+    },
+    "tracking": {
+      "title": "Blutklumpen und starke Tage im Blick behalten",
+      "paragraphs": {
+        "first": "Notizen aus ein paar Zyklen helfen sehr, einen normalen starken Tag von einem Muster zu unterscheiden, das abgeklärt werden sollte. In Mochi trägst du jeden Tag eine leichte, mittlere oder starke Blutung ein und kannst eine kurze Notiz ergänzen, etwa die Größe eines Klumpens. Die Wechselerinnerung zeigt außerdem, wie oft du Binde oder Tampon wirklich wechselst.",
+        "second": [
+          "Bist du unsicher, ob deine Blutung als stark gilt, erklärt unser Artikel darüber, ",
+          {
+            "postId": "bloodLoss",
+            "label": "wie viel Blut du bei der Periode verlierst"
+          },
+          ", die Zahlen. Eine starke Periode kann auch hinter ",
+          {
+            "postId": "fatigue",
+            "label": "Müdigkeit vor und während der Periode"
+          },
+          " stecken."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "koagel": {
+      "question": "Sind Koagel bei der Periode normal?",
+      "answer": "Kleine Koagel sind bei vielen normal, vor allem an den stärksten Tagen. Klumpen ab etwa 2,5 cm oder eine Veränderung gegenüber sonst solltest du ärztlich abklären lassen."
+    },
+    "size": {
+      "question": "Wie große Stücke sind bei der Periode normal?",
+      "answer": "Kleine Klumpen unter etwa 2,5 cm an starken Tagen gelten als normal. Größere Klumpen sind ein Zeichen einer starken Periode, besonders wenn sie oft vorkommen."
+    },
+    "tissue": {
+      "question": "Warum so viel Gewebe bei der Periode?",
+      "answer": "Blutklumpen enthalten neben Blut auch abgestoßene Gebärmutterschleimhaut und sehen deshalb oft wie Gewebe aus. Wenn du schwanger sein könntest, wende dich sofort an eine Ärztin."
+    },
+    "what-to-do": {
+      "question": "Was kann man gegen Blutklumpen während der Periode machen?",
+      "answer": "Ganz verhindern lassen sie sich nicht, aber eine Behandlung der starken Blutung verringert sie. Die Ärztin kann zum Beispiel eine Hormonspirale, die Pille oder Tranexamsäure anbieten."
+    },
+    "large-cause": {
+      "question": "Was ist die Ursache für große Blutklumpen bei der Periode?",
+      "answer": "Meist eine starke Blutung, zum Beispiel durch Myome, Polypen, Endometriose, Adenomyose, Hormonschwankungen oder eine Gerinnungsstörung. Oft lässt sie sich gut behandeln."
+    },
+    "dark": {
+      "question": "Was bedeuten dunkelrote Blutklumpen bei der Periode?",
+      "answer": "Dunkle Klumpen waren länger in der Gebärmutter, bevor sie abgingen, und kommen oft an den ersten starken Tagen vor. Die Farbe allein ist kein Warnzeichen."
+    },
+    "pregnant": {
+      "question": "Können Blutklumpen bei der Periode eine Schwangerschaft bedeuten?",
+      "answer": "Klumpen in einer pünktlichen Periode sind kein Schwangerschaftszeichen. Wenn du schwanger sein könntest und Klumpen verlierst, hol dir sofort ärztliche Hilfe."
+    },
+    "menopause": {
+      "question": "Sind Blutklumpen in den Wechseljahren normal?",
+      "answer": "Vor den Wechseljahren kann die Periode stärker werden und mehr Klumpen enthalten. Lass starke oder veränderte Blutungen trotzdem ärztlich abklären."
+    }
+  }
+}

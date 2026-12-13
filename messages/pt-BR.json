@@ -619,7 +619,10 @@
       "bleedingBetweenHealthdirect": "healthdirect: sangramento entre menstruações",
       "bleedingBetweenNidirect": "nidirect: sangramento entre menstruações",
       "ironDeficiency": "NHS: anemia por deficiência de ferro",
-      "cycleSleep": "Sleep Health Foundation: ciclo menstrual e sono"
+      "cycleSleep": "Sleep Health Foundation: ciclo menstrual e sono",
+      "clotsGuide": "Cleveland Clinic: coágulos na menstruação",
+      "exercisePeriodPain": "Cochrane: exercício para a dor menstrual",
+      "cyclePerformance": "Sports Medicine: fase do ciclo e desempenho esportivo (2020)"
     },
     "editorial": {
       "title": "Nossa abordagem editorial",

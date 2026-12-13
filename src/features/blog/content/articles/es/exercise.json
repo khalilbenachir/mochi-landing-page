@@ -1,0 +1,142 @@
+{
+  "title": "Hacer deporte con la regla: qué ayuda y qué evitar",
+  "description": "¿Se puede hacer deporte con la regla? Qué dice la investigación sobre el dolor y el rendimiento, los mejores ejercicios, qué producto usar y cuándo descansar.",
+  "imageAlt": "Mochi, una mascota rosa, sentada en una pequeña esterilla de yoga con una cinta rosa, junto a una botella de agua y una toalla doblada",
+  "intro": "Puedes hacer deporte con la regla, y a mucha gente le sienta bien. El NHS británico recomienda ejercicio suave como yoga, natación, caminar o bicicleta para aliviar el dolor menstrual, y una revisión Cochrane concluyó que el ejercicio regular podría reducir bastante la intensidad de ese dolor. Aquí tienes lo que dice la investigación sobre el dolor y el rendimiento, qué actividades encajan con la regla y cuándo es mejor descansar.",
+  "sections": {
+    "should-you": {
+      "title": "¿Es bueno hacer ejercicio durante la regla?",
+      "paragraphs": {
+        "first": "Para la mayoría, sí. Una regla normal no hace que el ejercicio sea peligroso, y el NHS incluye el ejercicio suave entre los consejos para el dolor menstrual, junto al calor y analgésicos como el ibuprofeno.",
+        "second": "Una revisión Cochrane de 2019, con 12 estudios y 854 mujeres, encontró que hacer ejercicio unas tres veces por semana durante 45 a 60 minutos podría reducir mucho el dolor menstrual frente a no hacer nada. Incluía actividades suaves, como estiramientos y yoga, y otras más intensas, como aeróbic. Los autores califican la evidencia como de baja certeza: vale la pena probarlo, pero no es una solución garantizada."
+      }
+    },
+    "performance": {
+      "title": "¿Cómo afecta el ciclo menstrual al deporte?",
+      "paragraphs": {
+        "first": "Muy poco, de media. Una revisión publicada en 2020 en Sports Medicine reunió 78 estudios y vio que el rendimiento podría bajar de forma mínima al inicio de la fase folicular, que empieza con la regla, en comparación con el resto del ciclo. La calidad de la evidencia era baja.",
+        "second": "Los autores aconsejan guiarse por cómo responde cada una y no por una regla general. Hay quien bate marcas con la regla y quien se siente sin fuerzas un día o dos. El dolor, un flujo abundante o haber dormido mal suelen explicar un mal entrenamiento mejor que la fase del ciclo."
+      }
+    },
+    "activities": {
+      "title": "¿Qué ejercicios hacer durante la menstruación?",
+      "paragraphs": {
+        "first": "El mejor es el que te apetezca ese día. Estas son algunas pautas prácticas para las actividades más comunes."
+      },
+      "table": {
+        "caption": "Actividades habituales durante la regla, con consejos del NHS, la revisión Cochrane, la FDA y la Cleveland Clinic",
+        "columns": ["Actividad", "Con la regla"],
+        "rows": [
+          ["Caminar o bicicleta", "Opciones suaves que el NHS recomienda para el dolor menstrual."],
+          ["Yoga y estiramientos", "Este tipo de ejercicio suave formaba parte de la revisión Cochrane."],
+          ["Natación", "Usa tampón, copa menstrual o bañador menstrual: las compresas no sirven en el agua."],
+          ["Correr, HIIT o deportes de equipo", "Sin problema si te encuentras bien; planifica tu producto para sesiones largas."],
+          ["Entrenamiento de fuerza", "La revisión de 2020 solo vio cambios mínimos de fuerza a lo largo del ciclo."]
+        ]
+      },
+      "note": "Si una actividad empeora claramente el dolor o el sangrado, bájale la intensidad ese día y vuelve a probar más adelante en la regla."
+    },
+    "products": {
+      "title": "¿Qué producto menstrual usar para hacer deporte?",
+      "paragraphs": {
+        "first": "La Cleveland Clinic recuerda que las compresas no sirven para nadar y pueden moverse con el ejercicio intenso. Un tampón o una copa menstrual se quedan en su sitio en la mayoría de deportes, y la FDA indica que se puede nadar con tampón.",
+        "second": [
+          "Cámbiate antes de una sesión larga y ten en cuenta el límite de la FDA de 8 horas como máximo para un tampón. Nuestros artículos sobre ",
+          {
+            "postId": "tampons",
+            "label": "cuánto tiempo puede estar un tampón"
+          },
+          " y sobre la ",
+          {
+            "postId": "cups",
+            "label": "copa menstrual"
+          },
+          " entran en detalle."
+        ]
+      }
+    },
+    "rest": {
+      "title": "¿Qué no debes hacer cuando estás con la regla?",
+      "paragraphs": {
+        "first": "Ningún deporte está prohibido por la regla en sí. Lo que cuenta es cómo te encuentras. Baja el ritmo o descansa si tienes dolor fuerte, te mareas o sangras tanto que necesitas cambiarte cada una o dos horas.",
+        "second": [
+          "Si a menudo te falta el aire o acabas agotada en los días de regla, un flujo abundante puede estar bajando tu hierro: el NHS cita el cansancio y la falta de aire entre los síntomas de la anemia ferropénica, y la regla abundante entre sus causas frecuentes. Nuestro artículo sobre los ",
+          {
+            "postId": "clots",
+            "label": "coágulos en la regla"
+          },
+          " te ayuda a saber si tu flujo es abundante."
+        ]
+      }
+    },
+    "too-much": {
+      "title": "¿El ejercicio puede retrasar o quitar la regla?",
+      "paragraphs": {
+        "first": "Sí, cuando es mucho. El NHS cita el exceso de ejercicio entre las causas frecuentes de una regla que falta o se retrasa, junto al estrés y los cambios de peso.",
+        "second": "Consulta si no te baja la regla tres veces seguidas sin estar embarazada, o si se vuelve irregular después de aumentar el entrenamiento. Una regla que desaparece es una señal para revisar la carga de entrenamiento y el descanso, no algo que haya que aguantar."
+      }
+    },
+    "cramps": {
+      "title": "Ejercicio para el dolor de regla",
+      "paragraphs": {
+        "first": "Si el dolor es lo que te deja en el sofá, empieza poco a poco. Un paseo corto, unos minutos de estiramientos o nadar suave bastan para saber si moverte te alivia. La revisión Cochrane estudió el ejercicio regular a lo largo del mes, así que quizá el mayor beneficio venga de mantenerse activa también entre reglas.",
+        "second": [
+          "El calor, los analgésicos y el descanso siguen teniendo su sitio. Nuestro artículo sobre el ",
+          {
+            "postId": "cramps",
+            "label": "dolor de regla y qué ayuda"
+          },
+          " los explica, y también cuándo el dolor merece una consulta."
+        ]
+      }
+    },
+    "tracking": {
+      "title": "Cómo encontrar tu propio ritmo",
+      "paragraphs": {
+        "first": "Como cada una responde de forma distinta, tus propias notas valen más que cualquier regla. En Mochi puedes anotar tu estado de ánimo, por ejemplo con energía, síntomas como dolor o cansancio, y tu flujo de cada día. Tras unos ciclos verás qué días sueles sentirte fuerte y cuáles piden un plan más suave.",
+        "second": [
+          "Si quieres planificar el entrenamiento en todo el ciclo, nuestro artículo sobre las ",
+          {
+            "postId": "phases",
+            "label": "cuatro fases del ciclo menstrual"
+          },
+          " explica qué cambia de una semana a otra."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "avoid": {
+      "question": "¿Qué no debes hacer cuando estás con la regla?",
+      "answer": "Ningún deporte está prohibido por la regla. Baja la intensidad o descansa si tienes dolor fuerte, te mareas o el flujo es muy abundante ese día."
+    },
+    "which": {
+      "question": "¿Qué ejercicios hacer durante la menstruación?",
+      "answer": "Caminar, bicicleta, natación y yoga son opciones suaves que el NHS recomienda para el dolor menstrual. Cualquier deporte que te guste y te apetezca vale."
+    },
+    "cycle": {
+      "question": "¿Cómo afecta el ciclo menstrual al deporte?",
+      "answer": "De media, muy poco. Una revisión de 78 estudios vio solo una bajada mínima del rendimiento en los días de regla, y cada persona responde distinto."
+    },
+    "gym-first-day": {
+      "question": "¿Es bueno ir al gimnasio el primer día de la regla?",
+      "answer": "Si te encuentras bien, sí. Si el dolor o el flujo abundante hacen el primer día difícil, prueba algo suave como caminar o estirar y deja lo intenso para más adelante."
+    },
+    "weight": {
+      "question": "¿Hacer ejercicio con la regla adelgaza más?",
+      "answer": "Los estudios sobre deporte y regla miden el dolor y el rendimiento, no la pérdida de peso. Lo que cuenta es moverse con regularidad durante todo el mes."
+    },
+    "swim": {
+      "question": "¿Se puede nadar con la regla?",
+      "answer": "Sí, con tampón, copa menstrual o bañador menstrual. Las compresas no sirven para nadar."
+    },
+    "cramps": {
+      "question": "¿El ejercicio ayuda con el dolor de regla?",
+      "answer": "Puede ayudar. Una revisión Cochrane vio que unas tres sesiones semanales reducían el dolor menstrual frente a no hacer ejercicio, aunque con evidencia de baja certeza."
+    },
+    "period-change": {
+      "question": "¿Hacer ejercicio altera la menstruación?",
+      "answer": "El exceso de ejercicio puede hacer que la regla falte o se retrase, según el NHS. Consulta si falta tres veces seguidas sin estar embarazada."
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Caillots de sang pendant les règles : ce qui est normal",
+  "description": "Pourquoi des caillots se forment pendant les règles, quelles tailles sont normales, ce que signalent les gros caillots, leurs causes et quand consulter.",
+  "imageAlt": "Mochi, une mascotte rose, tient une petite pièce à côté d'une petite goutte rose pour comparer leur taille",
+  "intro": "La plupart des personnes perdent de petits caillots pendant leurs règles, surtout les jours les plus abondants, et ce n'est pas en soi le signe d'un problème. Le NHS britannique et l'American College of Obstetricians and Gynecologists (ACOG) considèrent les caillots d'environ 2,5 cm ou plus comme l'un des signes de règles abondantes, et la Cleveland Clinic conseille d'en parler à un médecin si leur taille ou leur nombre change. Voici ce que sont les caillots, lesquels sont normaux et quand les faire vérifier.",
+  "sections": {
+    "what-are-clots": {
+      "title": "Pourquoi y a-t-il des caillots dans les règles ?",
+      "paragraphs": {
+        "first": "Pendant les règles, les hormones font se détacher la muqueuse de l'utérus et de petits vaisseaux saignent. La Cleveland Clinic explique que le plasma et les plaquettes de ce sang forment des caillots, comme sur une coupure. Quand le flux est abondant, le sang reste plus longtemps dans l'utérus avant de sortir, ce qui lui laisse le temps de coaguler.",
+        "second": "C'est pour cela que les caillots apparaissent surtout les jours les plus abondants, souvent les deux ou trois premiers, et ressemblent à de petits amas mous, comme de la gelée. Ils peuvent impressionner la première fois, mais de petits caillots les jours de flux abondant font partie de beaucoup de règles normales."
+      }
+    },
+    "size": {
+      "title": "Quelle taille de caillot est normale ?",
+      "paragraphs": {
+        "first": "La taille et la fréquence comptent plus que le simple fait d'avoir des caillots. La Cleveland Clinic décrit des caillots jusqu'à la taille d'une petite pièce comme normaux chez certaines personnes, tandis que le NHS et l'ACOG citent les caillots d'environ 2,5 cm ou plus parmi les signes de règles abondantes."
+      },
+      "table": {
+        "caption": "Taille des caillots et ce qu'elle signifie en général, d'après la Cleveland Clinic, le NHS et l'ACOG",
+        "columns": ["Ce que vous remarquez", "Ce que cela signifie en général"],
+        "rows": [
+          ["De petits caillots, plus petits qu'une pièce de 2,5 cm, les jours les plus abondants", "En général normal."],
+          ["Des caillots d'environ 2,5 cm ou plus", "Un signe de règles abondantes : à signaler à un médecin."],
+          ["De gros caillots toutes les deux heures, avec des protections trempées", "Un saignement très abondant : consultez rapidement."],
+          ["Des caillots nouveaux pour vous, ou plus gros ou plus fréquents qu'avant", "Un changement dans vos règles : à faire vérifier."]
+        ]
+      },
+      "note": "2,5 cm correspond à peu près à la taille d'une pièce de 50 centimes d'euro."
+    },
+    "colour": {
+      "title": "Foncés, rouge vif ou en morceaux : à quoi ressemblent les caillots",
+      "paragraphs": {
+        "first": "La Cleveland Clinic explique que les caillots sont souvent rouge vif au début et à la fin des règles, quand le sang s'écoule vite, et rouge foncé ou bordeaux les premiers jours abondants. Les caillots plus foncés ont simplement eu plus de temps pour stagner avant de sortir.",
+        "second": "Certains caillots ressemblent à de petits morceaux de foie ou de chair, parce qu'ils mêlent le sang à la muqueuse que l'utérus élimine. En soi, ce n'est généralement pas inquiétant. Si une grossesse est possible et que vous perdez des caillots ou des débris, contactez un médecin sans attendre : cela peut être le signe d'une fausse couche."
+      }
+    },
+    "causes": {
+      "title": "Qu'est-ce qui cause de gros caillots pendant les règles ?",
+      "paragraphs": {
+        "first": "Les gros caillots vont en général de pair avec un flux abondant : leurs causes sont donc celles des règles abondantes. Le NHS rappelle que les règles peuvent être plus abondantes au début de la puberté, après une grossesse et à l'approche de la ménopause. Le NHS, l'ACOG et la Cleveland Clinic citent aussi :"
+      },
+      "items": {
+        "growths": "Des fibromes ou des polypes dans l'utérus.",
+        "lining": "L'endométriose ou l'adénomyose, quand un tissu proche de la muqueuse utérine se développe hors de l'utérus ou dans sa paroi musculaire.",
+        "ovulation": "Une ovulation irrégulière, par exemple avec un syndrome des ovaires polykystiques ou une thyroïde qui fonctionne au ralenti.",
+        "bleeding": "Un trouble de la coagulation comme la maladie de Willebrand.",
+        "medicines": "Certains médicaments, dont les anticoagulants, et le stérilet au cuivre, surtout la première année.",
+        "infection": "Une infection génitale haute (maladie inflammatoire pelvienne).",
+        "pregnancy": "Des complications de grossesse, comme une fausse couche ou une grossesse extra-utérine."
+      },
+      "after": "Plus rarement, des saignements abondants peuvent être un signe de cancer de l'utérus. Souvent, aucune cause précise n'est trouvée et des règles abondantes peuvent simplement être normales pour vous, mais elles se traitent quand même si elles gênent votre quotidien."
+    },
+    "pregnancy": {
+      "title": "Caillots et grossesse",
+      "paragraphs": {
+        "first": "Des caillots dans des règles arrivées à la date habituelle ne sont pas un signe de grossesse. Mais si vous pouvez être enceinte, ou si vous l'êtes, et que vous perdez des caillots ou des débris, la Cleveland Clinic conseille de contacter votre médecin ou les urgences, car cela peut signaler une fausse couche ou une grossesse extra-utérine. En France, appelez le 15 ou le 112.",
+        "second": [
+          "Faites de même si vos règles sont en retard et que vous saignez avec des douleurs au ventre. Si vos règles sont simplement en retard, notre article sur le ",
+          {
+            "postId": "latePeriod",
+            "label": "retard de règles sans grossesse"
+          },
+          " passe en revue les raisons habituelles."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quand s'inquiéter des caillots de sang pendant les règles ?",
+      "paragraphs": {
+        "first": "Consultez si l'un de ces points ressemble à vos règles : le NHS, l'ACOG et la Cleveland Clinic les décrivent comme des signes de saignement abondant."
+      },
+      "items": {
+        "size": "Vous perdez souvent des caillots d'environ 2,5 cm ou plus.",
+        "change": "Vos caillots sont nouveaux, plus gros ou plus fréquents qu'avant.",
+        "products": "Vous changez de serviette ou de tampon toutes les 1 à 2 heures, ou devez utiliser une serviette et un tampon en même temps.",
+        "length": "Vos règles durent plus de 7 jours.",
+        "clothes": "Vous tachez vos vêtements ou vos draps, ou devez changer de protection la nuit.",
+        "tired": "Vous êtes souvent fatiguée ou essoufflée.",
+        "pain": "Vous avez aussi des règles très douloureuses, ou des saignements entre les règles ou après un rapport."
+      },
+      "after": "Appelez le 15 ou le 112 si vous trempez une serviette ou un tampon chaque heure pendant plusieurs heures de suite, si vous vous sentez sur le point de vous évanouir, ou si vous pouvez être enceinte et perdez des caillots."
+    },
+    "treatment": {
+      "title": "Comment traiter des règles abondantes avec caillots",
+      "paragraphs": {
+        "first": "Le NHS cite les traitements qu'un médecin peut proposer : un stérilet hormonal ou la pilule combinée, l'acide tranexamique pour réduire les saignements, et des anti-inflammatoires comme l'acide méfénamique ou le naproxène. Une prise de sang permet de rechercher une anémie par manque de fer, fréquente avec des règles abondantes.",
+        "second": "Si cela ne suffit pas, ou si une cause comme des fibromes est suspectée, vous pouvez être orientée vers des examens ou un spécialiste. Les options incluent alors le retrait des fibromes, la destruction de la muqueuse utérine (ablation de l'endomètre) ou, plus rarement, une hystérectomie."
+      }
+    },
+    "tracking": {
+      "title": "Comment suivre les caillots et les jours abondants",
+      "paragraphs": {
+        "first": "Quelques cycles de notes aident beaucoup à distinguer un jour abondant normal d'un schéma à faire vérifier. Dans Mochi, vous notez chaque jour un flux léger, moyen ou abondant et pouvez ajouter une courte note, par exemple la taille d'un caillot. Le rappel de change montre aussi à quelle fréquence vous changez vraiment de protection.",
+        "second": [
+          "Si vous ne savez pas si votre flux compte comme abondant, notre article sur la ",
+          {
+            "postId": "bloodLoss",
+            "label": "quantité de sang perdue pendant les règles"
+          },
+          " donne des repères, et des règles abondantes peuvent aussi expliquer la ",
+          {
+            "postId": "fatigue",
+            "label": "fatigue avant et pendant les règles"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "normal": {
+      "question": "Est-il normal d'avoir des caillots de sang pendant les règles ?",
+      "answer": "Oui, de petits caillots sont normaux chez beaucoup de personnes, surtout les jours les plus abondants. Des caillots d'environ 2,5 cm ou plus, ou un changement par rapport à d'habitude, méritent un avis médical."
+    },
+    "big": {
+      "question": "Est-il normal de perdre des gros caillots de sang ?",
+      "answer": "De gros caillots sont en général le signe de règles abondantes. Cela peut être normal pour vous, mais aussi venir de fibromes, d'endométriose ou d'une autre cause qui se traite : parlez-en à un médecin."
+    },
+    "worry": {
+      "question": "Quand s'inquiéter des caillots de sang ?",
+      "answer": "Consultez si les caillots font souvent 2,5 cm ou plus, si vos règles durent plus de 7 jours ou si vous changez de protection toutes les 1 à 2 heures. Appelez le 15 si vous trempez une protection chaque heure ou vous sentez mal."
+    },
+    "flesh": {
+      "question": "Est-il normal d'avoir des morceaux de chair dans ses règles ?",
+      "answer": "Les caillots mêlent le sang à la muqueuse de l'utérus, ils peuvent donc ressembler à des morceaux de chair. En général ce n'est pas grave, sauf si une grossesse est possible : dans ce cas, contactez un médecin sans attendre."
+    },
+    "what": {
+      "question": "Les caillots sanguins pendant les règles : qu'est-ce que c'est ?",
+      "answer": "Ce sont des amas de sang coagulé, mêlés à la muqueuse que l'utérus élimine. Ils se forment quand le sang reste un moment dans l'utérus, surtout les jours de flux abondant."
+    },
+    "fibroid": {
+      "question": "Les caillots pendant les règles peuvent-ils venir d'un fibrome ?",
+      "answer": "Oui, les fibromes font partie des causes fréquentes de règles abondantes avec caillots. Une échographie permet de les voir : parlez-en à votre médecin ou à votre gynécologue."
+    },
+    "pregnancy": {
+      "question": "Un caillot de sang dans les règles peut-il signaler une fausse couche ?",
+      "answer": "Si vous pouvez être enceinte et perdez des caillots ou des débris, contactez un médecin ou les urgences sans attendre. Dans des règles arrivées à la date habituelle, les caillots ne sont pas un signe de grossesse."
+    },
+    "painful": {
+      "question": "Caillots et règles douloureuses : faut-il consulter ?",
+      "answer": "Oui si la douleur est forte ou si elle s'accompagne de règles abondantes, car cela peut évoquer l'endométriose, l'adénomyose ou des fibromes. Ces causes se diagnostiquent et se traitent."
+    }
+  }
+}
