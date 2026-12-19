@@ -12,6 +12,8 @@ import enSpotting from "./articles/en/spotting.json";
 import enFatigue from "./articles/en/fatigue.json";
 import enClots from "./articles/en/clots.json";
 import enExercise from "./articles/en/exercise.json";
+import enOvulation from "./articles/en/ovulation.json";
+import enFirstPeriodGuide from "./articles/en/firstPeriodGuide.json";
 import enBloodLoss from "./articles/en/bloodLoss.json";
 import enCramps from "./articles/en/cramps.json";
 import enFloAlternatives from "./articles/en/floAlternatives.json";
@@ -35,6 +37,8 @@ import frSpotting from "./articles/fr/spotting.json";
 import frFatigue from "./articles/fr/fatigue.json";
 import frClots from "./articles/fr/clots.json";
 import frExercise from "./articles/fr/exercise.json";
+import frOvulation from "./articles/fr/ovulation.json";
+import frFirstPeriodGuide from "./articles/fr/firstPeriodGuide.json";
 import frBloodLoss from "./articles/fr/bloodLoss.json";
 import frCramps from "./articles/fr/cramps.json";
 import frFloAlternatives from "./articles/fr/floAlternatives.json";
@@ -58,6 +62,8 @@ import deSpotting from "./articles/de/spotting.json";
 import deFatigue from "./articles/de/fatigue.json";
 import deClots from "./articles/de/clots.json";
 import deExercise from "./articles/de/exercise.json";
+import deOvulation from "./articles/de/ovulation.json";
+import deFirstPeriodGuide from "./articles/de/firstPeriodGuide.json";
 import deBloodLoss from "./articles/de/bloodLoss.json";
 import deCramps from "./articles/de/cramps.json";
 import deFloAlternatives from "./articles/de/floAlternatives.json";
@@ -81,6 +87,8 @@ import esSpotting from "./articles/es/spotting.json";
 import esFatigue from "./articles/es/fatigue.json";
 import esClots from "./articles/es/clots.json";
 import esExercise from "./articles/es/exercise.json";
+import esOvulation from "./articles/es/ovulation.json";
+import esFirstPeriodGuide from "./articles/es/firstPeriodGuide.json";
 import esBloodLoss from "./articles/es/bloodLoss.json";
 import esCramps from "./articles/es/cramps.json";
 import esFloAlternatives from "./articles/es/floAlternatives.json";
@@ -104,6 +112,8 @@ import ptBRSpotting from "./articles/pt-BR/spotting.json";
 import ptBRFatigue from "./articles/pt-BR/fatigue.json";
 import ptBRClots from "./articles/pt-BR/clots.json";
 import ptBRExercise from "./articles/pt-BR/exercise.json";
+import ptBROvulation from "./articles/pt-BR/ovulation.json";
+import ptBRFirstPeriodGuide from "./articles/pt-BR/firstPeriodGuide.json";
 import ptBRBloodLoss from "./articles/pt-BR/bloodLoss.json";
 import ptBRCramps from "./articles/pt-BR/cramps.json";
 import ptBRFloAlternatives from "./articles/pt-BR/floAlternatives.json";
@@ -127,6 +137,8 @@ import ptPTSpotting from "./articles/pt-PT/spotting.json";
 import ptPTFatigue from "./articles/pt-PT/fatigue.json";
 import ptPTClots from "./articles/pt-PT/clots.json";
 import ptPTExercise from "./articles/pt-PT/exercise.json";
+import ptPTOvulation from "./articles/pt-PT/ovulation.json";
+import ptPTFirstPeriodGuide from "./articles/pt-PT/firstPeriodGuide.json";
 import ptPTBloodLoss from "./articles/pt-PT/bloodLoss.json";
 import ptPTCramps from "./articles/pt-PT/cramps.json";
 import ptPTFloAlternatives from "./articles/pt-PT/floAlternatives.json";
@@ -191,6 +203,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     fatigue: enFatigue,
     clots: enClots,
     exercise: enExercise,
+    ovulation: enOvulation,
+    firstPeriodGuide: enFirstPeriodGuide,
     bloodLoss: enBloodLoss,
     floAlternatives: enFloAlternatives,
     cramps: enCramps,
@@ -216,6 +230,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     fatigue: frFatigue,
     clots: frClots,
     exercise: frExercise,
+    ovulation: frOvulation,
+    firstPeriodGuide: frFirstPeriodGuide,
     bloodLoss: frBloodLoss,
     floAlternatives: frFloAlternatives,
     cramps: frCramps,
@@ -241,6 +257,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     fatigue: deFatigue,
     clots: deClots,
     exercise: deExercise,
+    ovulation: deOvulation,
+    firstPeriodGuide: deFirstPeriodGuide,
     bloodLoss: deBloodLoss,
     floAlternatives: deFloAlternatives,
     cramps: deCramps,
@@ -266,6 +284,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     fatigue: esFatigue,
     clots: esClots,
     exercise: esExercise,
+    ovulation: esOvulation,
+    firstPeriodGuide: esFirstPeriodGuide,
     bloodLoss: esBloodLoss,
     floAlternatives: esFloAlternatives,
     cramps: esCramps,
@@ -291,6 +311,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     fatigue: ptBRFatigue,
     clots: ptBRClots,
     exercise: ptBRExercise,
+    ovulation: ptBROvulation,
+    firstPeriodGuide: ptBRFirstPeriodGuide,
     bloodLoss: ptBRBloodLoss,
     floAlternatives: ptBRFloAlternatives,
     cramps: ptBRCramps,
@@ -316,6 +338,8 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     fatigue: ptPTFatigue,
     clots: ptPTClots,
     exercise: ptPTExercise,
+    ovulation: ptPTOvulation,
+    firstPeriodGuide: ptPTFirstPeriodGuide,
     bloodLoss: ptPTBloodLoss,
     floAlternatives: ptPTFloAlternatives,
     cramps: ptPTCramps,

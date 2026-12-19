@@ -1,0 +1,153 @@
+{
+  "title": "Your first period: signs, what to expect and what to do",
+  "description": "When a first period usually comes, the signs it is on its way, what it looks like, how long it lasts, what to keep in your bag and when to see a doctor.",
+  "imageAlt": "Mochi, a pink mascot, giving a little thumbs-up next to a small open pouch with a wrapped pad and a spare pair of underwear",
+  "intro": "Most people get their first period around the age of 12, but anywhere from 8 to 17 is normal, according to the NHS. It usually arrives about two years after breasts start to grow, and it is often lighter and browner than people expect. This guide covers the signs that it is coming, what it looks like, what to do when it starts, and how parents can help.",
+  "sections": {
+    "when": {
+      "title": "When do you get your first period?",
+      "paragraphs": {
+        "first": "The NHS gives 12 as the average age, with a usual range of 8 to 17. The American College of Obstetricians and Gynecologists (ACOG) says most girls start between 12 and 13. There is no right age: it depends on when puberty starts for you, and that varies a lot between friends and even sisters.",
+        "second": "A useful guide is breast growth. The NHS and ACOG both say the first period usually comes about two to three years after breasts begin to develop."
+      }
+    },
+    "signs": {
+      "title": "Signs your first period is coming",
+      "paragraphs": {
+        "first": "Your body gives a few clues in the months and years before. Nemours KidsHealth and the NHS describe these signs and their usual timing."
+      },
+      "table": {
+        "caption": "Signs before a first period and when they usually appear, from the NHS and Nemours KidsHealth",
+        "columns": ["Sign", "Usually appears"],
+        "rows": [
+          ["Breasts start to develop", "About two years before the first period"],
+          ["Hair under the arms and around the genitals", "During puberty, alongside breast growth"],
+          ["White or clear discharge in your underwear", "About six months to a year before"]
+        ]
+      },
+      "note": "Discharge is normal and healthy. When it appears, it is a good time to carry a pad in your bag, just in case."
+    },
+    "what-it-looks-like": {
+      "title": "What does a first period look like?",
+      "paragraphs": {
+        "first": "Probably not what you imagine. The NHS describes it as a reddish-brown stain rather than a sudden gush, and ACOG says it may only be a few spots of reddish-brown blood. Brown blood is completely normal, as Nemours KidsHealth points out: it is just older blood.",
+        "second": "The amount is small too. The NHS puts a whole period at about 20 to 90 ml, roughly 1 to 5 tablespoons, spread over several days. Some people get a little cramping or a backache in the days around it, and some feel nothing at all."
+      }
+    },
+    "how-long": {
+      "title": "How long does a first period last?",
+      "paragraphs": {
+        "first": "ACOG says a period lasting 2 to 7 days is normal, and the NHS notes that a first period can be quite short. Nemours KidsHealth gives about five days as typical once periods settle.",
+        "second": "Do not expect the next one exactly a month later. In the first years, ACOG considers cycles anywhere from 21 to 45 days normal, and the NHS notes that it can take some months for periods to settle into a pattern."
+      }
+    },
+    "what-to-do": {
+      "title": "What to do when your first period starts",
+      "paragraphs": {
+        "first": "Stay calm: nothing is wrong, and it is easy to handle. If you do not have anything with you, fold some toilet paper into your underwear for now and ask someone you trust, such as a parent, a teacher, the school nurse or a friend, for a pad.",
+        "second": "A small kit in your school bag makes it much easier. These are the basics:"
+      },
+      "items": {
+        "pads": "Two or three pads. The NHS says pads may be the easiest choice for a first period.",
+        "underwear": "A spare pair of underwear.",
+        "bag": "A small bag for a used pad if there is no bin, and some wipes or tissues.",
+        "layer": "A jumper or jacket you can tie around your waist if you get a mark on your clothes."
+      },
+      "after": "Change a pad every 4 to 8 hours, or sooner if it feels full, as ACOG advises. Period underwear, tampons and menstrual cups are also safe, and you can try them later when you feel ready."
+    },
+    "cramps": {
+      "title": "Does a first period hurt?",
+      "paragraphs": {
+        "first": "It might, a little. Nemours KidsHealth explains that cramps are common, especially in the first days of a period, and that a heating pad or a painkiller such as ibuprofen can help. Check the dose on the packet or ask a parent or pharmacist before taking anything.",
+        "second": [
+          "Gentle movement, a warm bath and rest help too. Our guide to ",
+          {
+            "postId": "cramps",
+            "label": "period cramps and what helps"
+          },
+          " has more ideas, and our guide to ",
+          {
+            "postId": "padTypes",
+            "label": "types of pads"
+          },
+          " explains which pad to pick."
+        ]
+      }
+    },
+    "parents": {
+      "title": "How to help your daughter with her first period",
+      "paragraphs": {
+        "first": "The NHS suggests talking about periods as an ongoing conversation rather than one big talk, using clear, correct words, and including boys in it too. Starting before the first period, around the time breasts begin to grow, means it will not come as a shock.",
+        "second": "Practical help matters as much as the talk: put a small kit together, show how a pad works, and make it easy to ask for more without embarrassment. Let her know that light, brown or irregular early periods are normal, and that she can always come to you or a doctor with questions."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "When to see a doctor",
+      "paragraphs": {
+        "first": "Most first periods need no medical help. ACOG, the NHS and Nemours KidsHealth suggest seeing a doctor if:"
+      },
+      "items": {
+        "late": "Periods have not started by 15, or by 13 if there are no other signs of puberty.",
+        "stopped": "Periods stop for more than three months after they have started.",
+        "long": "A period lasts more than 7 days.",
+        "heavy": "You need to change a pad or tampon every 1 to 2 hours.",
+        "cycle": "Periods come more often than every 21 days, or less often than every 45 days.",
+        "pain": "Cramps do not improve with painkillers or keep you away from school or activities."
+      },
+      "after": "Get help straight away if you feel faint, dizzy or have a racing heartbeat during a period, as ACOG advises."
+    },
+    "tracking": {
+      "title": "Keeping track of your periods",
+      "paragraphs": {
+        "first": "Writing down the first day of each period, in a diary, a calendar or an app, shows you roughly when the next one is likely and helps a doctor if you ever have questions. In Mochi you log the days you bleed, and the app estimates the next period from your own cycles.",
+        "second": [
+          "Our guide on ",
+          {
+            "postId": "tracking",
+            "label": "how to track your period"
+          },
+          " explains the basics, and our guide to ",
+          {
+            "postId": "pads",
+            "label": "how often to change your pad"
+          },
+          " answers the most common first-period question."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "expect": {
+      "question": "What to expect for your first period?",
+      "answer": "A small, often reddish-brown stain rather than a gush, lasting about 2 to 7 days. Some mild cramps are common. The next period may not come for a month or two."
+    },
+    "age": {
+      "question": "What is the normal age for a first period?",
+      "answer": "Around 12 on average, with anything from 8 to 17 considered normal by the NHS. It usually comes about two to three years after breasts start to grow."
+    },
+    "brown": {
+      "question": "Is a first period brown?",
+      "answer": "Often, yes. A first period can be a few spots of reddish-brown or brown blood. Brown blood is older blood and is completely normal."
+    },
+    "signs": {
+      "question": "What are the signs before a first period?",
+      "answer": "Breast growth, underarm and pubic hair, and white or clear discharge in your underwear, which often starts six months to a year before the first period."
+    },
+    "how-long": {
+      "question": "How long does a first period last?",
+      "answer": "Usually 2 to 7 days, and a first period can be quite short. Periods often take a few years to settle into a regular pattern."
+    },
+    "next": {
+      "question": "When does the second period come after the first?",
+      "answer": "Anywhere from three weeks to a couple of months later. Early cycles of 21 to 45 days are normal, so do not worry if the second one is late."
+    },
+    "school": {
+      "question": "What should I do if my first period starts at school?",
+      "answer": "Use folded toilet paper for now and ask a teacher, the school nurse or a friend for a pad. Keeping a small kit in your bag means you will be ready next time."
+    },
+    "parent": {
+      "question": "How do I handle my daughter's first period?",
+      "answer": "Keep it calm and practical: explain what is happening, show her how to use a pad, and pack a small kit for school. Keep talking about periods over time rather than once."
+    }
+  }
+}

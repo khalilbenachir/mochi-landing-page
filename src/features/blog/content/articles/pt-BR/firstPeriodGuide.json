@@ -1,0 +1,153 @@
+{
+  "title": "Primeira menstruação: sinais, o que esperar e o que fazer",
+  "description": "Com que idade vem a primeira menstruação, os sinais que avisam que ela está chegando, como ela é, quanto dura, o que levar na mochila e quando ir ao médico.",
+  "imageAlt": "Mochi, um mascote rosa, fazendo joinha ao lado de uma nécessaire aberta com um absorvente embalado e uma calcinha reserva",
+  "intro": "A maioria das meninas tem a primeira menstruação por volta dos 12 anos, mas qualquer idade entre 8 e 17 é normal, segundo o NHS, o serviço de saúde britânico. Ela costuma vir uns dois anos depois que os seios começam a crescer, e muitas vezes é mais fraca e mais marrom do que se imagina. Este guia mostra os sinais que avisam que ela está chegando, como ela é, o que fazer quando descer e como a família pode ajudar.",
+  "sections": {
+    "when": {
+      "title": "Quando a menstruação geralmente vem pela primeira vez?",
+      "paragraphs": {
+        "first": "O NHS aponta 12 anos como idade média, com uma faixa normal de 8 a 17. O American College of Obstetricians and Gynecologists (ACOG) diz que a maioria das meninas começa entre os 12 e os 13 anos. Não existe idade certa: depende de quando sua puberdade começa, e isso varia muito entre amigas e até entre irmãs.",
+        "second": "O crescimento dos seios é uma boa pista. O NHS e o ACOG dizem que a primeira menstruação costuma vir dois a três anos depois que os seios começam a se desenvolver."
+      }
+    },
+    "signs": {
+      "title": "Quais são os sinais da primeira menstruação?",
+      "paragraphs": {
+        "first": "O corpo dá algumas pistas nos meses e anos anteriores. A Nemours KidsHealth e o NHS descrevem estes sinais e quando eles costumam aparecer."
+      },
+      "table": {
+        "caption": "Sinais antes da primeira menstruação e quando costumam aparecer, segundo o NHS e a Nemours KidsHealth",
+        "columns": ["Sinal", "Costuma aparecer"],
+        "rows": [
+          ["Os seios começam a crescer", "Uns dois anos antes da primeira menstruação"],
+          ["Pelos nas axilas e na região íntima", "Durante a puberdade, junto com os seios"],
+          ["Corrimento branco ou transparente na calcinha", "De seis meses a um ano antes"]
+        ]
+      },
+      "note": "O corrimento é normal e saudável. Quando ele aparecer, é uma boa hora para levar um absorvente na mochila, por via das dúvidas."
+    },
+    "what-it-looks-like": {
+      "title": "Como é a menstruação pela primeira vez?",
+      "paragraphs": {
+        "first": "Provavelmente diferente do que você imagina. O NHS descreve a primeira menstruação como uma mancha marrom-avermelhada, e não um jato de sangue, e o ACOG diz que podem ser só algumas gotas de sangue marrom-avermelhado. Sangue marrom é totalmente normal, como lembra a Nemours KidsHealth: é só sangue mais antigo.",
+        "second": "A quantidade também é pequena. O NHS calcula uns 20 a 90 ml na menstruação inteira, ou seja, de 1 a 5 colheres de sopa, espalhados por vários dias. Algumas sentem uma cólica leve ou dor nas costas nesses dias, e outras não sentem nada."
+      }
+    },
+    "how-long": {
+      "title": "Primeira menstruação dura quantos dias?",
+      "paragraphs": {
+        "first": "O ACOG considera normal uma menstruação de 2 a 7 dias, e o NHS lembra que a primeira pode ser bem curta. A Nemours KidsHealth cita uns cinco dias como o mais comum depois que a menstruação se ajusta.",
+        "second": "Não espere a próxima exatamente um mês depois. Nos primeiros anos, o ACOG considera normais ciclos de 21 a 45 dias, e o NHS explica que a menstruação pode levar alguns meses para pegar um ritmo."
+      }
+    },
+    "what-to-do": {
+      "title": "O que fazer quando a menstruação desce pela primeira vez",
+      "paragraphs": {
+        "first": "Calma: não tem nada errado, e é fácil de resolver. Se você não tiver nada com você, dobre um pouco de papel higiênico dentro da calcinha por enquanto e peça um absorvente para alguém de confiança, como sua mãe ou seu pai, uma professora ou uma amiga.",
+        "second": "Uma nécessaire pequena na mochila facilita muito. O básico é:"
+      },
+      "items": {
+        "pads": "Dois ou três absorventes. O NHS diz que o absorvente externo costuma ser o mais fácil na primeira menstruação.",
+        "underwear": "Uma calcinha reserva.",
+        "bag": "Um saquinho para o absorvente usado, se não tiver lixeira, e lenços umedecidos ou de papel.",
+        "layer": "Um casaco ou moletom para amarrar na cintura se manchar a roupa."
+      },
+      "after": "Troque o absorvente a cada 4 a 8 horas, ou antes se estiver cheio, como recomenda o ACOG. Calcinha absorvente, absorvente interno e coletor menstrual também são seguros, e você pode experimentar depois, quando se sentir pronta."
+    },
+    "cramps": {
+      "title": "A primeira menstruação dói?",
+      "paragraphs": {
+        "first": "Às vezes, um pouco. A Nemours KidsHealth explica que a cólica é comum, principalmente nos primeiros dias, e que uma bolsa de água quente ou um analgésico como o ibuprofeno podem ajudar. Confira a dose na embalagem ou pergunte para alguém da família ou na farmácia antes de tomar qualquer coisa.",
+        "second": [
+          "Movimentos leves, um banho quente e descanso também ajudam. Nosso guia sobre ",
+          {
+            "postId": "cramps",
+            "label": "cólica menstrual e o que ajuda"
+          },
+          " traz mais ideias, e nosso guia de ",
+          {
+            "postId": "padTypes",
+            "label": "tipos de absorvente"
+          },
+          " ajuda a escolher."
+        ]
+      }
+    },
+    "parents": {
+      "title": "O que fazer quando a filha menstrua pela primeira vez?",
+      "paragraphs": {
+        "first": "O NHS recomenda tratar a menstruação como uma conversa contínua, e não uma única conversa séria, com palavras claras e corretas, incluindo também os meninos. Começar antes da primeira menstruação, quando os seios começam a crescer, evita que ela chegue como um susto.",
+        "second": "A ajuda prática conta tanto quanto a conversa: montar juntas uma nécessaire, mostrar como usar o absorvente e deixar que ela peça mais sem vergonha. Diga que é normal as primeiras menstruações serem fracas, marrons ou irregulares, e que ela pode sempre procurar você ou um médico para tirar dúvidas."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando procurar um médico",
+      "paragraphs": {
+        "first": "A maioria das primeiras menstruações não precisa de ajuda médica. O ACOG, o NHS e a Nemours KidsHealth recomendam uma consulta se:"
+      },
+      "items": {
+        "late": "A menstruação não veio até os 15 anos, ou até os 13 se não houver outros sinais de puberdade.",
+        "stopped": "A menstruação some por mais de três meses depois de ter começado.",
+        "long": "Uma menstruação dura mais de 7 dias.",
+        "heavy": "Você precisa trocar o absorvente a cada 1 ou 2 horas.",
+        "cycle": "A menstruação vem com intervalo menor que 21 dias ou maior que 45 dias.",
+        "pain": "A cólica não melhora com analgésico ou impede de ir à escola ou fazer suas atividades."
+      },
+      "after": "Procure ajuda na hora se sentir tontura, sensação de desmaio ou o coração muito acelerado durante a menstruação, como orienta o ACOG."
+    },
+    "tracking": {
+      "title": "Como acompanhar a menstruação",
+      "paragraphs": {
+        "first": "Anotar o primeiro dia de cada menstruação, num caderno, num calendário ou num app, ajuda a saber mais ou menos quando vem a próxima e dá informações ao médico se você tiver dúvidas. No Mochi você registra os dias em que sangra, e o app estima a próxima menstruação com base nos seus próprios ciclos.",
+        "second": [
+          "Nosso guia sobre ",
+          {
+            "postId": "tracking",
+            "label": "como acompanhar a menstruação"
+          },
+          " explica o básico, e nosso guia sobre ",
+          {
+            "postId": "pads",
+            "label": "de quanto em quanto tempo trocar o absorvente"
+          },
+          " responde à dúvida mais comum da primeira menstruação."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "daughter": {
+      "question": "O que fazer quando a filha menstrua pela primeira vez?",
+      "answer": "Manter a calma, explicar o que está acontecendo, mostrar como usar o absorvente e montar uma nécessaire para a escola. E continuar falando do assunto com naturalidade."
+    },
+    "first-time": {
+      "question": "Como é a menstruação pela primeira vez?",
+      "answer": "Muitas vezes uma pequena mancha marrom-avermelhada, que dura de 2 a 7 dias. Uma cólica leve é comum, e a próxima menstruação pode demorar um ou dois meses."
+    },
+    "signs": {
+      "question": "Quais são os sinais da primeira menstruação?",
+      "answer": "Crescimento dos seios, pelos nas axilas e na região íntima e corrimento branco ou transparente, que costuma começar de seis meses a um ano antes."
+    },
+    "after-first": {
+      "question": "O que acontece com o corpo após a primeira menstruação?",
+      "answer": "Os ciclos começam, mas costumam ser irregulares no início, com intervalos de 21 a 45 dias. Pode levar alguns meses ou anos até a menstruação ficar regular."
+    },
+    "next": {
+      "question": "Depois da primeira menstruação, quando vem a outra?",
+      "answer": "Entre três semanas e uns dois meses depois. No começo, ciclos de 21 a 45 dias são normais. Procure um médico se ela não voltar em mais de três meses."
+    },
+    "how-long": {
+      "question": "Primeira menstruação dura quantos dias?",
+      "answer": "Normalmente de 2 a 7 dias, e a primeira pode ser bem curta. Se passar de 7 dias, converse com um médico."
+    },
+    "colour": {
+      "question": "Qual a cor da primeira menstruação?",
+      "answer": "Muitas vezes marrom ou marrom-avermelhada, às vezes só algumas gotas. Sangue marrom é sangue mais antigo e é totalmente normal."
+    },
+    "name": {
+      "question": "Como se chama a primeira menstruação?",
+      "answer": "O nome médico da primeira menstruação é menarca. Ela marca o início dos ciclos menstruais, que nos primeiros anos costumam ser irregulares."
+    }
+  }
+}

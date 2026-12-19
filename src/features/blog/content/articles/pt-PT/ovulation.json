@@ -1,0 +1,140 @@
+{
+  "title": "Dor de ovulação e sinais: o que é normal",
+  "description": "Como é a dor de ovulação, quando surge e quanto tempo dura, os outros sinais da ovulação, o que a alivia e quando uma dor de um só lado merece ir ao médico.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, a segurar um pequeno saco de água quente num lado da barriga, ao lado de um pequeno calendário e de um brilho em forma de ovo",
+  "intro": "A dor de ovulação é um desconforto ou uma pontada de um lado do fundo da barriga quando um ovário liberta um óvulo. O NHS britânico descreve-a como frequente, breve e normalmente sem motivo de preocupação, e muitas pessoas notam ao mesmo tempo outros sinais de ovulação, como um muco transparente e elástico. Vê como a reconhecer, em que altura do ciclo surge, o que a alivia e quando uma dor a meio do ciclo deve ser avaliada.",
+  "sections": {
+    "what-is-it": {
+      "title": "Dor de ovulação: o que é?",
+      "paragraphs": {
+        "first": "A dor de ovulação, também chamada mittelschmerz, está ligada ao momento em que um ovário liberta um óvulo. O NHS indica que pode afetar qualquer pessoa que ovule, costuma durar pouco e surge cerca de 14 dias antes do período.",
+        "second": "Pode ser uma dor surda ou pontadas súbitas, e dura de alguns minutos a um ou dois dias. Sente-se de um lado do fundo da barriga e pode mudar de lado de um ciclo para o outro, conforme o ovário que liberta o óvulo. Algumas pessoas notam também uma pequena perda de sangue ou corrimento na mesma altura."
+      }
+    },
+    "signs": {
+      "title": "Quais são os sinais da ovulação?",
+      "paragraphs": {
+        "first": "A dor é apenas um sinal possível, e nem todas a sentem. A Cleveland Clinic refere estes sinais frequentes de que estás a ovular:"
+      },
+      "items": {
+        "mucus": "Um muco que fica transparente, húmido e elástico, como clara de ovo crua, nos dias antes da ovulação.",
+        "temperature": "Uma pequena subida da temperatura ao acordar, de algumas décimas de grau, depois da ovulação.",
+        "pain": "Dor ou pontadas de um lado do fundo da barriga.",
+        "spotting": "Pequenas perdas de sangue.",
+        "breasts": "Mama sensível ou barriga inchada.",
+        "drive": "Mais desejo sexual e, por vezes, olfato ou paladar mais apurados."
+      },
+      "after": "Os sinais variam de pessoa para pessoa e de ciclo para ciclo. Observar o muco e a temperatura durante alguns meses diz mais do que um sintoma isolado."
+    },
+    "timing": {
+      "title": "Quando surge a dor de ovulação?",
+      "paragraphs": {
+        "first": "A ovulação acontece normalmente cerca de 14 dias antes do período seguinte, segundo a Cleveland Clinic e o NHS. Por isso, a altura depende da duração do teu ciclo, e não do 14.º dia de todos os ciclos."
+      },
+      "table": {
+        "caption": "Dia aproximado da ovulação conforme a duração do ciclo, contando cerca de 14 dias antes do período seguinte, segundo a Cleveland Clinic e o NHS",
+        "columns": ["O teu ciclo habitual", "Ovulação provável por volta do"],
+        "rows": [
+          ["24 dias", "10.º dia"],
+          ["28 dias", "14.º dia"],
+          ["32 dias", "18.º dia"],
+          ["35 dias", "21.º dia"]
+        ]
+      },
+      "note": "O 1.º dia é o primeiro dia do período. São médias: a ovulação pode mudar alguns dias de um ciclo para o outro."
+    },
+    "fertility": {
+      "title": "É possível engravidar no dia da ovulação?",
+      "paragraphs": {
+        "first": "É, e a dor mostra que estás perto dos dias mais férteis, mas não é um marcador preciso. A Cleveland Clinic explica que o óvulo vive cerca de 12 a 24 horas depois da ovulação, enquanto os espermatozoides podem sobreviver três a cinco dias. Assim, o período fértil vai de cerca de cinco dias antes da ovulação até um dia depois. Quando sentes a dor, parte desse período pode já ter passado.",
+        "second": "Se estás a tentar engravidar, ter relações com regularidade ao longo do ciclo resulta melhor do que esperar por uma pontada. Se queres evitar uma gravidez, a dor de ovulação não é um método fiável, e a previsão de uma app também não. E, sozinha, a dor de ovulação não é sinal de gravidez."
+      }
+    },
+    "relief": {
+      "title": "Como aliviar a dor de ovulação",
+      "paragraphs": {
+        "first": "O NHS indica que, se a ovulação for a única causa e a dor não for forte, um banho quente ou um analgésico como o paracetamol ou o ibuprofeno costuma chegar. Um saco de água quente no lado dorido também ajuda muitas pessoas.",
+        "second": [
+          "Se a dor te incomoda todos os meses, o teu médico pode sugerir uma contraceção hormonal que bloqueie a ovulação, como a pílula ou o implante. O nosso guia sobre as ",
+          {
+            "postId": "cramps",
+            "label": "cólicas menstruais e o que ajuda"
+          },
+          " tem mais ideias para lidar com a dor ao longo do ciclo."
+        ]
+      }
+    },
+    "other-causes": {
+      "title": "Quais são as possíveis causas de dor nos ovários?",
+      "paragraphs": {
+        "first": "Uma dor de um lado do fundo da barriga tem outras causas. O NHS refere a endometriose, os quistos no ovário, algumas infeções sexualmente transmissíveis como a clamídia, aderências depois de uma cirurgia como a cesariana e a gravidez ectópica.",
+        "second": "A altura é uma boa pista: a dor de ovulação surge a meio do ciclo e passa em um ou dois dias. Uma dor que dura mais, aparece noutras alturas ou piora de um ciclo para o outro aponta para outra causa."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Dor de ovulação forte: quando ir ao médico",
+      "paragraphs": {
+        "first": "Vai ao médico se a dor não melhorar com analgésicos ou voltar sempre. O NHS aconselha pedir uma consulta urgente se:"
+      },
+      "items": {
+        "severe": "A dor é forte e os analgésicos não ajudaram.",
+        "recurring": "Uma dor forte volta com frequência.",
+        "pregnant": "Achas que podes estar grávida."
+      },
+      "after": "Liga para o SNS 24, 808 24 24 24, ou para o 112 se a dor for intensa, sobretudo com o período atrasado, sensação de desmaio ou hemorragia abundante."
+    },
+    "tracking": {
+      "title": "Como acompanhar a ovulação",
+      "paragraphs": {
+        "first": "No Mochi podes registar o corrimento, incluindo o transparente e elástico como clara de ovo, as cólicas e o resultado de um teste de ovulação. Ao fim de alguns ciclos vês se as pontadas surgem sempre na mesma altura, o que também ajuda a reparar numa dor que foge ao padrão.",
+        "second": [
+          "A nossa calculadora de ovulação dá uma primeira estimativa a partir da duração do teu ciclo. Para perceber como o corrimento muda ao longo do ciclo, vê o nosso guia sobre o ",
+          {
+            "postId": "discharge",
+            "label": "corrimento antes do período"
+          },
+          ", e para saber como as apps estimam estas datas, o nosso guia sobre ",
+          {
+            "postId": "predictions",
+            "label": "como as apps preveem o período"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "pregnant-day": {
+      "question": "É possível engravidar no dia da ovulação?",
+      "answer": "Sim, o óvulo vive cerca de 12 a 24 horas. Os dias mais férteis incluem também os cinco dias antes, porque os espermatozoides sobrevivem vários dias."
+    },
+    "how-long": {
+      "question": "Quanto tempo duram os sintomas da ovulação?",
+      "answer": "A dor dura de alguns minutos a um ou dois dias, segundo o NHS. O muco elástico costuma aparecer nos dias antes da ovulação."
+    },
+    "pregnancy-sign": {
+      "question": "Dores nos ovários podem ser um sinal de gravidez?",
+      "answer": "A dor de ovulação não é sinal de gravidez, porque surge antes de uma possível fecundação. Se o período estiver atrasado e tiveres dor de um lado, faz um teste e vai ao médico."
+    },
+    "causes": {
+      "question": "Quais são as possíveis causas de dor nos ovários?",
+      "answer": "Além da ovulação, a endometriose, quistos no ovário, infeções como a clamídia, aderências após cirurgia e a gravidez ectópica. Uma dor forte ou persistente deve ser avaliada."
+    },
+    "why": {
+      "question": "Porque é que a dor de ovulação acontece?",
+      "answer": "Está ligada à libertação do óvulo pelo ovário. Por isso surge de um lado e pode mudar de lado de um mês para o outro."
+    },
+    "strong": {
+      "question": "Porque sinto tanta dor na ovulação?",
+      "answer": "Por vezes é só a ovulação, mas a endometriose ou quistos podem causar uma dor parecida. Se a dor for forte apesar dos analgésicos, vai ao médico."
+    },
+    "side": {
+      "question": "Dor de ovulação do lado direito ou esquerdo: há diferença?",
+      "answer": "Não. O lado depende do ovário que libertou o óvulo nesse ciclo e pode mudar de mês para mês."
+    },
+    "relief": {
+      "question": "Como aliviar a dor de ovulação?",
+      "answer": "Um banho quente, um saco de água quente ou um analgésico como o paracetamol ou o ibuprofeno costumam chegar. Se voltar todos os meses, fala com o teu médico."
+    }
+  }
+}

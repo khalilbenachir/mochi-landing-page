@@ -1,0 +1,140 @@
+{
+  "title": "Mittelschmerz beim Eisprung: Anzeichen und was hilft",
+  "description": "Wie sich Mittelschmerz anfühlt, wann er im Zyklus auftritt und wie lange er dauert, weitere Anzeichen des Eisprungs, was hilft und wann du zur Ärztin gehst.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, hält eine kleine Wärmflasche an eine Seite seines Bauchs, daneben ein kleiner Kalender und ein eiförmiger Funke",
+  "intro": "Mittelschmerz ist ein einseitiges Ziehen oder Stechen im Unterbauch, wenn ein Eierstock eine Eizelle freigibt. Der britische Gesundheitsdienst NHS beschreibt ihn als häufig, kurz und meist harmlos, und viele bemerken gleichzeitig weitere Anzeichen des Eisprungs, etwa klaren, spinnbaren Ausfluss. Hier erfährst du, wie du ihn erkennst, wann er im Zyklus kommt, was hilft und wann Schmerzen in der Zyklusmitte abgeklärt werden sollten.",
+  "sections": {
+    "what-is-it": {
+      "title": "Was ist Mittelschmerz?",
+      "paragraphs": {
+        "first": "Mittelschmerz, auch Ovulationsschmerz genannt, hängt mit dem Moment zusammen, in dem ein Eierstock eine Eizelle freigibt. Laut NHS kann er alle treffen, die einen Eisprung haben, dauert meist nur kurz und tritt etwa 14 Tage vor der Periode auf.",
+        "second": "Er kann sich wie ein dumpfer Schmerz oder ein plötzliches, scharfes Stechen anfühlen und dauert von ein paar Minuten bis zu ein, zwei Tagen. Du spürst ihn auf einer Seite des Unterbauchs, und die Seite kann von Zyklus zu Zyklus wechseln, je nachdem, welcher Eierstock die Eizelle freigibt. Manche haben dabei auch eine leichte Blutung oder etwas Ausfluss."
+      }
+    },
+    "signs": {
+      "title": "Welche Anzeichen hat der Eisprung?",
+      "paragraphs": {
+        "first": "Schmerzen sind nur ein mögliches Anzeichen, und nicht alle spüren sie. Die Cleveland Clinic nennt diese typischen Anzeichen für einen Eisprung:"
+      },
+      "items": {
+        "mucus": "Ausfluss, der in den Tagen vor dem Eisprung klar, nass und spinnbar wird, wie rohes Eiweiß.",
+        "temperature": "Ein kleiner Anstieg der Aufwachtemperatur um einige Zehntelgrad nach dem Eisprung.",
+        "pain": "Ziehen oder Stechen auf einer Seite des Unterbauchs.",
+        "spotting": "Eine leichte Schmierblutung.",
+        "breasts": "Empfindliche Brüste oder ein Blähbauch.",
+        "drive": "Mehr Lust auf Sex und manchmal ein feinerer Geruchs- oder Geschmackssinn."
+      },
+      "after": "Die Anzeichen unterscheiden sich von Person zu Person und von Zyklus zu Zyklus. Wenn du Ausfluss und Temperatur ein paar Monate beobachtest, sagt das mehr als ein einzelnes Symptom."
+    },
+    "timing": {
+      "title": "Wann tritt Mittelschmerz auf?",
+      "paragraphs": {
+        "first": "Der Eisprung findet laut Cleveland Clinic und NHS meist etwa 14 Tage vor der nächsten Periode statt. Wann genau, hängt also von deiner Zykluslänge ab und nicht vom 14. Zyklustag."
+      },
+      "table": {
+        "caption": "Ungefährer Tag des Eisprungs nach Zykluslänge, etwa 14 Tage vor der nächsten Periode gerechnet, nach Cleveland Clinic und NHS",
+        "columns": ["Dein üblicher Zyklus", "Eisprung wahrscheinlich um"],
+        "rows": [
+          ["24 Tage", "Tag 10"],
+          ["28 Tage", "Tag 14"],
+          ["32 Tage", "Tag 18"],
+          ["35 Tage", "Tag 21"]
+        ]
+      },
+      "note": "Tag 1 ist der erste Tag deiner Periode. Das sind Durchschnittswerte: Der Eisprung kann sich von Zyklus zu Zyklus um ein paar Tage verschieben."
+    },
+    "fertility": {
+      "title": "Ist der Mittelschmerz ein gutes Zeichen bei Kinderwunsch?",
+      "paragraphs": {
+        "first": "Er zeigt, dass du um deine fruchtbarste Zeit herum bist, ist aber kein genauer Marker. Die Cleveland Clinic erklärt, dass eine Eizelle nach dem Eisprung etwa 12 bis 24 Stunden lebt, Spermien aber bis zu drei bis fünf Tage überleben. Das fruchtbare Fenster reicht also von etwa fünf Tagen vor dem Eisprung bis einen Tag danach. Wenn du den Schmerz spürst, ist ein Teil davon vielleicht schon vorbei.",
+        "second": "Bei Kinderwunsch ist regelmäßiger Sex über den ganzen Zyklus sinnvoller, als auf ein Ziehen zu warten. Zur Verhütung ist Mittelschmerz keine verlässliche Methode, und die Vorhersage einer App ist es auch nicht. Mittelschmerz allein ist außerdem kein Zeichen für eine Schwangerschaft."
+      }
+    },
+    "relief": {
+      "title": "Was hilft gegen Mittelschmerz?",
+      "paragraphs": {
+        "first": "Wenn der Eisprung die einzige Ursache ist und der Schmerz nicht stark ist, reichen laut NHS meist ein warmes Bad oder ein Schmerzmittel wie Paracetamol oder Ibuprofen. Auch eine Wärmflasche auf der schmerzenden Seite tut vielen gut.",
+        "second": [
+          "Stört dich der Schmerz jeden Monat, kann deine Ärztin eine hormonelle Verhütung vorschlagen, die den Eisprung unterdrückt, etwa die Pille oder das Implantat. Unser Artikel über ",
+          {
+            "postId": "cramps",
+            "label": "Regelschmerzen und was hilft"
+          },
+          " hat weitere Ideen gegen Schmerzen im Zyklus."
+        ]
+      }
+    },
+    "other-causes": {
+      "title": "Wenn es vielleicht nicht der Eisprung ist",
+      "paragraphs": {
+        "first": "Schmerzen auf einer Seite des Unterbauchs haben auch andere Ursachen. Der NHS nennt Endometriose, Eierstockzysten, manche sexuell übertragbaren Infektionen wie Chlamydien, Verwachsungen nach Operationen wie einem Kaiserschnitt und eine Eileiterschwangerschaft.",
+        "second": "Der Zeitpunkt ist ein guter Hinweis: Mittelschmerz kommt um die Zyklusmitte und klingt nach ein, zwei Tagen ab. Schmerzen, die länger dauern, zu anderen Zeiten auftreten oder von Zyklus zu Zyklus stärker werden, deuten auf etwas anderes hin."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann solltest du wegen Mittelschmerz zur Ärztin?",
+      "paragraphs": {
+        "first": "Geh zu deiner Ärztin, wenn der Schmerz mit Schmerzmitteln nicht besser wird oder immer wiederkommt. Der NHS rät zu einem dringenden Termin, wenn:"
+      },
+      "items": {
+        "severe": "Der Schmerz stark ist und Schmerzmittel nicht geholfen haben.",
+        "recurring": "Starke Schmerzen immer wieder auftreten.",
+        "pregnant": "Du glaubst, schwanger zu sein."
+      },
+      "after": "Ruf bei starken Schmerzen den ärztlichen Bereitschaftsdienst unter 116 117 an, im Notfall die 112, vor allem bei ausbleibender Periode, Ohnmachtsgefühl oder starker Blutung."
+    },
+    "tracking": {
+      "title": "Den Eisprung im Blick behalten",
+      "paragraphs": {
+        "first": "In Mochi kannst du Ausfluss eintragen, auch den klaren, spinnbaren wie Eiweiß, dazu Krämpfe und das Ergebnis eines Ovulationstests. Nach ein paar Zyklen siehst du, ob dein Ziehen jeden Monat zur gleichen Zeit kommt, und erkennst leichter Schmerzen, die nicht ins Muster passen.",
+        "second": [
+          "Unser Eisprungrechner liefert eine erste Schätzung aus deiner Zykluslänge. Wie sich Ausfluss im Zyklus verändert, erklärt unser Artikel über ",
+          {
+            "postId": "discharge",
+            "label": "Ausfluss vor der Periode"
+          },
+          ", und wie Apps diese Tage schätzen, unser Artikel darüber, ",
+          {
+            "postId": "predictions",
+            "label": "wie Zyklus-Apps vorhersagen"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "feel": {
+      "question": "Wie fühlt sich Mittelschmerz beim Eisprung an?",
+      "answer": "Wie ein dumpfes Ziehen oder plötzliches Stechen auf einer Seite des Unterbauchs. Er dauert meist ein paar Minuten bis ein, zwei Tage und kann die Seite wechseln."
+    },
+    "days-before": {
+      "question": "Wie viele Tage vor dem Eisprung tritt Mittelschmerz auf?",
+      "answer": "Er tritt rund um den Eisprung auf, also etwa 14 Tage vor der nächsten Periode. Er sagt dir, dass du ungefähr beim Eisprung bist, aber nicht den genauen Moment."
+    },
+    "fertile-after": {
+      "question": "Wie lange ist man nach einem Mittelschmerz fruchtbar?",
+      "answer": "Nicht mehr lange: Die Eizelle lebt etwa 12 bis 24 Stunden. Die fruchtbarsten Tage liegen oft kurz davor, weil Spermien mehrere Tage überleben."
+    },
+    "good-sign": {
+      "question": "Ist der Mittelschmerz ein gutes Zeichen?",
+      "answer": "Er zeigt, dass du wahrscheinlich einen Eisprung hast. Ein starker Mittelschmerz bedeutet aber nicht, dass deine Fruchtbarkeit besser ist als bei jemandem, der nichts spürt."
+    },
+    "how-long": {
+      "question": "Wie lange dauert Mittelschmerz?",
+      "answer": "Von ein paar Minuten bis zu ein, zwei Tagen, laut NHS. Dauert er länger oder kommt er immer wieder, lass ihn ärztlich abklären."
+    },
+    "before-after": {
+      "question": "Kommt Mittelschmerz vor oder nach dem Eisprung?",
+      "answer": "Er hängt mit dem Freisetzen der Eizelle zusammen. Ob kurz davor oder danach, lässt sich am Schmerz allein nicht sagen: Er markiert den Eisprung nur grob."
+    },
+    "endometriosis": {
+      "question": "Können Schmerzen beim Eisprung auf Endometriose hindeuten?",
+      "answer": "Ja, Endometriose kann ähnliche Schmerzen verursachen. Wenn die Schmerzen stark sind, länger dauern oder zunehmen, sprich mit deiner Frauenärztin."
+    },
+    "pregnant": {
+      "question": "Ist Mittelschmerz ein Zeichen für eine Schwangerschaft?",
+      "answer": "Nein, er tritt vor einer möglichen Befruchtung auf. Hast du aber eine ausbleibende Periode und einseitige Schmerzen, mach einen Test und geh zeitnah zur Ärztin."
+    }
+  }
+}

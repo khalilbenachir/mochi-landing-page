@@ -1,0 +1,153 @@
+{
+  "title": "Erste Periode: Anzeichen, was dich erwartet und was tun",
+  "description": "Wann die erste Periode meist kommt, welche Anzeichen sie ankündigen, wie sie aussieht, wie lange sie dauert, was in die Tasche gehört und wann zur Ärztin.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, zeigt einen Daumen hoch neben einem kleinen offenen Täschchen mit einer verpackten Binde und einer Ersatzunterhose",
+  "intro": "Die meisten bekommen ihre erste Periode mit etwa 12 Jahren, aber alles zwischen 8 und 17 ist laut dem britischen Gesundheitsdienst NHS normal. Sie kommt meist rund zwei Jahre, nachdem die Brust zu wachsen beginnt, und ist oft schwächer und bräunlicher, als viele denken. Hier erfährst du, welche Anzeichen sie ankündigen, wie sie aussieht, was du tun kannst, wenn sie kommt, und wie Eltern helfen können.",
+  "sections": {
+    "when": {
+      "title": "Wann bekommt man die erste Periode?",
+      "paragraphs": {
+        "first": "Der NHS nennt 12 Jahre als Durchschnittsalter, üblich ist eine Spanne von 8 bis 17. Das American College of Obstetricians and Gynecologists (ACOG) schreibt, dass die meisten Mädchen zwischen 12 und 13 anfangen. Ein richtiges Alter gibt es nicht: Es hängt davon ab, wann deine Pubertät beginnt, und das ist selbst unter Freundinnen und Schwestern sehr unterschiedlich.",
+        "second": "Ein guter Anhaltspunkt ist die Brustentwicklung. NHS und ACOG sagen beide, dass die erste Periode meist zwei bis drei Jahre nach dem Beginn des Brustwachstums kommt."
+      }
+    },
+    "signs": {
+      "title": "Was sind Vorboten für die erste Periode?",
+      "paragraphs": {
+        "first": "Dein Körper gibt in den Monaten und Jahren davor ein paar Hinweise. Nemours KidsHealth und der NHS beschreiben diese Anzeichen und wann sie meist auftreten."
+      },
+      "table": {
+        "caption": "Anzeichen vor der ersten Periode und wann sie meist auftreten, nach NHS und Nemours KidsHealth",
+        "columns": ["Anzeichen", "Tritt meist auf"],
+        "rows": [
+          ["Die Brust beginnt zu wachsen", "Etwa zwei Jahre vor der ersten Periode"],
+          ["Haare unter den Achseln und im Intimbereich", "In der Pubertät, zusammen mit dem Brustwachstum"],
+          ["Weißer oder klarer Ausfluss in der Unterhose", "Etwa sechs Monate bis ein Jahr vorher"]
+        ]
+      },
+      "note": "Ausfluss ist normal und gesund. Wenn er auftaucht, ist ein guter Zeitpunkt, eine Binde in die Tasche zu stecken, nur für den Fall."
+    },
+    "what-it-looks-like": {
+      "title": "Wie sieht die erste Periode aus?",
+      "paragraphs": {
+        "first": "Wahrscheinlich anders, als du denkst. Der NHS beschreibt sie eher als rotbraunen Fleck als einen plötzlichen Schwall, und laut ACOG sind es manchmal nur ein paar Tropfen rotbraunes Blut. Braunes Blut ist völlig normal, wie Nemours KidsHealth betont: Es ist einfach älteres Blut.",
+        "second": "Auch die Menge ist klein. Der NHS schätzt sie für die ganze Periode auf etwa 20 bis 90 ml, also 1 bis 5 Esslöffel, verteilt auf mehrere Tage. Manche haben in diesen Tagen leichte Krämpfe oder Rückenschmerzen, andere spüren gar nichts."
+      }
+    },
+    "how-long": {
+      "title": "Wie viele Tage dauert die erste Periode?",
+      "paragraphs": {
+        "first": "Laut ACOG ist eine Periode von 2 bis 7 Tagen normal, und der NHS weist darauf hin, dass die erste ziemlich kurz sein kann. Nemours KidsHealth nennt etwa fünf Tage als typisch, sobald sich die Periode eingespielt hat.",
+        "second": "Rechne nicht damit, dass die nächste genau einen Monat später kommt. In den ersten Jahren hält ACOG Zyklen von 21 bis 45 Tagen für normal, und laut NHS kann es einige Monate dauern, bis die Periode einen Rhythmus findet."
+      }
+    },
+    "what-to-do": {
+      "title": "Was muss man machen, wenn man das erste Mal seine Tage hat?",
+      "paragraphs": {
+        "first": "Ruhig bleiben: Alles ist in Ordnung, und es ist leicht zu regeln. Wenn du nichts dabeihast, leg erst einmal gefaltetes Toilettenpapier in die Unterhose und frag jemanden, dem du vertraust, nach einer Binde, etwa deine Eltern, eine Lehrerin oder eine Freundin.",
+        "second": "Ein kleines Set in der Schultasche macht es viel einfacher. Das gehört hinein:"
+      },
+      "items": {
+        "pads": "Zwei oder drei Binden. Laut NHS sind Binden für die erste Periode oft am einfachsten.",
+        "underwear": "Eine Ersatzunterhose.",
+        "bag": "Ein kleiner Beutel für eine benutzte Binde, falls kein Mülleimer da ist, und Feuchttücher oder Taschentücher.",
+        "layer": "Ein Pulli oder eine Jacke, die du dir um die Hüfte binden kannst, falls ein Fleck auf der Kleidung ist."
+      },
+      "after": "Wechsle die Binde alle 4 bis 8 Stunden oder früher, wenn sie voll ist, wie ACOG empfiehlt. Periodenunterwäsche, Tampons und Menstruationstassen sind ebenfalls sicher, und du kannst sie später ausprobieren, wenn du dich bereit fühlst."
+    },
+    "cramps": {
+      "title": "Tut die erste Periode weh?",
+      "paragraphs": {
+        "first": "Manchmal ein bisschen. Nemours KidsHealth erklärt, dass Krämpfe häufig sind, vor allem an den ersten Tagen, und dass eine Wärmflasche oder ein Schmerzmittel wie Ibuprofen helfen kann. Schau dir die Dosis auf der Packung an oder frag deine Eltern oder in der Apotheke, bevor du etwas nimmst.",
+        "second": [
+          "Sanfte Bewegung, ein warmes Bad und Ruhe helfen auch. Unser Artikel über ",
+          {
+            "postId": "cramps",
+            "label": "Regelschmerzen und was hilft"
+          },
+          " hat mehr Ideen, und unser Ratgeber zu ",
+          {
+            "postId": "padTypes",
+            "label": "Bindenarten"
+          },
+          " erklärt, welche Binde passt."
+        ]
+      }
+    },
+    "parents": {
+      "title": "Wie Eltern bei der ersten Periode helfen können",
+      "paragraphs": {
+        "first": "Der NHS rät, über die Periode immer wieder zu sprechen statt einmal ein großes Gespräch zu führen, klare und richtige Wörter zu verwenden und auch Jungen einzubeziehen. Wer schon vor der ersten Periode anfängt, etwa wenn die Brust zu wachsen beginnt, sorgt dafür, dass sie nicht als Schock kommt.",
+        "second": "Praktische Hilfe zählt genauso wie das Gespräch: gemeinsam ein kleines Set packen, zeigen, wie eine Binde funktioniert, und es leicht machen, ohne Scham nach Nachschub zu fragen. Sag deiner Tochter, dass leichte, braune oder unregelmäßige erste Perioden normal sind und dass sie mit Fragen immer zu dir oder zur Ärztin kommen kann."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Erste Periode: Wann zur Frauenärztin?",
+      "paragraphs": {
+        "first": "Die meisten ersten Perioden brauchen keine ärztliche Hilfe. ACOG, NHS und Nemours KidsHealth raten zu einem Termin, wenn:"
+      },
+      "items": {
+        "late": "Die Periode mit 15 noch nicht begonnen hat, oder mit 13, wenn es keine anderen Pubertätszeichen gibt.",
+        "stopped": "Die Periode nach dem Beginn länger als drei Monate ausbleibt.",
+        "long": "Eine Periode länger als 7 Tage dauert.",
+        "heavy": "Du Binde oder Tampon alle 1 bis 2 Stunden wechseln musst.",
+        "cycle": "Die Periode häufiger als alle 21 Tage oder seltener als alle 45 Tage kommt.",
+        "pain": "Krämpfe mit Schmerzmitteln nicht besser werden oder dich von Schule oder Hobbys abhalten."
+      },
+      "after": "Hol dir sofort Hilfe, wenn dir während der Periode schwindelig oder schwarz vor Augen wird oder dein Herz rast, wie ACOG rät."
+    },
+    "tracking": {
+      "title": "Die Periode im Blick behalten",
+      "paragraphs": {
+        "first": "Wenn du den ersten Tag jeder Periode aufschreibst, ob in einem Heft, einem Kalender oder einer App, siehst du ungefähr, wann die nächste kommt, und die Ärztin hat bei Fragen genaue Daten. In Mochi trägst du die Tage ein, an denen du blutest, und die App schätzt die nächste Periode aus deinen eigenen Zyklen.",
+        "second": [
+          "Unser Artikel darüber, ",
+          {
+            "postId": "tracking",
+            "label": "wie du deine Periode trackst"
+          },
+          ", erklärt die Grundlagen, und unser Ratgeber, ",
+          {
+            "postId": "pads",
+            "label": "wie oft du die Binde wechseln solltest"
+          },
+          ", beantwortet die häufigste Frage zur ersten Periode."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "look": {
+      "question": "Wie sieht die erste Periode aus?",
+      "answer": "Oft wie ein kleiner rotbrauner Fleck statt eines Schwalls. Sie dauert meist 2 bis 7 Tage, leichte Krämpfe sind häufig, und die nächste kann ein, zwei Monate auf sich warten lassen."
+    },
+    "how-long": {
+      "question": "Wie viele Tage dauert die erste Periode?",
+      "answer": "Meist 2 bis 7 Tage, und die allererste kann recht kurz sein. Dauert sie länger als 7 Tage, sprich mit einer Ärztin."
+    },
+    "signs": {
+      "question": "Was sind Vorboten für die erste Periode?",
+      "answer": "Brustwachstum, Haare unter den Achseln und im Intimbereich und weißer oder klarer Ausfluss, der oft sechs Monate bis ein Jahr vorher beginnt."
+    },
+    "what-to-do": {
+      "question": "Was muss man machen, wenn man das erste Mal seine Tage hat?",
+      "answer": "Eine Binde benutzen oder vorerst gefaltetes Toilettenpapier, jemandem Bescheid sagen, dem du vertraust, und die Binde alle 4 bis 8 Stunden wechseln. Ein kleines Set in der Tasche hilft beim nächsten Mal."
+    },
+    "age-11": {
+      "question": "Ist die erste Periode mit 11 normal?",
+      "answer": "Ja. Laut NHS ist alles zwischen 8 und 17 normal, im Schnitt kommt sie mit etwa 12. Entscheidend ist, wann deine Pubertät begonnen hat."
+    },
+    "age-9": {
+      "question": "Ist die erste Periode mit 9 normal?",
+      "answer": "Laut NHS kann die Periode schon mit 8 beginnen. Wenn du unsicher bist oder die Pubertät sehr früh angefangen hat, sprich mit der Kinderärztin."
+    },
+    "pain": {
+      "question": "Hat man bei der ersten Periode Schmerzen?",
+      "answer": "Leichte Krämpfe sind häufig, vor allem an den ersten Tagen. Eine Wärmflasche oder ein Schmerzmittel hilft meist. Wenn nicht, geh zur Ärztin."
+    },
+    "doctor": {
+      "question": "Wann sollte man nach der ersten Periode zur Frauenärztin?",
+      "answer": "Ein Termin ist sinnvoll bei Fragen oder wenn die Periode länger als 7 Tage dauert, sehr stark ist, mehr als drei Monate ausbleibt oder Krämpfe den Alltag stören."
+    }
+  }
+}

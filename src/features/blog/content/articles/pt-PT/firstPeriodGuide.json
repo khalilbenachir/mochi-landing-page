@@ -1,0 +1,153 @@
+{
+  "title": "Primeira menstruação: sinais, o que esperar e o que fazer",
+  "description": "Com que idade costuma vir a primeira menstruação, os sinais que a anunciam, como é, quanto tempo dura, o que levar na mochila e quando ir ao médico.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, com o polegar para cima ao lado de uma pequena bolsa aberta com um penso embalado e umas cuecas de reserva",
+  "intro": "A maioria das raparigas tem a primeira menstruação por volta dos 12 anos, mas qualquer idade entre os 8 e os 17 é normal, segundo o NHS britânico. Costuma chegar cerca de dois anos depois de a mama começar a crescer, e muitas vezes é mais leve e mais castanha do que se espera. Este guia mostra os sinais que a anunciam, como é, o que fazer quando aparece e como os pais podem ajudar.",
+  "sections": {
+    "when": {
+      "title": "Quando é que a menstruação vem pela primeira vez?",
+      "paragraphs": {
+        "first": "O NHS indica os 12 anos como idade média, com um intervalo habitual dos 8 aos 17. O American College of Obstetricians and Gynecologists (ACOG) refere que a maioria das raparigas começa entre os 12 e os 13 anos. Não há idade certa: depende de quando começa a tua puberdade, e isso varia muito entre amigas e até entre irmãs.",
+        "second": "O desenvolvimento da mama é uma boa pista. O NHS e o ACOG dizem que a primeira menstruação costuma vir dois a três anos depois de a mama começar a crescer."
+      }
+    },
+    "signs": {
+      "title": "Quais são os sinais da primeira menstruação?",
+      "paragraphs": {
+        "first": "O corpo dá algumas pistas nos meses e anos anteriores. A Nemours KidsHealth e o NHS descrevem estes sinais e quando costumam surgir."
+      },
+      "table": {
+        "caption": "Sinais antes da primeira menstruação e quando costumam surgir, segundo o NHS e a Nemours KidsHealth",
+        "columns": ["Sinal", "Costuma surgir"],
+        "rows": [
+          ["A mama começa a crescer", "Cerca de dois anos antes da primeira menstruação"],
+          ["Pelos nas axilas e na zona íntima", "Durante a puberdade, a par da mama"],
+          ["Corrimento branco ou transparente nas cuecas", "Seis meses a um ano antes"]
+        ]
+      },
+      "note": "O corrimento é normal e saudável. Quando aparece, é uma boa altura para levar um penso na mochila, por precaução."
+    },
+    "what-it-looks-like": {
+      "title": "O que acontece com a primeira menstruação?",
+      "paragraphs": {
+        "first": "Provavelmente não é como imaginas. O NHS descreve-a como uma mancha castanho-avermelhada, e não um jorro súbito, e o ACOG diz que podem ser apenas algumas gotas de sangue castanho-avermelhado. O sangue castanho é perfeitamente normal, como lembra a Nemours KidsHealth: é apenas sangue mais antigo.",
+        "second": "A quantidade também é pequena. O NHS estima cerca de 20 a 90 ml no período inteiro, ou seja, 1 a 5 colheres de sopa, espalhados por vários dias. Algumas raparigas sentem cólicas ligeiras ou dores nas costas nesses dias, outras não sentem nada."
+      }
+    },
+    "how-long": {
+      "title": "Quantos dias dura a primeira menstruação?",
+      "paragraphs": {
+        "first": "O ACOG considera normal um período de 2 a 7 dias, e o NHS refere que o primeiro pode ser bastante curto. A Nemours KidsHealth aponta cerca de cinco dias como o habitual depois de a menstruação estabilizar.",
+        "second": "Não esperes o seguinte exatamente um mês depois. Nos primeiros anos, o ACOG considera normais ciclos de 21 a 45 dias, e o NHS explica que a menstruação pode levar alguns meses a ganhar um ritmo."
+      }
+    },
+    "what-to-do": {
+      "title": "O que fazer quando a menstruação aparece pela primeira vez",
+      "paragraphs": {
+        "first": "Calma: não há nada de errado, e é fácil de resolver. Se não tiveres nada contigo, dobra um pouco de papel higiénico dentro das cuecas por agora e pede um penso a alguém de confiança, como a tua mãe ou o teu pai, uma professora ou uma amiga.",
+        "second": "Uma pequena bolsa na mochila facilita muito. O essencial é:"
+      },
+      "items": {
+        "pads": "Dois ou três pensos. O NHS indica que os pensos costumam ser a opção mais simples para a primeira menstruação.",
+        "underwear": "Umas cuecas de reserva.",
+        "bag": "Um saquinho para o penso usado, caso não haja caixote, e toalhitas ou lenços.",
+        "layer": "Uma camisola ou um casaco para atar à cintura se sujares a roupa."
+      },
+      "after": "Muda de penso a cada 4 a 8 horas, ou antes se estiver cheio, como aconselha o ACOG. As cuecas menstruais, os tampões e o copo menstrual também são seguros, e podes experimentá-los mais tarde, quando te sentires preparada."
+    },
+    "cramps": {
+      "title": "A primeira menstruação dói?",
+      "paragraphs": {
+        "first": "Às vezes, um pouco. A Nemours KidsHealth explica que as cólicas são frequentes, sobretudo nos primeiros dias, e que um saco de água quente ou um analgésico como o ibuprofeno podem ajudar. Confirma a dose na embalagem ou pergunta aos teus pais ou na farmácia antes de tomares alguma coisa.",
+        "second": [
+          "Movimentos suaves, um banho quente e descanso também ajudam. O nosso guia sobre as ",
+          {
+            "postId": "cramps",
+            "label": "cólicas menstruais e o que ajuda"
+          },
+          " tem mais ideias, e o nosso guia de ",
+          {
+            "postId": "padTypes",
+            "label": "tipos de pensos"
+          },
+          " ajuda-te a escolher."
+        ]
+      }
+    },
+    "parents": {
+      "title": "Primeira menstruação: como explicar à sua filha?",
+      "paragraphs": {
+        "first": "O NHS aconselha a falar da menstruação como uma conversa contínua e não como uma única conversa séria, com palavras claras e corretas, incluindo também os rapazes. Começar antes da primeira menstruação, quando a mama começa a crescer, evita que chegue como um susto.",
+        "second": "A ajuda prática conta tanto como a conversa: preparar juntas uma pequena bolsa, mostrar como se usa um penso e deixar que peça mais sem vergonha. Diga-lhe que é normal as primeiras menstruações serem leves, castanhas ou irregulares, e que pode sempre falar consigo ou com um médico quando tiver dúvidas."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando ir ao médico",
+      "paragraphs": {
+        "first": "A maioria das primeiras menstruações não precisa de ajuda médica. O ACOG, o NHS e a Nemours KidsHealth aconselham uma consulta se:"
+      },
+      "items": {
+        "late": "A menstruação não começou até aos 15 anos, ou até aos 13 se não houver outros sinais de puberdade.",
+        "stopped": "A menstruação desaparece mais de três meses depois de ter começado.",
+        "long": "Um período dura mais de 7 dias.",
+        "heavy": "É preciso mudar de penso ou tampão a cada 1 ou 2 horas.",
+        "cycle": "O período vem com intervalos inferiores a 21 dias ou superiores a 45 dias.",
+        "pain": "As cólicas não melhoram com analgésicos ou impedem de ir às aulas ou fazer as atividades."
+      },
+      "after": "Procura ajuda de imediato se sentires tonturas, sensação de desmaio ou o coração muito acelerado durante o período, como aconselha o ACOG."
+    },
+    "tracking": {
+      "title": "Como acompanhar o período",
+      "paragraphs": {
+        "first": "Apontar o primeiro dia de cada período, num caderno, num calendário ou numa app, ajuda a perceber mais ou menos quando vem o próximo e dá informações ao médico se tiveres dúvidas. No Mochi registas os dias em que sangras, e a app estima o próximo período a partir dos teus próprios ciclos.",
+        "second": [
+          "O nosso guia sobre ",
+          {
+            "postId": "tracking",
+            "label": "como acompanhar o período"
+          },
+          " explica o essencial, e o nosso guia sobre ",
+          {
+            "postId": "pads",
+            "label": "de quanto em quanto tempo mudar o penso"
+          },
+          " responde à dúvida mais comum da primeira menstruação."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "what-happens": {
+      "question": "O que acontece com a primeira menstruação?",
+      "answer": "Muitas vezes surge uma pequena mancha castanho-avermelhada, que dura de 2 a 7 dias. Cólicas ligeiras são frequentes, e o período seguinte pode demorar um ou dois meses."
+    },
+    "age-10": {
+      "question": "É normal ter a menstruação aos 10 anos?",
+      "answer": "Sim. Segundo o NHS, qualquer idade entre os 8 e os 17 é normal, e a média ronda os 12. Depende de quando começou a puberdade."
+    },
+    "little-blood": {
+      "question": "É normal a primeira menstruação vir com pouco sangue?",
+      "answer": "Sim. A primeira menstruação é muitas vezes apenas algumas gotas ou uma mancha castanha, e a quantidade total costuma ser pequena."
+    },
+    "when": {
+      "question": "Quando é que a menstruação geralmente vem pela primeira vez?",
+      "answer": "Por volta dos 12 anos em média, cerca de dois a três anos depois de a mama começar a crescer. Entre os 8 e os 17 anos é considerado normal."
+    },
+    "explain": {
+      "question": "Primeira menstruação: como explicar à sua filha?",
+      "answer": "Com palavras simples e corretas, antes de ela chegar, e voltando ao assunto ao longo do tempo. Prepare com ela uma pequena bolsa para a escola e mostre como se usa um penso."
+    },
+    "next": {
+      "question": "Depois da primeira menstruação, quando vem a outra?",
+      "answer": "Entre três semanas e uns dois meses depois. No início, ciclos de 21 a 45 dias são normais. Vai ao médico se não voltar ao fim de três meses."
+    },
+    "discharge": {
+      "question": "É normal ter corrimento antes da primeira menstruação?",
+      "answer": "Sim. Um corrimento branco ou transparente costuma surgir seis meses a um ano antes da primeira menstruação e é um sinal de que ela se aproxima."
+    },
+    "name": {
+      "question": "Como se chama a primeira menstruação?",
+      "answer": "O nome médico da primeira menstruação é menarca. Marca o início dos ciclos menstruais, que nos primeiros anos costumam ser irregulares."
+    }
+  }
+}

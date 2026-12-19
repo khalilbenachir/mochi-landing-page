@@ -1,0 +1,140 @@
+{
+  "title": "Dolor de ovulación y síntomas: qué es normal",
+  "description": "Cómo es el dolor de ovulación, cuándo aparece y cuánto dura, los otros síntomas de la ovulación, qué lo alivia y cuándo un dolor a un lado merece consulta.",
+  "imageAlt": "Mochi, una mascota rosa, sujeta una pequeña bolsa de agua caliente contra un lado de la tripa, junto a un calendario pequeño y un destello con forma de huevo",
+  "intro": "El dolor de ovulación es una molestia o un pinchazo en un lado de la parte baja del vientre cuando un ovario libera un óvulo. El NHS británico lo describe como frecuente, breve y normalmente sin importancia, y mucha gente nota a la vez otros síntomas de ovulación, como un flujo transparente y elástico. Aquí tienes cómo reconocerlo, en qué momento del ciclo aparece, qué lo alivia y cuándo un dolor a mitad de ciclo merece revisarse.",
+  "sections": {
+    "what-is-it": {
+      "title": "¿Qué es el dolor de ovulación?",
+      "paragraphs": {
+        "first": "El dolor de ovulación, también llamado mittelschmerz o dolor intermenstrual, está ligado al momento en que un ovario libera un óvulo. El NHS indica que puede afectar a cualquier persona que ovule, que suele durar poco y que aparece unos 14 días antes de la regla.",
+        "second": "Puede ser un dolor sordo o pinchazos repentinos, y dura desde unos minutos hasta uno o dos días. Se nota en un lado de la parte baja del vientre y puede cambiar de lado de un ciclo a otro, según el ovario que libere el óvulo. Algunas notan también un pequeño sangrado o flujo al mismo tiempo."
+      }
+    },
+    "signs": {
+      "title": "¿Qué se siente cuando una mujer está ovulando?",
+      "paragraphs": {
+        "first": "El dolor es solo un síntoma posible, y no todo el mundo lo tiene. La Cleveland Clinic recoge estos síntomas frecuentes de la ovulación:"
+      },
+      "items": {
+        "mucus": "Un flujo que se vuelve transparente, húmedo y elástico, como clara de huevo cruda, en los días previos a la ovulación.",
+        "temperature": "Una pequeña subida de la temperatura al despertar, de unas décimas de grado, después de la ovulación.",
+        "pain": "Dolor o pinchazos en un lado de la parte baja del vientre.",
+        "spotting": "Un ligero manchado.",
+        "breasts": "Pecho sensible o hinchazón abdominal.",
+        "drive": "Más deseo sexual y, a veces, el olfato o el gusto más agudos."
+      },
+      "after": "Los síntomas cambian de una persona a otra y de un ciclo a otro. Observar el flujo y la temperatura durante unos meses dice más que un síntoma aislado."
+    },
+    "timing": {
+      "title": "¿Cuándo aparece el dolor de ovulación?",
+      "paragraphs": {
+        "first": "La ovulación suele ocurrir unos 14 días antes de la siguiente regla, según la Cleveland Clinic y el NHS. Así que el momento depende de la duración de tu ciclo, no del día 14 de cada ciclo."
+      },
+      "table": {
+        "caption": "Día aproximado de la ovulación según la duración del ciclo, contando unos 14 días antes de la siguiente regla, según la Cleveland Clinic y el NHS",
+        "columns": ["Tu ciclo habitual", "Ovulación probable hacia el"],
+        "rows": [
+          ["24 días", "Día 10"],
+          ["28 días", "Día 14"],
+          ["32 días", "Día 18"],
+          ["35 días", "Día 21"]
+        ]
+      },
+      "note": "El día 1 es el primer día de la regla. Son medias: la ovulación puede moverse unos días de un ciclo a otro."
+    },
+    "fertility": {
+      "title": "Dolor de ovulación y embarazo: ¿es buena señal?",
+      "paragraphs": {
+        "first": "Indica que estás en torno a tus días más fértiles, pero no es un marcador preciso. La Cleveland Clinic explica que el óvulo vive unas 12 a 24 horas tras la ovulación, mientras que los espermatozoides pueden sobrevivir de tres a cinco días, así que la ventana fértil va desde unos cinco días antes de la ovulación hasta un día después. Cuando notas el dolor, parte de esa ventana puede haber pasado ya.",
+        "second": "Si buscas un embarazo, mantener relaciones con regularidad durante todo el ciclo funciona mejor que esperar a un pinchazo. Si quieres evitarlo, el dolor de ovulación no es un método fiable, como tampoco lo es la previsión de una app. Y por sí solo, el dolor de ovulación no es un síntoma de embarazo."
+      }
+    },
+    "relief": {
+      "title": "¿Cómo calmar el dolor de la ovulación?",
+      "paragraphs": {
+        "first": "El NHS indica que, si la ovulación es la única causa y el dolor no es fuerte, suele bastar con un baño caliente o un analgésico como el paracetamol o el ibuprofeno. Una bolsa de agua caliente en el lado que duele también ayuda a mucha gente.",
+        "second": [
+          "Si el dolor te molesta todos los meses, tu médica puede proponerte un anticonceptivo hormonal que impida la ovulación, como la píldora o el implante. Nuestro artículo sobre el ",
+          {
+            "postId": "cramps",
+            "label": "dolor de regla y qué ayuda"
+          },
+          " tiene más ideas para manejar el dolor a lo largo del ciclo."
+        ]
+      }
+    },
+    "other-causes": {
+      "title": "Cuando puede que no sea la ovulación",
+      "paragraphs": {
+        "first": "El dolor en un lado de la parte baja del vientre tiene otras causas. El NHS menciona la endometriosis, los quistes de ovario, algunas infecciones de transmisión sexual como la clamidia, adherencias tras una cirugía como una cesárea y el embarazo ectópico.",
+        "second": "El momento es una buena pista: el dolor de ovulación llega hacia la mitad del ciclo y se va en uno o dos días. Un dolor que dura más, aparece en otros momentos o empeora de un ciclo a otro apunta a otra causa."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Dolor de ovulación muy fuerte: cuándo consultar",
+      "paragraphs": {
+        "first": "Consulta si el dolor no mejora con analgésicos o vuelve una y otra vez. El NHS aconseja pedir cita urgente si:"
+      },
+      "items": {
+        "severe": "El dolor es fuerte y los analgésicos no han servido.",
+        "recurring": "Un dolor fuerte vuelve una y otra vez.",
+        "pregnant": "Crees que podrías estar embarazada."
+      },
+      "after": "En España, llama al 112 si el dolor es intenso, sobre todo con un retraso de la regla, mareo o sangrado abundante."
+    },
+    "tracking": {
+      "title": "Cómo seguir tu ovulación",
+      "paragraphs": {
+        "first": "En Mochi puedes anotar tu flujo, también el transparente y elástico como clara de huevo, los dolores y el resultado de un test de ovulación. Tras unos ciclos verás si tus pinchazos llegan cada mes en el mismo momento, y te será más fácil detectar un dolor que no encaja.",
+        "second": [
+          "Nuestra calculadora de ovulación da una primera estimación a partir de la duración de tu ciclo. Para ver cómo cambia el flujo a lo largo del ciclo, consulta nuestro artículo sobre el ",
+          {
+            "postId": "discharge",
+            "label": "flujo antes de la regla"
+          },
+          ", y para saber cómo estiman las apps estas fechas, nuestro artículo sobre ",
+          {
+            "postId": "predictions",
+            "label": "cómo predicen las apps de la regla"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "what-hurts": {
+      "question": "¿Qué duele cuando se está ovulando?",
+      "answer": "Un lado de la parte baja del vientre, donde está el ovario que libera el óvulo. Suele ser un dolor sordo o pinchazos que duran de minutos a uno o dos días."
+    },
+    "calm": {
+      "question": "¿Cómo calmar el dolor de la ovulación?",
+      "answer": "Un baño caliente, una bolsa de agua caliente o un analgésico como paracetamol o ibuprofeno suelen bastar. Si vuelve cada mes, tu médica puede proponer un anticonceptivo que impida la ovulación."
+    },
+    "feel": {
+      "question": "¿Qué se siente cuando una mujer está ovulando?",
+      "answer": "Muchas notan un flujo transparente y elástico, pinchazos en un lado, el pecho sensible o más deseo sexual. Otras no notan nada, y también es normal."
+    },
+    "like-period": {
+      "question": "¿Por qué me duele el vientre como si me fuera a bajar la regla?",
+      "answer": "A mitad de ciclo puede ser dolor de ovulación. Si aparece justo antes de la regla, suele ser síndrome premenstrual. Si el dolor es fuerte o hay un retraso, consulta."
+    },
+    "how-long": {
+      "question": "¿Cuánto dura el dolor de ovulación?",
+      "answer": "De unos minutos a uno o dos días, según el NHS. Si dura más o vuelve a menudo, coméntalo con tu médica."
+    },
+    "before-after": {
+      "question": "¿El dolor de ovulación es antes o después de ovular?",
+      "answer": "Está ligado a la liberación del óvulo, pero el dolor por sí solo no dice si fue justo antes o justo después. Solo marca de forma aproximada la ovulación."
+    },
+    "pregnancy": {
+      "question": "¿El dolor de ovulación es señal de embarazo?",
+      "answer": "No, aparece antes de una posible fecundación. Pero si tienes un retraso y dolor en un lado, haz un test y consulta pronto."
+    },
+    "endometriosis": {
+      "question": "¿Puede el dolor de ovulación ser endometriosis?",
+      "answer": "La endometriosis puede causar un dolor parecido. Si el dolor es fuerte, dura más de uno o dos días o va a más, habla con tu ginecóloga."
+    }
+  }
+}
