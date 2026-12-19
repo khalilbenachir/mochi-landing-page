@@ -12,37 +12,13 @@
       },
       "table": {
         "caption": "Cada cuánto cambiar la compresa según tu flujo menstrual y el tipo de protección",
-        "columns": [
-          "Situación",
-          "Cuándo cambiarla",
-          "Consejo práctico"
-        ],
+        "columns": ["Situación", "Cuándo cambiarla", "Consejo práctico"],
         "rows": [
-          [
-            "Regla poco abundante",
-            "Cada pocas horas",
-            "Cámbiala aunque parezca casi limpia."
-          ],
-          [
-            "Flujo moderado",
-            "Cada 4 a 8 horas o antes",
-            "Aprovecha tus visitas al baño para cambiarla."
-          ],
-          [
-            "Regla abundante",
-            "Siempre que sea necesario",
-            "No esperes a que esté completamente empapada."
-          ],
-          [
-            "Por la noche",
-            "Según las indicaciones del fabricante",
-            "Ponte una compresa limpia antes de acostarte."
-          ],
-          [
-            "Salvaslip",
-            "Cada pocas horas o cuando esté húmedo",
-            "Utiliza una compresa si aumenta el sangrado."
-          ]
+          ["Regla poco abundante", "Cada pocas horas", "Cámbiala aunque parezca casi limpia."],
+          ["Flujo moderado", "Cada 4 a 8 horas o antes", "Aprovecha tus visitas al baño para cambiarla."],
+          ["Regla abundante", "Siempre que sea necesario", "No esperes a que esté completamente empapada."],
+          ["Por la noche", "Según las indicaciones del fabricante", "Ponte una compresa limpia antes de acostarte."],
+          ["Salvaslip", "Cada pocas horas o cuando esté húmedo", "Utiliza una compresa si aumenta el sangrado."]
         ]
       },
       "note": "No hace falta esperar a que la compresa esté llena para cambiarla."
@@ -179,6 +155,14 @@
     "liner": {
       "question": "¿Cada cuánto tiempo hay que cambiar el salvaslip?",
       "answer": "Cambia el salvaslip cada pocas horas, o antes si notas humedad o molestias. Sigue las indicaciones del envase y utiliza una compresa si el sangrado menstrual aumenta."
+    },
+    "full": {
+      "question": "¿Cómo saber si la compresa está llena?",
+      "answer": "Cuando la mayor parte de la superficie absorbente está empapada o la sangre llega a los bordes. Cámbiala antes si está húmeda o te molesta, y revísala cada vez que vayas al baño en los días de más flujo."
+    },
+    "tampon-and-pad": {
+      "question": "¿Se puede usar tampón y compresa a la vez?",
+      "answer": "Sí, la compresa puede servir de refuerzo del tampón, por ejemplo por la noche o en un día largo. Pero si necesitas los dos a menudo para evitar fugas, el NHS lo considera una señal de regla abundante: coméntalo con tu médica."
     }
   }
 }

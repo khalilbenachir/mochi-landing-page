@@ -12,37 +12,13 @@
       },
       "table": {
         "caption": "Wie oft du deine Binde je nach Blutungsstärke und Produkt wechseln solltest",
-        "columns": [
-          "Situation",
-          "Wann wechseln?",
-          "Praktischer Tipp"
-        ],
+        "columns": ["Situation", "Wann wechseln?", "Praktischer Tipp"],
         "rows": [
-          [
-            "Leichte Periode",
-            "Alle paar Stunden",
-            "Auch wechseln, wenn die Binde fast sauber aussieht."
-          ],
-          [
-            "Mittlere Blutung",
-            "Alle 4 bis 8 Stunden oder früher",
-            "Nutze deine regelmäßigen Toilettenpausen."
-          ],
-          [
-            "Starke Periode",
-            "So oft wie nötig",
-            "Wechsle die Binde, bevor sie vollständig vollgesogen ist."
-          ],
-          [
-            "Nachts",
-            "Nach den Angaben auf der Verpackung",
-            "Lege vor dem Schlafengehen eine frische Binde ein."
-          ],
-          [
-            "Slipeinlage",
-            "Alle paar Stunden oder sobald sie feucht ist",
-            "Verwende bei stärkerer Blutung eine Binde."
-          ]
+          ["Leichte Periode", "Alle paar Stunden", "Auch wechseln, wenn die Binde fast sauber aussieht."],
+          ["Mittlere Blutung", "Alle 4 bis 8 Stunden oder früher", "Nutze deine regelmäßigen Toilettenpausen."],
+          ["Starke Periode", "So oft wie nötig", "Wechsle die Binde, bevor sie vollständig vollgesogen ist."],
+          ["Nachts", "Nach den Angaben auf der Verpackung", "Lege vor dem Schlafengehen eine frische Binde ein."],
+          ["Slipeinlage", "Alle paar Stunden oder sobald sie feucht ist", "Verwende bei stärkerer Blutung eine Binde."]
         ]
       },
       "note": "Deine Binde muss nicht erst voll sein, damit du sie wechseln kannst."
@@ -96,7 +72,7 @@
       }
     },
     "full-pad-signs": {
-      "title": "Wann ist eine Binde voll und wann solltest du sie wechseln?",
+      "title": "Volle Binde: Woran erkennst du, wann du sie wechseln solltest?",
       "paragraphs": {
         "first": "Eine Binde ist wahrscheinlich voll, wenn der größte Teil ihrer Saugfläche mit Blut durchtränkt ist oder sich das Blut bis zu den Rändern ausbreitet. Du solltest deine Binde allerdings schon vorher wechseln, besonders wenn sie sich feucht oder unangenehm anfühlt.",
         "second": "An diesen fünf Anzeichen erkennst du, dass es Zeit für eine frische Binde ist:"
@@ -179,6 +155,14 @@
     "liner": {
       "question": "Wie oft muss man eine Slipeinlage wechseln?",
       "answer": "Slipeinlagen solltest du alle paar Stunden wechseln oder sobald sie sich feucht oder unangenehm anfühlen. Beachte die Angaben auf der Verpackung und verwende bei stärkerer Blutung eine normale Binde."
+    },
+    "full": {
+      "question": "Woran erkennt man eine volle Binde?",
+      "answer": "Wenn der größte Teil der Saugfläche durchtränkt ist oder das Blut bis zu den Rändern reicht. Wechsle sie schon vorher, wenn sie sich feucht oder unangenehm anfühlt, und schau an starken Tagen bei jedem Toilettengang nach."
+    },
+    "tampon-and-pad": {
+      "question": "Kann man Tampon und Binde gleichzeitig tragen?",
+      "answer": "Ja, eine Binde kann einen Tampon absichern, etwa nachts oder an einem langen Tag. Brauchst du aber regelmäßig beides, damit nichts ausläuft, wertet der NHS das als Zeichen einer starken Periode: Lass das ärztlich abklären."
     }
   }
 }
