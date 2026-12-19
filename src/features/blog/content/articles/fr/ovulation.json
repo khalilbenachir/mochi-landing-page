@@ -1,0 +1,140 @@
+{
+  "title": "Douleur d'ovulation et signes : ce qui est normal",
+  "description": "À quoi ressemble la douleur d'ovulation, quand elle survient et combien de temps elle dure, les autres signes de l'ovulation et quand consulter un médecin.",
+  "imageAlt": "Mochi, une mascotte rose, tient une petite bouillotte contre un côté de son ventre, à côté d'un petit calendrier et d'une étincelle en forme d'œuf",
+  "intro": "La douleur d'ovulation est une gêne ou un tiraillement d'un côté du bas-ventre, au moment où un ovaire libère un ovule. Le NHS britannique la décrit comme fréquente, brève et en général sans gravité, et beaucoup de personnes remarquent en même temps d'autres signes d'ovulation, comme des pertes claires et filantes. Voici comment la reconnaître, à quel moment du cycle elle arrive, ce qui la soulage et quand une douleur en milieu de cycle mérite un avis.",
+  "sections": {
+    "what-is-it": {
+      "title": "Qu'est-ce que la douleur d'ovulation ?",
+      "paragraphs": {
+        "first": "La douleur d'ovulation, aussi appelée syndrome du milieu du cycle ou mittelschmerz, est liée au moment où un ovaire libère un ovule. Le NHS indique qu'elle peut toucher toute personne qui ovule, qu'elle dure en général peu de temps et qu'elle survient environ 14 jours avant les règles.",
+        "second": "Elle peut prendre la forme d'une douleur sourde ou de petits élancements soudains, et durer de quelques minutes à un ou deux jours. On la sent d'un seul côté du bas-ventre à la fois, et le côté peut changer d'un cycle à l'autre selon l'ovaire qui libère l'ovule. Certaines remarquent aussi un léger saignement ou des pertes au même moment."
+      }
+    },
+    "signs": {
+      "title": "Quels sont les signes de l'ovulation ?",
+      "paragraphs": {
+        "first": "La douleur n'est qu'un signe possible, et tout le monde ne la ressent pas. La Cleveland Clinic cite ces signes fréquents de l'ovulation :"
+      },
+      "items": {
+        "mucus": "Des pertes qui deviennent claires, abondantes et filantes, comme du blanc d'œuf cru, dans les jours qui précèdent l'ovulation.",
+        "temperature": "Une petite hausse de la température au réveil, de quelques dixièmes de degré, après l'ovulation.",
+        "pain": "Une douleur ou des tiraillements d'un côté du bas-ventre.",
+        "spotting": "Un léger saignement (spotting).",
+        "breasts": "Des seins sensibles ou un ventre gonflé.",
+        "drive": "Une libido plus forte, et parfois un odorat ou un goût plus aiguisés."
+      },
+      "after": "Ces signes varient d'une personne à l'autre et d'un cycle à l'autre. Suivre les pertes et la température pendant quelques mois en dit plus qu'un symptôme isolé."
+    },
+    "timing": {
+      "title": "Quand survient la douleur d'ovulation ?",
+      "paragraphs": {
+        "first": "L'ovulation a lieu en général environ 14 jours avant les règles suivantes, selon la Cleveland Clinic et le NHS. Le moment dépend donc de la durée de votre cycle, pas du 14e jour de chaque cycle."
+      },
+      "table": {
+        "caption": "Jour approximatif de l'ovulation selon la durée du cycle, en comptant environ 14 jours avant les règles suivantes, d'après la Cleveland Clinic et le NHS",
+        "columns": ["Votre cycle habituel", "Ovulation probable vers"],
+        "rows": [
+          ["24 jours", "Le 10e jour"],
+          ["28 jours", "Le 14e jour"],
+          ["32 jours", "Le 18e jour"],
+          ["35 jours", "Le 21e jour"]
+        ]
+      },
+      "note": "Le 1er jour est le premier jour des règles. Ce sont des moyennes : l'ovulation peut se décaler de quelques jours d'un cycle à l'autre."
+    },
+    "fertility": {
+      "title": "La douleur d'ovulation est-elle un bon signe pour tomber enceinte ?",
+      "paragraphs": {
+        "first": "Elle indique que vous êtes autour de votre période la plus fertile, mais ce n'est pas un repère précis. La Cleveland Clinic explique qu'un ovule vit environ 12 à 24 heures après l'ovulation, alors que les spermatozoïdes peuvent survivre trois à cinq jours : la fenêtre fertile va donc d'environ cinq jours avant l'ovulation à un jour après. Quand la douleur arrive, une partie de cette fenêtre est peut-être déjà passée.",
+        "second": "Si vous essayez d'avoir un enfant, des rapports réguliers tout au long du cycle fonctionnent mieux que d'attendre un tiraillement. Si vous voulez éviter une grossesse, la douleur d'ovulation n'est pas un moyen fiable, pas plus que les prévisions d'une application. Et seule, une douleur d'ovulation n'est pas un signe de grossesse."
+      }
+    },
+    "relief": {
+      "title": "Ovulation douloureuse : comment la soulager ?",
+      "paragraphs": {
+        "first": "Le NHS indique que si l'ovulation est la seule cause et que la douleur n'est pas forte, un bain chaud ou un antidouleur comme le paracétamol ou l'ibuprofène suffit en général. Une bouillotte sur le côté douloureux aide aussi beaucoup de personnes.",
+        "second": [
+          "Si la douleur vous gêne chaque mois, un médecin peut proposer une contraception hormonale qui bloque l'ovulation, comme la pilule ou l'implant. Notre article sur les ",
+          {
+            "postId": "cramps",
+            "label": "douleurs de règles et ce qui soulage"
+          },
+          " donne d'autres pistes pour gérer la douleur au fil du cycle."
+        ]
+      }
+    },
+    "other-causes": {
+      "title": "Quand ce n'est peut-être pas l'ovulation",
+      "paragraphs": {
+        "first": "Une douleur d'un côté du bas-ventre a d'autres causes possibles. Le NHS cite l'endométriose, les kystes de l'ovaire, certaines infections sexuellement transmissibles comme la chlamydia, des adhérences après une chirurgie comme une césarienne, et la grossesse extra-utérine.",
+        "second": "Le moment est un bon indice : la douleur d'ovulation arrive vers le milieu du cycle et disparaît en un ou deux jours. Une douleur qui dure plus longtemps, survient à d'autres moments ou s'aggrave d'un cycle à l'autre oriente vers autre chose."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Ovulation douloureuse : est-ce grave ?",
+      "paragraphs": {
+        "first": "En général non, mais consultez votre médecin si la douleur ne passe pas avec des antidouleurs ou revient sans cesse. Le NHS conseille de demander un rendez-vous en urgence si :"
+      },
+      "items": {
+        "severe": "La douleur est forte et les antidouleurs n'ont pas suffi.",
+        "recurring": "Une douleur forte revient régulièrement.",
+        "pregnant": "Vous pensez être enceinte."
+      },
+      "after": "En France, appelez le 15 ou le 112 en cas de douleur intense, surtout avec un retard de règles, un malaise ou un saignement abondant."
+    },
+    "tracking": {
+      "title": "Comment suivre son ovulation",
+      "paragraphs": {
+        "first": "Dans Mochi, vous pouvez noter vos pertes, y compris celles claires et filantes comme du blanc d'œuf, vos crampes et le résultat d'un test d'ovulation. Après quelques cycles, vous voyez si vos tiraillements reviennent au même moment chaque mois, ce qui aide aussi à repérer une douleur qui ne colle pas au schéma.",
+        "second": [
+          "Notre calculateur d'ovulation donne une première estimation à partir de la durée de votre cycle. Pour l'évolution des pertes au fil du cycle, voyez notre article sur les ",
+          {
+            "postId": "discharge",
+            "label": "pertes avant les règles"
+          },
+          ", et pour la façon dont les applications estiment ces dates, notre article sur les ",
+          {
+            "postId": "predictions",
+            "label": "prévisions des applications de règles"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "four-signs": {
+      "question": "Quels sont les 4 signes de l'ovulation ?",
+      "answer": "Les plus fréquents sont des pertes claires et filantes, une petite hausse de la température au réveil, des tiraillements d'un côté du bas-ventre et des seins sensibles. Tout le monde ne les a pas tous."
+    },
+    "normal": {
+      "question": "Est-ce normal d'avoir mal au ventre lors de l'ovulation ?",
+      "answer": "Oui, c'est fréquent. La douleur se situe d'un côté du bas-ventre, environ 14 jours avant les règles, et dure de quelques minutes à un ou deux jours."
+    },
+    "serious": {
+      "question": "Ovulation douloureuse : est-ce grave ?",
+      "answer": "En général non. Consultez si la douleur est forte malgré les antidouleurs, revient sans cesse ou si vous pensez être enceinte : l'endométriose ou un kyste peuvent donner une douleur proche."
+    },
+    "relief": {
+      "question": "Ovulation douloureuse : comment la soulager ?",
+      "answer": "Un bain chaud, une bouillotte ou un antidouleur comme le paracétamol ou l'ibuprofène suffisent souvent. Si elle revient chaque mois, un médecin peut proposer une contraception qui bloque l'ovulation."
+    },
+    "how-long": {
+      "question": "Combien de temps dure une douleur d'ovulation ?",
+      "answer": "De quelques minutes à un ou deux jours, selon le NHS. Une douleur pendant trois jours ou plus mérite d'en parler à un médecin."
+    },
+    "good-sign": {
+      "question": "Une douleur d'ovulation est-elle un bon signe ?",
+      "answer": "Elle montre que vous ovulez probablement, ce qui est utile si vous essayez d'avoir un enfant. Elle ne veut pas dire que votre fertilité est meilleure que celle d'une personne qui ne sent rien."
+    },
+    "pregnancy": {
+      "question": "La douleur d'ovulation est-elle un signe de grossesse ?",
+      "answer": "Non, elle survient avant une éventuelle fécondation. En revanche, si vous avez un retard de règles avec une douleur d'un côté, faites un test et consultez rapidement."
+    },
+    "strong": {
+      "question": "Quels sont les symptômes d'une forte ovulation ?",
+      "answer": "Les signes d'ovulation sont plus ou moins marqués selon les personnes et les cycles : pertes très filantes, douleur plus nette, seins sensibles. Si la douleur devient intense, consultez."
+    }
+  }
+}

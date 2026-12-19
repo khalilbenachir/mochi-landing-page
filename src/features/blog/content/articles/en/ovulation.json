@@ -1,0 +1,140 @@
+{
+  "title": "Ovulation pain and signs: what's normal and when",
+  "description": "What ovulation pain feels like, when it happens and how long it lasts, the other signs of ovulation, what helps and when one-sided pain needs a doctor.",
+  "imageAlt": "Mochi, a pink mascot, holding a small hot-water bottle to one side of its tummy, with a little calendar and a tiny egg-shaped sparkle beside it",
+  "intro": "Ovulation pain is a one-sided ache or twinge in the lower tummy around the time an ovary releases an egg. The NHS describes it as common, short-lived and usually nothing to worry about, and many people notice other signs of ovulation at the same time, such as clear, stretchy discharge. Here is how to recognise it, when in your cycle it happens, what eases it and when pain mid-cycle is worth checking.",
+  "sections": {
+    "what-is-it": {
+      "title": "What is ovulation pain?",
+      "paragraphs": {
+        "first": "Ovulation pain, also called mittelschmerz, is pain linked to the moment an ovary releases an egg. The NHS says it can affect anyone who ovulates, usually lasts a short time and comes about 14 days before a period.",
+        "second": "It can be a dull ache or a sudden sharp twinge, and it lasts anything from a few minutes to a day or two. It is felt on one side of the lower tummy at a time and can switch sides from one cycle to the next, depending on which ovary releases the egg. Some people also notice a little vaginal bleeding or discharge at the same time."
+      }
+    },
+    "signs": {
+      "title": "What are the signs of ovulation?",
+      "paragraphs": {
+        "first": "Pain is only one possible sign, and not everyone has it. Cleveland Clinic lists these as the common signs that you are ovulating:"
+      },
+      "items": {
+        "mucus": "Discharge that turns clear, wet and stretchy, like raw egg white, in the days before ovulation.",
+        "temperature": "A small rise in your resting body temperature, a few tenths of a degree, after ovulation.",
+        "pain": "Pain or twinges on one side of the lower tummy.",
+        "spotting": "Light spotting.",
+        "breasts": "Tender breasts or bloating.",
+        "drive": "A higher sex drive, and sometimes a sharper sense of smell or taste."
+      },
+      "after": "Signs vary from person to person and from cycle to cycle. Tracking discharge and temperature over a few months tells you more than any single symptom."
+    },
+    "timing": {
+      "title": "When does ovulation pain happen?",
+      "paragraphs": {
+        "first": "Ovulation usually happens about 14 days before your next period, according to Cleveland Clinic and the NHS. That means the timing depends on your cycle length rather than on day 14 of every cycle."
+      },
+      "table": {
+        "caption": "Approximate ovulation day by cycle length, counting about 14 days back from the next period, based on Cleveland Clinic and the NHS",
+        "columns": ["Your usual cycle", "Ovulation is likely around"],
+        "rows": [
+          ["24 days", "Day 10"],
+          ["28 days", "Day 14"],
+          ["32 days", "Day 18"],
+          ["35 days", "Day 21"]
+        ]
+      },
+      "note": "Day 1 is the first day of your period. These are averages: ovulation can move by a few days from one cycle to the next."
+    },
+    "fertility": {
+      "title": "Is ovulation pain a sign you can get pregnant?",
+      "paragraphs": {
+        "first": "It means you are around your most fertile time, but it is not a precise marker. Cleveland Clinic explains that an egg lives about 12 to 24 hours after ovulation, while sperm can survive up to three to five days, so the fertile window runs from about five days before ovulation to one day after. By the time you feel the pain, part of that window may already have passed.",
+        "second": "If you are trying to conceive, regular sex across the cycle works better than waiting for a twinge. If you are trying not to, ovulation pain is not a reliable way to avoid pregnancy, and neither is an app's prediction. Ovulation pain on its own is also not a sign that you are pregnant."
+      }
+    },
+    "relief": {
+      "title": "How to ease ovulation pain",
+      "paragraphs": {
+        "first": "The NHS says that if ovulation is the only cause and the pain is not severe, a warm bath or a painkiller such as paracetamol or ibuprofen is usually enough. A hot-water bottle on the sore side helps many people too.",
+        "second": [
+          "If the pain bothers you every month, a GP may suggest hormonal contraception that stops ovulation, such as the pill or the implant. Our guide to ",
+          {
+            "postId": "cramps",
+            "label": "period cramps and what helps"
+          },
+          " covers more ways to manage pain across the cycle."
+        ]
+      }
+    },
+    "other-causes": {
+      "title": "When it might not be ovulation",
+      "paragraphs": {
+        "first": "Pain on one side of the lower tummy has other causes. The NHS lists endometriosis, ovarian cysts, some sexually transmitted infections such as chlamydia, scar tissue from surgery such as a caesarean, and an ectopic pregnancy.",
+        "second": "A clue is timing: ovulation pain comes around the middle of your cycle and fades within a day or two. Pain that lasts longer, comes at other times, or is getting worse from cycle to cycle points to something else."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "When to see a doctor about ovulation pain",
+      "paragraphs": {
+        "first": "See a GP if the pain does not get better with painkillers or keeps coming back. The NHS advises asking for an urgent appointment, or calling 111 in the UK, if:"
+      },
+      "items": {
+        "severe": "The pain is severe and painkillers have not helped.",
+        "recurring": "Severe pain keeps coming back.",
+        "pregnant": "You think you might be pregnant."
+      },
+      "after": "Outside the UK, contact your doctor or local emergency number for severe pain, especially with a missed period, fainting or heavy bleeding."
+    },
+    "tracking": {
+      "title": "How to track ovulation",
+      "paragraphs": {
+        "first": "Mochi lets you log discharge, including the clear, stretchy egg-white kind, cramps, and the result of an ovulation test. After a few cycles you can see whether your twinges line up with the same point each month, which also makes it easier to spot pain that does not fit the pattern.",
+        "second": [
+          "Our ovulation calculator gives a starting estimate from your cycle length. For how discharge changes across the cycle, see our guide to ",
+          {
+            "postId": "discharge",
+            "label": "discharge before your period"
+          },
+          ", and for how apps estimate these dates, our guide on ",
+          {
+            "postId": "predictions",
+            "label": "how period trackers predict"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "feel": {
+      "question": "What does ovulation pain feel like?",
+      "answer": "A dull ache or sudden sharp twinges on one side of the lower tummy. It usually lasts from a few minutes to a day or two and can switch sides from month to month."
+    },
+    "released": {
+      "question": "Does ovulation pain mean the egg has already been released?",
+      "answer": "Not exactly. The pain is linked to the release of the egg, but it only tells you that you are around ovulation, not the precise moment it happened."
+    },
+    "good-sign": {
+      "question": "Is ovulation pain a good sign?",
+      "answer": "It is a sign that you are probably ovulating, which is useful if you are trying to conceive. It does not mean your fertility is better or worse than someone who feels nothing."
+    },
+    "too-late": {
+      "question": "Is ovulation pain too late to conceive?",
+      "answer": "Not always. The egg lives about 12 to 24 hours, so sex around the time of the pain can still lead to pregnancy, but the most fertile days often come just before it."
+    },
+    "how-long": {
+      "question": "How long does ovulation pain last?",
+      "answer": "From a few minutes to a day or two, according to the NHS. Pain that lasts longer or keeps coming back is worth checking with a GP."
+    },
+    "four-signs": {
+      "question": "What are the 4 signs of ovulation?",
+      "answer": "The most common are clear, stretchy discharge, a small rise in resting temperature, one-sided twinges or pain, and tender breasts. Not everyone has all of them."
+    },
+    "age": {
+      "question": "Does ovulation get more painful as you age?",
+      "answer": "Ovulation pain can vary over the years. If it becomes stronger or lasts longer than before, see a doctor, as conditions like endometriosis or cysts can cause similar pain."
+    },
+    "severe": {
+      "question": "When is ovulation pain a concern?",
+      "answer": "When it is severe and painkillers do not help, keeps coming back, or you might be pregnant. In those cases the NHS advises an urgent GP appointment."
+    }
+  }
+}

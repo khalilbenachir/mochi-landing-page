@@ -1,0 +1,153 @@
+{
+  "title": "Primera regla: señales, qué esperar y qué hacer",
+  "description": "A qué edad suele llegar la primera regla, las señales que la anuncian, cómo es, cuánto dura, qué llevar en la mochila y cuándo conviene ir al médico.",
+  "imageAlt": "Mochi, una mascota rosa, hace un pulgar arriba junto a un pequeño neceser abierto con una compresa envuelta y unas braguitas de recambio",
+  "intro": "La mayoría tiene su primera regla hacia los 12 años, pero cualquier edad entre los 8 y los 17 es normal, según el NHS británico. Suele llegar unos dos años después de que empiece a crecer el pecho, y a menudo es más escasa y más marrón de lo que se espera. Esta guía explica las señales que la anuncian, cómo es, qué hacer cuando llega y cómo pueden ayudar las familias.",
+  "sections": {
+    "when": {
+      "title": "¿Cuál es la edad normal para la primera menstruación?",
+      "paragraphs": {
+        "first": "El NHS da los 12 años como edad media, con un margen habitual de 8 a 17. El American College of Obstetricians and Gynecologists (ACOG) indica que la mayoría de las chicas empieza entre los 12 y los 13. No hay una edad correcta: depende de cuándo empiece tu pubertad, y eso varía mucho entre amigas e incluso entre hermanas.",
+        "second": "El desarrollo del pecho es una buena pista. El NHS y el ACOG coinciden en que la primera regla suele llegar dos o tres años después de que el pecho empiece a crecer."
+      }
+    },
+    "signs": {
+      "title": "¿Cómo saber si va a venir la primera regla?",
+      "paragraphs": {
+        "first": "El cuerpo da algunas pistas en los meses y años anteriores. Nemours KidsHealth y el NHS describen estas señales y cuándo suelen aparecer."
+      },
+      "table": {
+        "caption": "Señales antes de la primera regla y cuándo suelen aparecer, según el NHS y Nemours KidsHealth",
+        "columns": ["Señal", "Suele aparecer"],
+        "rows": [
+          ["Empieza a crecer el pecho", "Unos dos años antes de la primera regla"],
+          ["Vello en las axilas y en el pubis", "Durante la pubertad, junto con el pecho"],
+          ["Flujo blanco o transparente en la braguita", "Entre seis meses y un año antes"]
+        ]
+      },
+      "note": "El flujo es normal y sano. Cuando aparece, es buen momento para llevar una compresa en la mochila, por si acaso."
+    },
+    "what-it-looks-like": {
+      "title": "¿Cómo es la primera regla?",
+      "paragraphs": {
+        "first": "Seguramente no como te la imaginas. El NHS la describe como una mancha marrón rojiza más que como un chorro repentino, y el ACOG dice que pueden ser solo unas gotas de sangre marrón rojiza. La sangre marrón es completamente normal, como recuerda Nemours KidsHealth: es sangre más antigua.",
+        "second": "La cantidad también es pequeña. El NHS la calcula en unos 20 a 90 ml para toda la regla, es decir, de 1 a 5 cucharadas, repartidas en varios días. Algunas notan un poco de dolor o molestias en la espalda esos días, y otras no notan nada."
+      }
+    },
+    "how-long": {
+      "title": "¿Cuánto dura la primera regla?",
+      "paragraphs": {
+        "first": "El ACOG considera normal una regla de 2 a 7 días, y el NHS señala que la primera puede ser bastante corta. Nemours KidsHealth da unos cinco días como lo habitual una vez que la regla se asienta.",
+        "second": "No esperes la siguiente justo un mes después. En los primeros años, el ACOG considera normales ciclos de 21 a 45 días, y el NHS explica que la regla puede tardar algunos meses en coger ritmo."
+      }
+    },
+    "what-to-do": {
+      "title": "¿Qué hacer cuando te baja la regla por primera vez?",
+      "paragraphs": {
+        "first": "Tranquila: no pasa nada malo y es fácil de manejar. Si no llevas nada, dobla papel higiénico dentro de la braguita mientras tanto y pide una compresa a alguien de confianza, como tu madre o tu padre, una profesora o una amiga.",
+        "second": "Un pequeño neceser en la mochila lo hace todo más fácil. Esto es lo básico:"
+      },
+      "items": {
+        "pads": "Dos o tres compresas. El NHS indica que las compresas suelen ser lo más sencillo para la primera regla.",
+        "underwear": "Unas braguitas de recambio.",
+        "bag": "Una bolsita para la compresa usada si no hay papelera, y toallitas o pañuelos.",
+        "layer": "Una sudadera o chaqueta para atarte a la cintura si te manchas la ropa."
+      },
+      "after": "Cambia la compresa cada 4 a 8 horas, o antes si está llena, como aconseja el ACOG. Las bragas menstruales, los tampones y la copa también son seguros, y puedes probarlos más adelante, cuando te sientas preparada."
+    },
+    "cramps": {
+      "title": "¿Duele la primera regla?",
+      "paragraphs": {
+        "first": "A veces, un poco. Nemours KidsHealth explica que el dolor es frecuente, sobre todo los primeros días, y que una bolsa de agua caliente o un analgésico como el ibuprofeno pueden ayudar. Mira la dosis en la caja o pregunta a tu familia o en la farmacia antes de tomar nada.",
+        "second": [
+          "Moverte con suavidad, un baño caliente y descansar también ayudan. Nuestro artículo sobre el ",
+          {
+            "postId": "cramps",
+            "label": "dolor de regla y qué ayuda"
+          },
+          " tiene más ideas, y nuestra guía de ",
+          {
+            "postId": "padTypes",
+            "label": "tipos de compresas"
+          },
+          " te ayuda a elegir."
+        ]
+      }
+    },
+    "parents": {
+      "title": "¿Qué hacer cuando tu hija menstrúa por primera vez?",
+      "paragraphs": {
+        "first": "El NHS aconseja hablar de la regla como una conversación que sigue en el tiempo y no como una única charla, con palabras claras y correctas, e incluir también a los chicos. Empezar antes de la primera regla, cuando el pecho empieza a crecer, evita que llegue como una sorpresa.",
+        "second": "La ayuda práctica cuenta tanto como la conversación: preparar juntas un neceser, enseñarle cómo se pone una compresa y que pueda pedir más sin vergüenza. Dile que es normal que las primeras reglas sean escasas, marrones o irregulares, y que siempre puede acudir a ti o a su médico con sus dudas."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Cuándo ir al médico",
+      "paragraphs": {
+        "first": "La mayoría de las primeras reglas no necesitan ayuda médica. El ACOG, el NHS y Nemours KidsHealth aconsejan consultar si:"
+      },
+      "items": {
+        "late": "La regla no ha llegado a los 15 años, o a los 13 si no hay otras señales de pubertad.",
+        "stopped": "La regla desaparece más de tres meses después de haber empezado.",
+        "long": "Una regla dura más de 7 días.",
+        "heavy": "Hay que cambiar de compresa o tampón cada 1 o 2 horas.",
+        "cycle": "La regla viene más a menudo que cada 21 días o menos que cada 45.",
+        "pain": "El dolor no mejora con analgésicos o impide ir a clase o hacer actividades."
+      },
+      "after": "Busca ayuda enseguida si durante la regla te mareas, sientes que te vas a desmayar o el corazón te va muy rápido, como aconseja el ACOG."
+    },
+    "tracking": {
+      "title": "Llevar la cuenta de tus reglas",
+      "paragraphs": {
+        "first": "Apuntar el primer día de cada regla, en una libreta, un calendario o una app, te ayuda a saber más o menos cuándo llegará la siguiente y da datos a tu médico si tienes dudas. En Mochi anotas los días que sangras y la app estima la próxima regla a partir de tus propios ciclos.",
+        "second": [
+          "Nuestro artículo sobre ",
+          {
+            "postId": "tracking",
+            "label": "cómo llevar el control de la regla"
+          },
+          " explica lo básico, y nuestra guía sobre ",
+          {
+            "postId": "pads",
+            "label": "cada cuánto cambiar la compresa"
+          },
+          " responde a la duda más habitual de la primera regla."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "girl": {
+      "question": "¿Cómo es la primera regla de una niña?",
+      "answer": "A menudo una pequeña mancha marrón rojiza más que un sangrado abundante, que dura de 2 a 7 días. Es habitual un poco de dolor, y la siguiente puede tardar uno o dos meses."
+    },
+    "daughter": {
+      "question": "¿Qué hacer cuando tu hija menstrúa por primera vez?",
+      "answer": "Mantener la calma, explicarle lo que pasa, enseñarle a usar una compresa y preparar un neceser para el colegio. Y seguir hablando del tema con naturalidad."
+    },
+    "age": {
+      "question": "¿Cuál es la edad normal para la primera menstruación?",
+      "answer": "Hacia los 12 años de media, y cualquier edad entre los 8 y los 17 se considera normal. Suele llegar dos o tres años después de que crezca el pecho."
+    },
+    "signs": {
+      "question": "¿Cómo saber si mi hija ya va a tener su primer periodo?",
+      "answer": "Las pistas son el crecimiento del pecho, el vello en axilas y pubis y un flujo blanco o transparente, que suele empezar entre seis meses y un año antes."
+    },
+    "colour": {
+      "question": "¿De qué color es la primera regla?",
+      "answer": "A menudo marrón o marrón rojiza, y a veces solo unas gotas. La sangre marrón es sangre más antigua y es totalmente normal."
+    },
+    "second": {
+      "question": "Después de la primera regla, ¿cuándo viene la segunda?",
+      "answer": "Entre tres semanas y un par de meses después. Al principio son normales ciclos de 21 a 45 días. Consulta si no vuelve en más de tres meses."
+    },
+    "how-long": {
+      "question": "¿Cuánto dura la primera regla?",
+      "answer": "Normalmente de 2 a 7 días, y la primera puede ser bastante corta. Si dura más de 7 días, coméntalo con tu médico."
+    },
+    "symptoms": {
+      "question": "¿Qué síntomas da la primera menstruación?",
+      "answer": "Puede venir con un poco de dolor en la tripa o la espalda, y a veces con granitos o cambios de humor en los días previos. Muchas chicas no notan nada especial."
+    }
+  }
+}

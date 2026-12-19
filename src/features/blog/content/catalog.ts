@@ -25,7 +25,9 @@ export type BlogPostId =
   | "spotting"
   | "fatigue"
   | "clots"
-  | "exercise";
+  | "exercise"
+  | "ovulation"
+  | "firstPeriodGuide";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -55,6 +57,43 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "ovulation",
+    category: "cycle-basics",
+    slug: "ovulation-pain-and-signs",
+    image: "/blog-art/ovulation-mochi.webp",
+    tone: "bg-blog-lavender",
+    publishedAt: "2026-12-19",
+    sections: [
+      { id: "what-is-it", sources: ["ovulationPain"] },
+      { id: "signs", sources: ["ovulationGuide", "cervicalMucus"] },
+      { id: "timing", sources: ["ovulationGuide", "ovulationPain"] },
+      { id: "fertility", sources: ["ovulationGuide"] },
+      { id: "relief", sources: ["ovulationPain"] },
+      { id: "other-causes", sources: ["ovulationPain"] },
+      { id: "when-to-see-a-doctor", sources: ["ovulationPain"] },
+      { id: "tracking", sources: ["ovulationGuide", "mochiFeatures"] },
+    ],
+  },
+  {
+    id: "firstPeriodGuide",
+    category: "cycle-basics",
+    slug: "first-period",
+    image: "/blog-art/first-period-mochi.webp",
+    tone: "bg-blog-pink",
+    publishedAt: "2026-12-19",
+    sections: [
+      { id: "when", sources: ["startingPeriods", "firstPeriod"] },
+      { id: "signs", sources: ["startingPeriods", "teenPeriods"] },
+      { id: "what-it-looks-like", sources: ["startingPeriods", "firstPeriod", "teenPeriods"] },
+      { id: "how-long", sources: ["firstPeriod", "startingPeriods", "teenPeriods"] },
+      { id: "what-to-do", sources: ["startingPeriods", "firstPeriod"] },
+      { id: "cramps", sources: ["teenPeriods"] },
+      { id: "parents", sources: ["startingPeriods"] },
+      { id: "when-to-see-a-doctor", sources: ["firstPeriod", "startingPeriods", "teenPeriods"] },
+      { id: "tracking", sources: ["mochiFeatures"] },
+    ],
+  },
   {
     id: "clots",
     category: "period-care",

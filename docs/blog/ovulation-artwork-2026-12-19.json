@@ -1,0 +1,16 @@
+{
+  "tool": "ChatGPT built-in image generation",
+  "generatedOn": "2026-12-19",
+  "file": "public/blog-art/ovulation-mochi.webp",
+  "references": ["public/blog-art/blood-clots-mochi.webp"],
+  "use": "Article hero, blog cards, related reading and generated social cards in all six languages",
+  "output": {
+    "format": "WebP",
+    "width": 1200,
+    "height": 800,
+    "quality": 82,
+    "transparent": true,
+    "note": "Trimmed to the alpha bounding box, fitted into 1120x740 and centred on a 1200x800 transparent canvas from 1536x1024."
+  },
+  "prompt": "Same character, same style and same cushion as the images you made in this chat. New scene for a blog article about ovulation pain and the signs of ovulation. Mochi sits on the cushion with a calm, slightly wincing but reassured expression (one eye softly closed, small brave smile, pink cheeks), holding a small round pastel pink hot-water bottle against one side of its body. Beside Mochi on the right: a small pastel lavender desk calendar (blank squares only, no numbers, no letters) with one square in the middle marked by a little pink heart, and floating above it a tiny glowing pastel egg-shaped sparkle. Floating around: two little lavender sparkles. Gentle, informative, reassuring mood, not clinical. No numbers, no letters, no words, no logos anywhere. Landscape 3:2, Mochi left of centre, calendar right, generous margins, everything fully visible. Background: genuinely TRANSPARENT (alpha), no floor, no shadow panel, no backdrop. Clean antialiased cutout edges. Output only the illustration."
+}

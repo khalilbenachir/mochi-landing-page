@@ -1,0 +1,153 @@
+{
+  "title": "Premières règles : signes, à quoi s'attendre et que faire",
+  "description": "À quel âge arrivent les premières règles, les signes qui les annoncent, à quoi elles ressemblent, leur durée, quoi mettre dans son sac et quand consulter.",
+  "imageAlt": "Mochi, une mascotte rose, lève le pouce à côté d'une petite trousse ouverte avec une serviette emballée et une culotte de rechange",
+  "intro": "La plupart des filles ont leurs premières règles vers 12 ans, mais tout âge entre 8 et 17 ans est normal, selon le NHS britannique. Elles arrivent en général environ deux ans après le début du développement des seins, et sont souvent plus légères et plus brunes qu'on ne l'imagine. Ce guide présente les signes qui les annoncent, leur aspect, que faire quand elles commencent et comment les parents peuvent aider.",
+  "sections": {
+    "when": {
+      "title": "À quel âge arrivent les premières règles ?",
+      "paragraphs": {
+        "first": "Le NHS donne 12 ans comme âge moyen, avec une fourchette habituelle de 8 à 17 ans. L'American College of Obstetricians and Gynecologists (ACOG) indique que la plupart des filles les ont entre 12 et 13 ans. Il n'y a pas de bon âge : tout dépend du moment où la puberté commence, et cela varie beaucoup entre amies, et même entre sœurs.",
+        "second": "Le développement des seins est un bon repère. Le NHS et l'ACOG expliquent que les premières règles arrivent en général deux à trois ans après le début de la poitrine."
+      }
+    },
+    "signs": {
+      "title": "Quels sont les signes avant les premières règles ?",
+      "paragraphs": {
+        "first": "Le corps donne quelques indices dans les mois et les années qui précèdent. Nemours KidsHealth et le NHS décrivent ces signes et leur moment habituel."
+      },
+      "table": {
+        "caption": "Signes avant les premières règles et moment où ils apparaissent en général, d'après le NHS et Nemours KidsHealth",
+        "columns": ["Signe", "Apparaît en général"],
+        "rows": [
+          ["Les seins commencent à se développer", "Environ deux ans avant les premières règles"],
+          ["Des poils sous les bras et sur le pubis", "Pendant la puberté, en même temps que la poitrine"],
+          ["Des pertes blanches ou transparentes dans la culotte", "Environ six mois à un an avant"]
+        ]
+      },
+      "note": "Ces pertes sont normales et saines. Quand elles apparaissent, c'est le bon moment pour glisser une serviette dans son sac, au cas où."
+    },
+    "what-it-looks-like": {
+      "title": "Comment sont les règles pour la première fois ?",
+      "paragraphs": {
+        "first": "Sans doute pas comme vous l'imaginez. Le NHS les décrit comme une tache brun rougeâtre plutôt qu'un flot soudain, et l'ACOG précise qu'il peut ne s'agir que de quelques gouttes de sang brun rougeâtre. Un sang brun est tout à fait normal, rappelle Nemours KidsHealth : c'est simplement du sang plus ancien.",
+        "second": "La quantité est faible elle aussi. Le NHS l'estime à environ 20 à 90 ml pour toutes les règles, soit 1 à 5 cuillères à soupe, réparties sur plusieurs jours. Certaines ont de légères crampes ou mal au dos autour de ces jours-là, d'autres ne sentent rien du tout."
+      }
+    },
+    "how-long": {
+      "title": "Combien de temps durent les premières règles ?",
+      "paragraphs": {
+        "first": "L'ACOG considère comme normales des règles de 2 à 7 jours, et le NHS précise que les premières peuvent être assez courtes. Nemours KidsHealth cite environ cinq jours comme durée habituelle une fois les règles installées.",
+        "second": "Ne vous attendez pas aux suivantes pile un mois plus tard. Les premières années, l'ACOG considère normaux des cycles de 21 à 45 jours, et le NHS note qu'il faut parfois quelques mois pour que les règles trouvent leur rythme."
+      }
+    },
+    "what-to-do": {
+      "title": "Que faire quand les premières règles arrivent ?",
+      "paragraphs": {
+        "first": "Pas de panique : tout va bien, et c'est facile à gérer. Si vous n'avez rien sur vous, pliez du papier toilette dans votre culotte en attendant et demandez une serviette à quelqu'un de confiance : un parent, un professeur, l'infirmière scolaire ou une amie.",
+        "second": "Une petite trousse dans le sac de cours change tout. Voici l'essentiel :"
+      },
+      "items": {
+        "pads": "Deux ou trois serviettes. Le NHS indique que les serviettes sont souvent le plus simple pour les premières règles.",
+        "underwear": "Une culotte de rechange.",
+        "bag": "Un petit sachet pour une serviette usagée s'il n'y a pas de poubelle, et des lingettes ou des mouchoirs.",
+        "layer": "Un pull ou une veste à nouer autour de la taille en cas de tache sur les vêtements."
+      },
+      "after": "Changez de serviette toutes les 4 à 8 heures, ou plus tôt si elle est pleine, comme le conseille l'ACOG. La culotte menstruelle, les tampons et la cup sont aussi sans danger, et vous pourrez les essayer plus tard, quand vous vous sentirez prête."
+    },
+    "cramps": {
+      "title": "Les premières règles font-elles mal ?",
+      "paragraphs": {
+        "first": "Un peu, parfois. Nemours KidsHealth explique que les crampes sont fréquentes, surtout les premiers jours des règles, et qu'une bouillotte ou un antidouleur comme l'ibuprofène peut aider. Vérifiez la dose sur la boîte ou demandez à un parent ou au pharmacien avant de prendre quoi que ce soit.",
+        "second": [
+          "Bouger doucement, prendre un bain chaud et se reposer aident aussi. Notre article sur les ",
+          {
+            "postId": "cramps",
+            "label": "douleurs de règles et ce qui soulage"
+          },
+          " donne d'autres idées, et notre guide des ",
+          {
+            "postId": "padTypes",
+            "label": "types de serviettes"
+          },
+          " aide à choisir la bonne."
+        ]
+      }
+    },
+    "parents": {
+      "title": "Comment accompagner sa fille pour ses premières règles ?",
+      "paragraphs": {
+        "first": "Le NHS conseille d'aborder les règles comme une conversation qui se poursuit dans le temps plutôt qu'une seule grande discussion, avec des mots clairs et justes, et d'en parler aussi aux garçons. Commencer avant les premières règles, quand la poitrine commence à se développer, évite qu'elles arrivent comme un choc.",
+        "second": "L'aide pratique compte autant que les mots : préparer une petite trousse ensemble, montrer comment fonctionne une serviette, et lui permettre d'en redemander sans gêne. Dites-lui que des premières règles légères, brunes ou irrégulières sont normales, et qu'elle peut toujours venir vous voir, vous ou un médecin, avec ses questions."
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quand consulter un médecin ?",
+      "paragraphs": {
+        "first": "La plupart des premières règles ne demandent aucune aide médicale. L'ACOG, le NHS et Nemours KidsHealth conseillent de consulter si :"
+      },
+      "items": {
+        "late": "Les règles n'ont pas commencé à 15 ans, ou à 13 ans s'il n'y a aucun autre signe de puberté.",
+        "stopped": "Les règles s'arrêtent plus de trois mois après avoir commencé.",
+        "long": "Les règles durent plus de 7 jours.",
+        "heavy": "Il faut changer de serviette ou de tampon toutes les 1 à 2 heures.",
+        "cycle": "Les règles reviennent plus souvent que tous les 21 jours, ou moins souvent que tous les 45 jours.",
+        "pain": "Les crampes ne passent pas avec un antidouleur ou empêchent d'aller en cours ou de faire ses activités."
+      },
+      "after": "Consultez sans attendre en cas de malaise, de vertiges ou de cœur qui bat très vite pendant les règles, comme le conseille l'ACOG."
+    },
+    "tracking": {
+      "title": "Suivre ses règles",
+      "paragraphs": {
+        "first": "Noter le premier jour de chaque période de règles, dans un carnet, un calendrier ou une application, permet de voir à peu près quand arriveront les suivantes et aide un médecin en cas de question. Dans Mochi, vous notez les jours où vous saignez, et l'application estime les prochaines règles à partir de vos propres cycles.",
+        "second": [
+          "Notre article sur la ",
+          {
+            "postId": "tracking",
+            "label": "façon de suivre ses règles"
+          },
+          " explique l'essentiel, et notre guide sur la ",
+          {
+            "postId": "pads",
+            "label": "fréquence pour changer de serviette"
+          },
+          " répond à la question la plus fréquente des premières règles."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "first-time": {
+      "question": "Comment sont les règles pour la première fois ?",
+      "answer": "Souvent une petite tache brun rougeâtre plutôt qu'un flot, qui dure de 2 à 7 jours. De légères crampes sont fréquentes. Les suivantes peuvent mettre un mois ou deux à revenir."
+    },
+    "heavy": {
+      "question": "Est-ce que les premières règles sont abondantes ?",
+      "answer": "En général non : le NHS estime la quantité totale à environ 20 à 90 ml, soit 1 à 5 cuillères à soupe sur plusieurs jours. S'il faut changer de serviette toutes les 1 à 2 heures, consultez."
+    },
+    "how-long": {
+      "question": "Est-ce que les premières règles durent longtemps ?",
+      "answer": "De 2 à 7 jours en général, et les toutes premières peuvent être assez courtes. Au-delà de 7 jours, parlez-en à un médecin."
+    },
+    "signs": {
+      "question": "Quels sont les signes avant les premières règles ?",
+      "answer": "Le développement des seins, les poils sous les bras et sur le pubis, et des pertes blanches ou transparentes, qui apparaissent souvent six mois à un an avant."
+    },
+    "prepare": {
+      "question": "Comment se préparer à ses premières règles ?",
+      "answer": "Glissez dans votre sac deux ou trois serviettes, une culotte de rechange et des mouchoirs, et parlez-en à un adulte de confiance. Savoir à quoi s'attendre enlève une bonne partie du stress."
+    },
+    "then-nothing": {
+      "question": "Premières règles puis plus rien : est-ce normal ?",
+      "answer": "Oui, au début les cycles sont souvent irréguliers, de 21 à 45 jours ou plus. Consultez si les règles ne reviennent pas après trois mois."
+    },
+    "age-9": {
+      "question": "Premières règles à 9 ans : est-ce normal ?",
+      "answer": "Selon le NHS, les règles peuvent commencer dès 8 ans. Si vous êtes inquiète, ou si la puberté a commencé très tôt, parlez-en à votre médecin."
+    },
+    "late": {
+      "question": "Premières règles tardives : quand s'inquiéter ?",
+      "answer": "Consultez si elles n'ont pas commencé à 15 ans, ou à 13 ans s'il n'y a aucun autre signe de puberté. Le poids, le sport intensif ou le stress peuvent les retarder."
+    }
+  }
+}

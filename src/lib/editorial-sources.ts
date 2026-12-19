@@ -67,6 +67,10 @@ export const EDITORIAL_SOURCE_URLS = {
   clotsGuide: "https://health.clevelandclinic.org/period-blood-clots-are-they-normal",
   exercisePeriodPain: "https://www.cochrane.org/CD004142/MENSTR_exercise-period-pain",
   cyclePerformance: "https://pubmed.ncbi.nlm.nih.gov/32661839/",
+  ovulationPain: "https://www.nhs.uk/conditions/ovulation-pain/",
+  ovulationGuide: "https://my.clevelandclinic.org/health/articles/23439-ovulation",
+  startingPeriods: "https://www.nhs.uk/conditions/periods/starting-periods/",
+  teenPeriods: "https://www.nemours.org/kidshealth/teens/articles/menstruation.html",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;
