@@ -359,7 +359,7 @@ const CATALOG: readonly BlogPost[] = [
     image: "/blog-art/pad-care-mochi.webp",
     tone: "bg-prediction-band",
     publishedAt: "2026-11-10",
-    updatedAt: "2026-11-24",
+    updatedAt: "2026-12-19",
     featured: true,
     sections: [
       { id: "how-often", sources: ["firstPeriod", "menstrualHygiene"] },

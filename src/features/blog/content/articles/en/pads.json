@@ -12,37 +12,13 @@
       },
       "table": {
         "caption": "How often to change your pad depending on your flow and pad type",
-        "columns": [
-          "Situation",
-          "When to change",
-          "Practical tip"
-        ],
+        "columns": ["Situation", "When to change", "Practical tip"],
         "rows": [
-          [
-            "Light period",
-            "Every few hours",
-            "Change even if it looks almost clean."
-          ],
-          [
-            "Regular period",
-            "Every 4 to 8 hours, or sooner",
-            "Plan around bathroom breaks."
-          ],
-          [
-            "Heavy period",
-            "As often as needed",
-            "Change before the pad becomes saturated."
-          ],
-          [
-            "Overnight",
-            "Follow the product's wear-time instructions",
-            "Put on a fresh pad before bed."
-          ],
-          [
-            "Panty liner",
-            "Every few hours or when damp",
-            "Use a period pad for heavier bleeding."
-          ]
+          ["Light period", "Every few hours", "Change even if it looks almost clean."],
+          ["Regular period", "Every 4 to 8 hours, or sooner", "Plan around bathroom breaks."],
+          ["Heavy period", "As often as needed", "Change before the pad becomes saturated."],
+          ["Overnight", "Follow the product's wear-time instructions", "Put on a fresh pad before bed."],
+          ["Panty liner", "Every few hours or when damp", "Use a period pad for heavier bleeding."]
         ]
       },
       "note": "You don't need to wait until your pad is full to change it."
@@ -179,6 +155,14 @@
     "liners": {
       "question": "How often should you change a panty liner?",
       "answer": "Change your panty liner every few hours, or sooner if it feels damp or uncomfortable. Follow the wear-time instructions on the packaging and switch to a regular period pad if your bleeding becomes heavier."
+    },
+    "full": {
+      "question": "How do you know when a pad is full?",
+      "answer": "When most of the absorbent surface is soaked or blood reaches the edges. Change it before that if it feels wet or uncomfortable, and check at every bathroom visit on heavy days."
+    },
+    "tampon-and-pad": {
+      "question": "Can you wear a tampon and a pad at the same time?",
+      "answer": "Yes, a pad can back up a tampon, for example overnight or on a long day. But if you regularly need both to stop leaks, the NHS counts that as a sign of a heavy period, so it's worth seeing a GP."
     }
   }
 }

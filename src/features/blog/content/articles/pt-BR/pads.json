@@ -12,37 +12,13 @@
       },
       "table": {
         "caption": "Quando trocar o absorvente de acordo com o fluxo menstrual e o tipo de proteção",
-        "columns": [
-          "Situação",
-          "Quando trocar",
-          "Dica prática"
-        ],
+        "columns": ["Situação", "Quando trocar", "Dica prática"],
         "rows": [
-          [
-            "Fluxo leve",
-            "A cada poucas horas",
-            "Troque mesmo que o absorvente pareça quase limpo."
-          ],
-          [
-            "Fluxo moderado",
-            "A cada 4 a 8 horas ou antes",
-            "Aproveite as idas ao banheiro para fazer a troca."
-          ],
-          [
-            "Fluxo intenso",
-            "Sempre que necessário",
-            "Não espere o absorvente ficar completamente encharcado."
-          ],
-          [
-            "Durante a noite",
-            "Conforme as orientações do fabricante",
-            "Coloque um absorvente limpo antes de dormir."
-          ],
-          [
-            "Protetor diário",
-            "A cada poucas horas ou quando estiver úmido",
-            "Use um absorvente menstrual se o sangramento aumentar."
-          ]
+          ["Fluxo leve", "A cada poucas horas", "Troque mesmo que o absorvente pareça quase limpo."],
+          ["Fluxo moderado", "A cada 4 a 8 horas ou antes", "Aproveite as idas ao banheiro para fazer a troca."],
+          ["Fluxo intenso", "Sempre que necessário", "Não espere o absorvente ficar completamente encharcado."],
+          ["Durante a noite", "Conforme as orientações do fabricante", "Coloque um absorvente limpo antes de dormir."],
+          ["Protetor diário", "A cada poucas horas ou quando estiver úmido", "Use um absorvente menstrual se o sangramento aumentar."]
         ]
       },
       "note": "Você não precisa esperar o absorvente ficar cheio para trocá-lo."
@@ -179,6 +155,14 @@
     "liner": {
       "question": "De quanto em quanto tempo tem que trocar o protetor diário?",
       "answer": "Troque o protetor diário a cada poucas horas, ou antes, se sentir umidade ou desconforto. Siga as orientações da embalagem e prefira um absorvente menstrual se o sangramento aumentar."
+    },
+    "full": {
+      "question": "Como saber se o absorvente está cheio?",
+      "answer": "Quando a maior parte da superfície absorvente está encharcada ou o sangue chega às bordas. Troque antes disso se estiver úmido ou incomodando, e confira a cada ida ao banheiro nos dias de fluxo intenso."
+    },
+    "tampon-and-pad": {
+      "question": "Pode usar absorvente interno e externo ao mesmo tempo?",
+      "answer": "Pode, o externo serve de reforço para o interno, por exemplo à noite ou num dia longo. Mas se você precisa dos dois com frequência para não vazar, o NHS considera isso um sinal de menstruação intensa: vale procurar um médico."
     }
   }
 }

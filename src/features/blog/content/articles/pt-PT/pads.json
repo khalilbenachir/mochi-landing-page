@@ -12,37 +12,13 @@
       },
       "table": {
         "caption": "Quando trocar o penso higiénico consoante o fluxo menstrual e o tipo de proteção",
-        "columns": [
-          "Situação",
-          "Quando trocar",
-          "Conselho prático"
-        ],
+        "columns": ["Situação", "Quando trocar", "Conselho prático"],
         "rows": [
-          [
-            "Fluxo ligeiro",
-            "De poucas em poucas horas",
-            "Troca o penso mesmo que pareça praticamente limpo."
-          ],
-          [
-            "Fluxo moderado",
-            "A cada 4 a 8 horas ou mais cedo",
-            "Aproveita as idas à casa de banho para trocar o penso."
-          ],
-          [
-            "Fluxo abundante",
-            "Sempre que necessário",
-            "Não esperes que o penso fique completamente ensopado."
-          ],
-          [
-            "Durante a noite",
-            "De acordo com as indicações do fabricante",
-            "Coloca um penso limpo antes de te deitares."
-          ],
-          [
-            "Penso diário",
-            "De poucas em poucas horas ou assim que estiver húmido",
-            "Utiliza um penso higiénico se o fluxo menstrual aumentar."
-          ]
+          ["Fluxo ligeiro", "De poucas em poucas horas", "Troca o penso mesmo que pareça praticamente limpo."],
+          ["Fluxo moderado", "A cada 4 a 8 horas ou mais cedo", "Aproveita as idas à casa de banho para trocar o penso."],
+          ["Fluxo abundante", "Sempre que necessário", "Não esperes que o penso fique completamente ensopado."],
+          ["Durante a noite", "De acordo com as indicações do fabricante", "Coloca um penso limpo antes de te deitares."],
+          ["Penso diário", "De poucas em poucas horas ou assim que estiver húmido", "Utiliza um penso higiénico se o fluxo menstrual aumentar."]
         ]
       },
       "note": "Não precisas de esperar que o penso higiénico esteja cheio para o trocares."
@@ -179,6 +155,14 @@
     "liner": {
       "question": "De quanto em quanto tempo se deve trocar o penso diário?",
       "answer": "Troca o penso diário de poucas em poucas horas, ou mais cedo se sentires humidade ou desconforto. Respeita as indicações da embalagem e utiliza um penso higiénico se o fluxo menstrual aumentar."
+    },
+    "full": {
+      "question": "Como saber se o penso está cheio?",
+      "answer": "Quando a maior parte da superfície absorvente está encharcada ou o sangue chega às margens. Muda antes disso se estiver húmido ou desconfortável, e verifica-o sempre que fores à casa de banho nos dias de fluxo abundante."
+    },
+    "tampon-and-pad": {
+      "question": "Pode usar-se tampão e penso ao mesmo tempo?",
+      "answer": "Pode, o penso serve de reforço ao tampão, por exemplo à noite ou num dia longo. Mas se precisas dos dois com frequência para evitar fugas, o NHS considera isso um sinal de período abundante: fala com o teu médico."
     }
   }
 }

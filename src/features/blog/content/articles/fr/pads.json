@@ -12,37 +12,13 @@
       },
       "table": {
         "caption": "Fréquence de changement des protections hygiéniques selon votre flux",
-        "columns": [
-          "Situation",
-          "Quand changer ?",
-          "Conseil pratique"
-        ],
+        "columns": ["Situation", "Quand changer ?", "Conseil pratique"],
         "rows": [
-          [
-            "Règles peu abondantes",
-            "Toutes les quelques heures",
-            "Changez votre serviette même si elle paraît presque propre."
-          ],
-          [
-            "Flux modéré",
-            "Toutes les 4 à 8 heures ou plus tôt",
-            "Profitez de vos pauses pour changer de protection."
-          ],
-          [
-            "Règles abondantes",
-            "Aussi souvent que nécessaire",
-            "N'attendez pas que la serviette soit complètement saturée."
-          ],
-          [
-            "Pendant la nuit",
-            "Selon les indications du fabricant",
-            "Mettez une serviette propre juste avant de vous coucher."
-          ],
-          [
-            "Protège-slip",
-            "Toutes les quelques heures ou dès qu'il devient humide",
-            "Préférez une serviette hygiénique si le flux augmente."
-          ]
+          ["Règles peu abondantes", "Toutes les quelques heures", "Changez votre serviette même si elle paraît presque propre."],
+          ["Flux modéré", "Toutes les 4 à 8 heures ou plus tôt", "Profitez de vos pauses pour changer de protection."],
+          ["Règles abondantes", "Aussi souvent que nécessaire", "N'attendez pas que la serviette soit complètement saturée."],
+          ["Pendant la nuit", "Selon les indications du fabricant", "Mettez une serviette propre juste avant de vous coucher."],
+          ["Protège-slip", "Toutes les quelques heures ou dès qu'il devient humide", "Préférez une serviette hygiénique si le flux augmente."]
         ]
       },
       "note": "Il n'est pas nécessaire d'attendre que votre serviette hygiénique soit pleine pour la changer."
@@ -179,6 +155,14 @@
     "liner": {
       "question": "À quelle fréquence faut-il changer son protège-slip ?",
       "answer": "Changez votre protège-slip toutes les quelques heures, ou dès qu'il devient humide ou inconfortable. Respectez les indications du fabricant et privilégiez une serviette hygiénique lorsque votre flux devient plus abondant."
+    },
+    "full": {
+      "question": "Comment savoir si une serviette est pleine ?",
+      "answer": "Quand la plus grande partie de la surface absorbante est imbibée ou que le sang atteint les bords. Changez-la avant si elle est humide ou inconfortable, et vérifiez-la à chaque passage aux toilettes les jours abondants."
+    },
+    "tampon-and-pad": {
+      "question": "Peut-on porter un tampon et une serviette en même temps ?",
+      "answer": "Oui, une serviette peut servir de sécurité avec un tampon, par exemple la nuit ou lors d'une longue journée. Mais si vous avez régulièrement besoin des deux pour éviter les fuites, le NHS y voit un signe de règles abondantes : parlez-en à votre médecin."
     }
   }
 }
