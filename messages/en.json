@@ -626,7 +626,9 @@
       "ovulationPain": "NHS: Ovulation pain",
       "ovulationGuide": "Cleveland Clinic: Ovulation",
       "startingPeriods": "NHS: Starting your periods",
-      "teenPeriods": "Nemours KidsHealth: All about periods"
+      "teenPeriods": "Nemours KidsHealth: All about periods",
+      "migraineNhs": "NHS: Migraine",
+      "menstrualMigraine": "Cleveland Clinic: Menstrual migraines (hormone headaches)"
     },
     "editorial": {
       "title": "Our editorial approach",

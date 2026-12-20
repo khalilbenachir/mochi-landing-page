@@ -1,0 +1,145 @@
+{
+  "title": "Kopfschmerzen bei der Periode: Ursachen und Hilfe",
+  "description": "Warum Kopfschmerzen und Migräne vor oder während der Periode kommen, wann sie beginnen, wie lange sie dauern, was hilft und wann du zum Arzt gehen solltest.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, liegt auf seinem Kissen mit einem kühlen Tuch auf der Stirn, daneben ein Glas Wasser und ein kleiner Kalender",
+  "intro": "Periodenkopfschmerzen sind Kopfschmerzen oder Migräne in den Tagen kurz vor der Periode oder in ihren ersten Tagen. Die Cleveland Clinic führt sie auf den Abfall des Östrogens vor der Periode zurück, und der britische Gesundheitsdienst NHS schreibt, dass Migräne rund um die Periode oft länger dauert und stärker ist als zu anderen Zeiten. Hier erfährst du, warum das passiert, wann es meist beginnt, was bei einer Attacke hilft und wann Kopfschmerzen ärztlich abgeklärt werden sollten.",
+  "sections": {
+    "what-is-it": {
+      "title": "Was ist menstruelle Migräne?",
+      "paragraphs": {
+        "first": "Ärztinnen und Ärzte sprechen von menstrueller Migräne oder hormonbedingten Kopfschmerzen. Die Cleveland Clinic beschreibt sie als Migräne vor oder während der Periode, mit Schmerzen, die oft einseitig sind und pochen oder pulsieren. Dazu können Licht-, Lärm- oder Geruchsempfindlichkeit und Übelkeit kommen.",
+        "second": "Sie ist häufig. Laut Cleveland Clinic sagen mindestens 60 % der Menschen mit Periode und Migräne, dass ihre Attacken mit dem Zyklus zusammenhängen. Der NHS zählt die Periode zu den typischen Migräneauslösern. Nicht jeder Kopfschmerz vor den Tagen ist aber Migräne: Ein leichterer, dumpfer Kopfschmerz gehört auch zu den klassischen Anzeichen von PMS."
+      }
+    },
+    "why": {
+      "title": "Warum habe ich Kopfweh, wenn ich meine Tage habe?",
+      "paragraphs": {
+        "first": "Hauptursache ist der Östrogenabfall kurz vor Beginn der Periode. Die Cleveland Clinic erklärt, dass Östrogen beeinflusst, wie empfindlich du für Schmerzen bist. Ein starker Abfall macht Kopfschmerzen deshalb wahrscheinlicher, wenn du ohnehin dazu neigst.",
+        "second": "In denselben Tagen kommt oft noch mehr zusammen: schlechterer Schlaf, ausgelassene Mahlzeiten, Stress und zu wenig Trinken nennt der NHS alle als Migräneauslöser. Deshalb kann dieselbe Person in einem Monat eine heftige Attacke haben und im nächsten kaum etwas merken."
+      }
+    },
+    "timing": {
+      "title": "Wann beginnt menstrueller Kopfschmerz und wie lange dauert er?",
+      "paragraphs": {
+        "first": "Laut Cleveland Clinic kann menstruelle Migräne bis zu zwei Tage vor der Periode beginnen und etwa bis zum dritten Periodentag anhalten. Eine einzelne Migräneattacke dauert laut NHS meist zwischen 4 Stunden und 3 Tagen."
+      },
+      "table": {
+        "caption": "Typischer Zeitraum für Periodenkopfschmerzen, nach Cleveland Clinic und NHS",
+        "columns": ["Wann", "Was oft passiert"],
+        "rows": [
+          ["Bis zu 2 Tage vor der Periode", "Das Östrogen fällt ab und eine Migräne kann beginnen"],
+          ["1. bis 3. Tag der Periode", "Der häufigste Zeitraum für menstruelle Migräne"],
+          ["Eine Attacke", "Dauert meist 4 Stunden bis 3 Tage"],
+          ["Später oder nach der Periode", "Weniger typisch, andere Ursachen sind einen Blick wert"]
+        ]
+      },
+      "note": "Tag 1 ist der erste Tag deiner Periode. Ein Kopfschmerztagebuch über zwei, drei Zyklen zeigt dir am einfachsten dein eigenes Muster."
+    },
+    "symptoms": {
+      "title": "Wie fühlen sich hormonelle Kopfschmerzen an?",
+      "paragraphs": {
+        "first": "NHS und Cleveland Clinic beschreiben diese typischen Anzeichen einer Migräne rund um die Periode:"
+      },
+      "items": {
+        "throbbing": "Pochender oder pulsierender Schmerz, oft auf einer Kopfseite, der bei Bewegung stärker wird.",
+        "light": "Empfindlichkeit gegen Licht, Lärm oder Gerüche.",
+        "nausea": "Übelkeit oder Erbrechen.",
+        "early": "Vorboten Stunden vor dem Schmerz, etwa Müdigkeit, Gähnen, Heißhunger, ein steifer Nacken oder Stimmungsschwankungen.",
+        "aura": "Bei manchen zuerst eine Aura: Zickzacklinien, Lichtblitze, Kribbeln oder Taubheit, die nicht länger als eine Stunde anhalten sollte.",
+        "body": "Schwindel, eine empfindliche Kopfhaut, Erschöpfung oder Bauchschmerzen."
+      },
+      "after": "Ein dumpfer Druck auf beiden Kopfseiten ohne Übelkeit spricht eher für Spannungskopfschmerz oder PMS. Auch der zählt, und dasselbe Tagebuch hilft."
+    },
+    "relief": {
+      "title": "Was hilft bei Kopfschmerzen während der Periode?",
+      "paragraphs": {
+        "first": "Der NHS rät, ein Schmerzmittel wie Ibuprofen oder Paracetamol gleich zu Beginn der Kopfschmerzen zu nehmen, statt abzuwarten, ob es schlimmer wird. Vielen hilft es, sich in einem dunklen, ruhigen Raum hinzulegen, etwas zu trinken und eine Kleinigkeit zu essen, wenn eine Mahlzeit ausgefallen ist.",
+        "second": "Wenn normale Schmerzmittel nicht reichen, kann deine Ärztin oder dein Arzt Triptane verschreiben, die zu Beginn einer Attacke genommen werden, und ein Mittel gegen Übelkeit. Der NHS warnt davor, an mehr als 2 Tagen pro Woche Schmerzmittel zu nehmen, weil häufige Einnahme die Kopfschmerzen schwerer kontrollierbar macht."
+      }
+    },
+    "prevention": {
+      "title": "Kann man Periodenkopfschmerzen vorbeugen?",
+      "paragraphs": {
+        "first": "Oft ja. Weil diese Migräne dem Zyklus folgt, lässt sie sich einplanen. Die Cleveland Clinic beschreibt als eine Möglichkeit, nach Absprache mit der Ärztin oder dem Arzt zwei bis drei Tage vor der Periode mit einem entzündungshemmenden Schmerzmittel zu beginnen und es während der Blutung weiterzunehmen. Wer die Pille nimmt, verträgt manchmal eine Pille mit weniger Östrogen besser oder nimmt sie im Langzyklus ohne Pause, weil auch die Pillenpause die Hormone abfallen lässt.",
+        "second": "Bei häufigen Attacken kann eine tägliche Prophylaxe sinnvoll sein. Die Cleveland Clinic nennt außerdem Nahrungsergänzungen wie Magnesium und Riboflavin (Vitamin B2), die ärztlich empfohlen werden können. Im Alltag kommen beide Quellen immer wieder auf dieselben Gewohnheiten zurück: regelmäßiger Schlaf, regelmäßige Mahlzeiten, Bewegung und weniger Stress."
+      }
+    },
+    "other-causes": {
+      "title": "Kopfschmerzen nach der Periode: andere Ursachen",
+      "paragraphs": {
+        "first": [
+          "Kopfschmerzen nach der Periode, vor allem nach einer starken Blutung, können einen anderen Grund haben. Der NHS nennt starke Perioden als häufige Ursache für Eisenmangelanämie, zu deren Symptomen Müdigkeit, Kurzatmigkeit und Kopfschmerzen gehören. Unser Ratgeber zu ",
+          { "postId": "fatigue", "label": "Müdigkeit vor und während der Periode" },
+          " erklärt den Zusammenhang."
+        ],
+        "second": [
+          "Leichtere Kopfschmerzen in der Woche vor den Tagen, zusammen mit Blähbauch, empfindlichen Brüsten oder gedrückter Stimmung, sprechen eher für ",
+          { "postId": "pms", "label": "PMS" },
+          ". Dafür gibt es eigene Tipps, die helfen."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann solltest du mit Periodenkopfschmerzen zum Arzt?",
+      "paragraphs": {
+        "first": "Geh zur Hausärztin oder Frauenärztin, wenn deine Kopfschmerzen regelmäßig vor oder während der Periode kommen, stark sind, schlimmer oder häufiger werden oder Schmerzmittel nicht mehr wirken. Laut NHS und Cleveland Clinic brauchst du sofort ärztliche Hilfe bei:"
+      },
+      "items": {
+        "sudden": "Plötzlichen, extrem starken Kopfschmerzen, oft als die schlimmsten des Lebens beschrieben.",
+        "speech": "Sprachstörungen, Verwirrtheit, Benommenheit oder Gedächtnisproblemen.",
+        "weakness": "Schwäche oder Taubheit auf einer Körper- oder Gesichtsseite.",
+        "vision": "Sehverlust, verschwommenem Sehen oder Doppelbildern.",
+        "fever": "Hohem Fieber mit steifem Nacken oder Hautausschlag.",
+        "long": "Einer Attacke, die länger als 72 Stunden dauert, oder einer Aura über eine Stunde."
+      },
+      "after": "Kopfschmerzen nach einer Kopfverletzung oder ein Krampfanfall sind ebenfalls ein Notfall. In der Schwangerschaft oder kurz nach einer Geburt lass neue oder starke Kopfschmerzen noch am selben Tag abklären."
+    },
+    "tracking": {
+      "title": "Periodenkopfschmerzen im Blick behalten",
+      "paragraphs": {
+        "first": "Der NHS empfiehlt ein Migränetagebuch, um Auslöser zu erkennen. In Mochi kannst du Kopfschmerzen an jedem Tag eintragen, zusammen mit deinen Periodentagen, deinem Schlaf und deiner Stimmung, und in einer Notiz festhalten, was du genommen hast und ob es geholfen hat. Nach ein paar Zyklen siehst du, ob die Kopfschmerzen immer an denselben Tagen kommen, und weil Mochi deine nächste Periode vorhersagt, kannst du dich rechtzeitig vorbereiten.",
+        "second": [
+          "Nimm diese Aufzeichnungen mit zum Termin: Sie machen die Diagnose einer menstruellen Migräne deutlich einfacher. Zu anderen Beschwerden rund um die Periode findest du unsere Ratgeber zu ",
+          { "postId": "cramps", "label": "Regelschmerzen" },
+          " und zu ",
+          { "postId": "moods", "label": "Stimmungsschwankungen im Zyklus" },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "stop": {
+      "question": "Was tun bei Kopfschmerzen während der Periode?",
+      "answer": "Nimm Ibuprofen oder Paracetamol gleich zu Beginn, trink ein Glas Wasser und leg dich in einen dunklen, ruhigen Raum. Reicht das Monat für Monat nicht, frag nach Triptanen."
+    },
+    "feel": {
+      "question": "Wie fühlen sich hormonelle Kopfschmerzen an?",
+      "answer": "Meist pochend auf einer Kopfseite, schlimmer bei Bewegung, oft mit Übelkeit und Licht- oder Lärmempfindlichkeit. Sie kommen rund um den Beginn der Periode."
+    },
+    "how-long": {
+      "question": "Wie lange dauert menstruelle Migräne?",
+      "answer": "Eine Attacke dauert meist 4 Stunden bis 3 Tage. Der typische Zeitraum reicht von etwa 2 Tagen vor der Periode bis zu ihrem 3. Tag."
+    },
+    "estrogen": {
+      "question": "Haben Kopfschmerzen mit Östrogenmangel zu tun?",
+      "answer": "Ja. Der Östrogenabfall kurz vor der Periode ist der wichtigste Auslöser menstrueller Migräne, weil Östrogen beeinflusst, wie empfindlich du für Schmerzen bist."
+    },
+    "painkiller": {
+      "question": "Ibuprofen oder Paracetamol bei Periodenkopfschmerzen?",
+      "answer": "Beide nennt der NHS als Möglichkeit. Ibuprofen lindert zusätzlich Regelschmerzen, was hilft, wenn du beides hast. Halte dich an den Beipackzettel und frag in der Apotheke, wenn du Asthma oder Magenprobleme hast."
+    },
+    "neck": {
+      "question": "Sind Nackenschmerzen und Kopfschmerzen vor der Periode normal?",
+      "answer": "Ein steifer Nacken kann ein Vorbote einer Migräne sein. Kommt ein steifer Nacken aber zusammen mit hohem Fieber oder Ausschlag, such sofort ärztliche Hilfe."
+    },
+    "after": {
+      "question": "Warum habe ich nach der Periode Kopfschmerzen?",
+      "answer": "Menstruelle Migräne klingt meist bis zum 3. Tag ab. Kopfschmerzen nach einer starken Periode können auf Eisenmangel hindeuten, vor allem wenn du auch müde bist. Sprich das in der Praxis an."
+    },
+    "pregnancy": {
+      "question": "Können Kopfschmerzen vor der Periode ein Zeichen für Schwangerschaft sein?",
+      "answer": "Kopfschmerzen sind vor der Periode und in der frühen Schwangerschaft häufig, sie verraten also nichts. Ist deine Periode überfällig, bringt nur ein Schwangerschaftstest Gewissheit."
+    }
+  }
+}

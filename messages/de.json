@@ -626,7 +626,9 @@
       "ovulationPain": "NHS: Mittelschmerz",
       "ovulationGuide": "Cleveland Clinic: Eisprung",
       "startingPeriods": "NHS: Die erste Periode",
-      "teenPeriods": "Nemours KidsHealth: Alles über die Periode"
+      "teenPeriods": "Nemours KidsHealth: Alles über die Periode",
+      "migraineNhs": "NHS: Migräne",
+      "menstrualMigraine": "Cleveland Clinic: Menstruelle Migräne (hormonbedingte Kopfschmerzen)"
     },
     "editorial": {
       "title": "Unsere redaktionellen Grundsätze",
