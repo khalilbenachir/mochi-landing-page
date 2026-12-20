@@ -318,7 +318,14 @@
     "calculator": "Calculateur de règles",
     "contact": "Contact",
     "disclaimer": "Mochi n’est pas un moyen de contraception et ne remplace pas un avis médical.",
-    "ovulationCalculator": "Calculateur d’ovulation"
+    "ovulationCalculator": "Calculateur d’ovulation",
+    "guidesLabel": "Guides populaires",
+    "guides": {
+      "pads": "Quand changer sa serviette",
+      "pms": "Symptômes du SPM",
+      "firstPeriodGuide": "Premières règles",
+      "ovulation": "Douleur d'ovulation"
+    }
   },
   "NotFound": {
     "metadataTitle": "Page introuvable | Mochi",

@@ -318,7 +318,14 @@
     "calculator": "Periodenrechner",
     "contact": "Kontakt",
     "disclaimer": "Mochi ist kein Verhütungsmittel und ersetzt keine medizinische Beratung.",
-    "ovulationCalculator": "Eisprungrechner"
+    "ovulationCalculator": "Eisprungrechner",
+    "guidesLabel": "Beliebte Ratgeber",
+    "guides": {
+      "pads": "Wie oft Binde wechseln",
+      "pms": "PMS-Symptome",
+      "firstPeriodGuide": "Erste Periode",
+      "ovulation": "Mittelschmerz"
+    }
   },
   "NotFound": {
     "metadataTitle": "Seite nicht gefunden | Mochi",

@@ -318,7 +318,14 @@
     "calculator": "Calculadora de regla",
     "contact": "Contacto",
     "disclaimer": "Mochi no es un anticonceptivo ni sustituye el consejo médico.",
-    "ovulationCalculator": "Calculadora de ovulación"
+    "ovulationCalculator": "Calculadora de ovulación",
+    "guidesLabel": "Guías populares",
+    "guides": {
+      "pads": "Cada cuánto cambiar la compresa",
+      "pms": "Síntomas premenstruales",
+      "firstPeriodGuide": "Primera regla",
+      "ovulation": "Dolor de ovulación"
+    }
   },
   "NotFound": {
     "metadataTitle": "Página no encontrada | Mochi",

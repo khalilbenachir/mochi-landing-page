@@ -318,7 +318,14 @@
     "calculator": "Period calculator",
     "contact": "Contact",
     "disclaimer": "Mochi is not a contraceptive and doesn’t replace medical advice.",
-    "ovulationCalculator": "Ovulation calculator"
+    "ovulationCalculator": "Ovulation calculator",
+    "guidesLabel": "Popular guides",
+    "guides": {
+      "pads": "How often to change your pad",
+      "pms": "PMS symptoms",
+      "firstPeriodGuide": "Your first period",
+      "ovulation": "Ovulation pain"
+    }
   },
   "NotFound": {
     "metadataTitle": "Page not found | Mochi",
