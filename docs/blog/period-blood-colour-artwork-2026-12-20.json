@@ -1,0 +1,16 @@
+{
+  "tool": "ChatGPT built-in image generation",
+  "generatedOn": "2026-12-20",
+  "file": "public/blog-art/period-blood-colour-mochi.webp",
+  "references": ["public/blog-art/ovulation-mochi.webp"],
+  "use": "Article hero, blog cards, related reading and generated social cards in all six languages",
+  "output": {
+    "format": "WebP",
+    "width": 1200,
+    "height": 800,
+    "quality": 82,
+    "transparent": true,
+    "note": "Trimmed to the alpha bounding box, fitted into 1120x740 and centred on a 1200x800 transparent canvas from 1536x1024."
+  },
+  "prompt": "Same character, same style and same cushion as the images you made in this chat. New scene for a blog article about period blood colour and what each shade means. Mochi sits on the cushion with a curious, attentive expression (big shiny eyes, small open smile, pink cheeks), holding up a small rounded pastel cream card like a paint swatch card. On the card: four plain round dots in a neat row, soft light pink, bright red, deep dark red and warm brown, drawn in the same cute flat style, nothing else on the card. Beside Mochi on the right: a small pastel lavender magnifying glass leaning against a tiny pastel pink heart. Floating around: two little lavender sparkles. Friendly, informative, reassuring mood, not clinical, no blood drops, no stains, no pads. No numbers, no letters, no words, no logos anywhere. Landscape 3:2, Mochi left of centre, magnifying glass right, generous margins, everything fully visible. Background: genuinely TRANSPARENT (alpha), no floor, no shadow panel, no backdrop. Clean antialiased cutout edges. Output only one illustration."
+}

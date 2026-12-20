@@ -635,7 +635,9 @@
       "startingPeriods": "NHS: primeira menstruação",
       "teenPeriods": "Nemours KidsHealth: tudo sobre a menstruação",
       "migraineNhs": "NHS: enxaqueca",
-      "menstrualMigraine": "Cleveland Clinic: enxaqueca menstrual (cefaleia hormonal)"
+      "menstrualMigraine": "Cleveland Clinic: enxaqueca menstrual (cefaleia hormonal)",
+      "bupaPeriodColour": "Bupa: perceber a cor do sangue menstrual",
+      "bacterialVaginosis": "NHS: vaginose bacteriana"
     },
     "editorial": {
       "title": "A nossa abordagem editorial",

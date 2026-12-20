@@ -1,0 +1,159 @@
+{
+  "title": "Cor do sangue menstrual: o que significa cada tom",
+  "description": "O que costuma significar o sangue menstrual rosa, vermelho vivo, vermelho escuro, castanho, preto, laranja ou cinzento, porque muda e quando ir ao médico.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, a segurar um cartão com quatro pontos de cor, do rosa-claro ao castanho, ao lado de uma pequena lupa",
+  "intro": "O sangue menstrual pode ser rosa, vermelho vivo, vermelho escuro, castanho ou quase preto, e todas estas cores são normalmente normais. O tom depende sobretudo do tempo que o sangue demorou a sair do corpo. Uma ginecologista da Cleveland Clinic afirma que os médicos raramente se preocupam apenas com a cor. Cinzento, ou laranja com comichão ou cheiro forte, é diferente e deve ser avaliado. Eis o que significa cada tom, porque muda durante o período e que sinais contam mais do que a cor.",
+  "sections": {
+    "normal": {
+      "title": "Qual é a cor do período normal?",
+      "paragraphs": {
+        "first": "Não existe uma única cor saudável. A Bupa, uma entidade de saúde britânica, indica que o sangue menstrual normal pode ser vermelho, rosa, castanho ou preto, consoante a quantidade, o dia do período e o tempo que o sangue esteve no corpo. A maioria das pessoas vê vários destes tons no mesmo período.",
+        "second": "A Cleveland Clinic cita uma das suas ginecologistas: a cor do sangue menstrual raramente preocupa os médicos. O que avaliam é a quantidade de sangue, a duração do período, a regularidade e a existência de hemorragias entre períodos."
+      }
+    },
+    "colours": {
+      "title": "Cores do sangue menstrual e o seu significado",
+      "paragraphs": {
+        "first": "Esta tabela resume o que a Cleveland Clinic e a Bupa dizem sobre cada cor."
+      },
+      "table": {
+        "caption": "Cores do sangue menstrual e o que costumam significar, segundo a Cleveland Clinic e a Bupa",
+        "columns": ["Cor", "O que costuma significar"],
+        "rows": [
+          ["Rosa", "Sangue fresco misturado com corrimento, muitas vezes logo no início ou com fluxo muito ligeiro"],
+          ["Vermelho vivo", "Sangue fresco que sai depressa, comum nos primeiros dias"],
+          ["Vermelho escuro", "Sangue mais antigo que sai mais devagar, muitas vezes depois dos primeiros dias"],
+          ["Castanho", "Sangue antigo e oxidado, comum nos últimos dias"],
+          ["Preto", "Sangue muito antigo e oxidado, muitas vezes no fim do período"],
+          ["Laranja", "Sangue misturado com corrimento, ou infeção se houver comichão ou cheiro"],
+          ["Cinzento", "Não é uma cor normal do período: possível infeção, consulte o médico"]
+        ]
+      },
+      "note": "Uma mudança de cor, por si só, raramente é um problema. Deve ser vista em conjunto com a quantidade, a dor e o cheiro."
+    },
+    "why-changes": {
+      "title": "Porque muda a cor do sangue menstrual?",
+      "paragraphs": {
+        "first": "O sangue escurece em contacto com o oxigénio. Quando o fluxo é abundante, normalmente nos primeiros dias, o sangue sai depressa e mantém-se vermelho vivo. Quando o fluxo abranda, fica mais tempo no útero e na vagina, oxida e passa a vermelho escuro, depois a castanho ou mesmo a preto.",
+        "second": "O sangue também se mistura com o corrimento vaginal, por isso pode parecer rosado no início ou laranja acastanhado no fim. O mesmo período pode passar do rosa ao vermelho e ao castanho em poucos dias, e este é um padrão normal."
+      }
+    },
+    "brown": {
+      "title": "O que significa ter sangue acastanhado?",
+      "paragraphs": {
+        "first": "Na maioria das vezes, é normal. A Cleveland Clinic explica que o sangue castanho aparece normalmente nos últimos dias do período, quando sai sangue mais antigo e oxidado. A Bupa acrescenta que, em regra, não é motivo de preocupação.",
+        "second": [
+          "Um período só castanho e muito escasso, ou manchas castanhas noutras alturas do ciclo, merecem ser registados. Se se repetir ou vier com dor, fale com o médico. O nosso artigo sobre ",
+          {
+            "postId": "spotting",
+            "label": "perdas de sangue antes do período"
+          },
+          " explica as causas mais comuns."
+        ]
+      }
+    },
+    "concerns": {
+      "title": "Que cores do sangue menstrual são motivo de preocupação?",
+      "paragraphs": {
+        "first": "Sobretudo o cinzento. A Bupa indica que o sangue menstrual cinzento ou esbranquiçado justifica uma consulta, porque pode ser sinal de uma infeção como a vaginose bacteriana. O NHS descreve a vaginose bacteriana com corrimento fino, aquoso, branco-acinzentado e com um forte cheiro a peixe. Normalmente não é grave e trata-se com antibióticos.",
+        "second": "O laranja, sozinho, costuma ser apenas sangue misturado com corrimento. A Bupa aconselha ir ao médico se o sangue laranja ou rosa vier com comichão, cheiro estranho ou desconforto. Durante a gravidez, qualquer corrimento cinzento ou hemorragia deve ser comunicado ao médico ou à equipa que acompanha a gravidez."
+      }
+    },
+    "pregnancy": {
+      "title": "Cor do sangue menstrual e gravidez",
+      "paragraphs": {
+        "first": "A cor do período não indica se há gravidez. O NHS explica que algumas pessoas têm uma hemorragia de implantação, semelhante a um período muito ligeiro, com algumas manchas ou muito pouco sangue, por volta da data em que o período devia aparecer.",
+        "second": [
+          "Se a hemorragia for muito mais ligeira ou mais curta do que o habitual e houver possibilidade de gravidez, só um teste de gravidez dá a resposta. Uma hemorragia durante uma gravidez já confirmada deve ser sempre avaliada. Para saber quando fazer o teste, veja o nosso artigo sobre o ",
+          {
+            "postId": "latePeriod",
+            "label": "período atrasado"
+          },
+          "."
+        ]
+      }
+    },
+    "texture": {
+      "title": "Textura, coágulos e quantidade contam mais do que a cor",
+      "paragraphs": {
+        "first": "O sangue vermelho escuro pode ser mais espesso e ter pequenos coágulos, o que, segundo a Cleveland Clinic, normalmente não preocupa. A Bupa refere que o sangue preto pode por vezes parecer granulado, como borras de café.",
+        "second": [
+          "O que os médicos avaliam é a quantidade. A Cleveland Clinic aconselha uma consulta se houver coágulos com cerca de 2,5 cm ou mais, ou se um penso ou tampão ficar encharcado a cada hora durante duas horas ou mais. Os nossos artigos sobre ",
+          {
+            "postId": "clots",
+            "label": "coágulos no período"
+          },
+          " e sobre a ",
+          {
+            "postId": "bloodLoss",
+            "label": "quantidade de sangue perdida"
+          },
+          " explicam melhor."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando ir ao médico",
+      "paragraphs": {
+        "first": "A Cleveland Clinic e a Bupa aconselham marcar consulta perante:"
+      },
+      "items": {
+        "grey": "Sangue menstrual cinzento ou esbranquiçado.",
+        "smell": "Sangue laranja ou rosa com comichão, ardor ou cheiro estranho.",
+        "clots": "Coágulos com cerca de 2,5 cm ou mais, ou coágulos novos quando antes não existiam.",
+        "heavy": "Um penso ou tampão encharcado a cada hora durante duas horas, ou sangue que passa para a roupa.",
+        "long": "Um período com mais de uma semana, ou ciclos muito mais curtos ou longos do que o habitual.",
+        "between": "Hemorragias entre períodos, depois de relações sexuais ou depois da menopausa."
+      },
+      "after": "Perante uma hemorragia na gravidez, ou um fluxo muito abundante com tonturas ou dor forte, procure ajuda médica de imediato."
+    },
+    "tracking": {
+      "title": "Como acompanhar as mudanças",
+      "paragraphs": {
+        "first": "A cor diz mais ao longo de vários períodos do que num único dia. No Mochi é possível registar o fluxo de cada dia, das manchas ao fluxo abundante, com o corrimento e os sintomas, e juntar uma nota quando a cor ou a textura parecerem diferentes. Assim percebe-se facilmente se os dias castanhos surgem sempre no fim ou se começou algo novo.",
+        "second": [
+          "Se for preciso ir ao médico, esse registo responde às perguntas que vão ser feitas. Para perceber o que é normal entre períodos, leia o nosso artigo sobre o ",
+          {
+            "postId": "discharge",
+            "label": "corrimento antes do período"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "normal": {
+      "question": "Qual é a cor do período normal?",
+      "answer": "Não há uma só cor. O período costuma começar rosa ou vermelho vivo, ficar vermelho escuro a meio e acabar castanho. Quantidade e duração contam mais do que a cor."
+    },
+    "dark-normal": {
+      "question": "É normal ter menstruação escura?",
+      "answer": "Sim, na maioria dos casos. O sangue escuro é sangue mais antigo que demorou a sair, sobretudo no fim do período. Se vier com cheiro forte ou dor, consulte o médico."
+    },
+    "brownish": {
+      "question": "O que significa ter sangue acastanhado?",
+      "answer": "É sangue antigo e oxidado, comum nos últimos dias do período. Se o período for todo castanho e muito escasso, mês após mês, vale a pena falar com o médico."
+    },
+    "dark-pregnancy": {
+      "question": "A menstruação escura e pouca é um sinal de gravidez?",
+      "answer": "Não necessariamente. Um período escasso e escuro é muitas vezes apenas sangue mais antigo. Se houver possibilidade de gravidez e o período vier diferente, faça um teste."
+    },
+    "light-blood": {
+      "question": "O que significa sangue claro no período?",
+      "answer": "Sangue rosa ou vermelho claro costuma ser sangue fresco misturado com corrimento, no início ou em dias de fluxo ligeiro. Sangue rosa entre períodos deve ser avaliado."
+    },
+    "grey": {
+      "question": "O que significa sangue menstrual cinzento?",
+      "answer": "Não é uma cor normal do período e pode indicar uma infeção como a vaginose bacteriana, sobretudo com cheiro a peixe. Marque consulta com o médico de família."
+    },
+    "pregnancy": {
+      "question": "Qual é a cor da menstruação na gravidez?",
+      "answer": "Não há menstruação na gravidez, mas algumas pessoas têm uma hemorragia de implantação muito ligeira perto da data do período. A cor não diz nada, um teste de gravidez sim."
+    },
+    "menopause": {
+      "question": "A cor da menstruação muda na menopausa?",
+      "answer": "Nos anos antes da menopausa os ciclos ficam muitas vezes irregulares, com fluxos mais ligeiros ou mais abundantes e tons variados. Qualquer hemorragia depois da menopausa deve ser vista pelo médico."
+    }
+  }
+}

@@ -635,7 +635,9 @@
       "startingPeriods": "NHS: Die erste Periode",
       "teenPeriods": "Nemours KidsHealth: Alles über die Periode",
       "migraineNhs": "NHS: Migräne",
-      "menstrualMigraine": "Cleveland Clinic: Menstruelle Migräne (hormonbedingte Kopfschmerzen)"
+      "menstrualMigraine": "Cleveland Clinic: Menstruelle Migräne (hormonbedingte Kopfschmerzen)",
+      "bupaPeriodColour": "Bupa: Die Farbe des Periodenbluts verstehen",
+      "bacterialVaginosis": "NHS: Bakterielle Vaginose"
     },
     "editorial": {
       "title": "Unsere redaktionellen Grundsätze",

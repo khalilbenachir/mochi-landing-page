@@ -1,0 +1,144 @@
+{
+  "title": "Color de la regla: qué significa cada tono",
+  "description": "Qué suele significar una regla rosa, roja viva, roja oscura, marrón, negra, naranja o gris, por qué cambia el color y cuándo conviene ir al médico.",
+  "imageAlt": "Mochi, una mascota rosa, sujetando una tarjeta con cuatro puntos de color, del rosa claro al marrón, junto a una pequeña lupa",
+  "intro": "La sangre de la regla puede ser rosa, roja viva, roja oscura, marrón o casi negra, y todos estos colores suelen ser normales. El tono depende sobre todo del tiempo que ha tardado la sangre en salir del cuerpo. Una ginecóloga de la Cleveland Clinic explica que a los médicos rara vez les preocupa el color por sí solo. El gris, o el naranja con picor o un olor fuerte, es otra cosa y conviene revisarlo. Aquí tienes qué significa cada tono, por qué cambia durante la regla y qué señales importan más que el color.",
+  "sections": {
+    "normal": {
+      "title": "¿Cómo es el color de una regla normal?",
+      "paragraphs": {
+        "first": "No hay un único color sano. Bupa, una entidad de salud británica, indica que la sangre de la regla normal puede ser roja, rosa, marrón o negra, según lo abundante que sea el sangrado, el día de la regla y el tiempo que la sangre ha pasado en el cuerpo. La mayoría de las personas ven varios de estos tonos en una misma regla.",
+        "second": "La Cleveland Clinic cita a una de sus ginecólogas: el color de la sangre de la regla rara vez preocupa a los médicos. En lo que se fijan es en cuánto sangras, cuánto dura la regla, si es regular y si hay sangrado entre reglas."
+      }
+    },
+    "colours": {
+      "title": "Colores de la regla y su significado",
+      "paragraphs": {
+        "first": "Esta tabla resume lo que la Cleveland Clinic y Bupa dicen de cada color."
+      },
+      "table": {
+        "caption": "Colores de la sangre de la regla y lo que suelen significar, según la Cleveland Clinic y Bupa",
+        "columns": ["Color", "Lo que suele significar"],
+        "rows": [
+          ["Rosa", "Sangre fresca mezclada con flujo, a menudo al principio o con un sangrado muy ligero"],
+          ["Rojo vivo", "Sangre fresca que sale rápido, habitual los primeros días"],
+          ["Rojo oscuro", "Sangre más antigua que sale más despacio, a menudo tras los primeros días"],
+          ["Marrón", "Sangre antigua y oxidada, habitual los últimos días"],
+          ["Negro", "Sangre muy antigua y oxidada, a menudo al final de la regla"],
+          ["Naranja", "Sangre mezclada con flujo, o una infección si hay picor u olor"],
+          ["Gris", "No es un color normal de regla: posible infección, consulta al médico"]
+        ]
+      },
+      "note": "Un cambio de color por sí solo rara vez es un problema. Valóralo junto con la cantidad de sangrado, el dolor y el olor."
+    },
+    "why-changes": {
+      "title": "¿Por qué cambia el color de la regla?",
+      "paragraphs": {
+        "first": "La sangre se oscurece al entrar en contacto con el oxígeno. Cuando el sangrado es abundante, normalmente los primeros días, la sangre sale rápido y se mantiene roja viva. Cuando el sangrado baja, se queda más tiempo en el útero y la vagina, se oxida y pasa a rojo oscuro, luego a marrón o incluso a negro.",
+        "second": "La sangre también se mezcla con el flujo vaginal, por eso puede verse rosada al principio o de un naranja oxidado al final. Una misma regla puede pasar del rosa al rojo y al marrón en pocos días, y es un patrón normal."
+      }
+    },
+    "brown": {
+      "title": "¿Es normal que la regla sea marrón?",
+      "paragraphs": {
+        "first": "Casi siempre, sí. La Cleveland Clinic explica que la sangre marrón suele aparecer los últimos días de la regla, cuando se expulsa sangre más antigua y oxidada. Bupa añade que normalmente no es motivo de preocupación.",
+        "second": [
+          "Una regla que es solo marrón y con muy poca cantidad, o manchas marrones en otros momentos del ciclo, merecen apuntarse. Si se repite o va con dolor, coméntalo con tu médico. Nuestra guía sobre el ",
+          { "postId": "spotting", "label": "manchado antes de la regla" },
+          " explica las causas más habituales."
+        ]
+      }
+    },
+    "concerns": {
+      "title": "¿Cuándo hay que preocuparse por el color de la menstruación?",
+      "paragraphs": {
+        "first": "Sobre todo si es gris. Bupa indica que una regla gris o blanquecina es motivo para ir al médico, porque puede ser señal de una infección como la vaginosis bacteriana. El NHS describe la vaginosis bacteriana con un flujo fino, acuoso, blanco grisáceo y un fuerte olor a pescado. No suele ser grave y se trata con antibióticos.",
+        "second": "El naranja solo suele significar sangre mezclada con flujo. Bupa aconseja consultar si la sangre naranja o rosa viene con picor, un olor raro o molestias. Si estás embarazada, cualquier flujo gris o sangrado debe comunicarse a tu matrona o a tu médico."
+      }
+    },
+    "pregnancy": {
+      "title": "Color de la regla y embarazo",
+      "paragraphs": {
+        "first": "El color de la regla no indica si estás embarazada. El NHS explica que algunas personas tienen un sangrado de implantación, parecido a una regla muy ligera, con algo de manchado o muy poca sangre, hacia la fecha en que debería bajar la regla.",
+        "second": [
+          "Si el sangrado es mucho más ligero o corto que de costumbre y podrías estar embarazada, solo una prueba de embarazo lo aclara. Un sangrado cuando ya sabes que estás embarazada siempre debe revisarse. Para saber cuándo hacer la prueba, consulta nuestra guía sobre la ",
+          { "postId": "latePeriod", "label": "regla que se retrasa" },
+          "."
+        ]
+      }
+    },
+    "texture": {
+      "title": "Textura, coágulos y cantidad importan más que el color",
+      "paragraphs": {
+        "first": "La sangre roja oscura puede ser más espesa y traer pequeños coágulos, algo que según la Cleveland Clinic no suele ser preocupante. Bupa señala que la sangre negra a veces tiene un aspecto granulado, como posos de café.",
+        "second": [
+          "En lo que se fijan los médicos es en la cantidad. La Cleveland Clinic aconseja consultar si expulsas coágulos de unos 2,5 cm o más, o si empapas una compresa o un tampón cada hora durante dos horas o más. Nuestras guías sobre los ",
+          { "postId": "clots", "label": "coágulos en la regla" },
+          " y la ",
+          { "postId": "bloodLoss", "label": "cantidad de sangre que se pierde" },
+          " lo explican mejor."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Cuándo ir al médico",
+      "paragraphs": {
+        "first": "La Cleveland Clinic y Bupa recomiendan pedir cita si notas:"
+      },
+      "items": {
+        "grey": "Sangre de la regla gris o blanquecina.",
+        "smell": "Sangre naranja o rosa con picor, escozor o un olor raro.",
+        "clots": "Coágulos de unos 2,5 cm o más, o coágulos nuevos cuando antes no los tenías.",
+        "heavy": "Empapar una compresa o un tampón cada hora durante dos horas, o mancharte la ropa.",
+        "long": "Una regla de más de una semana, o ciclos mucho más cortos o largos de lo habitual.",
+        "between": "Sangrado entre reglas, después de las relaciones sexuales o tras la menopausia."
+      },
+      "after": "Si estás embarazada y sangras, o tienes un sangrado abundante con mareo o dolor fuerte, busca atención médica enseguida."
+    },
+    "tracking": {
+      "title": "Cómo seguir los cambios",
+      "paragraphs": {
+        "first": "El color dice más a lo largo de varias reglas que en un solo día. En Mochi puedes apuntar cada día la cantidad de sangrado, del manchado al abundante, además del flujo y los síntomas, y añadir una nota cuando el color o la textura te parezcan raros. Así ves fácilmente si los días marrones llegan siempre al final o si ha empezado algo nuevo.",
+        "second": [
+          "Si tienes que ir al médico, ese registro responde a las preguntas que te hará. Para saber qué es normal entre reglas, lee nuestra guía sobre el ",
+          { "postId": "discharge", "label": "flujo antes de la regla" },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "worry": {
+      "question": "¿Cuándo hay que preocuparse por el color de la menstruación?",
+      "answer": "Si es gris, o naranja o rosa con picor u olor fuerte, porque puede indicar una infección. El rojo, el rojo oscuro, el marrón y el negro suelen ser normales."
+    },
+    "each-colour": {
+      "question": "¿Qué significa cada color de la regla?",
+      "answer": "Rosa y rojo vivo son sangre fresca, rojo oscuro, marrón y negro son sangre más antigua y oxidada. Naranja suele ser sangre con flujo y gris puede ser una infección."
+    },
+    "brown-little": {
+      "question": "Regla marrón y poca cantidad, ¿es normal?",
+      "answer": "El marrón es sangre antigua, así que una regla ligera y marrón suele ser inofensiva. Si pasa todos los meses o va con dolor, coméntalo con tu médico."
+    },
+    "dark-scarce": {
+      "question": "¿Por qué mi regla es muy oscura y escasa?",
+      "answer": "Con poco sangrado, la sangre sale despacio y se oxida, por eso se ve oscura. Si cambia mucho respecto a tus reglas habituales o se repite, consulta."
+    },
+    "bright-red-liquid": {
+      "question": "Sangre de regla muy roja y líquida, ¿es normal?",
+      "answer": "El rojo vivo es sangre fresca y es habitual los primeros días. Si empapas una compresa cada hora o te mareas, consulta a un médico."
+    },
+    "is-it-period": {
+      "question": "¿Cómo saber si la sangre es de la regla?",
+      "answer": "La regla llega hacia la fecha esperada y suele durar de 2 a 7 días, con un sangrado que sube y luego baja. Unas manchas sueltas a mitad de ciclo suelen ser manchado."
+    },
+    "pregnant": {
+      "question": "¿De qué color es la menstruación cuando estás embarazada?",
+      "answer": "En el embarazo no hay regla, pero algunas personas tienen un ligero sangrado de implantación hacia la fecha prevista. El color no lo indica, una prueba de embarazo sí."
+    },
+    "perimenopause": {
+      "question": "¿Cambia el color de la regla en la premenopausia?",
+      "answer": "Los ciclos suelen volverse más irregulares, con reglas más ligeras o más abundantes y tonos variados. Cualquier sangrado después de la menopausia debe verlo un médico."
+    }
+  }
+}

@@ -73,6 +73,8 @@ export const EDITORIAL_SOURCE_URLS = {
   teenPeriods: "https://www.nemours.org/kidshealth/teens/articles/menstruation.html",
   migraineNhs: "https://www.nhs.uk/conditions/migraine/",
   menstrualMigraine: "https://my.clevelandclinic.org/health/diseases/8260-menstrual-migraines-hormone-headaches",
+  bupaPeriodColour: "https://www.bupa.co.uk/health/payg/period-blood-colour",
+  bacterialVaginosis: "https://www.nhs.uk/conditions/bacterial-vaginosis/",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;
