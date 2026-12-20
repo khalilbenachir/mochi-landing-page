@@ -318,7 +318,14 @@
     "calculator": "Calculadora de menstruação",
     "contact": "Contato",
     "disclaimer": "O Mochi não é um método contraceptivo e não substitui orientação médica.",
-    "ovulationCalculator": "Calculadora de ovulação"
+    "ovulationCalculator": "Calculadora de ovulação",
+    "guidesLabel": "Guias populares",
+    "guides": {
+      "pads": "Quando trocar o absorvente",
+      "pms": "Sintomas de TPM",
+      "firstPeriodGuide": "Primeira menstruação",
+      "ovulation": "Dor da ovulação"
+    }
   },
   "NotFound": {
     "metadataTitle": "Página não encontrada | Mochi",
