@@ -1,0 +1,145 @@
+{
+  "title": "Dolor de cabeza con la regla: causas y qué hacer",
+  "description": "Por qué aparecen el dolor de cabeza y la migraña antes o durante la regla, cuándo empiezan, cuánto duran, qué los alivia y cuándo conviene ir al médico.",
+  "imageAlt": "Mochi, una mascota rosa, tumbada en su cojín con un paño fresco en la frente, un vaso de agua y un pequeño calendario al lado",
+  "intro": "El dolor de cabeza de la regla es un dolor de cabeza o una migraña que aparece en los días justo antes de la menstruación o en sus primeros días. La Cleveland Clinic lo relaciona con la bajada de estrógenos antes de la regla, y el NHS británico señala que las migrañas en estas fechas suelen durar más y ser más fuertes que en otros momentos. Aquí tienes por qué ocurre, cuándo suele empezar, qué ayuda durante una crisis y cómo saber cuándo un dolor de cabeza necesita médico.",
+  "sections": {
+    "what-is-it": {
+      "title": "¿Qué es la migraña menstrual?",
+      "paragraphs": {
+        "first": "Los médicos la llaman migraña menstrual o cefalea hormonal. La Cleveland Clinic la describe como una migraña que aparece antes o durante la regla, con un dolor que suele estar en un lado de la cabeza y que late o palpita. Puede venir con molestia a la luz, al ruido o a los olores, y con náuseas.",
+        "second": "Es frecuente. Según la Cleveland Clinic, al menos el 60 % de las personas que tienen la regla y sufren migraña dicen que sus crisis van ligadas al ciclo. El NHS incluye la menstruación entre los desencadenantes habituales de la migraña. Aun así, no todo dolor de cabeza antes de la regla es migraña: un dolor más leve y sordo también es uno de los síntomas típicos del síndrome premenstrual."
+      }
+    },
+    "why": {
+      "title": "¿Por qué duele la cabeza con la regla?",
+      "paragraphs": {
+        "first": "La causa principal es la caída de estrógenos justo antes de que baje la regla. La Cleveland Clinic explica que los estrógenos influyen en la sensibilidad al dolor, así que una bajada brusca hace más probable el dolor de cabeza en quien ya tiende a tenerlo.",
+        "second": "En esos mismos días se suman otras cosas: dormir peor, saltarse comidas cuando te encuentras mal, el estrés o beber poca agua, que el NHS cita como desencadenantes de migraña. Por eso una misma persona puede tener una crisis fuerte un mes y casi nada al siguiente."
+      }
+    },
+    "timing": {
+      "title": "¿Cuándo empieza la migraña menstrual y cuántos días dura?",
+      "paragraphs": {
+        "first": "Según la Cleveland Clinic, la migraña menstrual puede empezar hasta dos días antes de la regla y durar hasta más o menos el tercer día. El NHS indica que una crisis de migraña suele durar entre 4 horas y 3 días."
+      },
+      "table": {
+        "caption": "Momento habitual del dolor de cabeza de la regla, según la Cleveland Clinic y el NHS",
+        "columns": ["Cuándo", "Qué suele pasar"],
+        "rows": [
+          ["Hasta 2 días antes de la regla", "Bajan los estrógenos y puede empezar una migraña"],
+          ["Días 1 a 3 de la regla", "El momento más habitual de la migraña menstrual"],
+          ["Una crisis", "Suele durar de 4 horas a 3 días"],
+          ["Más tarde o después de la regla", "Menos típico: conviene pensar en otras causas"]
+        ]
+      },
+      "note": "El día 1 es el primer día de la regla. Apuntar los dolores de cabeza durante dos o tres ciclos es la forma más sencilla de ver tu propio patrón."
+    },
+    "symptoms": {
+      "title": "¿Cómo es el dolor de cabeza hormonal?",
+      "paragraphs": {
+        "first": "El NHS y la Cleveland Clinic describen estos síntomas habituales de la migraña alrededor de la regla:"
+      },
+      "items": {
+        "throbbing": "Un dolor que late o palpita, a menudo en un lado de la cabeza, y que empeora al moverte.",
+        "light": "Molestia con la luz, el ruido o los olores.",
+        "nausea": "Náuseas o vómitos.",
+        "early": "Avisos unas horas antes del dolor, como cansancio, bostezos, antojos, cuello rígido o cambios de humor.",
+        "aura": "En algunas personas, primero un aura: líneas en zigzag, destellos, hormigueo o adormecimiento que no debería durar más de una hora.",
+        "body": "Mareo, cuero cabelludo sensible, cansancio o dolor de barriga."
+      },
+      "after": "Un dolor sordo en los dos lados de la cabeza, sin náuseas, encaja más con una cefalea tensional o con el síndrome premenstrual. También cuenta, y apuntarlo ayuda igual."
+    },
+    "relief": {
+      "title": "Qué hacer cuando te duele la cabeza por la regla",
+      "paragraphs": {
+        "first": "El NHS aconseja tomar un analgésico como el ibuprofeno o el paracetamol en cuanto empieza el dolor, en lugar de esperar a ver si empeora. Tumbarse en una habitación oscura y tranquila ayuda a mucha gente, igual que beber agua y comer algo si te has saltado una comida.",
+        "second": "Si los analgésicos de siempre no bastan, el médico puede recetar triptanes, que se toman al inicio de la crisis, y un medicamento para las náuseas. El NHS desaconseja tomar analgésicos más de 2 días por semana, porque usarlos con tanta frecuencia hace que el dolor de cabeza sea más difícil de controlar."
+      }
+    },
+    "prevention": {
+      "title": "¿Se puede prevenir el dolor de cabeza de la regla?",
+      "paragraphs": {
+        "first": "Muchas veces, sí. Como esta migraña sigue el ciclo, se puede anticipar. La Cleveland Clinic describe como una opción, siempre de acuerdo con el médico, empezar un antiinflamatorio dos o tres días antes de la regla y seguir tomándolo durante el sangrado. Si tomas la píldora, a veces va mejor una con menos estrógenos o tomarla de forma continua, sin descanso, porque la semana de descanso también hace caer las hormonas.",
+        "second": "Si las crisis son frecuentes, el médico puede proponer un tratamiento preventivo diario. La Cleveland Clinic también menciona suplementos como el magnesio y la riboflavina (vitamina B2), que el médico puede recomendar. En el día a día, las dos fuentes insisten en lo mismo: dormir con horarios regulares, comer a sus horas, moverse y controlar el estrés."
+      }
+    },
+    "other-causes": {
+      "title": "Dolor de cabeza después de la regla: otras causas",
+      "paragraphs": {
+        "first": [
+          "Un dolor de cabeza que llega después de la regla, sobre todo tras una regla abundante, puede tener otra causa. El NHS señala las reglas abundantes como causa frecuente de anemia por falta de hierro, cuyos síntomas incluyen cansancio, falta de aire y dolor de cabeza. Nuestra guía sobre el ",
+          { "postId": "fatigue", "label": "cansancio antes y durante la regla" },
+          " explica la relación."
+        ],
+        "second": [
+          "Un dolor de cabeza más leve en la semana antes de la regla, junto con hinchazón, pecho sensible o bajón de ánimo, apunta más bien al ",
+          { "postId": "pms", "label": "síndrome premenstrual" },
+          ", que tiene sus propios remedios."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "¿Cuándo preocuparse por el dolor de cabeza con la regla?",
+      "paragraphs": {
+        "first": "Pide cita con tu médico de cabecera si los dolores de cabeza se repiten antes o durante la regla, si son fuertes, van a peor o son más frecuentes, o si los analgésicos dejan de funcionar. Según el NHS y la Cleveland Clinic, busca atención urgente si notas:"
+      },
+      "items": {
+        "sudden": "Un dolor de cabeza repentino y muy intenso, a veces descrito como el peor de tu vida.",
+        "speech": "Dificultad para hablar, confusión, somnolencia o problemas de memoria.",
+        "weakness": "Debilidad o adormecimiento en un lado del cuerpo o de la cara.",
+        "vision": "Pérdida de visión, visión borrosa o doble.",
+        "fever": "Fiebre alta con rigidez de cuello o manchas en la piel.",
+        "long": "Una crisis de más de 72 horas, o un aura de más de una hora."
+      },
+      "after": "Un dolor de cabeza tras un golpe en la cabeza, o una convulsión, también es una urgencia. Si estás embarazada o has dado a luz hace poco, consulta el mismo día cualquier dolor de cabeza nuevo o fuerte."
+    },
+    "tracking": {
+      "title": "Cómo llevar un registro del dolor de cabeza de la regla",
+      "paragraphs": {
+        "first": "El NHS recomienda un diario de migraña para descubrir qué la desencadena. En Mochi puedes apuntar el dolor de cabeza cualquier día, junto a tus días de regla, tu sueño y tu estado de ánimo, y añadir una nota con lo que tomaste y si te sirvió. Tras unos ciclos verás si los dolores caen siempre en los mismos días, y como Mochi predice tu próxima regla, puedes prepararte antes.",
+        "second": [
+          "Lleva ese registro a la consulta: facilita mucho el diagnóstico de la migraña menstrual. Para otros síntomas alrededor de la regla, consulta nuestras guías sobre el ",
+          { "postId": "cramps", "label": "dolor de regla" },
+          " y los ",
+          { "postId": "moods", "label": "cambios de humor durante el ciclo" },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "stop": {
+      "question": "¿Qué tomar para el dolor de cabeza por la menstruación?",
+      "answer": "Ibuprofeno o paracetamol en cuanto empiece, un vaso de agua y un rato tumbada a oscuras. Si mes tras mes no es suficiente, pregunta a tu médico por los triptanes."
+    },
+    "feel": {
+      "question": "¿Cómo saber si mi dolor de cabeza es hormonal?",
+      "answer": "Suele ser un dolor que late en un lado de la cabeza, peor al moverte, con náuseas o molestia a la luz, y aparece siempre alrededor del inicio de la regla."
+    },
+    "how-long": {
+      "question": "¿Cuántos días dura la migraña menstrual?",
+      "answer": "Una crisis suele durar de 4 horas a 3 días. Puede aparecer desde unos 2 días antes de la regla hasta el tercer día de sangrado."
+    },
+    "estrogen": {
+      "question": "¿Qué relación hay entre las hormonas y el dolor de cabeza?",
+      "answer": "La bajada de estrógenos justo antes de la regla es el principal desencadenante de la migraña menstrual, porque los estrógenos influyen en la sensibilidad al dolor."
+    },
+    "painkiller": {
+      "question": "¿Paracetamol o ibuprofeno para el dolor de cabeza de la regla?",
+      "answer": "El NHS propone los dos. El ibuprofeno además alivia el dolor de regla, útil si tienes ambos. Sigue el prospecto y pregunta en la farmacia si tienes asma o problemas de estómago."
+    },
+    "pill": {
+      "question": "¿Por qué tengo migraña en la semana de descanso de la píldora?",
+      "answer": "Los días sin hormonas hacen caer los estrógenos, como antes de una regla natural. El médico puede proponer una píldora con menos estrógenos o tomarla sin descanso."
+    },
+    "after": {
+      "question": "¿Por qué me duele la cabeza después de la regla?",
+      "answer": "La migraña menstrual suele calmarse hacia el tercer día. Un dolor de cabeza tras una regla abundante puede indicar falta de hierro, sobre todo si también estás cansada. Coméntalo con tu médico."
+    },
+    "pregnancy": {
+      "question": "¿Dolor de cabeza: regla o embarazo?",
+      "answer": "El dolor de cabeza es habitual antes de la regla y al principio del embarazo, así que no sirve para distinguirlos. Si la regla se retrasa, solo una prueba de embarazo lo aclara."
+    }
+  }
+}

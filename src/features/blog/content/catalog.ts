@@ -27,7 +27,8 @@ export type BlogPostId =
   | "clots"
   | "exercise"
   | "ovulation"
-  | "firstPeriodGuide";
+  | "firstPeriodGuide"
+  | "headaches";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -57,6 +58,25 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "headaches",
+    category: "symptoms-moods",
+    slug: "period-headaches",
+    image: "/blog-art/period-headaches-mochi.webp",
+    tone: "bg-blog-mint",
+    publishedAt: "2026-12-20",
+    sections: [
+      { id: "what-is-it", sources: ["menstrualMigraine", "migraineNhs"] },
+      { id: "why", sources: ["menstrualMigraine", "migraineNhs"] },
+      { id: "timing", sources: ["menstrualMigraine", "migraineNhs"] },
+      { id: "symptoms", sources: ["migraineNhs", "menstrualMigraine"] },
+      { id: "relief", sources: ["migraineNhs"] },
+      { id: "prevention", sources: ["menstrualMigraine", "migraineNhs"] },
+      { id: "other-causes", sources: ["ironDeficiency", "pmsNhs"] },
+      { id: "when-to-see-a-doctor", sources: ["migraineNhs", "menstrualMigraine"] },
+      { id: "tracking", sources: ["migraineNhs", "mochiFeatures"] },
+    ],
+  },
   {
     id: "ovulation",
     category: "cycle-basics",

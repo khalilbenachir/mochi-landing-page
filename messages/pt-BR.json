@@ -633,7 +633,9 @@
       "ovulationPain": "NHS: dor da ovulação",
       "ovulationGuide": "Cleveland Clinic: ovulação",
       "startingPeriods": "NHS: primeira menstruação",
-      "teenPeriods": "Nemours KidsHealth: tudo sobre a menstruação"
+      "teenPeriods": "Nemours KidsHealth: tudo sobre a menstruação",
+      "migraineNhs": "NHS: enxaqueca",
+      "menstrualMigraine": "Cleveland Clinic: enxaqueca menstrual (cefaleia hormonal)"
     },
     "editorial": {
       "title": "Nossa abordagem editorial",

@@ -1,0 +1,157 @@
+{
+  "title": "Dor de cabeça no período: causas e o que fazer",
+  "description": "Porque surgem as dores de cabeça e a enxaqueca antes ou durante o período, quando começam, quanto tempo duram, o que alivia e quando procurar o médico.",
+  "imageAlt": "Mochi, uma mascote cor-de-rosa, deitada na almofada com um pano fresco na testa, um copo de água e um pequeno calendário ao lado",
+  "intro": "A dor de cabeça do período é uma dor de cabeça ou uma enxaqueca que surge nos dias imediatamente antes da menstruação ou nos primeiros dias dela. A Cleveland Clinic associa-a à descida dos estrogénios antes do período, e o NHS britânico refere que as enxaquecas nesta altura costumam ser mais longas e mais fortes do que noutros momentos. Eis porque acontece, quando costuma começar, o que ajuda durante uma crise e como perceber quando uma dor de cabeça precisa de ser vista por um médico.",
+  "sections": {
+    "what-is-it": {
+      "title": "O que é a enxaqueca menstrual?",
+      "paragraphs": {
+        "first": "Os médicos chamam-lhe enxaqueca menstrual ou cefaleia hormonal. A Cleveland Clinic descreve-a como uma enxaqueca que aparece antes ou durante o período, com uma dor que costuma ficar num só lado da cabeça e que lateja ou pulsa. Pode vir acompanhada de incómodo com a luz, o barulho ou os cheiros, e de náuseas.",
+        "second": "É frequente. Segundo a Cleveland Clinic, pelo menos 60% das pessoas que menstruam e têm enxaqueca dizem que as crises acompanham o ciclo. O NHS inclui o período entre os desencadeadores habituais da enxaqueca. Ainda assim, nem toda a dor de cabeça antes do período é enxaqueca: uma dor mais ligeira e difusa também é um dos sinais clássicos da síndrome pré-menstrual."
+      }
+    },
+    "why": {
+      "title": "Porque é que dói a cabeça durante o período?",
+      "paragraphs": {
+        "first": "A causa principal é a queda dos estrogénios mesmo antes de o período começar. A Cleveland Clinic explica que os estrogénios influenciam a sensibilidade à dor, por isso uma descida brusca torna a dor de cabeça mais provável em quem já tem tendência para ela.",
+        "second": "Nos mesmos dias juntam-se outros fatores: dormir pior, saltar refeições quando não se está bem, o stress e beber pouca água, que o NHS aponta como desencadeadores de enxaqueca. É por isso que a mesma pessoa pode ter uma crise forte num mês e quase nada no seguinte."
+      }
+    },
+    "timing": {
+      "title": "Quando começa a enxaqueca menstrual e quantos dias dura?",
+      "paragraphs": {
+        "first": "Segundo a Cleveland Clinic, a enxaqueca menstrual pode começar até dois dias antes do período e durar até cerca do terceiro dia. O NHS indica que uma crise de enxaqueca dura normalmente entre 4 horas e 3 dias."
+      },
+      "table": {
+        "caption": "Altura habitual da dor de cabeça do período, segundo a Cleveland Clinic e o NHS",
+        "columns": ["Quando", "O que costuma acontecer"],
+        "rows": [
+          ["Até 2 dias antes do período", "Os estrogénios descem e pode começar uma enxaqueca"],
+          ["Do 1.º ao 3.º dia do período", "A altura mais comum da enxaqueca menstrual"],
+          ["Uma crise", "Dura normalmente de 4 horas a 3 dias"],
+          ["Mais tarde ou depois do período", "Menos típico: vale a pena pensar noutras causas"]
+        ]
+      },
+      "note": "O dia 1 é o primeiro dia do período. Registar as dores de cabeça durante dois ou três ciclos é a forma mais simples de perceber o próprio padrão."
+    },
+    "symptoms": {
+      "title": "Como se sente uma dor de cabeça hormonal?",
+      "paragraphs": {
+        "first": "O NHS e a Cleveland Clinic descrevem estes sintomas habituais da enxaqueca à volta do período:"
+      },
+      "items": {
+        "throbbing": "Uma dor que lateja ou pulsa, muitas vezes num lado da cabeça, e que piora com o movimento.",
+        "light": "Incómodo com a luz, o barulho ou os cheiros.",
+        "nausea": "Náuseas ou vómitos.",
+        "early": "Sinais de aviso horas antes da dor, como cansaço, bocejos, vontade de comer, pescoço rígido ou alterações de humor.",
+        "aura": "Em algumas pessoas, primeiro uma aura: linhas em ziguezague, clarões, formigueiro ou dormência que não deve durar mais de uma hora.",
+        "body": "Tonturas, couro cabeludo sensível, cansaço ou dor de barriga."
+      },
+      "after": "Uma dor surda dos dois lados da cabeça, sem náuseas, aproxima-se mais de uma cefaleia de tensão ou da síndrome pré-menstrual. Também conta, e registá-la ajuda da mesma forma."
+    },
+    "relief": {
+      "title": "Como aliviar a dor de cabeça do período",
+      "paragraphs": {
+        "first": "O NHS aconselha tomar um analgésico como o ibuprofeno ou o paracetamol logo que a dor começa, em vez de esperar para ver se piora. Deitar num quarto escuro e sossegado ajuda muitas pessoas, tal como beber água e comer alguma coisa se uma refeição ficou por fazer.",
+        "second": "Se os analgésicos habituais não chegarem, o médico pode receitar triptanos, que se tomam no início da crise, e um medicamento para as náuseas. O NHS desaconselha tomar analgésicos em mais de 2 dias por semana, porque o uso frequente torna as dores de cabeça mais difíceis de controlar."
+      }
+    },
+    "prevention": {
+      "title": "É possível prevenir a dor de cabeça do período?",
+      "paragraphs": {
+        "first": "Muitas vezes, sim. Como esta enxaqueca segue o ciclo, pode ser antecipada. A Cleveland Clinic descreve como uma opção, sempre combinada com o médico, começar um anti-inflamatório dois a três dias antes do período e mantê-lo durante a hemorragia. Para quem toma a pílula, por vezes resulta melhor uma pílula com menos estrogénio ou a toma contínua, sem pausa, porque a pausa também faz descer as hormonas.",
+        "second": "Quando as crises são frequentes, o médico pode propor um tratamento preventivo diário. A Cleveland Clinic refere ainda suplementos como o magnésio e a riboflavina (vitamina B2), que o médico pode recomendar. No dia a dia, as duas fontes voltam aos mesmos hábitos: horários de sono regulares, refeições a horas, exercício e gestão do stress."
+      }
+    },
+    "other-causes": {
+      "title": "Dor de cabeça depois do período: outras causas",
+      "paragraphs": {
+        "first": [
+          "Uma dor de cabeça que surge depois do período, sobretudo depois de um período abundante, pode ter outra causa. O NHS aponta os períodos abundantes como causa frequente de anemia por falta de ferro, cujos sintomas incluem cansaço, falta de ar e dores de cabeça. O nosso artigo sobre o ",
+          {
+            "postId": "fatigue",
+            "label": "cansaço antes e durante o período"
+          },
+          " explica esta ligação."
+        ],
+        "second": [
+          "Uma dor de cabeça mais ligeira na semana antes do período, com inchaço, mamas sensíveis ou desânimo, aponta antes para a ",
+          {
+            "postId": "pms",
+            "label": "síndrome pré-menstrual"
+          },
+          ", que tem as suas próprias formas de alívio."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando procurar o médico por dor de cabeça no período?",
+      "paragraphs": {
+        "first": "Marque consulta com o médico de família se as dores de cabeça se repetem antes ou durante o período, se são fortes, estão a piorar ou mais frequentes, ou se os analgésicos deixaram de resultar. Segundo o NHS e a Cleveland Clinic, procure ajuda urgente perante:"
+      },
+      "items": {
+        "sudden": "Uma dor de cabeça súbita e extremamente forte, por vezes descrita como a pior da vida.",
+        "speech": "Dificuldade em falar, confusão, sonolência ou problemas de memória.",
+        "weakness": "Fraqueza ou dormência de um lado do corpo ou da cara.",
+        "vision": "Perda de visão, visão turva ou dupla.",
+        "fever": "Febre alta com rigidez do pescoço ou manchas na pele.",
+        "long": "Uma crise com mais de 72 horas, ou uma aura com mais de uma hora."
+      },
+      "after": "Uma dor de cabeça depois de uma pancada na cabeça, ou uma convulsão, também é uma urgência. Na gravidez ou pouco depois do parto, qualquer dor de cabeça nova ou forte deve ser vista no próprio dia."
+    },
+    "tracking": {
+      "title": "Como registar a dor de cabeça do período",
+      "paragraphs": {
+        "first": "O NHS recomenda um diário de enxaqueca para identificar os desencadeadores. No Mochi é possível registar uma dor de cabeça em qualquer dia, ao lado dos dias de período, do sono e do humor, e juntar uma nota com o que se tomou e se ajudou. Ao fim de alguns ciclos percebe-se se as dores caem sempre nos mesmos dias e, como o Mochi prevê o próximo período, dá para preparar a semana com antecedência.",
+        "second": [
+          "Levar esse registo à consulta facilita muito o diagnóstico da enxaqueca menstrual. Para outros sintomas à volta do período, veja os nossos artigos sobre as ",
+          {
+            "postId": "cramps",
+            "label": "dores menstruais"
+          },
+          " e as ",
+          {
+            "postId": "moods",
+            "label": "mudanças de humor ao longo do ciclo"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "stop": {
+      "question": "Enxaqueca menstrual: como aliviar?",
+      "answer": "Tomar ibuprofeno ou paracetamol logo no início, beber um copo de água e deitar num sítio escuro e sossegado. Se isto não chegar mês após mês, vale a pena perguntar ao médico pelos triptanos."
+    },
+    "how-long": {
+      "question": "A enxaqueca menstrual dura quantos dias?",
+      "answer": "Uma crise dura normalmente de 4 horas a 3 dias. Pode surgir desde cerca de 2 dias antes do período até ao 3.º dia de hemorragia."
+    },
+    "symptoms": {
+      "question": "Quais são os sintomas da enxaqueca menstrual?",
+      "answer": "Dor que lateja num lado da cabeça e piora com o movimento, náuseas e incómodo com a luz ou o barulho, à volta do início do período. Algumas pessoas têm aura antes."
+    },
+    "ovulation": {
+      "question": "É normal ter dores de cabeça durante a ovulação?",
+      "answer": "Pode acontecer a algumas pessoas. Registar os dias ajuda a perceber se a dor aparece a meio do ciclo, antes do período ou nas duas alturas, e é útil levar esse registo ao médico."
+    },
+    "painkiller": {
+      "question": "O que tomar para a dor de cabeça da menstruação?",
+      "answer": "O NHS refere o ibuprofeno e o paracetamol. O ibuprofeno alivia também as dores menstruais, o que ajuda quando há as duas. Seguir o folheto e perguntar na farmácia em caso de asma ou problemas de estômago."
+    },
+    "pill": {
+      "question": "É normal ter enxaqueca durante a pausa da pílula?",
+      "answer": "Sim, os dias sem hormonas fazem descer os estrogénios, como antes de um período natural. O médico pode propor uma pílula com menos estrogénio ou a toma contínua, sem pausa."
+    },
+    "menopause": {
+      "question": "As enxaquecas pioram ou melhoram na menopausa?",
+      "answer": "O NHS refere que a enxaqueca melhora muitas vezes depois da menopausa. Se as crises mudarem de padrão nos anos antes dela, vale a pena falar com o médico de família."
+    },
+    "pregnancy": {
+      "question": "Dor de cabeça antes da menstruação pode ser gravidez?",
+      "answer": "As dores de cabeça são comuns antes do período e no início da gravidez, por isso não permitem distinguir os dois. Se o período estiver atrasado, só um teste de gravidez responde."
+    }
+  }
+}

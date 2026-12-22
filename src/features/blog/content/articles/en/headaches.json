@@ -1,0 +1,145 @@
+{
+  "title": "Period headaches: why they happen and what helps",
+  "description": "Why headaches and migraines come before or during your period, when they start, how long they last, what eases them and the warning signs to get checked.",
+  "imageAlt": "Mochi, a pink mascot, resting on its cushion with a cool cloth on its forehead, a glass of water and a small calendar beside it",
+  "intro": "A period headache is a headache or migraine that comes in the days just before your period or during its first days. Cleveland Clinic links it to the drop in oestrogen before a period, and the NHS notes that migraines around a period are often longer and more severe than at other times. Here is why it happens, when it tends to start, what helps during an attack and how to tell when a headache needs a doctor.",
+  "sections": {
+    "what-is-it": {
+      "title": "What is a period headache?",
+      "paragraphs": {
+        "first": "Doctors usually call it a menstrual migraine or a hormone headache. Cleveland Clinic describes it as a migraine that happens before or during your period, with pain that is often on one side of the head and pulsing or throbbing. It can come with sensitivity to light, sound or smells, and with nausea.",
+        "second": "It is common. According to Cleveland Clinic, at least 60% of people who have periods and get migraines say their attacks are linked to their cycle. The NHS lists having your period among the usual migraine triggers. Not every headache before a period is a migraine, though: a milder, dull headache is also one of the classic signs of PMS."
+      }
+    },
+    "why": {
+      "title": "Why do you get headaches on your period?",
+      "paragraphs": {
+        "first": "The main cause is the fall in oestrogen just before a period starts. Cleveland Clinic explains that oestrogen affects how sensitive you are to pain, so a sharp drop makes a headache more likely in people who are prone to them.",
+        "second": "Other things can add up in the same days: poorer sleep, skipped meals when you feel unwell, stress and dehydration are all listed by the NHS as migraine triggers. That is why the same person can have a bad attack one month and barely notice the next."
+      }
+    },
+    "timing": {
+      "title": "When does a period headache start and how long does it last?",
+      "paragraphs": {
+        "first": "Cleveland Clinic says a menstrual migraine can start up to two days before your period and last about three days into it. The NHS says a single migraine attack usually lasts between 4 hours and 3 days."
+      },
+      "table": {
+        "caption": "Typical timing of period headaches, based on Cleveland Clinic and the NHS",
+        "columns": ["When", "What tends to happen"],
+        "rows": [
+          ["Up to 2 days before your period", "Oestrogen falls and a migraine can begin"],
+          ["Days 1 to 3 of your period", "The most common window for a menstrual migraine"],
+          ["One attack", "Usually lasts 4 hours to 3 days"],
+          ["Later in or after your period", "Less typical, so other causes are worth a look"]
+        ]
+      },
+      "note": "Day 1 is the first day of your period. A diary over two or three cycles is the simplest way to see your own pattern."
+    },
+    "symptoms": {
+      "title": "What does a period headache feel like?",
+      "paragraphs": {
+        "first": "The NHS and Cleveland Clinic describe these common symptoms of a migraine around your period:"
+      },
+      "items": {
+        "throbbing": "A throbbing or pulsing pain, often on one side of the head, that gets worse when you move.",
+        "light": "Sensitivity to light, noise or smells.",
+        "nausea": "Feeling sick or being sick.",
+        "early": "Warning signs hours before the pain, such as tiredness, yawning, food cravings, a stiff neck or mood changes.",
+        "aura": "In some people, an aura first: zigzag lines, flashing lights, pins and needles or numbness that should not last more than an hour.",
+        "body": "Dizziness, a tender scalp, tiredness or tummy pain."
+      },
+      "after": "A dull ache across both sides of the head without nausea is more likely a tension-type or PMS headache. It still counts, and the same diary helps."
+    },
+    "relief": {
+      "title": "How to get rid of a period headache",
+      "paragraphs": {
+        "first": "The NHS advises taking a painkiller such as ibuprofen or paracetamol as soon as the headache starts, rather than waiting to see if it gets worse. Lying down in a dark, quiet room helps many people, and so does drinking water and eating something if you have skipped a meal.",
+        "second": "If ordinary painkillers do not work, a doctor can prescribe triptans, which are taken at the start of an attack, and anti-sickness medicine for nausea. The NHS warns against taking painkillers on more than 2 days a week, because frequent use can make headaches harder to control."
+      }
+    },
+    "prevention": {
+      "title": "Can you prevent period headaches?",
+      "paragraphs": {
+        "first": "Yes, often. Because these migraines follow your cycle, they can be planned for. Cleveland Clinic describes a short course of an anti-inflammatory painkiller, started two to three days before the period and continued through it, as one option to agree with a doctor. Some people who use the pill do better with a lower-oestrogen pill or by taking it without a break, since the hormone-free week can itself trigger attacks.",
+        "second": "For people with frequent attacks, doctors can suggest daily preventive medicine. Cleveland Clinic also lists supplements such as magnesium and riboflavin (vitamin B2) that a doctor may recommend. Day to day, regular sleep, regular meals, exercise and managing stress are the habits both sources come back to."
+      }
+    },
+    "other-causes": {
+      "title": "Headache after your period: other causes",
+      "paragraphs": {
+        "first": [
+          "A headache that comes after your period, especially after a heavy one, may have a different cause. The NHS names heavy periods as a common cause of iron deficiency anaemia, whose symptoms include tiredness, breathlessness and headaches. Our guide to ",
+          { "postId": "fatigue", "label": "feeling tired before and during your period" },
+          " explains the link."
+        ],
+        "second": [
+          "A milder headache in the week before your period, together with bloating, tender breasts or low mood, points to ",
+          { "postId": "pms", "label": "PMS" },
+          ", which has its own set of things that help."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "When to see a doctor about a period headache",
+      "paragraphs": {
+        "first": "See a GP if your headaches regularly happen before or during your period, if they are severe, getting worse or more frequent, or if painkillers stop working. Get urgent medical help if you have any of these, according to the NHS and Cleveland Clinic:"
+      },
+      "items": {
+        "sudden": "A sudden, extremely painful headache, sometimes described as the worst headache of your life.",
+        "speech": "Problems speaking, confusion, drowsiness or memory problems.",
+        "weakness": "Weakness or numbness on one side of the body or face.",
+        "vision": "Loss of vision, or blurred or double vision.",
+        "fever": "A high temperature with a stiff neck or a rash.",
+        "long": "An attack lasting more than 72 hours, or an aura lasting more than an hour."
+      },
+      "after": "A headache after a head injury, or a seizure, also needs emergency care. If you are pregnant or have recently given birth, get any new or severe headache checked the same day."
+    },
+    "tracking": {
+      "title": "How to track period headaches",
+      "paragraphs": {
+        "first": "The NHS recommends a migraine diary to spot your triggers. In Mochi you can log a headache on any day, alongside your period days, sleep and mood, and add a note about what you took and whether it helped. After a few cycles you can see whether your headaches cluster in the same days, and because Mochi predicts your next period you can get ready before the window opens.",
+        "second": [
+          "Bring that record to your appointment: it makes a menstrual migraine much easier to diagnose. For other symptoms around your period, see our guides to ",
+          { "postId": "cramps", "label": "period cramps" },
+          " and ",
+          { "postId": "moods", "label": "mood changes across the cycle" },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "stop": {
+      "question": "How do I stop a period headache quickly?",
+      "answer": "Take ibuprofen or paracetamol as soon as it starts, drink some water and lie down in a dark, quiet room. If this is not enough month after month, ask a doctor about triptans."
+    },
+    "feel": {
+      "question": "What does a hormonal headache feel like?",
+      "answer": "Usually a throbbing pain on one side of the head that is worse when you move, often with nausea and sensitivity to light or sound. It arrives around the start of your period."
+    },
+    "how-long": {
+      "question": "How long do period headaches last?",
+      "answer": "One attack usually lasts between 4 hours and 3 days. The days when they can happen run from about 2 days before your period to day 3 of it."
+    },
+    "estrogen": {
+      "question": "Are headaches linked to low oestrogen?",
+      "answer": "Yes. The drop in oestrogen just before a period is the main trigger for menstrual migraine, because oestrogen affects how sensitive you are to pain."
+    },
+    "painkiller": {
+      "question": "Is ibuprofen or paracetamol better for a period headache?",
+      "answer": "Both are options the NHS suggests. Ibuprofen also eases period cramps, which helps if you have both. Follow the leaflet, and ask a pharmacist if you have asthma or stomach problems."
+    },
+    "pill": {
+      "question": "Why do I get migraines in my pill break?",
+      "answer": "The hormone-free days cause a drop in oestrogen, much like before a natural period. A doctor may suggest a lower-oestrogen pill or taking it without the break."
+    },
+    "after": {
+      "question": "Why do I get a headache after my period?",
+      "answer": "Menstrual migraine usually eases by day 3. A headache after a heavy period can be a sign of low iron, so mention it to a GP, especially if you also feel tired or breathless."
+    },
+    "pregnancy": {
+      "question": "Can a headache before my period be a sign of pregnancy?",
+      "answer": "Headaches are common both before a period and in early pregnancy, so they cannot tell the two apart. If your period is late, a pregnancy test is the only way to know."
+    }
+  }
+}

@@ -633,7 +633,9 @@
       "ovulationPain": "NHS : douleur d'ovulation",
       "ovulationGuide": "Cleveland Clinic : l'ovulation",
       "startingPeriods": "NHS : premières règles",
-      "teenPeriods": "Nemours KidsHealth : tout sur les règles"
+      "teenPeriods": "Nemours KidsHealth : tout sur les règles",
+      "migraineNhs": "NHS : migraine",
+      "menstrualMigraine": "Cleveland Clinic : migraines menstruelles (céphalées hormonales)"
     },
     "editorial": {
       "title": "Notre démarche éditoriale",

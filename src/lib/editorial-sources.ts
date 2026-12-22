@@ -71,6 +71,8 @@ export const EDITORIAL_SOURCE_URLS = {
   ovulationGuide: "https://my.clevelandclinic.org/health/articles/23439-ovulation",
   startingPeriods: "https://www.nhs.uk/conditions/periods/starting-periods/",
   teenPeriods: "https://www.nemours.org/kidshealth/teens/articles/menstruation.html",
+  migraineNhs: "https://www.nhs.uk/conditions/migraine/",
+  menstrualMigraine: "https://my.clevelandclinic.org/health/diseases/8260-menstrual-migraines-hormone-headaches",
 } as const;
 
 export type EditorialSourceId = keyof typeof EDITORIAL_SOURCE_URLS;
