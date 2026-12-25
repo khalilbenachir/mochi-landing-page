@@ -28,7 +28,8 @@ export type BlogPostId =
   | "exercise"
   | "ovulation"
   | "firstPeriodGuide"
-  | "headaches";
+  | "headaches"
+  | "bloodColour";
 export type BlogCategory = "cycle-basics" | "period-care" | "symptoms-moods" | "privacy" | "using-mochi";
 
 export const BLOG_CATEGORIES: readonly BlogCategory[] = ["cycle-basics", "period-care", "symptoms-moods", "privacy", "using-mochi"];
@@ -58,6 +59,25 @@ export type BlogPost = {
 
 /** Catalog order breaks ties between posts released on the same day. */
 const CATALOG: readonly BlogPost[] = [
+  {
+    id: "bloodColour",
+    category: "period-care",
+    slug: "period-blood-color",
+    image: "/blog-art/period-blood-colour-mochi.webp",
+    tone: "bg-blog-pink",
+    publishedAt: "2026-12-25",
+    sections: [
+      { id: "normal", sources: ["bupaPeriodColour", "periodBlood"] },
+      { id: "colours", sources: ["periodBlood", "bupaPeriodColour"] },
+      { id: "why-changes", sources: ["periodBlood", "bupaPeriodColour"] },
+      { id: "brown", sources: ["periodBlood", "bupaPeriodColour"] },
+      { id: "concerns", sources: ["bupaPeriodColour", "bacterialVaginosis", "vaginalDischarge"] },
+      { id: "pregnancy", sources: ["pregnancySigns", "pregnancyTests"] },
+      { id: "texture", sources: ["periodBlood", "bupaPeriodColour", "clotsGuide"] },
+      { id: "when-to-see-a-doctor", sources: ["periodBlood", "bupaPeriodColour", "heavyPeriods"] },
+      { id: "tracking", sources: ["mochiFeatures"] },
+    ],
+  },
   {
     id: "headaches",
     category: "symptoms-moods",

@@ -635,7 +635,9 @@
       "startingPeriods": "NHS: Starting your periods",
       "teenPeriods": "Nemours KidsHealth: All about periods",
       "migraineNhs": "NHS: Migraine",
-      "menstrualMigraine": "Cleveland Clinic: Menstrual migraines (hormone headaches)"
+      "menstrualMigraine": "Cleveland Clinic: Menstrual migraines (hormone headaches)",
+      "bupaPeriodColour": "Bupa: Understanding period blood colour",
+      "bacterialVaginosis": "NHS: Bacterial vaginosis"
     },
     "editorial": {
       "title": "Our editorial approach",

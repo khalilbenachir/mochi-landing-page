@@ -1,0 +1,159 @@
+{
+  "title": "Farbe des Periodenbluts: Was jede Farbe bedeutet",
+  "description": "Was rosa, hellrotes, dunkelrotes, braunes, schwarzes, oranges und graues Periodenblut meist bedeutet, warum sich die Farbe ändert und wann du zum Arzt gehst.",
+  "imageAlt": "Mochi, ein rosa Maskottchen, hält eine kleine Karte mit vier Farbpunkten von Hellrosa bis Braun, daneben eine kleine Lupe",
+  "intro": "Periodenblut kann rosa, hellrot, dunkelrot, braun oder fast schwarz sein, und all das ist meist normal. Die Farbe hängt vor allem davon ab, wie lange das Blut gebraucht hat, um den Körper zu verlassen. Eine Gynäkologin der Cleveland Clinic sagt, dass Ärztinnen und Ärzte sich selten allein wegen der Farbe Sorgen machen. Grau, oder Orange mit Juckreiz oder starkem Geruch, ist etwas anderes und sollte abgeklärt werden. Hier erfährst du, was jede Farbe bedeutet, warum sie sich während der Periode ändert und welche Anzeichen wichtiger sind als die Farbe.",
+  "sections": {
+    "normal": {
+      "title": "Wie sieht eine gesunde Periodenblutung aus?",
+      "paragraphs": {
+        "first": "Die eine gesunde Farbe gibt es nicht. Der britische Gesundheitsanbieter Bupa schreibt, dass normales Periodenblut rot, rosa, braun oder schwarz sein kann, je nachdem, wie stark die Blutung ist, an welchem Tag der Periode du bist und wie lange das Blut im Körper war. Die meisten sehen mehrere dieser Farben in derselben Periode.",
+        "second": "Die Cleveland Clinic zitiert eine ihrer Gynäkologinnen: Die Farbe des Periodenbluts bereitet Ärztinnen und Ärzten nur selten Sorgen. Worauf sie stattdessen schauen, ist, wie viel du blutest, wie lange die Periode dauert, wie regelmäßig sie kommt und ob du zwischen den Perioden blutest."
+      }
+    },
+    "colours": {
+      "title": "Periodenblut-Farben und ihre Bedeutung",
+      "paragraphs": {
+        "first": "Diese Tabelle fasst zusammen, was Cleveland Clinic und Bupa zu jeder Farbe sagen."
+      },
+      "table": {
+        "caption": "Farben des Periodenbluts und was sie meist bedeuten, nach Cleveland Clinic und Bupa",
+        "columns": ["Farbe", "Was sie meist bedeutet"],
+        "rows": [
+          ["Rosa", "Frisches Blut mit Ausfluss vermischt, oft ganz am Anfang oder bei sehr schwacher Blutung"],
+          ["Hellrot", "Frisches Blut, das schnell abfließt, typisch für die ersten Tage"],
+          ["Dunkelrot", "Älteres Blut, das langsamer abfließt, oft nach den ersten Tagen"],
+          ["Braun", "Altes, oxidiertes Blut, häufig an den letzten Tagen"],
+          ["Schwarz", "Sehr altes, oxidiertes Blut, oft am Ende der Periode"],
+          ["Orange", "Blut mit Ausfluss vermischt, oder eine Infektion bei Juckreiz oder Geruch"],
+          ["Grau", "Keine normale Periodenfarbe: mögliche Infektion, ärztlich abklären"]
+        ]
+      },
+      "note": "Ein Farbwechsel allein ist selten ein Problem. Sieh ihn immer zusammen mit Blutungsstärke, Schmerzen und Geruch."
+    },
+    "why-changes": {
+      "title": "Warum ändert sich die Farbe des Periodenbluts?",
+      "paragraphs": {
+        "first": "Blut wird dunkler, wenn es mit Sauerstoff in Kontakt kommt. Ist die Blutung stark, meist an den ersten Tagen, fließt das Blut schnell ab und bleibt hellrot. Lässt die Blutung nach, bleibt es länger in Gebärmutter und Scheide, oxidiert und wird dunkelrot, dann braun oder sogar schwarz.",
+        "second": "Außerdem vermischt sich Blut mit Scheidenausfluss. Deshalb kann es am Anfang rosa und am Ende rostig orangebraun aussehen. Dieselbe Periode kann also innerhalb weniger Tage von Rosa über Rot zu Braun wechseln, und das ist ein normales Muster."
+      }
+    },
+    "brown": {
+      "title": "Ist es schlimm, wenn die Periode braun ist?",
+      "paragraphs": {
+        "first": "Meist nicht. Laut Cleveland Clinic tritt braunes Blut typischerweise an den letzten Tagen der Periode auf, wenn älteres, oxidiertes Blut abgeht. Bupa ergänzt, dass es in der Regel kein Grund zur Sorge ist.",
+        "second": [
+          "Eine Periode, die nur braun und sehr schwach ist, oder braune Schmierblutungen zu anderen Zeiten im Zyklus solltest du notieren. Kommt das öfter vor oder hast du dabei Schmerzen, sprich mit deiner Frauenärztin oder deinem Frauenarzt. Unser Ratgeber zu ",
+          {
+            "postId": "spotting",
+            "label": "Schmierblutungen vor der Periode"
+          },
+          " erklärt die häufigen Gründe."
+        ]
+      }
+    },
+    "concerns": {
+      "title": "Welche Periodenfarbe ist nicht normal?",
+      "paragraphs": {
+        "first": "Vor allem Grau. Bupa schreibt, dass graues oder weißliches Periodenblut ein Grund für einen Arztbesuch ist, weil es auf eine Infektion wie eine bakterielle Vaginose hindeuten kann. Der NHS beschreibt die bakterielle Vaginose mit dünnem, wässrigem, grauweißem Ausfluss und starkem Fischgeruch. Sie ist meist nicht gefährlich und wird mit Antibiotika behandelt.",
+        "second": "Orange allein bedeutet meist nur, dass sich Blut mit Ausfluss vermischt hat. Bupa rät zum Arztbesuch, wenn oranges oder rosa Blut mit Juckreiz, ungewohntem Geruch oder Beschwerden einhergeht. In der Schwangerschaft solltest du grauen Ausfluss oder jede Blutung deiner Hebamme oder Frauenärztin melden."
+      }
+    },
+    "pregnancy": {
+      "title": "Farbe des Periodenbluts und Schwangerschaft",
+      "paragraphs": {
+        "first": "An der Farbe deiner Periode lässt sich nicht erkennen, ob du schwanger bist. Der NHS schreibt, dass manche eine Einnistungsblutung haben: eine Blutung wie eine sehr schwache Periode, mit etwas Schmierblutung oder nur wenig Blut, etwa um den Zeitpunkt, an dem die Periode fällig wäre.",
+        "second": [
+          "Ist deine Blutung viel schwächer oder kürzer als sonst und könntest du schwanger sein, bringt nur ein Schwangerschaftstest Gewissheit. Eine Blutung, wenn du schon weißt, dass du schwanger bist, sollte immer abgeklärt werden. Zum richtigen Zeitpunkt lies unseren Ratgeber zur ",
+          {
+            "postId": "latePeriod",
+            "label": "ausbleibenden Periode"
+          },
+          "."
+        ]
+      }
+    },
+    "texture": {
+      "title": "Konsistenz, Klumpen und Menge sind wichtiger als die Farbe",
+      "paragraphs": {
+        "first": "Dunkelrotes Blut kann dicker sein und kleine Klumpen enthalten, was laut Cleveland Clinic meist harmlos ist. Bupa merkt an, dass schwarzes Blut manchmal krümelig aussehen kann, ähnlich wie Kaffeesatz.",
+        "second": [
+          "Worauf Ärztinnen und Ärzte achten, ist die Menge. Die Cleveland Clinic rät zur Abklärung, wenn Klumpen etwa 2,5 cm groß oder größer sind oder du zwei Stunden lang jede Stunde eine Binde oder einen Tampon durchblutest. Mehr dazu in unseren Ratgebern zu ",
+          {
+            "postId": "clots",
+            "label": "Blutklumpen in der Periode"
+          },
+          " und zum ",
+          {
+            "postId": "bloodLoss",
+            "label": "Blutverlust während der Periode"
+          },
+          "."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Wann du zur Ärztin oder zum Arzt solltest",
+      "paragraphs": {
+        "first": "Cleveland Clinic und Bupa raten zu einem Termin, wenn du Folgendes bemerkst:"
+      },
+      "items": {
+        "grey": "Graues oder weißliches Periodenblut.",
+        "smell": "Oranges oder rosa Blut mit Juckreiz, Brennen oder ungewohntem Geruch.",
+        "clots": "Klumpen von etwa 2,5 cm oder größer, oder neue Klumpen, obwohl du nie welche hattest.",
+        "heavy": "Zwei Stunden lang jede Stunde eine durchgeblutete Binde oder ein Tampon, oder Blut, das durch die Kleidung geht.",
+        "long": "Eine Periode, die länger als eine Woche dauert, oder Zyklen, die viel kürzer oder länger sind als sonst.",
+        "between": "Blutungen zwischen den Perioden, nach dem Sex oder nach den Wechseljahren."
+      },
+      "after": "Wenn du schwanger bist und blutest, oder bei starker Blutung mit Schwindel oder heftigen Schmerzen, such sofort ärztliche Hilfe."
+    },
+    "tracking": {
+      "title": "Veränderungen im Blick behalten",
+      "paragraphs": {
+        "first": "Die Farbe sagt über mehrere Perioden mehr aus als an einem einzelnen Tag. In Mochi trägst du jeden Tag deine Blutungsstärke ein, von Schmierblutung bis stark, dazu Ausfluss und Symptome, und kannst eine Notiz hinzufügen, wenn Farbe oder Konsistenz ungewohnt aussehen. So siehst du schnell, ob die braunen Tage immer am Ende kommen oder ob sich etwas verändert hat.",
+        "second": [
+          "Musst du in die Praxis, beantworten diese Einträge die Fragen, die dort gestellt werden. Was zwischen den Perioden normal ist, erklärt unser Ratgeber zu ",
+          {
+            "postId": "discharge",
+            "label": "Ausfluss vor der Periode"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "not-normal": {
+      "question": "Welche Periodenfarbe ist nicht normal?",
+      "answer": "Grau, oder Orange und Rosa mit Juckreiz oder starkem Geruch, kann auf eine Infektion hindeuten und sollte abgeklärt werden. Rot, Dunkelrot, Braun und Schwarz sind meist normal."
+    },
+    "healthy": {
+      "question": "Wie sieht eine gesunde Periodenblutung aus?",
+      "answer": "Meist beginnt sie rosa oder hellrot, wird an den mittleren Tagen dunkelrot und endet braun. Wichtiger als die Farbe sind Menge, Dauer und Regelmäßigkeit."
+    },
+    "brown-weak": {
+      "question": "Periode braun und schwach: Ist das normal?",
+      "answer": "Braun ist altes Blut, eine schwache braune Periode ist daher oft harmlos. Passiert das jeden Monat oder hast du Schmerzen, sprich es in der Praxis an."
+    },
+    "dark": {
+      "question": "Was bedeutet dunkles Blut bei der Periode?",
+      "answer": "Dunkelrotes bis schwarzes Blut ist älteres Blut, das langsamer abgeflossen ist. Es kommt meist nach den ersten Tagen oder am Ende und ist in der Regel kein Grund zur Sorge."
+    },
+    "bright-red": {
+      "question": "Hellrotes Blut bei der Periode: Ist das normal?",
+      "answer": "Hellrot ist frisches Blut und an den ersten Tagen typisch. Durchblutest du jede Stunde eine Binde oder wird dir schwindelig, lass das abklären."
+    },
+    "pink": {
+      "question": "Warum ist mein Periodenblut rosa?",
+      "answer": "Rosa ist meist frisches Blut, das sich mit Ausfluss vermischt, oft am Anfang oder an schwachen Tagen. Rosa Blutungen zwischen den Perioden sollten ärztlich abgeklärt werden."
+    },
+    "pregnant": {
+      "question": "Welche Farbe hat die Blutung in der Frühschwangerschaft?",
+      "answer": "In der Schwangerschaft gibt es keine Periode, manche haben aber eine schwache Einnistungsblutung um den erwarteten Termin. Die Farbe verrät nichts, ein Test schon."
+    },
+    "menopause": {
+      "question": "Ändert sich die Periodenfarbe in den Wechseljahren?",
+      "answer": "Vor den Wechseljahren werden Zyklen oft unregelmäßiger, mit schwächeren oder stärkeren Blutungen und damit wechselnden Farben. Jede Blutung nach den Wechseljahren gehört ärztlich abgeklärt."
+    }
+  }
+}

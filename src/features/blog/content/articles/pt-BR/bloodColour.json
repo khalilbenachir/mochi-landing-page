@@ -1,0 +1,144 @@
+{
+  "title": "Cor da menstruação: o que cada tom quer dizer",
+  "description": "O que costuma significar a menstruação rosa, vermelho vivo, vermelho escuro, marrom, preta, laranja ou cinza, por que a cor muda e quando procurar um médico.",
+  "imageAlt": "Mochi, uma mascote rosa, segurando um cartão com quatro bolinhas de cor, do rosa claro ao marrom, ao lado de uma pequena lupa",
+  "intro": "O sangue da menstruação pode ser rosa, vermelho vivo, vermelho escuro, marrom ou quase preto, e todas essas cores costumam ser normais. O tom depende principalmente de quanto tempo o sangue levou para sair do corpo. Uma ginecologista da Cleveland Clinic diz que os médicos raramente se preocupam só com a cor. Cinza, ou laranja com coceira ou cheiro forte, é outra história e vale avaliar. Veja o que cada tom quer dizer, por que ele muda durante a menstruação e quais sinais importam mais do que a cor.",
+  "sections": {
+    "normal": {
+      "title": "Qual a cor normal da menstruação?",
+      "paragraphs": {
+        "first": "Não existe uma única cor saudável. A Bupa, uma empresa de saúde britânica, diz que o sangue da menstruação normal pode ser vermelho, rosa, marrom ou preto, dependendo de quanto você sangra, do dia da menstruação e de quanto tempo o sangue ficou no corpo. A maioria das pessoas vê vários desses tons na mesma menstruação.",
+        "second": "A Cleveland Clinic cita uma de suas ginecologistas: a cor do sangue menstrual raramente preocupa os médicos. O que eles olham é quanto você sangra, quanto tempo a menstruação dura, se ela é regular e se há sangramento entre uma menstruação e outra."
+      }
+    },
+    "colours": {
+      "title": "Cores da menstruação e o que significam",
+      "paragraphs": {
+        "first": "Esta tabela resume o que a Cleveland Clinic e a Bupa dizem sobre cada cor."
+      },
+      "table": {
+        "caption": "Cores do sangue menstrual e o que costumam significar, segundo a Cleveland Clinic e a Bupa",
+        "columns": ["Cor", "O que costuma significar"],
+        "rows": [
+          ["Rosa", "Sangue fresco misturado com corrimento, muitas vezes bem no começo ou com fluxo muito leve"],
+          ["Vermelho vivo", "Sangue fresco saindo rápido, comum nos primeiros dias"],
+          ["Vermelho escuro", "Sangue mais antigo saindo devagar, muitas vezes depois dos primeiros dias"],
+          ["Marrom", "Sangue antigo e oxidado, comum nos últimos dias"],
+          ["Preto", "Sangue muito antigo e oxidado, muitas vezes no fim da menstruação"],
+          ["Laranja", "Sangue misturado com corrimento, ou infecção se houver coceira ou cheiro"],
+          ["Cinza", "Não é uma cor normal de menstruação: possível infecção, procure um médico"]
+        ]
+      },
+      "note": "Uma mudança de cor sozinha raramente é um problema. Olhe junto com o volume do fluxo, a dor e o cheiro."
+    },
+    "why-changes": {
+      "title": "Por que a cor da menstruação muda?",
+      "paragraphs": {
+        "first": "O sangue escurece em contato com o oxigênio. Quando o fluxo é intenso, geralmente nos primeiros dias, o sangue sai rápido e continua vermelho vivo. Quando o fluxo diminui, ele fica mais tempo no útero e na vagina, oxida e fica vermelho escuro, depois marrom ou até preto.",
+        "second": "O sangue também se mistura com o corrimento vaginal, por isso pode parecer rosado no começo ou laranja amarronzado no fim. A mesma menstruação pode ir do rosa ao vermelho e ao marrom em poucos dias, e esse é um padrão normal."
+      }
+    },
+    "brown": {
+      "title": "Menstruação marrom: o que significa?",
+      "paragraphs": {
+        "first": "Na maioria das vezes, é normal. A Cleveland Clinic explica que o sangue marrom costuma aparecer nos últimos dias da menstruação, quando sai sangue mais antigo e oxidado. A Bupa acrescenta que normalmente não é motivo de preocupação.",
+        "second": [
+          "Uma menstruação só marrom e bem fraca, ou manchas marrons em outros momentos do ciclo, vale anotar. Se isso se repete ou vem com dor, fale com o médico. Nosso guia sobre ",
+          { "postId": "spotting", "label": "escape antes da menstruação" },
+          " explica as causas mais comuns."
+        ]
+      }
+    },
+    "concerns": {
+      "title": "Qual cor da menstruação deve preocupar?",
+      "paragraphs": {
+        "first": "Principalmente o cinza. A Bupa diz que sangue menstrual cinza ou esbranquiçado é motivo para ir ao médico, porque pode indicar uma infecção como a vaginose bacteriana. O NHS descreve a vaginose bacteriana com corrimento fino, aguado, branco acinzentado e com cheiro forte de peixe. Ela não costuma ser grave e é tratada com antibióticos.",
+        "second": "Laranja sozinho geralmente é só sangue misturado com corrimento. A Bupa recomenda procurar um médico se o sangue laranja ou rosa vier com coceira, cheiro diferente ou desconforto. Na gravidez, qualquer corrimento cinza ou sangramento deve ser informado ao seu obstetra."
+      }
+    },
+    "pregnancy": {
+      "title": "Cor da menstruação e gravidez",
+      "paragraphs": {
+        "first": "A cor da menstruação não mostra se você está grávida. O NHS explica que algumas pessoas têm sangramento de nidação, parecido com uma menstruação bem leve, com um pouco de escape ou pouquíssimo sangue, perto da data em que a menstruação viria.",
+        "second": [
+          "Se o sangramento estiver bem mais leve ou mais curto que o normal e houver chance de gravidez, só um teste de gravidez responde. Sangramento quando você já sabe que está grávida sempre deve ser avaliado. Para saber quando testar, veja nosso guia sobre ",
+          { "postId": "latePeriod", "label": "menstruação atrasada" },
+          "."
+        ]
+      }
+    },
+    "texture": {
+      "title": "Textura, coágulos e volume importam mais do que a cor",
+      "paragraphs": {
+        "first": "O sangue vermelho escuro pode ser mais grosso e ter pequenos coágulos, o que segundo a Cleveland Clinic geralmente não preocupa. A Bupa observa que o sangue preto às vezes parece granulado, como borra de café.",
+        "second": [
+          "O que os médicos olham é a quantidade. A Cleveland Clinic recomenda avaliação se você eliminar coágulos de cerca de 2,5 cm ou maiores, ou encharcar um absorvente ou um tampão a cada hora por duas horas ou mais. Nossos guias sobre ",
+          { "postId": "clots", "label": "coágulos na menstruação" },
+          " e sobre ",
+          { "postId": "bloodLoss", "label": "quanto sangue se perde" },
+          " explicam melhor."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quando procurar um médico",
+      "paragraphs": {
+        "first": "A Cleveland Clinic e a Bupa recomendam marcar uma consulta se você notar:"
+      },
+      "items": {
+        "grey": "Sangue menstrual cinza ou esbranquiçado.",
+        "smell": "Sangue laranja ou rosa com coceira, ardor ou cheiro diferente.",
+        "clots": "Coágulos de cerca de 2,5 cm ou maiores, ou coágulos novos quando você nunca teve.",
+        "heavy": "Encharcar um absorvente ou tampão a cada hora por duas horas, ou vazar na roupa.",
+        "long": "Menstruação que dura mais de uma semana, ou ciclos muito mais curtos ou longos que o normal.",
+        "between": "Sangramento entre as menstruações, depois da relação sexual ou depois da menopausa."
+      },
+      "after": "Se você estiver grávida e sangrar, ou tiver sangramento intenso com tontura ou dor forte, procure atendimento na hora."
+    },
+    "tracking": {
+      "title": "Como acompanhar as mudanças",
+      "paragraphs": {
+        "first": "A cor diz mais ao longo de várias menstruações do que num único dia. No Mochi você registra o fluxo de cada dia, do escape ao intenso, junto com corrimento e sintomas, e pode acrescentar uma nota quando a cor ou a textura parecerem diferentes. Assim fica fácil ver se os dias marrons vêm sempre no fim ou se algo novo começou.",
+        "second": [
+          "Se precisar ir ao médico, esse registro responde às perguntas que ele vai fazer. Para entender o que é normal entre uma menstruação e outra, leia nosso guia sobre ",
+          { "postId": "discharge", "label": "corrimento antes da menstruação" },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "worry": {
+      "question": "Qual cor da menstruação devo me preocupar?",
+      "answer": "Cinza, ou laranja ou rosa com coceira ou cheiro forte, pode indicar infecção e vale uma consulta. Vermelho, vermelho escuro, marrom e preto costumam ser normais."
+    },
+    "first-day": {
+      "question": "Qual a cor da menstruação no primeiro dia?",
+      "answer": "Costuma ser rosa ou vermelho vivo, porque o sangue é fresco e sai rápido. Algumas pessoas começam com um pouco de marrom, que é sangue antigo, e isso também é normal."
+    },
+    "brown": {
+      "question": "Cor da menstruação marrom: o que significa?",
+      "answer": "Marrom é sangue mais antigo e oxidado, comum no fim da menstruação. Se a menstruação inteira for só marrom e bem fraca, mês após mês, fale com o médico."
+    },
+    "bright-red": {
+      "question": "Menstruação vermelho vivo é normal?",
+      "answer": "Sim, é sangue fresco e é comum nos primeiros dias. Se você encharca um absorvente a cada hora ou sente tontura, procure um médico."
+    },
+    "pink": {
+      "question": "Por que a menstruação está rosa?",
+      "answer": "Rosa costuma ser sangue fresco misturado com corrimento, no começo ou em dias de fluxo leve. Sangramento rosa entre as menstruações deve ser avaliado por um médico."
+    },
+    "false-period": {
+      "question": "Qual a cor da falsa menstruação na gravidez?",
+      "answer": "O sangramento de nidação é bem leve, como um escape, perto da data da menstruação. A cor não confirma nada: se a menstruação atrasar ou vier diferente, faça um teste de gravidez."
+    },
+    "not-normal": {
+      "question": "Quando o sangue da menstruação não é normal?",
+      "answer": "Quando é cinza, tem cheiro forte, vem com coágulos de 2,5 cm ou mais, encharca um absorvente por hora ou dura mais de uma semana. Nesses casos, procure um médico."
+    },
+    "perimenopause": {
+      "question": "A cor da menstruação muda na perimenopausa?",
+      "answer": "Os ciclos costumam ficar irregulares, com fluxos mais leves ou mais intensos e tons variados. Qualquer sangramento depois da menopausa precisa ser avaliado por um médico."
+    }
+  }
+}

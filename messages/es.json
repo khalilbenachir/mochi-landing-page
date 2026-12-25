@@ -635,7 +635,9 @@
       "startingPeriods": "NHS: la primera regla",
       "teenPeriods": "Nemours KidsHealth: todo sobre la regla",
       "migraineNhs": "NHS: migraña",
-      "menstrualMigraine": "Cleveland Clinic: migraña menstrual (cefalea hormonal)"
+      "menstrualMigraine": "Cleveland Clinic: migraña menstrual (cefalea hormonal)",
+      "bupaPeriodColour": "Bupa: entender el color de la regla",
+      "bacterialVaginosis": "NHS: vaginosis bacteriana"
     },
     "editorial": {
       "title": "Nuestro criterio editorial",

@@ -15,6 +15,7 @@ import enExercise from "./articles/en/exercise.json";
 import enOvulation from "./articles/en/ovulation.json";
 import enFirstPeriodGuide from "./articles/en/firstPeriodGuide.json";
 import enHeadaches from "./articles/en/headaches.json";
+import enBloodColour from "./articles/en/bloodColour.json";
 import enBloodLoss from "./articles/en/bloodLoss.json";
 import enCramps from "./articles/en/cramps.json";
 import enFloAlternatives from "./articles/en/floAlternatives.json";
@@ -41,6 +42,7 @@ import frExercise from "./articles/fr/exercise.json";
 import frOvulation from "./articles/fr/ovulation.json";
 import frFirstPeriodGuide from "./articles/fr/firstPeriodGuide.json";
 import frHeadaches from "./articles/fr/headaches.json";
+import frBloodColour from "./articles/fr/bloodColour.json";
 import frBloodLoss from "./articles/fr/bloodLoss.json";
 import frCramps from "./articles/fr/cramps.json";
 import frFloAlternatives from "./articles/fr/floAlternatives.json";
@@ -67,6 +69,7 @@ import deExercise from "./articles/de/exercise.json";
 import deOvulation from "./articles/de/ovulation.json";
 import deFirstPeriodGuide from "./articles/de/firstPeriodGuide.json";
 import deHeadaches from "./articles/de/headaches.json";
+import deBloodColour from "./articles/de/bloodColour.json";
 import deBloodLoss from "./articles/de/bloodLoss.json";
 import deCramps from "./articles/de/cramps.json";
 import deFloAlternatives from "./articles/de/floAlternatives.json";
@@ -93,6 +96,7 @@ import esExercise from "./articles/es/exercise.json";
 import esOvulation from "./articles/es/ovulation.json";
 import esFirstPeriodGuide from "./articles/es/firstPeriodGuide.json";
 import esHeadaches from "./articles/es/headaches.json";
+import esBloodColour from "./articles/es/bloodColour.json";
 import esBloodLoss from "./articles/es/bloodLoss.json";
 import esCramps from "./articles/es/cramps.json";
 import esFloAlternatives from "./articles/es/floAlternatives.json";
@@ -119,6 +123,7 @@ import ptBRExercise from "./articles/pt-BR/exercise.json";
 import ptBROvulation from "./articles/pt-BR/ovulation.json";
 import ptBRFirstPeriodGuide from "./articles/pt-BR/firstPeriodGuide.json";
 import ptBRHeadaches from "./articles/pt-BR/headaches.json";
+import ptBRBloodColour from "./articles/pt-BR/bloodColour.json";
 import ptBRBloodLoss from "./articles/pt-BR/bloodLoss.json";
 import ptBRCramps from "./articles/pt-BR/cramps.json";
 import ptBRFloAlternatives from "./articles/pt-BR/floAlternatives.json";
@@ -145,6 +150,7 @@ import ptPTExercise from "./articles/pt-PT/exercise.json";
 import ptPTOvulation from "./articles/pt-PT/ovulation.json";
 import ptPTFirstPeriodGuide from "./articles/pt-PT/firstPeriodGuide.json";
 import ptPTHeadaches from "./articles/pt-PT/headaches.json";
+import ptPTBloodColour from "./articles/pt-PT/bloodColour.json";
 import ptPTBloodLoss from "./articles/pt-PT/bloodLoss.json";
 import ptPTCramps from "./articles/pt-PT/cramps.json";
 import ptPTFloAlternatives from "./articles/pt-PT/floAlternatives.json";
@@ -212,6 +218,7 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     ovulation: enOvulation,
     firstPeriodGuide: enFirstPeriodGuide,
     headaches: enHeadaches,
+    bloodColour: enBloodColour,
     bloodLoss: enBloodLoss,
     floAlternatives: enFloAlternatives,
     cramps: enCramps,
@@ -240,6 +247,7 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     ovulation: frOvulation,
     firstPeriodGuide: frFirstPeriodGuide,
     headaches: frHeadaches,
+    bloodColour: frBloodColour,
     bloodLoss: frBloodLoss,
     floAlternatives: frFloAlternatives,
     cramps: frCramps,
@@ -268,6 +276,7 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     ovulation: deOvulation,
     firstPeriodGuide: deFirstPeriodGuide,
     headaches: deHeadaches,
+    bloodColour: deBloodColour,
     bloodLoss: deBloodLoss,
     floAlternatives: deFloAlternatives,
     cramps: deCramps,
@@ -296,6 +305,7 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     ovulation: esOvulation,
     firstPeriodGuide: esFirstPeriodGuide,
     headaches: esHeadaches,
+    bloodColour: esBloodColour,
     bloodLoss: esBloodLoss,
     floAlternatives: esFloAlternatives,
     cramps: esCramps,
@@ -324,6 +334,7 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     ovulation: ptBROvulation,
     firstPeriodGuide: ptBRFirstPeriodGuide,
     headaches: ptBRHeadaches,
+    bloodColour: ptBRBloodColour,
     bloodLoss: ptBRBloodLoss,
     floAlternatives: ptBRFloAlternatives,
     cramps: ptBRCramps,
@@ -352,6 +363,7 @@ const ARTICLE_INPUTS: Record<BlogLocale, Record<BlogPostId, ArticleCopyInput>> =
     ovulation: ptPTOvulation,
     firstPeriodGuide: ptPTFirstPeriodGuide,
     headaches: ptPTHeadaches,
+    bloodColour: ptPTBloodColour,
     bloodLoss: ptPTBloodLoss,
     floAlternatives: ptPTFloAlternatives,
     cramps: ptPTCramps,

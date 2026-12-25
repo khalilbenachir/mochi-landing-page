@@ -1,0 +1,144 @@
+{
+  "title": "Couleur des règles : ce que chaque teinte signifie",
+  "description": "Ce que veulent dire des règles roses, rouge vif, rouge foncé, marron, noires, orange ou grises, pourquoi la couleur change et quand il vaut mieux consulter.",
+  "imageAlt": "Mochi, une mascotte rose, tenant une petite carte avec quatre pastilles de couleur, du rose clair au marron, à côté d'une petite loupe",
+  "intro": "Le sang des règles peut être rose, rouge vif, rouge foncé, marron ou presque noir, et toutes ces couleurs sont en général normales. La teinte dépend surtout du temps que le sang a mis à sortir du corps. Une gynécologue de la Cleveland Clinic explique que les médecins s'inquiètent rarement de la couleur seule. Le gris, ou l'orange avec des démangeaisons ou une forte odeur, c'est autre chose et mérite un avis médical. Voici ce que signifie chaque teinte, pourquoi elle change pendant les règles et les signes qui comptent plus que la couleur.",
+  "sections": {
+    "normal": {
+      "title": "Quelle est la couleur normale des règles ?",
+      "paragraphs": {
+        "first": "Il n'existe pas une seule couleur normale. Bupa, un réseau de santé britannique, indique que le sang des règles peut être rouge, rose, marron ou noir selon l'abondance du flux, le jour des règles et le temps passé par le sang dans le corps. La plupart des personnes voient plusieurs de ces teintes au cours des mêmes règles.",
+        "second": "La Cleveland Clinic cite l'une de ses gynécologues : les médecins se préoccupent rarement de la couleur du sang des règles. Ce qu'ils regardent, c'est la quantité de sang perdu, la durée des règles, leur régularité et la présence de saignements entre deux cycles."
+      }
+    },
+    "colours": {
+      "title": "Les couleurs des règles et leur signification",
+      "paragraphs": {
+        "first": "Ce tableau résume ce que la Cleveland Clinic et Bupa disent de chaque couleur."
+      },
+      "table": {
+        "caption": "Couleurs du sang des règles et leur signification habituelle, d'après la Cleveland Clinic et Bupa",
+        "columns": ["Couleur", "Ce que cela veut dire en général"],
+        "rows": [
+          ["Rose", "Sang frais mêlé aux pertes, souvent tout au début ou quand le flux est très léger"],
+          ["Rouge vif", "Sang frais qui s'écoule vite, fréquent les premiers jours"],
+          ["Rouge foncé", "Sang plus ancien évacué plus lentement, souvent après les premiers jours"],
+          ["Marron", "Sang ancien et oxydé, fréquent les derniers jours"],
+          ["Noir", "Sang très ancien et oxydé, souvent en fin de règles"],
+          ["Orange", "Sang mêlé aux pertes, ou infection en cas de démangeaisons ou d'odeur"],
+          ["Gris", "Pas une couleur normale de règles : infection possible, consultez"]
+        ]
+      },
+      "note": "Un changement de couleur seul pose rarement problème. Regardez-le avec l'abondance du flux, la douleur et une éventuelle odeur."
+    },
+    "why-changes": {
+      "title": "Pourquoi la couleur des règles change-t-elle ?",
+      "paragraphs": {
+        "first": "Le sang fonce au contact de l'oxygène. Quand le flux est fort, en général les premiers jours, le sang sort vite et reste rouge vif. Quand le flux ralentit, il reste plus longtemps dans l'utérus et le vagin, s'oxyde et devient rouge foncé, puis marron, voire noir.",
+        "second": "Le sang se mêle aussi aux pertes vaginales, ce qui explique une teinte rosée au début ou un orange rouille en fin de règles. Les mêmes règles peuvent donc passer du rose au rouge puis au marron en quelques jours, et c'est un schéma normal."
+      }
+    },
+    "brown": {
+      "title": "Pourquoi mes règles ont une couleur marron ?",
+      "paragraphs": {
+        "first": "Le plus souvent, c'est normal. La Cleveland Clinic explique que le sang marron apparaît en général les derniers jours des règles, quand du sang plus ancien et oxydé est évacué. Bupa précise que ce n'est en principe pas inquiétant.",
+        "second": [
+          "Des règles uniquement marron et très peu abondantes, ou des traces marron à d'autres moments du cycle, méritent d'être notées. Si cela se répète ou s'accompagne de douleurs, parlez-en à votre médecin. Notre article sur les ",
+          { "postId": "spotting", "label": "saignements avant les règles" },
+          " explique les causes fréquentes."
+        ]
+      }
+    },
+    "concerns": {
+      "title": "Quand s'inquiéter de la couleur des règles ?",
+      "paragraphs": {
+        "first": "Surtout en cas de sang gris. Bupa indique que des règles grises ou blanchâtres justifient une consultation, car elles peuvent signaler une infection comme la vaginose bactérienne. Le NHS décrit la vaginose bactérienne comme des pertes fines, liquides, d'un blanc grisâtre, avec une forte odeur de poisson. Elle n'est en général pas grave et se soigne avec des antibiotiques.",
+        "second": "L'orange seul signifie le plus souvent du sang mêlé aux pertes. Bupa conseille de consulter si un sang orange ou rose s'accompagne de démangeaisons, d'une odeur inhabituelle ou d'une gêne. Pendant une grossesse, toute perte grise ou tout saignement doit être signalé à votre sage-femme ou à votre médecin."
+      }
+    },
+    "pregnancy": {
+      "title": "Couleur des règles et grossesse",
+      "paragraphs": {
+        "first": "La couleur des règles ne permet pas de savoir si vous êtes enceinte. Le NHS explique que certaines personnes ont un saignement d'implantation, qui ressemble à des règles très légères, avec quelques traces ou très peu de sang, vers la date prévue des règles.",
+        "second": [
+          "Si vos saignements sont bien plus légers ou plus courts que d'habitude et qu'une grossesse est possible, seul un test de grossesse permet de le savoir. Un saignement quand on se sait enceinte doit toujours être vérifié. Pour les délais, consultez notre article sur le ",
+          { "postId": "latePeriod", "label": "retard de règles" },
+          "."
+        ]
+      }
+    },
+    "texture": {
+      "title": "Texture, caillots et abondance comptent plus que la couleur",
+      "paragraphs": {
+        "first": "Le sang rouge foncé peut être plus épais et contenir de petits caillots, ce qui, selon la Cleveland Clinic, n'est en général pas inquiétant. Bupa note que le sang noir peut parfois avoir un aspect grumeleux, comme du marc de café.",
+        "second": [
+          "Ce que les médecins regardent, c'est la quantité. La Cleveland Clinic conseille de consulter en cas de caillots d'environ 2,5 cm ou plus, ou si une serviette ou un tampon est trempé toutes les heures pendant deux heures ou plus. Nos articles sur les ",
+          { "postId": "clots", "label": "caillots pendant les règles" },
+          " et sur la ",
+          { "postId": "bloodLoss", "label": "quantité de sang perdue" },
+          " vont plus loin."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "Quand consulter un médecin",
+      "paragraphs": {
+        "first": "La Cleveland Clinic et Bupa conseillent de prendre rendez-vous si vous remarquez :"
+      },
+      "items": {
+        "grey": "Un sang de règles gris ou blanchâtre.",
+        "smell": "Un sang orange ou rose avec démangeaisons, irritation ou odeur inhabituelle.",
+        "clots": "Des caillots d'environ 2,5 cm ou plus, ou des caillots nouveaux alors que vous n'en aviez jamais.",
+        "heavy": "Une serviette ou un tampon trempé toutes les heures pendant deux heures, ou du sang qui traverse les vêtements.",
+        "long": "Des règles de plus d'une semaine, ou des cycles bien plus courts ou plus longs que d'habitude.",
+        "between": "Des saignements entre les règles, après un rapport ou après la ménopause."
+      },
+      "after": "En cas de saignement pendant la grossesse, ou de règles très abondantes avec vertiges ou douleur forte, demandez une aide médicale sans attendre."
+    },
+    "tracking": {
+      "title": "Comment suivre les changements",
+      "paragraphs": {
+        "first": "La couleur en dit plus sur plusieurs cycles que sur une seule journée. Dans Mochi, vous pouvez noter chaque jour l'abondance du flux, des simples traces au flux abondant, ainsi que les pertes et les symptômes, et ajouter une note quand la couleur ou la texture vous semble inhabituelle. Vous voyez ainsi facilement si les jours marron arrivent toujours en fin de règles ou si quelque chose de nouveau apparaît.",
+        "second": [
+          "Si vous devez consulter, ce suivi répond aux questions que posera le médecin. Pour ce qui est normal entre deux règles, lisez notre article sur les ",
+          { "postId": "discharge", "label": "pertes avant les règles" },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "concerning": {
+      "question": "Quand s'inquiéter de la couleur des règles ?",
+      "answer": "Un sang gris, ou orange ou rose avec démangeaisons ou forte odeur, peut signaler une infection et mérite une consultation. Le rouge, le rouge foncé, le marron et le noir sont en général normaux."
+    },
+    "brown": {
+      "question": "Pourquoi mes règles sont-elles marron ?",
+      "answer": "Le marron, c'est du sang plus ancien qui s'est oxydé, souvent en fin de règles. Si vos règles sont toujours marron et très légères, parlez-en à votre médecin."
+    },
+    "black-thick": {
+      "question": "Sang noir et épais pendant les règles, est-ce normal ?",
+      "answer": "Le plus souvent, oui : c'est du sang très ancien, parfois grumeleux. Consultez s'il s'accompagne d'une mauvaise odeur, de fièvre ou de douleurs inhabituelles."
+    },
+    "bright-red": {
+      "question": "Des règles rouge vif et liquides, est-ce normal ?",
+      "answer": "Le rouge vif est du sang frais, fréquent les premiers jours. Si le flux est très abondant, que vous changez de protection toutes les heures ou avez des vertiges, consultez."
+    },
+    "light-pink": {
+      "question": "Pourquoi mes règles sont-elles rose clair ?",
+      "answer": "Le rose correspond souvent à du sang frais mêlé aux pertes, au début des règles ou un jour de flux léger. Des saignements roses entre deux cycles doivent être vus par un médecin."
+    },
+    "is-it-period": {
+      "question": "Comment savoir si c'est le sang des règles ?",
+      "answer": "Les règles arrivent vers la date attendue et durent en général de 2 à 7 jours, avec un flux qui augmente puis diminue. Des traces isolées en milieu de cycle sont plutôt du spotting."
+    },
+    "pregnant": {
+      "question": "Quelle est la couleur des règles quand on est enceinte ?",
+      "answer": "Il n'y a pas de règles pendant la grossesse, mais certaines personnes ont un léger saignement d'implantation vers la date prévue. La couleur ne dit rien, un test de grossesse oui."
+    },
+    "premenopause": {
+      "question": "La couleur des règles change-t-elle à la préménopause ?",
+      "answer": "Les cycles deviennent souvent plus irréguliers, avec des règles plus légères ou plus abondantes, donc des teintes variées. Tout saignement après la ménopause doit être vu par un médecin."
+    }
+  }
+}

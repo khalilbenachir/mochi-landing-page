@@ -1,0 +1,159 @@
+{
+  "title": "Period blood colour: what each shade means",
+  "description": "What pink, bright red, dark red, brown, black, orange and grey period blood usually mean, why the colour changes, and which signs are worth a doctor's visit.",
+  "imageAlt": "Mochi, a pink mascot, holding up a small card with four coloured dots from light pink to brown, next to a little magnifying glass",
+  "intro": "Period blood can be pink, bright red, dark red, brown or almost black, and all of these are usually normal. The colour mostly depends on how long the blood took to leave your body. A Cleveland Clinic gynaecologist says doctors are rarely worried by colour alone. Grey, or orange with itching or a strong smell, is different and worth getting checked. Here is what each shade means, why it changes during a period and the signs that matter more than colour.",
+  "sections": {
+    "normal": {
+      "title": "What colour should period blood be?",
+      "paragraphs": {
+        "first": "There is no single healthy colour. Bupa says normal period blood can be red, pink, brown or black, depending on how heavy the flow is, where you are in your period and how long the blood has been in your body. Most people see several of these in the same period.",
+        "second": "Cleveland Clinic quotes one of its gynaecologists saying that doctors are rarely concerned about the colour of period blood. What they look at instead is how much you bleed, how long your period lasts, how regular it is and whether you bleed between periods."
+      }
+    },
+    "colours": {
+      "title": "Period blood colour chart",
+      "paragraphs": {
+        "first": "This table sums up what Cleveland Clinic and Bupa say each colour usually means."
+      },
+      "table": {
+        "caption": "Period blood colours and what they usually mean, based on Cleveland Clinic and Bupa",
+        "columns": ["Colour", "What it usually means"],
+        "rows": [
+          ["Pink", "Fresh blood mixed with discharge, often at the very start or with a very light flow"],
+          ["Bright red", "Fresh blood leaving quickly, common in the first days"],
+          ["Dark red", "Older blood shed more slowly, often after the first few days"],
+          ["Brown", "Old, oxidised blood, common in the last days"],
+          ["Black", "Very old, oxidised blood, often at the end of a period"],
+          ["Orange", "Blood mixed with discharge, or an infection if there is itching or a smell"],
+          ["Grey", "Not a normal period colour: possible infection, see a GP"]
+        ]
+      },
+      "note": "A sudden change of colour on its own is rarely a problem. Look at it together with your flow, pain and any smell."
+    },
+    "why-changes": {
+      "title": "Why does period blood change colour?",
+      "paragraphs": {
+        "first": "Blood darkens as it is exposed to oxygen. When the flow is strong, usually in the first days, blood leaves quickly and stays bright red. When the flow slows down, it spends longer in the uterus and vagina, oxidises and turns dark red, then brown or even black.",
+        "second": "Blood also mixes with vaginal discharge, which is why it can look pink at the start or a rusty orange-brown at the end. So the same period can run from pink to red to brown in a few days, and that is a normal pattern."
+      }
+    },
+    "brown": {
+      "title": "Is brown period blood normal?",
+      "paragraphs": {
+        "first": "Usually, yes. Cleveland Clinic says brown blood typically appears in the last days of a period, as older, oxidised blood is passed. Bupa adds that it is usually nothing to worry about.",
+        "second": [
+          "A period that is only brown and very light, or brown spotting at other times in your cycle, is worth noting down. If it keeps happening, or comes with pain, talk to a GP. Our guide to ",
+          {
+            "postId": "spotting",
+            "label": "spotting before a period"
+          },
+          " explains the common reasons."
+        ]
+      }
+    },
+    "concerns": {
+      "title": "Which period blood colours are a concern?",
+      "paragraphs": {
+        "first": "Grey is the main one. Bupa says grey or off-white period blood is a reason to see a GP, as it can be a sign of an infection such as bacterial vaginosis. The NHS describes bacterial vaginosis as causing thin, watery, greyish-white discharge with a strong fishy smell. It is not usually serious and is treated with antibiotics.",
+        "second": "Orange on its own usually just means blood mixed with discharge. Bupa advises seeing a GP if orange or pink blood comes with itching, an unusual smell or discomfort. If you are pregnant, any grey discharge or bleeding needs a call to your midwife or GP."
+      }
+    },
+    "pregnancy": {
+      "title": "Period blood colour and pregnancy",
+      "paragraphs": {
+        "first": "The colour of your period cannot show whether you are pregnant. The NHS says some people have implantation bleeding, a bleed like a very light period with some spotting or only a little blood, around the time their period is due.",
+        "second": [
+          "If your bleeding is much lighter or shorter than usual and you could be pregnant, a pregnancy test is the way to know. Bleeding when you already know you are pregnant should always be checked. For timing, see our guide to a ",
+          {
+            "postId": "latePeriod",
+            "label": "late period"
+          },
+          "."
+        ]
+      }
+    },
+    "texture": {
+      "title": "Texture, clots and flow matter more than colour",
+      "paragraphs": {
+        "first": "Dark red blood can be thicker and contain small clots, which Cleveland Clinic says are usually nothing to worry about. Bupa notes that black blood can sometimes look lumpy, like coffee grounds.",
+        "second": [
+          "What doctors do look at is the amount. Cleveland Clinic advises getting checked if you pass clots about 2.5 cm across or larger, or soak a pad or tampon every hour for two hours or more. Our guides to ",
+          {
+            "postId": "clots",
+            "label": "period blood clots"
+          },
+          " and ",
+          {
+            "postId": "bloodLoss",
+            "label": "how much blood you lose"
+          },
+          " go into more detail."
+        ]
+      }
+    },
+    "when-to-see-a-doctor": {
+      "title": "When to see a doctor",
+      "paragraphs": {
+        "first": "Cleveland Clinic and Bupa suggest booking an appointment if you notice:"
+      },
+      "items": {
+        "grey": "Grey or off-white period blood.",
+        "smell": "Orange or pink blood with itching, soreness or an unusual smell.",
+        "clots": "Clots about 2.5 cm across or larger, or new clots when you never had them before.",
+        "heavy": "Soaking a pad or tampon every hour for two hours, or bleeding through clothes.",
+        "long": "A period lasting more than a week, or much shorter or longer cycles than usual.",
+        "between": "Bleeding between periods, after sex or after the menopause."
+      },
+      "after": "If you are pregnant and bleed, or have heavy bleeding with dizziness or severe pain, get medical help straight away."
+    },
+    "tracking": {
+      "title": "How to keep track of changes",
+      "paragraphs": {
+        "first": "Colour tells you more over several periods than in a single day. In Mochi you can log your flow each day, from spotting to heavy, along with discharge and symptoms, and add a note when the colour or texture looks unusual. That makes it easy to see whether brown days always come at the end, or whether something new has started.",
+        "second": [
+          "If you need to see a doctor, that record answers the questions they will ask. For what is normal between periods, see our guide to ",
+          {
+            "postId": "discharge",
+            "label": "discharge before your period"
+          },
+          "."
+        ]
+      }
+    }
+  },
+  "faq": {
+    "concerning": {
+      "question": "What colour period blood is concerning?",
+      "answer": "Grey, or orange or pink with itching or a strong smell, can point to an infection and is worth a GP visit. Red, dark red, brown and black are usually normal."
+    },
+    "healthy": {
+      "question": "What colour should a healthy period be?",
+      "answer": "There is no single healthy colour. Most periods move from pink or bright red in the first days to dark red and brown at the end."
+    },
+    "only-brown": {
+      "question": "Is it bad if my period blood is only brown?",
+      "answer": "Brown is old blood, so a light period that stays brown is often harmless. If it happens every month or comes with pain, mention it to a GP."
+    },
+    "black": {
+      "question": "Why is my period blood black?",
+      "answer": "Black blood is very old blood that took longer to leave the uterus. It often shows up at the end of a period, when the flow is slow, and is usually not a concern."
+    },
+    "bright-red-watery": {
+      "question": "Is bright red, watery period blood normal?",
+      "answer": "Bright red is fresh blood and is common in the first days. If the flow is very heavy, you soak a pad every hour or you feel dizzy, see a doctor."
+    },
+    "pink": {
+      "question": "Why is my period blood pink?",
+      "answer": "Pink usually means fresh blood mixed with discharge, often at the start or on a very light day. Pink bleeding between periods should be checked by a GP."
+    },
+    "pregnancy": {
+      "question": "What colour is period blood in early pregnancy?",
+      "answer": "You do not have periods during pregnancy, but some people have light implantation bleeding around the time a period is due. Colour cannot tell you, a pregnancy test can."
+    },
+    "green": {
+      "question": "What does green on my pad mean?",
+      "answer": "Green or yellow-green discharge is not period blood and can be a sign of an infection such as trichomoniasis, according to the NHS. Get it checked by a GP or sexual health clinic."
+    }
+  }
+}
