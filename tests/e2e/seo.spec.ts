@@ -231,7 +231,7 @@ test.describe("structured data", () => {
 });
 
 test.describe("crawler endpoints", () => {
-  test("robots.txt permits wildcard crawling and names host and sitemap", async ({ request }) => {
+  test("robots.txt permits wildcard crawling and names only the sitemap", async ({ request }) => {
     const response = await request.get("/robots.txt");
     expect(response.status()).toBe(200);
     expect(response.headers()["content-type"]).toContain("text/plain");
@@ -240,7 +240,8 @@ test.describe("crawler endpoints", () => {
     expect(body.match(/^user-agent:\s*\*\s*$/gim)).toHaveLength(1);
     expect(body).toMatch(/^Allow:\s*\/\s*$/im);
     expect(body).not.toMatch(/^Disallow:\s*\/\s*$/im);
-    expect(body).toMatch(new RegExp(`^Host:\\s*${escapeRegExp(baseOrigin)}\\s*$`, "m"));
+    // Host is Yandex-only; Bing Webmaster Tools reports it as an error.
+    expect(body).not.toMatch(/^Host:/im);
     expect(body).toMatch(
       new RegExp(`^Sitemap:\\s*${escapeRegExp(`${baseOrigin}/sitemap.xml`)}\\s*$`, "m"),
     );
